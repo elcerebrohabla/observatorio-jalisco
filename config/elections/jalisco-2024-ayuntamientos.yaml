@@ -1,0 +1,57 @@
+# Elección de ayuntamientos de Jalisco, 2 de junio de 2024.
+#
+# Fuente: paquete JAL_PEL_2024 del INE (data/sources.yaml, id sicee-jalisco-2024-pel),
+# archivo por casilla de ayuntamientos. Cada uno de los 125 municipios es una contienda
+# distinta: las coaliciones y las candidaturas independientes cambian de un municipio a
+# otro, así que todo se agrupa dentro del municipio.
+
+id: jalisco-2024-ayuntamientos
+title: Ayuntamientos de Jalisco 2024
+election_day: 2024-06-02
+source_id: sicee-jalisco-2024-pel
+file: JAL_PEL_2024/AYUNTAMIENTOS_csv/2024_SEE_AYUN_JAL_CAS.csv
+
+# Dónde compiten las candidaturas: cada municipio elige su ayuntamiento.
+contest: municipality_id
+contest_width: 3
+encoding: utf-8-sig
+
+# Elecciones del mismo día y en las mismas casillas. Sirven para detectar actas que la
+# fuente publica en cero: si la misma casilla tiene votos en una elección hermana, el
+# cero no es real (ver site/metodologia/ayuntamientos-2024.html y docs/decisions.md).
+siblings:
+  - JAL_PEL_2024/GUBERNATURA_csv/2024_SEE_GOB_JAL_CAS.csv
+  - JAL_PEL_2024/DIPUTACIONES_LOCALES_MR_csv/2024_SEE_DIP_LOC_MR_JAL_CAS.csv
+
+columns:
+  municipality_id: ID_MUNICIPIO
+  municipality_name: MUNICIPIO
+  local_district: ID_DISTRITO_LOCAL
+  section: SECCION
+  casilla_type: TIPO_CASILLA
+  acta: ACTA_CASILLA-MEC        # identidad del acta junto con la sección
+  nominal_list: LISTA_NOMINAL
+  total_votes: TOTAL_VOTOS
+  valid_votes: NUM_VOTOS_VALIDOS
+  null_votes: NUM_VOTOS_NULOS
+  unregistered: NUM_VOTOS_CAN_NREG
+  tribunal: TRIBUNAL            # 'Anulada' = votación anulada por un tribunal
+  observations: OBSERVACIONES
+
+# Casillas que no se pintan por sección (cuentan en el total del municipio):
+#   A = voto anticipado, publicado con sección 0
+#   S = casilla especial: votan electores de otras secciones y su lista nominal es 0
+excluded_from_sections: [A, S]
+
+# Una casilla con menos de esta fracción de los votos que tuvo en la elección hermana con
+# menos votos plausibles se trata como hueco de la fuente (D-036).
+near_empty_ratio: 0.10
+
+# Partidos con registro en 2024. Una columna con varios partidos unidos por «_» es una
+# combinación de emblemas de una coalición: respalda a la misma candidatura que los
+# partidos que nombra.
+parties: [PAN, PRI, PRD, PVEM, PT, MC, MORENA, HAGAMOS, FUTURO]
+
+# Posiciones de candidatura independiente en la boleta. No son personas: la de un
+# municipio y la de otro son candidaturas distintas.
+independents: [CAND_IND1, CAND_IND2]

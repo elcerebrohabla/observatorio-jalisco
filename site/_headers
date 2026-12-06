@@ -1,0 +1,34 @@
+# Cabeceras de seguridad para Cloudflare Pages (también las lee Netlify).
+# frame-ancestors permite incrustar las hojas en elcerebrohabla.com y en nada más.
+/*
+  Content-Security-Policy: default-src 'self'; script-src 'self'; worker-src 'self' blob:; child-src blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'; frame-ancestors 'self' https://elcerebrohabla.com https://www.elcerebrohabla.com; upgrade-insecure-requests
+  X-Content-Type-Options: nosniff
+  Referrer-Policy: strict-origin-when-cross-origin
+  Permissions-Policy: geolocation=(), camera=(), microphone=(), payment=(), usb=(), interest-cohort=()
+  Cross-Origin-Opener-Policy: same-origin
+  Strict-Transport-Security: max-age=31536000; includeSubDomains
+
+/data/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=3600
+
+/tiles/*
+  Access-Control-Allow-Origin: *
+  Cache-Control: public, max-age=86400
+
+# JS y CSS sin huella en el nombre: revalidar siempre, para que un cambio de formato de
+# datos no deje a nadie con código viejo frente a datos nuevos.
+/assets/js/*
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/*.css
+  Cache-Control: public, max-age=0, must-revalidate
+
+/assets/fonts/*
+  Cache-Control: public, max-age=604800
+
+/assets/glyphs/*
+  Cache-Control: public, max-age=604800
+
+/vendor/*
+  Cache-Control: public, max-age=604800

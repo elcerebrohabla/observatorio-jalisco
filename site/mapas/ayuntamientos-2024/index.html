@@ -1,0 +1,142 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; worker-src 'self' blob:; child-src blob:; style-src 'self'; img-src 'self' data: blob:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<title>¿Quién ganó cada sección? Ayuntamientos 2024 · Observatorio electoral de Jalisco</title>
+<meta name="description" content="Mapa de la elección de ayuntamientos de Jalisco del 2 de junio de 2024, sección por sección, con datos del INE, metodología pública y descarga en CSV.">
+<meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
+<meta property="og:type" content="website">
+<meta property="og:title" content="¿Quién ganó cada sección? Ayuntamientos de Jalisco 2024">
+<meta property="og:description" content="Todas las secciones de los 125 municipios, con datos del INE. Por Álvaro López Sánchez · elcerebrohabla.">
+<meta name="twitter:card" content="summary">
+<meta name="twitter:site" content="@elcerebrohabla">
+<meta name="theme-color" content="#fbfaf7" media="(prefers-color-scheme: light)">
+<meta name="theme-color" content="#141515" media="(prefers-color-scheme: dark)">
+<link rel="preload" href="../../assets/fonts/barlow-condensed-latin-600-normal.woff2" as="font" type="font/woff2" crossorigin>
+<link rel="stylesheet" href="../../vendor/maplibre-gl.css">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="../../assets/sheet.css">
+</head>
+<body data-sheet="ayuntamientos-2024">
+<!--
+THESIS: El mapa como hoja impresa de levantamiento: marco con coordenadas vivas, cuadros al margen y pie de carta. Rechaza el panel lateral de "noche electoral" con barras de colores.
+OWN-WORLD: Papel y tinta, filetes de 1px, marco con marcas de grado que se recalculan al moverse, rotulación condensada de secciones, magenta de anotación como único acento; estados del dato con trama y forma de línea, no con más color.
+STORY: El periodista entiende quién ganó cada sección, ve dónde la fuente no tiene dato, abre la ficha, cita la cifra con fuente y baja el CSV.
+FIRST VIEWPORT: Cabecera con la pregunta; el mapa dentro de su marco ocupa la mancha; al margen, buscador, modo, leyenda con conteos y la ficha; en móvil el mapa arriba y los cuadros debajo.
+FORM: Hoja cartográfica, candidato 2 de 7 (elección del autor sobre el sorteo). seed: none (unavailable)
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<header class="sheet-head">
+  <div>
+    <h1>¿Quién ganó cada sección en la elección de ayuntamientos?</h1>
+    <p class="dek">Jalisco, 2 de junio de 2024. Todas las secciones de los 125 municipios, con el ganador agrupado por candidatura: los votos de todas las combinaciones de una coalición cuentan juntos.</p>
+  </div>
+  <p class="sheet-id"><a href="../../"><strong>Observatorio electoral de Jalisco</strong></a>Hoja 01 · Ayuntamientos 2024</p>
+</header>
+
+<main class="sheet" id="sheet">
+  <div class="frame" id="frame">
+    <div class="ticks ticks-top" aria-hidden="true"></div>
+    <div class="ticks ticks-left" aria-hidden="true"></div>
+    <div class="ticks ticks-right" aria-hidden="true"></div>
+    <div class="ticks ticks-bottom" aria-hidden="true"></div>
+    <div id="map" class="map" role="region" aria-label="Mapa de Jalisco por sección electoral: ganador de la elección de ayuntamientos 2024. Use el buscador para llegar a una sección; la tabla por municipio está debajo del mapa."></div>
+    <p class="map-status" id="map-status" role="status">Cargando el mapa…</p>
+    <div class="scalebar" id="scalebar" aria-hidden="true"></div>
+    <div class="key-strip" id="key-strip" aria-hidden="true"></div>
+  </div>
+
+  <aside class="margin" aria-label="Cuadros al margen">
+    <section class="box box-search">
+      <label for="q" class="box-title">Buscar</label>
+      <div class="search">
+        <input id="q" type="search" inputmode="search" autocomplete="off" spellcheck="false"
+               placeholder="Número de sección o municipio" aria-describedby="q-help" aria-controls="q-results" aria-expanded="false" role="combobox">
+        <ul id="q-results" class="search-results" role="listbox" aria-label="Resultados de la búsqueda" hidden></ul>
+      </div>
+      <p id="q-help" class="hint">El número de sección viene en tu credencial para votar.</p>
+    </section>
+
+    <section class="box box-mode">
+      <h2 class="box-title" id="mode-title">Qué muestra el mapa</h2>
+      <div class="mode" role="radiogroup" aria-labelledby="mode-title">
+        <label><input type="radio" name="mode" value="winner" checked><span>Quién ganó</span></label>
+        <label><input type="radio" name="mode" value="share"><span>Porcentaje</span></label>
+        <label><input type="radio" name="mode" value="turnout"><span>Participación</span></label>
+      </div>
+      <div class="share-pick" id="share-pick" hidden>
+        <label for="bloc" class="visually-hidden">Candidatura</label>
+        <select id="bloc"></select>
+      </div>
+    </section>
+
+    <section class="box box-card" id="card" aria-live="polite" aria-labelledby="card-title"></section>
+
+    <section class="box box-legend" aria-labelledby="legend-title">
+      <h2 class="box-title" id="legend-title">Leyenda</h2>
+      <div id="legend"></div>
+      <ul class="keys">
+        <li><span class="sw sw-partial" aria-hidden="true"></span><span><b>Parcial.</b> Alguna casilla aparece sin votos o casi sin votos en la fuente, o fue anulada; el color sale de las demás.</span></li>
+        <li><span class="sw sw-tie" aria-hidden="true"></span><span><b>Empate.</b> Dos candidaturas con los mismos votos en la sección.</span></li>
+        <li><span class="sw sw-nodata" aria-hidden="true"></span><span><b>Sin dato en la fuente.</b> Todas sus casillas sin votos, casi sin votos o anuladas por un tribunal.</span></li>
+        <li><span class="sw sw-block" aria-hidden="true"></span><span><b>Bloque.</b> Varias secciones de la jornada que hoy no se pueden separar.</span></li>
+        <li><span class="sw sw-anom" aria-hidden="true"></span><span><b>Sin actas.</b> Polígono sin ninguna casilla en 2024.</span></li>
+      </ul>
+    </section>
+
+  </aside>
+</main>
+
+<section class="table-sheet" aria-labelledby="table-title">
+  <div class="table-head">
+    <h2 id="table-title">Cuadro por municipio</h2>
+    <p>Ganador del ayuntamiento según la fuente, con todas sus casillas (incluidas las especiales y el voto anticipado), sin las anuladas por un tribunal. La participación usa solo las casillas ordinarias con dato, igual que en el mapa. Ordena con los encabezados.</p>
+  </div>
+  <div class="table-wrap">
+    <table id="contest-table">
+      <thead>
+        <tr>
+          <th scope="col"><button type="button" data-sort="name" id="contest-col">Municipio</button></th>
+          <th scope="col"><button type="button" data-sort="winner">Ganador</button></th>
+          <th scope="col" class="num"><button type="button" data-sort="wv">Votos</button></th>
+          <th scope="col"><button type="button" data-sort="runner">Segundo lugar</button></th>
+          <th scope="col" class="num"><button type="button" data-sort="margin">Margen</button></th>
+          <th scope="col" class="num"><button type="button" data-sort="turnout">Participación</button></th>
+          <th scope="col" class="num"><button type="button" data-sort="gaps">Casillas sin dato</button></th>
+        </tr>
+      </thead>
+      <tbody></tbody>
+    </table>
+  </div>
+</section>
+
+<footer class="colophon">
+  <div>
+    <h2>Fuente</h2>
+    <p>Resultados: Instituto Nacional Electoral, Sistema de Consulta de la Estadística de las Elecciones, paquete JAL_PEL_2024, consultado el 2 de agosto de 2026.</p>
+    <p>Cartografía: INE, Marco Geográfico Seccional de junio de 2024, reconstruido al día de la jornada. Mapa base © colaboradores de OpenStreetMap.</p>
+  </div>
+  <div>
+    <h2>Método</h2>
+    <p>Se suman todas las combinaciones de emblemas de una coalición para decidir quién ganó. Las casillas anuladas por un tribunal no cuentan. Las casillas que la fuente publica sin votos o casi vacías se marcan; no se rellenan.</p>
+    <p><a href="../../metodologia/ayuntamientos-2024.html">Metodología completa</a> · <a href="../../correcciones.html">Correcciones</a></p>
+  </div>
+  <div>
+    <h2>Datos y cita</h2>
+    <p><a href="../../data/ayuntamientos-2024-secciones.csv" download>CSV por sección</a> · <a href="../../data/ayuntamientos-2024-municipios.csv" download>CSV por municipio</a> · licencia CC BY 4.0.</p>
+    <p>Cita: Observatorio electoral de Jalisco, por Álvaro López Sánchez (elcerebrohabla), con datos del INE.</p>
+  </div>
+  <div>
+    <h2>Autor</h2>
+    <p>Por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a>. <a href="../../sobre.html">Quién hace esto y sus antecedentes</a>.</p>
+  </div>
+</footer>
+
+<script src="../../vendor/maplibre-gl.js"></script>
+<script src="../../vendor/pmtiles.js"></script>
+<script type="module" src="../../assets/js/sheet.mjs"></script>
+</body>
+</html>

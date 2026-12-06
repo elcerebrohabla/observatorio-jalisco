@@ -1,0 +1,48 @@
+# El territorio electoral de Jalisco el día de la jornada, 2 de junio de 2024.
+#
+# El INE no publica la cartografía vigente ese día. Su marco seccional de junio de 2024
+# ya incluye un reseccionamiento posterior: 19 secciones con votos ("madres") fueron
+# divididas en 138 secciones nuevas ("hijas") que no tienen votos. Aquí se reconstruye
+# el territorio de la jornada uniendo las hijas de cada madre. No se reparte ni se
+# imputa ningún voto: solo se unen polígonos y se suman actas que la fuente ya publica.
+#
+# Método y cifras tomados de una reconstrucción previa del autor y comprobados de nuevo
+# aquí: `pipeline/geography.py` vuelve a deducir todo lo de abajo
+# a partir de los datos y se detiene si no coincide con esta declaración.
+
+id: jalisco-2024-jornada
+title: Secciones de Jalisco el 2 de junio de 2024 (reconstruidas)
+source_id: ine-mgs-nacional-jun2024
+entity: 14
+
+expected_sections: 3778
+
+# Un racimo es el par (municipio, distrito local). Dentro de él, las hijas sin votos y
+# las madres sin polígono se corresponden. Si un racimo tiene varias madres, nada en el
+# dato dice qué hija salió de cuál: el racimo se pinta como un solo bloque con los votos
+# de sus madres sumados, bajo el número de la madre menor.
+#
+# Comprobación externa al emparejamiento: electores de lista nominal por hija. Los once
+# racimos caen entre 1,667 y 2,361. Fuera de la banda, falta o sobra una madre.
+electors_per_child_min: 1600
+electors_per_child_max: 2400
+
+# Madres que no dan su número al bloque: sus votos se suman a la madre menor.
+absorptions:
+  - { mother: 1998, into: 1935 }   # Puerto Vallarta, distrito local 5
+  - { mother: 2035, into: 2030 }   # El Salto, distrito local 20
+  - { mother: 2675, into: 2661 }   # Tonalá, distrito local 7
+  - { mother: 2677, into: 2661 }
+  - { mother: 2721, into: 2695 }   # Tonalá, distrito local 20
+  - { mother: 3023, into: 3019 }   # Zapopan, distrito local 6
+  - { mother: 3033, into: 3019 }
+  - { mother: 3226, into: 3019 }
+
+# Hija sin madre en su racimo: Jamay 3891 toca un solo vecino, la 1879 (mismo distrito
+# 17), que sobrevivió al reseccionamiento con sus votos. Su polígono se une a la 1879.
+survivor_merges:
+  - { child: 3891, into: 1879 }
+
+# Polígonos con número muy anterior al corte y sin ninguna acta en las tres elecciones
+# de 2024. No son hijas. Se conservan sin dato y se declaran en el mapa.
+anomalous: [1665, 1666, 2846]

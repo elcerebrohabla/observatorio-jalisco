@@ -1,0 +1,22 @@
+# Una hoja = una página de mapa del sitio. Agregar una hoja nueva es agregar un archivo
+# como este (y su elección en config/elections/); el pipeline y el mapa son los mismos.
+
+id: ayuntamientos-2024
+number: "01"
+title: ¿Quién ganó cada sección en la elección de ayuntamientos?
+short_title: Ayuntamientos 2024
+election: config/elections/jalisco-2024-ayuntamientos.yaml
+frame: config/frames/jalisco-2024-jornada.yaml
+
+# La contienda: tipo (municipality, local_district o federal_district), cómo se nombra
+# en la interfaz, y el nombre de su archivo y columna en los CSV.
+contest_kind: municipality
+contest_label: Municipio
+contest_label_plural: municipios
+contest_slug: municipios
+contest_column: municipio
+
+# Total oficial para contrastar la fuente.
+official_total:
+  votes: 3685787
+  source: Acuerdo IEPC-ACG-365/2024, Tabla 3

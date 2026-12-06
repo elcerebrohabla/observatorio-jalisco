@@ -1,0 +1,53 @@
+# Procedencia de cada descarga. `uv run python -m pipeline.download` baja cada
+# archivo a data/raw/ y comprueba su SHA-256: si la fuente cambia el archivo, la
+# descarga falla en vez de producir otro resultado en silencio.
+
+sources:
+  - id: sicee-jalisco-2024-pel
+    file: sicee/JAL_PEL_2024.zip
+    url: https://sicee.ine.mx/ACTASSICEEN2024/download/LOCALES/2024/JAL_PEL_2024.zip
+    referer: https://sicee.ine.mx/
+    publisher: Instituto Nacional Electoral (INE), Sistema de Consulta de la Estadística de las Elecciones
+    description: >-
+      Proceso electoral local de Jalisco 2024. Gubernatura, diputaciones locales de
+      mayoría relativa y ayuntamientos, por casilla y por sección, CSV y XLSX.
+    retrieved: 2026-08-02
+    bytes: 12005912
+    sha256: a36b87740bf959b0f3001205552fafff40166fa5c28917f7318625ce918af831
+
+  - id: ine-mgs-nacional-jun2024
+    file: cartografia/MGS_CCL_SHAPEFILE.7z
+    url: https://cartografia.ine.mx/mapoteca/MGS_CCL/SHAPEFILE.7z
+    referer: https://cartografia.ine.mx/sige8/productosCartograficos/bases
+    publisher: Instituto Nacional Electoral (INE), Sistema de Información Geográfica Electoral
+    description: >-
+      Marco Geográfico Seccional, armado nacional, corte de junio de 2024. Capas de
+      entidad, distrito federal, distrito local, municipio y sección.
+    cutoff: 2024-06
+    retrieved: 2026-08-02
+    bytes: 85681402
+    sha256: ca156dd14c83703706c310dabda1a906b952b071b7bb3c0b25ea25b6e09d176f
+
+  # Referencia: total oficial de contraste que muestra el sitio. No lo usa el pipeline.
+  - id: iepc-acg-365-2024
+    file: referencias/IEPC-ACG-365-2024.pdf
+    url: https://www.iepcjalisco.org.mx/sites/default/files/sesiones-de-consejo/consejo%20general/2024-11-27/12iepc-acg-365-2024.pdf
+    publisher: Instituto Electoral y de Participación Ciudadana del Estado de Jalisco
+    description: >-
+      Acuerdo IEPC-ACG-365/2024 (27 de noviembre de 2024). Tabla 3, página 16: votación
+      total emitida de munícipes, agregada de los 125 cómputos municipales: 3,685,787.
+    manual: true
+    retrieved: 2026-08-02
+    sha256: 6016c6d43edbbc1308139d078a38bd4bb3da02dfdb8d1680d4957be1a2ef885e
+
+  # No lo baja pipeline.download: se obtiene con el comando de pipeline/basemap.py y se
+  # recorta a zoom 12 con `uv run python -m pipeline.basemap <archivo>`.
+  - id: osm-jalisco-protomaps
+    file: basemap/osm-14.pmtiles
+    url: https://build.protomaps.com/20260813.pmtiles
+    publisher: Protomaps, compilación diaria de OpenStreetMap
+    license: ODbL, © colaboradores de OpenStreetMap
+    description: Recorte de Jalisco, zoom 5 a 14.
+    manual: true
+    retrieved: 2026-08-14
+    sha256: 05ff25682e7a4025127a53d4697a98b24f298de08c2ede8b2ddaf5889fd77680
