@@ -31,34 +31,29 @@ export const SPRITE = `<svg width="0" height="0" class="sprite" aria-hidden="tru
 
 export const figurita = (cls = "", attrs = "") => `<svg class="figurita ${cls}" viewBox="0 0 20 26" aria-hidden="true" focusable="false"${attrs}><use href="#figurita"/></svg>`;
 
-/** Hemiciclo de 50 figuritas (cada una, 10 diputaciones): 30 de distrito y 20
- *  plurinominales, mezcladas parejo para no sugerir izquierda ni derecha. */
+/** Hemiciclo de 50 figuritas (cada una, 10 diputaciones): las 30 de distrito en las
+ *  dos filas de afuera y las 20 plurinominales en las dos de adentro. Por filas y no por
+ *  lados, para no sugerir izquierda ni derecha. */
 export function hemicycle() {
-  const rows = [6, 8, 10, 12, 14];
-  const cx = 160, cy = 150, r0 = 52, gap = 22, w = 13, h = 17;
-  const seats = [];
-  rows.forEach((n, k) => {
-    const r = r0 + k * gap;
+  const rows = [{ n: 9, r: 58, role: "role-pr" }, { n: 11, r: 80, role: "role-pr" }, { n: 14, r: 106, role: "role-district" }, { n: 16, r: 130, role: "role-district" }];
+  const cx = 160, cy = 152, w = 16, h = 21;
+  const uses = [];
+  rows.forEach(({ n, r, role }) => {
     for (let i = 0; i < n; i++) {
       const a = Math.PI - (Math.PI * i) / (n - 1);
-      seats.push({ x: cx + r * Math.cos(a) - w / 2, y: cy - r * Math.sin(a) - h / 2, a });
+      uses.push(`<use href="#figurita" class="seat ${role}" x="${(cx + r * Math.cos(a) - w / 2).toFixed(1)}" y="${(cy - r * Math.sin(a) - h / 2).toFixed(1)}" width="${w}" height="${h}"/>`);
     }
   });
-  // Orden por ángulo para repartir funciones: 3 de cada 5 son de distrito.
-  seats.sort((p, q) => q.a - p.a);
-  const uses = seats.map((s, i) => {
-    const role = [0, 1, 3].includes(i % 5) ? "role-district" : "role-pr";
-    return `<use href="#figurita" class="seat ${role}" x="${s.x.toFixed(1)}" y="${s.y.toFixed(1)}" width="${w}" height="${h}"/>`;
-  }).join("");
-  return `<svg class="plaza" viewBox="0 0 320 160" role="img" aria-label="Un hemiciclo de 50 figuritas: 30 de distrito y 20 plurinominales. Cada figurita representa 10 diputaciones.">${uses}</svg>`;
+  // Primero llegan las de distrito y luego las plurinominales (ver plaza.mjs del sitio).
+  uses.sort((p, q) => (q.includes("role-district") ? 1 : 0) - (p.includes("role-district") ? 1 : 0));
+  return `<svg class="plaza" viewBox="0 0 320 166" role="img" aria-label="Un hemiciclo de 50 figuritas: 30 de distrito en las filas de afuera y 20 plurinominales en las de adentro. Cada figurita representa 10 diputaciones.">${uses.join("")}</svg>`;
 }
-
 const CONTRACT = `<!--
 THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
 OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
 STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
 FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
-FORM: explicación con figuritas (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
+FORM: explicación con figuritas (elección de Impeccable en la segunda tirada); seed: none (unavailable).
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 -->`;
 

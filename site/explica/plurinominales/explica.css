@@ -58,6 +58,16 @@
 .seg-vote.is-other { background: repeating-linear-gradient(135deg, color-mix(in srgb, var(--f-vote) 50%, var(--surface)) 0 4px, var(--surface) 4px 8px); }
 .seg-seats.is-other .part-district { background: transparent; }
 
+/* La Cámara en figuritas: un grupo por partido. */
+.crowd { display: flex; flex-wrap: wrap; gap: var(--s-3) var(--s-4); margin-top: var(--s-4); }
+.crowd-group { display: grid; gap: 4px; align-content: start; }
+.crowd-id { font: 850 0.85rem/1 var(--f-display); color: var(--ink-2); }
+.crowd-figs { display: grid; grid-template-columns: repeat(8, 15px); gap: 3px 2px; }
+.crowd .figurita { width: 15px; animation: sentar 0.55s var(--bounce) backwards; }
+.crowd .figurita.is-other .fig-body { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.crowd-note { margin: var(--s-2) 0 0; font-size: 0.85rem; color: var(--ink-3); }
+@keyframes sentar { from { transform: translateY(-10px) scale(0.6); opacity: 0; } }
+
 .majority { position: absolute; left: 50%; top: 0; bottom: 0; border-left: 3px dotted var(--ink); pointer-events: none; z-index: 2; }
 
 .bands { display: block; width: 100%; height: 46px; }
@@ -89,7 +99,7 @@
 
 .slider { display: grid; grid-template-columns: auto 1fr auto; gap: var(--s-3); align-items: center; font: 800 0.98rem/1.2 var(--f-display); color: var(--ink-2); }
 .slider[hidden] { display: none; }
-.slider input { width: 100%; accent-color: var(--f-pr); }
+.slider input { width: 100%; accent-color: var(--f-vote); }
 .slider output { font: 850 1.25rem/1 var(--f-display); color: var(--ink); min-width: 5ch; text-align: right; }
 
 /* Tabla */
@@ -103,7 +113,6 @@
 .seats tbody th { font-weight: 400; }
 .seats .num { text-align: right; }
 .seats tr.is-focus th, .seats tr.is-focus td { font-weight: 700; }
-.seats tr.is-focus td:last-child::before { content: ""; display: inline-block; width: 10px; height: 10px; margin-right: 6px; background: var(--ink); clip-path: polygon(0 0, 100% 0, 50% 100%); }
 .seats tr.is-other th, .seats tr.is-other td { color: var(--ink-2); font-style: italic; }
 .name-short { display: none; text-decoration: none; }
 .source { margin-top: var(--s-4); font-size: 0.95rem; color: var(--ink-2); }
@@ -120,10 +129,11 @@
   content: counter(paso); position: absolute; left: 0; top: -4px; width: 40px; height: 50px;
   display: grid; place-items: center; padding-top: 4px;
   font: 850 1.2rem/1 var(--f-display); color: var(--on-fill);
-  background: var(--f-pr); border-radius: 20px 20px 17px 17px;
+  background: var(--f-district); border-radius: 20px 20px 17px 17px;
 }
+/* Color por significado: 1 distritos, 2 a 4 votos, 5 a 7 plurinominales. */
 .steps li:nth-child(n+2):nth-child(-n+4)::before { background: var(--f-vote); }
-.steps li:nth-child(n+5)::before { background: var(--f-district); }
+.steps li:nth-child(n+5)::before { background: var(--f-pr); }
 .cite { display: block; font-size: 0.85rem; color: var(--ink-3); margin-top: 4px; }
 .note { color: var(--ink-2); font-size: 0.98rem; padding-top: var(--s-4); border-top: 1px solid var(--line); }
 
@@ -132,6 +142,7 @@
 .colophon p { font-size: 0.92rem; color: var(--ink-2); margin: 0; }
 
 @media (prefers-reduced-motion: reduce) {
+  .crowd .figurita { animation: none; }
   .seg, .part-district, .part-pr, .bands polygon, .mode button, .scenarios button { transition: none; }
 }
 

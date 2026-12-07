@@ -34,6 +34,8 @@ const figure = `<figure class="vs" aria-labelledby="fig-title">
         <svg class="bands" data-bands viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"></svg>
         <div class="bar" data-bar="chamber"><span class="majority" aria-hidden="true"></span></div>
         <p class="bar-title bar-title-below"><span data-chamber-title>Cámara si solo contaran los 300 distritos</span> <span data-majority-label class="majority-label"></span></p>
+        <div class="crowd" data-crowd aria-hidden="true"></div>
+        <p class="crowd-note">En figuritas: cada una son 5 diputaciones.</p>
       </div>
       <ul class="vs-legend">
         <li><span class="key key-vote"></span>Votos</li>

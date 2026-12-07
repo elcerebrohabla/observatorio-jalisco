@@ -97,3 +97,22 @@ export function summary(res, mode) {
   text += ` La distancia más grande entre votos y Cámara baja de ${pt(d.gap)} a ${pt(f.gap)} puntos.`;
   return text;
 }
+
+// Reparto de enteros por resto mayor: `values` reales que deben sumar `total`.
+function apportion(values, total) {
+  const floors = values.map(Math.floor);
+  let left = total - floors.reduce((a, x) => a + x, 0);
+  const order = values.map((v, i) => [v - Math.floor(v), i]).sort((a, b) => b[0] - a[0] || a[1] - b[1]);
+  for (const [, i] of order) { if (left <= 0) break; floors[i]++; left--; }
+  return floors;
+}
+
+export const SEATS_PER_FIGURE = 5;
+
+/** La Cámara en figuritas: cada una son 5 diputaciones. Distritos y plurinominales se
+ *  reparten por separado (resto mayor) para que sumen 60 y 40 exactas. */
+export function crowd(res, mode) {
+  const district = apportion(res.parties.map((p) => p.majority / SEATS_PER_FIGURE), 300 / SEATS_PER_FIGURE);
+  const pr = mode === MODES.full ? apportion(res.parties.map((p) => p.pr / SEATS_PER_FIGURE), 200 / SEATS_PER_FIGURE) : res.parties.map(() => 0);
+  return res.parties.map((p, i) => ({ id: p.id, other: Boolean(p.other), district: district[i], pr: pr[i] }));
+}

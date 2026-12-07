@@ -20,7 +20,9 @@ function arrive() {
   // Un cuadro después, cada una camina a su lugar con un pequeño retraso.
   requestAnimationFrame(() => requestAnimationFrame(() => {
     seats.forEach((s, i) => {
-      s.style.transition = `transform 0.9s cubic-bezier(0.34, 1.4, 0.64, 1) ${i * 18}ms, opacity 0.3s ease-out ${i * 18}ms`;
+      // Primero se sientan las de distrito; tras una pausa, las plurinominales.
+      const delay = i * 16 + (s.classList.contains("role-pr") ? 350 : 0);
+      s.style.transition = `transform 0.9s cubic-bezier(0.34, 1.4, 0.64, 1) ${delay}ms, opacity 0.3s ease-out ${delay}ms`;
       s.style.transform = "translate(0, 0)";
       s.style.opacity = "1";
     });

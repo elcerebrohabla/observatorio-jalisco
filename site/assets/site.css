@@ -167,7 +167,12 @@ p { margin: 0 0 var(--s-4); }
 .piece h2 { font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.6rem); }
 .piece p { margin: var(--s-2) 0 0; color: var(--ink-2); max-width: 56ch; }
 .piece .go { display: inline-block; margin-top: var(--s-4); font: 800 0.98rem/1 var(--f-display); padding: 12px 18px; border-radius: 999px; background: var(--ink); color: var(--ground); }
-.piece.is-soon h2 { color: var(--ink-2); }
+/* Pendientes: renglones compactos, para que mande la pieza que ya existe. */
+.piece.is-soon { padding: var(--s-3) var(--s-5); gap: var(--s-3); grid-template-columns: 26px 1fr; }
+.piece.is-soon .figurita { width: 22px; margin-top: 2px; }
+.piece.is-soon h2 { color: var(--ink-2); font-size: 1.1rem; display: inline; }
+.piece.is-soon p { display: inline; font-size: 0.95rem; margin: 0 0 0 var(--s-2); }
+.piece.is-soon .when { display: inline; margin: 0 0 0 var(--s-2); font-size: 0.82rem; }
 .piece .when { display: inline-block; margin-top: var(--s-3); font-size: 0.9rem; color: var(--ink-3); }
 @keyframes brinco { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
 

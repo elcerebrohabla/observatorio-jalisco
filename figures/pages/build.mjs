@@ -33,7 +33,7 @@ write("index.html", page({
     </div>
     <figure class="hero-plaza">
       ${hemicycle()}
-      <figcaption>La Cámara de Diputados: cada figurita son 10 diputaciones. <span class="k k-district">30 de distrito</span> y <span class="k k-pr">20 plurinominales</span>. <button type="button" class="replay" data-replay>Acomodar otra vez</button></figcaption>
+      <figcaption>La Cámara de Diputados: cada figurita son 10 diputaciones. <span class="k k-district">30 de distrito</span> (afuera) y <span class="k k-pr">20 plurinominales</span> (adentro). <button type="button" class="replay" data-replay>Acomodar otra vez</button></figcaption>
     </figure>
   </section>
   <ul class="pieces">

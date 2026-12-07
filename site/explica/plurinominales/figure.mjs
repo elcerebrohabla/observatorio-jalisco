@@ -4,7 +4,7 @@
 // pura probada en test/bars.test.mjs. Los anchos se ponen por CSSOM: la CSP del sitio no
 // permite estilos en línea en el HTML.
 
-import { bars, compute, fromElection, MODES, summary } from "./bars.mjs";
+import { bars, compute, crowd, fromElection, MODES, summary } from "./bars.mjs";
 import { SCENARIOS } from "./scenarios.mjs";
 
 const $ = (s, el = document) => el.querySelector(s);
@@ -115,6 +115,7 @@ function render() {
     slider.value = String(Math.round(res.parties[0].votes / res.valid * 1000) / 10);
     $("#votes-a-out").textContent = pct(res.parties[0].votes / res.valid);
   }
+  renderCrowd(res);
   renderTable(res);
   renderSource(election);
 }
@@ -136,12 +137,16 @@ function renderTable(res) {
     const tr = document.createElement("tr");
     if (p.capped || !p.qualifies) tr.className = "is-focus";
     if (p.other) tr.classList.add("is-other");
-    const limit = !p.qualifies ? "No llega al 3%" : p.capped ? (p.cap === 300 ? "Tope de 300" : "Tope de 8 puntos") : "";
+    const limit = !p.qualifies ? ["No llega al 3%", "−3%"] : p.capped ? (p.cap === 300 ? ["Tope de 300", "Tope 300"] : ["Tope de 8 puntos", "Tope 8"]) : null;
     const name = res.election ? p.name : `Partido ${p.id}`;
-    const cells = [["th", name], ["td", pct(p.votes / res.valid)], ["td", p.majority], ["td", p.other ? "—" : p.pr], ["td", p.total], ["td", pct(p.total / 500)], ["td", limit]];
+    const cells = [["th", name], ["td", pct(p.votes / res.valid)], ["td", p.majority], ["td", p.other ? "—" : p.pr], ["td", p.total], ["td", pct(p.total / 500)], ["td", limit ? limit[0] : ""]];
     cells.forEach(([tag, text], k) => {
       const el = document.createElement(tag);
-      if (k === 0 && res.election && !p.other) {
+      if (k === 6 && limit) {
+        // En el teléfono, la versión corta; la larga queda en el título.
+        el.append(Object.assign(document.createElement("span"), { className: "name-long", textContent: limit[0] }),
+          Object.assign(document.createElement("abbr"), { className: "name-short", textContent: limit[1], title: limit[0] }));
+      } else if (k === 0 && res.election && !p.other) {
         // En el teléfono, siglas; el nombre completo queda en el título.
         const long = Object.assign(document.createElement("span"), { className: "name-long", textContent: name });
         const short = Object.assign(document.createElement("abbr"), { className: "name-short", textContent: p.id, title: name });
@@ -152,6 +157,33 @@ function renderTable(res) {
       tr.append(el);
     });
     return tr;
+  }));
+}
+
+// La Cámara en figuritas, agrupadas por partido: primero las de distrito (lavanda) y
+// luego las plurinominales (rosa). Cada cambio las vuelve a sentar con un brinco.
+const still = matchMedia("(prefers-reduced-motion: reduce)");
+function renderCrowd(res) {
+  const box = $("[data-crowd]");
+  const groups = crowd(res, state.mode).filter((g) => g.district + g.pr > 0);
+  let n = 0;
+  box.replaceChildren(...groups.map((g) => {
+    const group = Object.assign(document.createElement("div"), { className: `crowd-group${g.other ? " is-other" : ""}` });
+    group.append(Object.assign(document.createElement("span"), { className: "crowd-id", textContent: g.id }));
+    const figs = Object.assign(document.createElement("div"), { className: "crowd-figs" });
+    const roles = [...Array(g.district).fill("role-district"), ...Array(g.pr).fill("role-pr")];
+    figs.append(...roles.map((role) => {
+      const svg = document.createElementNS("http://www.w3.org/2000/svg", "svg");
+      svg.setAttribute("viewBox", "0 0 20 26");
+      svg.setAttribute("class", `figurita ${role}${g.other ? " is-other" : ""}`);
+      const use = document.createElementNS("http://www.w3.org/2000/svg", "use");
+      use.setAttribute("href", "#figurita");
+      svg.append(use);
+      if (!still.matches) svg.style.animationDelay = `${Math.min(n++ * 6, 600)}ms`;
+      return svg;
+    }));
+    group.append(figs);
+    return group;
   }));
 }
 

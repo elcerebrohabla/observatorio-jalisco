@@ -73,3 +73,14 @@ test("elecciones reales: cifras del INE sin recalcular y «Otros» con lo no des
   assert.match(summary(year(2015), MODES.full), /PRI recibió menos plurinominales por el tope de 8 puntos: 32\.6% de la votación nacional emitida/);
   assert.match(summary(year(2018), MODES.districts), /^Si solo contaran los distritos, PT tendría/);
 });
+
+test("la Cámara en figuritas suma 60 de distrito y 40 plurinominales", async () => {
+  const { crowd } = await import("../site/explica/plurinominales/bars.mjs");
+  for (const s of SCENARIOS) {
+    const res = compute(s, rules);
+    const full = crowd(res, MODES.full), districts = crowd(res, MODES.districts);
+    assert.equal(sum(full.map((c) => c.district)), 60, s.id);
+    assert.equal(sum(full.map((c) => c.pr)), 40, s.id);
+    assert.equal(sum(districts.map((c) => c.pr)), 0, s.id);
+  }
+});
