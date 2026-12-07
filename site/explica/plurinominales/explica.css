@@ -64,7 +64,7 @@
 .crowd-id { font: 850 0.85rem/1 var(--f-display); color: var(--ink-2); }
 .crowd-figs { display: grid; grid-template-columns: repeat(8, 15px); gap: 3px 2px; }
 .crowd .figurita { width: 15px; animation: sentar 0.55s var(--bounce) backwards; }
-.crowd .figurita.is-other .fig-body { fill: none; stroke: currentColor; stroke-width: 1.6; }
+.crowd .figurita.is-other { opacity: 0.45; } /* «Otros»: más tenue, para que no parezca un partido más. */
 .crowd-note { margin: var(--s-2) 0 0; font-size: 0.85rem; color: var(--ink-3); }
 @keyframes sentar { from { transform: translateY(-10px) scale(0.6); opacity: 0; } }
 

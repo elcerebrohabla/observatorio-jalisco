@@ -166,6 +166,10 @@ const still = matchMedia("(prefers-reduced-motion: reduce)");
 function renderCrowd(res) {
   const box = $("[data-crowd]");
   const groups = crowd(res, state.mode).filter((g) => g.district + g.pr > 0);
+  // Solo se vuelven a sentar si cambió algo (no al cambiar el tamaño de la ventana).
+  const key = groups.map((g) => `${g.id}:${g.district}:${g.pr}`).join("|");
+  if (box.dataset.key === key) return;
+  box.dataset.key = key;
   let n = 0;
   box.replaceChildren(...groups.map((g) => {
     const group = Object.assign(document.createElement("div"), { className: `crowd-group${g.other ? " is-other" : ""}` });
