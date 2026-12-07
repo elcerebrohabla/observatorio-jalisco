@@ -1,7 +1,7 @@
 /* Explica 01 · Votos contra curules, en el mundo «Explicación con figuritas».
    La figura usa solo los tres colores de función (D-050). Los estados se marcan con
-   forma, no con color: rayado = «Otros», línea punteada = mitad más una, triángulo de
-   corte = partido con un límite aplicado. */
+   forma, no con color: rayado y figuritas tenues = «Otros», línea punteada = mitad más
+   una; un límite aplicado se dice con texto en la tabla. */
 
 .explainer { max-width: 820px; padding-top: var(--s-4); }
 .explainer h1 { max-width: 20ch; }

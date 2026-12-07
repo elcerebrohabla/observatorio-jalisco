@@ -9,6 +9,9 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - Reglas de la Cámara de Diputados en `config/rules/camara-diputados.json` y cifras oficiales en `config/history/camara-diputados.json`, con artículo, acuerdo y fecha de consulta. Fórmula en `site/assets/js/rp.mjs`; una prueba comprueba que reproduce las plurinominales asignadas por el INE en los cuatro años.
 - Portada, página «Sobre» (borrador) y página de correcciones.
 
+### Diseño
+- Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.
+
 ### Seguridad y calidad
 - Sin librerías de terceros en el navegador; política de seguridad de contenido sin `unsafe-inline` ni `blob:`; texto de los datos insertado sin `innerHTML`.
 - Dependencias con versiones exactas y auditadas; fuentes reproducibles con `npm run vendor`.

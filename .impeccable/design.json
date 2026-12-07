@@ -1,158 +1,165 @@
 {
   "schemaVersion": 2,
-  "generatedAt": "2026-12-05T00:00:00-06:00",
+  "generatedAt": "2026-12-07T00:00:00-06:00",
   "title": "Design System: Observatorio electoral de Jalisco",
   "extensions": {
     "colorMeta": {
-      "paper":     { "role": "neutral", "displayName": "Papel", "canonical": "#fbfaf7", "dark": "#141515", "tonalRamp": ["#0c0b09", "#262523", "#434240", "#62615f", "#838280", "#a6a5a2", "#cac9c6", "#efeeeb"] },
-      "paper-2":   { "role": "neutral", "displayName": "Papel segundo", "canonical": "#f2f0ea", "dark": "#1c1d1d", "tonalRamp": ["#0c0b07", "#262521", "#43423d", "#63615c", "#84827d", "#a7a59f", "#cbc9c3", "#f0eee8"] },
-      "ink":       { "role": "neutral", "displayName": "Tinta", "canonical": "#151515", "dark": "#ecebe5", "tonalRamp": ["#0b0b0b", "#252525", "#424242", "#616161", "#828282", "#a5a5a5", "#c9c9c9", "#eeeeee"] },
-      "ink-2":     { "role": "neutral", "displayName": "Tinta segunda", "canonical": "#4a4945", "dark": "#b4b2aa", "tonalRamp": ["#0c0b08", "#262521", "#43423e", "#62615d", "#83827e", "#a6a5a0", "#cac9c4", "#f0eeea"] },
-      "ink-3":     { "role": "neutral", "displayName": "Tinta tercera", "canonical": "#6b6a64", "dark": "#8f8d86", "tonalRamp": ["#0c0b07", "#262520", "#43423d", "#62615b", "#83827c", "#a6a59f", "#cac9c3", "#f0efe8"] },
-      "rule":      { "role": "neutral", "displayName": "Filete", "canonical": "#8a8a84", "dark": "#6e6d68", "tonalRamp": ["#0b0b07", "#252521", "#42423d", "#62625c", "#83837d", "#a5a59f", "#cacac3", "#efefe8"] },
-      "rule-soft": { "role": "neutral", "displayName": "Filete suave", "canonical": "#d9d6cd", "dark": "#33332f", "tonalRamp": ["#0d0b06", "#27251e", "#44423b", "#646159", "#85827a", "#a8a59c", "#ccc9c0", "#f1eee5"] },
-      "annot":     { "role": "primary", "displayName": "Magenta de anotación", "canonical": "#b0367c", "dark": "#e57fb6", "tonalRamp": ["#310015", "#560031", "#7c0050", "#a22870", "#c94e92", "#f172b6", "#ff97da", "#ffbcff"] },
-      "annot-ink": { "role": "primary", "displayName": "Magenta de anotación, tinta", "canonical": "#8f2563", "dark": "#f2a9d0", "tonalRamp": ["#2e0014", "#520030", "#77064e", "#9c326f", "#c35691", "#ea79b4", "#ff9dd9", "#ffc2ff"] },
-      "water":     { "role": "neutral", "displayName": "Agua", "canonical": "#cfdde3", "dark": "#1f2c33", "tonalRamp": ["#040d11", "#1c272b", "#394449", "#576369", "#78858a", "#9aa8ad", "#beccd2", "#e3f1f7"] },
-      "earth":     { "role": "neutral", "displayName": "Tierra", "canonical": "#efede6", "dark": "#1b1c1b", "tonalRamp": ["#0c0b07", "#272520", "#44423c", "#63615b", "#84827c", "#a7a59e", "#cbc9c2", "#f0eee7"] },
-      "tie":       { "role": "neutral", "displayName": "Empate", "canonical": "#d8d5cc", "dark": "#4a4945", "tonalRamp": ["#0d0b06", "#27251e", "#44423b", "#646159", "#85827a", "#a8a59c", "#ccc9c0", "#f1eee5"] }
-    },
-    "partyColors": {
-      "source": "config/parties.json",
-      "note": "Datos, no interfaz. Medidos sobre emblemas oficiales del INE; misma opacidad (0.86) y misma rampa de siete pasos (mezcla papel→color en 0.08, 0.22, 0.38, 0.54, 0.70, 0.85, 1) para todos. No se duplican aquí."
-    },
-    "dataStates": [
-      { "name": "parcial", "map": "fill-pattern hatch, opacidad 0.6: diagonales papel 0.9 px + tinta 0.6 px cada 6 px sobre el color del ganador", "legend": "sw-partial", "notice": "notice.partial" },
-      { "name": "sin dato en la fuente", "map": "fill-pattern cross: cuadrícula diagonal en --rule 0.8 px cada 4 px sobre papel", "legend": "sw-nodata", "notice": "notice.nodata" },
-      { "name": "bloque", "map": "línea doble en --ink (line-gap-width), opacidad 0.6", "legend": "sw-block (3px double)", "notice": "notice.block" },
-      { "name": "sin actas", "map": "línea discontinua --ink-2, 1.4 px, dasharray [2, 1.5]", "legend": "sw-anom (1.5px dashed)", "notice": "notice.anom" },
-      { "name": "empate", "map": "relleno --tie", "legend": "muestra --tie" }
-    ],
-    "mapLettering": {
-      "current": "Noto Sans Medium (glifos PBF en site/assets/glyphs/)",
-      "status": "pendiente: glifos condensados",
-      "sectionNumbers": "11px, tinta, halo papel 1.4, desde zoom 13.2",
-      "municipalityNames": "10→14px, mayúsculas, tracking 0.06, halo papel 1.6, zoom 7.4–13"
+      "ground":     { "role": "neutral",   "displayName": "Suelo lavanda",       "canonical": "#f4f2fc", "dark": "#17152a", "tonalRamp": ["#0b0a0e", "#25242b", "#424149", "#626068", "#83818a", "#a5a3ad", "#c9c8d1", "#efedf3"] },
+      "surface":    { "role": "neutral",   "displayName": "Superficie",          "canonical": "#ffffff", "dark": "#221f39", "tonalRamp": ["#0b0b0b", "#252525", "#424242", "#616161", "#828282", "#a5a5a5", "#c9c9c9", "#eeeeee"] },
+      "ink":        { "role": "neutral",   "displayName": "Tinta añil",          "canonical": "#252338", "dark": "#f2f0fb", "tonalRamp": ["#0b0a14", "#242237", "#413f56", "#605e76", "#817f99", "#a3a2bd", "#c7c6e2", "#edecfe"] },
+      "ink-2":      { "role": "neutral",   "displayName": "Tinta segunda",       "canonical": "#4a4763", "dark": "#ccc8e6", "tonalRamp": ["#0b0916", "#24213a", "#413e59", "#605d7a", "#817e9d", "#a4a1c1", "#c8c5e6", "#edecff"] },
+      "ink-3":      { "role": "neutral",   "displayName": "Tinta tercera",       "canonical": "#66637f", "dark": "#a8a4c8", "tonalRamp": ["#0b0916", "#252139", "#413e58", "#605d79", "#817e9c", "#a4a1bf", "#c8c5e5", "#eeecff"] },
+      "line":       { "role": "neutral",   "displayName": "Filete",              "canonical": "#e2dff2", "dark": "#36325a", "tonalRamp": ["#0b0a11", "#252331", "#42404f", "#615f6f", "#838091", "#a5a2b4", "#c9c6d9", "#eeedf8"] },
+      "f-vote":     { "role": "primary",   "displayName": "Menta de votos",      "canonical": "#3cc49b", "dark": "#45cfa5", "tonalRamp": ["#001405", "#003618", "#005635", "#007853", "#009b74", "#35bf96", "#63e4ba", "#bbffe5"] },
+      "f-district": { "role": "primary",   "displayName": "Lavanda de distrito", "canonical": "#9a96cf", "dark": "#9c98d6", "tonalRamp": ["#0b071f", "#241c4a", "#403a6b", "#5e598e", "#7f7bb2", "#a19dd7", "#c5c1fd", "#eceaff"] },
+      "f-pr":       { "role": "primary",   "displayName": "Rosa plurinominal",   "canonical": "#f2629a", "dark": "#f56fa3", "tonalRamp": ["#25000a", "#570023", "#7d0040", "#a32d5f", "#ca5280", "#f275a3", "#ff9ac7", "#ffd4ed"] },
+      "on-fill":    { "role": "neutral",   "displayName": "Tinta sobre relleno", "canonical": "#1d1b2e", "dark": "#1d1b2e", "tonalRamp": ["#0b0a14", "#242236", "#413f54", "#605e75", "#817f97", "#a3a2bb", "#c7c6e0", "#ededfd"] },
+      "pr-ink":     { "role": "secondary", "displayName": "Rosa para texto",     "canonical": "#b0255c", "dark": "#f78bb5", "tonalRamp": ["#260008", "#59001e", "#7e003a", "#a52c59", "#cc517a", "#f4759c", "#ff9ac0", "#ffd4e9"] },
+      "focus":      { "role": "secondary", "displayName": "Violeta de foco",     "canonical": "#6d55e8", "dark": "#a996ff", "tonalRamp": ["#0c0031", "#25006d", "#3e2a91", "#5b4db7", "#7a70dd", "#9c94ff", "#bfb9ff", "#e7e6ff"] }
     },
     "typographyMeta": {
-      "display":  { "displayName": "Display", "purpose": "La pregunta de la hoja en la cabecera." },
-      "figure":   { "displayName": "Folio", "purpose": "Número de sección en la ficha." },
-      "headline": { "displayName": "Headline", "purpose": "Títulos de bloque (cuadro por municipio)." },
-      "title":    { "displayName": "Title", "purpose": "h2 de páginas de texto." },
-      "body":     { "displayName": "Body", "purpose": "Texto corrido con numerales tabulares." },
-      "label":    { "displayName": "Label", "purpose": "Títulos de cuadro, encabezados de tabla y pie, identificador de hoja; mayúsculas." },
-      "tick":     { "displayName": "Tick", "purpose": "Marcas de coordenadas y barra de escala." }
+      "display":  { "displayName": "Pregunta", "purpose": "La pregunta de cada página, en Gabarito gorda." },
+      "headline": { "displayName": "Sección", "purpose": "h2 de secciones y títulos de pieza." },
+      "title":    { "displayName": "Título", "purpose": "h3 y títulos menores; el título de la figura sube a 850 y 1.35rem." },
+      "numeral":  { "displayName": "Cifra", "purpose": "Lectura del deslizador y siglas sobre los segmentos." },
+      "lede":     { "displayName": "Entrada", "purpose": "Párrafo bajo la pregunta, en tinta segunda." },
+      "body":     { "displayName": "Texto", "purpose": "Prosa y pasos, en Atkinson Hyperlegible Next con dígitos de Gabarito." },
+      "label":    { "displayName": "Botón", "purpose": "Píldoras, escenarios, interruptor y rótulos de grupo." },
+      "note":     { "displayName": "Nota", "purpose": "Notas, citas legales, pie y piezas pendientes." }
     },
-    "shadows": [
-      { "name": "dropdown", "value": "0 8px 18px -10px rgb(0 0 0 / 0.35)", "purpose": "Solo la lista de resultados del buscador." }
+    "fontFaces": [
+      { "family": "Gabarito", "src": "site/assets/fonts/gabarito-latin-wght-normal.woff2", "weight": "400 900" },
+      { "family": "Atkinson Hyperlegible Next", "src": "site/assets/fonts/atkinson-hyperlegible-next-latin-{400-normal,400-italic,700-normal}.woff2", "weight": "400, 700" },
+      { "family": "Cifras", "src": "site/assets/fonts/gabarito-latin-wght-normal.woff2", "weight": "400 900", "unicodeRange": "U+0030-0039", "purpose": "Dígitos de Gabarito dentro de toda pila; el cero de Atkinson viene tachado." }
     ],
-    "focus": [
-      { "name": "focus-ring", "value": "outline: 2px solid var(--annot); outline-offset: 2px", "purpose": "Foco global; -4px dentro del selector de modo, -2px en encabezados de tabla." }
+    "shadows": [
+      { "name": "surface", "value": "0 14px 32px -20px rgb(37 35 56 / 0.45)", "dark": "0 14px 32px -18px rgb(0 0 0 / 0.7)", "purpose": "La única sombra: tarjetas, figura, tabla, tarjeta del hemiciclo y píldoras de navegación en reposo." }
     ],
     "motion": [
-      { "name": "control-color", "value": "140ms ease-out", "purpose": "Color y fondo del selector de modo." },
-      { "name": "tick-fade", "value": "160ms ease-out", "purpose": "Opacidad de las marcas de grado al recalcularse." },
-      { "name": "reduced-motion", "value": "transition: none; animation: none", "purpose": "Con prefers-reduced-motion: reduce." }
+      { "name": "ease", "value": "cubic-bezier(0.22, 1, 0.36, 1)", "purpose": "Transiciones de color y el levantamiento de tarjetas (0.2 a 0.3 s)." },
+      { "name": "bounce", "value": "cubic-bezier(0.34, 1.4, 0.64, 1)", "purpose": "Todo lo que se acomoda: segmentos y bandas (0.7 s), llegada al hemiciclo (0.9 s), sentar (0.55 s), brinco (0.6 s), marca (0.4 s)." },
+      { "name": "arrive-stagger", "value": "16ms por figurita + 350ms antes de las plurinominales", "purpose": "Llegada del hemiciclo de la portada." },
+      { "name": "sentar-stagger", "value": "6ms por figurita, tope 600ms", "purpose": "Multitud de figuritas de la figura." },
+      { "name": "reduced-motion", "value": "prefers-reduced-motion: reduce", "purpose": "Apaga transiciones, la llegada y las animaciones de figuritas." }
     ],
     "breakpoints": [
-      { "name": "narrow", "value": "900px", "purpose": "Una columna: mapa arriba (68svh), cuadros debajo, tira de leyenda sobre el mapa." },
-      { "name": "phone", "value": "640px", "purpose": "Cabecera en una columna; rellenos de 24 a 16 px." }
+      { "name": "phone", "value": "520px", "purpose": "Lista de piezas compacta, barra de 48 px, nombres cortos en la tabla." },
+      { "name": "crowd", "value": "600px", "purpose": "Desde aquí la multitud usa figuritas de 19 px, 10 por renglón." },
+      { "name": "stack", "value": "820px", "purpose": "La portada apila texto y hemiciclo; las píldoras se alinean a la izquierda." }
     ],
-    "layout": [
-      { "name": "margin-w", "value": "360px", "purpose": "Ancho del margen en escritorio." },
-      { "name": "frame-tick", "value": "22px (16px bajo 900px)", "purpose": "Reserva del marco para marcas de grado." },
-      { "name": "hair", "value": "1px", "purpose": "Grosor de todos los filetes." }
+    "radii": [
+      { "name": "figurita-key", "value": "7px 7px 6px 6px", "purpose": "Muestra de leyenda con silueta de figurita (12 × 15 px)." },
+      { "name": "figurita-step", "value": "20px 20px 17px 17px", "purpose": "Número de paso en silueta de figurita (40 × 50 px)." }
     ]
   },
   "components": [
     {
-      "name": "Cabecera de hoja",
+      "name": "Figurita",
       "kind": "custom",
-      "description": "Bloque de título de la carta: pregunta a la izquierda, identificador de hoja a la derecha, filete de tinta abajo.",
-      "html": "<header class=\"ds-sheet-head\"><h1>¿Quién ganó cada sección en la elección de ayuntamientos?</h1><p class=\"ds-sheet-id\"><strong>Observatorio electoral de Jalisco</strong>Hoja 01 · Ayuntamientos 2024</p></header>",
-      "css": ".ds-sheet-head { display: grid; grid-template-columns: 1fr auto; gap: 8px 24px; align-items: end; padding: 24px 24px 16px; border-bottom: 1px solid var(--ink, #151515); background: var(--paper, #fbfaf7); color: var(--ink, #151515); } .ds-sheet-head h1 { margin: 0; font: 600 clamp(1.6rem, 1.1rem + 2vw, 2.6rem)/1.02 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: -0.01em; max-width: 28ch; text-wrap: balance; } .ds-sheet-id { margin: 0; font: 500 0.82rem/1.3 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2, #4a4945); text-align: right; } .ds-sheet-id strong { display: block; color: var(--ink, #151515); font-weight: 600; letter-spacing: 0.04em; }"
+      "refersTo": "figurita",
+      "description": "La unidad del mundo: gente o curul, coloreada por clase de función.",
+      "html": "<svg width=\"0\" height=\"0\" class=\"ds-sprite\"><defs><symbol id=\"ds-fig\" viewBox=\"0 0 20 26\"><path class=\"ds-fig-body\" d=\"M10 1.5c4.8 0 8 3.6 8 8.3v8.6c0 4.2-3.3 6.6-8 6.6s-8-2.4-8-6.6V9.8c0-4.7 3.2-8.3 8-8.3Z\"/><circle class=\"ds-fig-eye\" cx=\"7\" cy=\"10\" r=\"1.45\"/><circle class=\"ds-fig-eye\" cx=\"13\" cy=\"10\" r=\"1.45\"/><path class=\"ds-fig-smile\" d=\"M7.6 14.2q2.4 2 4.8 0\"/></symbol></defs></svg><div class=\"ds-figs\"><svg class=\"ds-figurita ds-vote\" viewBox=\"0 0 20 26\"><use href=\"#ds-fig\"/></svg><svg class=\"ds-figurita ds-district\" viewBox=\"0 0 20 26\"><use href=\"#ds-fig\"/></svg><svg class=\"ds-figurita ds-pr\" viewBox=\"0 0 20 26\"><use href=\"#ds-fig\"/></svg><svg class=\"ds-figurita ds-district ds-other\" viewBox=\"0 0 20 26\"><use href=\"#ds-fig\"/></svg></div>",
+      "css": ".ds-sprite { position: absolute; } .ds-figs { display: flex; gap: 8px; } .ds-figurita { width: 34px; height: auto; overflow: visible; transition: transform 0.4s cubic-bezier(0.34, 1.4, 0.64, 1); } .ds-figurita:hover { transform: translateY(-3px) rotate(-6deg); } .ds-fig-body { fill: currentColor; } .ds-fig-eye { fill: #1d1b2e; } .ds-fig-smile { fill: none; stroke: #1d1b2e; stroke-width: 1.3; stroke-linecap: round; } .ds-vote { color: #3cc49b; } .ds-district { color: #9a96cf; } .ds-pr { color: #f2629a; } .ds-other { opacity: 0.45; }"
     },
     {
-      "name": "Buscador",
-      "kind": "input",
-      "refersTo": "search-input",
-      "description": "Campo sin caja con filete inferior de 2 px; magenta al enfocar.",
-      "html": "<label class=\"ds-box-title\" for=\"ds-q\">Buscar</label><input id=\"ds-q\" class=\"ds-search\" type=\"search\" placeholder=\"Número de sección o municipio\">",
-      "css": ".ds-box-title { display: block; margin: 0 0 8px; font: 600 0.78rem/1.2 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: 0.09em; text-transform: uppercase; color: var(--ink, #151515); } .ds-search { width: 100%; font: 500 1.05rem/1 'Barlow Semi Condensed', 'Segoe UI', sans-serif; color: var(--ink, #151515); background: transparent; border: 0; border-bottom: 2px solid var(--ink, #151515); border-radius: 0; padding: 10px 0 8px; caret-color: var(--annot, #b0367c); } .ds-search::placeholder { color: var(--ink-3, #6b6a64); } .ds-search:focus { outline: none; border-bottom-color: var(--annot, #b0367c); }"
+      "name": "Botón primario en píldora de tinta",
+      "kind": "button",
+      "refersTo": "button-go",
+      "description": "La acción principal de una tarjeta de pieza.",
+      "html": "<a class=\"ds-btn-go\" href=\"#\">Ver la pieza</a>",
+      "css": ".ds-btn-go { display: inline-block; font: 800 0.98rem/1 Gabarito, 'Segoe UI', system-ui, sans-serif; padding: 12px 18px; border-radius: 999px; background: var(--ink, #252338); color: var(--ground, #f4f2fc); text-decoration: none; transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-btn-go:hover { transform: translateY(-2px); } .ds-btn-go:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; }"
     },
     {
-      "name": "Selector de modo",
-      "kind": "nav",
-      "refersTo": "mode-option",
-      "description": "Tres opciones iguales en un contorno de tinta; la activa en tinta llena.",
-      "html": "<div class=\"ds-mode\" role=\"radiogroup\"><label><input type=\"radio\" name=\"ds-mode\" checked><span>Quién ganó</span></label><label><input type=\"radio\" name=\"ds-mode\"><span>Porcentaje</span></label><label><input type=\"radio\" name=\"ds-mode\"><span>Participación</span></label></div>",
-      "css": ".ds-mode { display: grid; grid-template-columns: repeat(3, 1fr); border: 1px solid var(--ink, #151515); } .ds-mode label { position: relative; } .ds-mode label + label { border-left: 1px solid var(--ink, #151515); } .ds-mode input { position: absolute; opacity: 0; inset: 0; margin: 0; cursor: pointer; } .ds-mode span { display: block; text-align: center; padding: 9px 4px; font: 600 0.92rem/1.1 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: 0.03em; color: var(--ink-2, #4a4945); transition: background-color 140ms ease-out, color 140ms ease-out; } .ds-mode input:checked + span { background: var(--ink, #151515); color: var(--paper, #fbfaf7); } .ds-mode label:hover input:not(:checked) + span { color: var(--ink, #151515); background: var(--paper-2, #f2f0ea); } .ds-mode input:focus-visible + span { outline: 2px solid var(--annot, #b0367c); outline-offset: -4px; }"
+      "name": "Botón fantasma",
+      "kind": "button",
+      "refersTo": "button-ghost",
+      "description": "Acción secundaria, como «Acomodar otra vez».",
+      "html": "<button class=\"ds-btn-ghost\" type=\"button\">Acomodar otra vez</button>",
+      "css": ".ds-btn-ghost { font: 700 0.88rem/1 Gabarito, 'Segoe UI', system-ui, sans-serif; padding: 7px 12px; border-radius: 999px; border: 2px solid var(--line, #e2dff2); background: transparent; color: var(--ink, #252338); cursor: pointer; } .ds-btn-ghost:hover { border-color: var(--f-pr, #f2629a); } .ds-btn-ghost:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; }"
     },
     {
-      "name": "Aviso de estado (parcial)",
-      "kind": "card",
-      "refersTo": "notice",
-      "description": "Caja con la muestra de trama del estado y su explicación; mismo dibujo que mapa y leyenda.",
-      "html": "<div class=\"ds-notice\"><strong>Parcial: 3 de 4 casillas con dato.</strong> Las cifras de abajo son solo de las casillas con dato.</div>",
-      "css": ".ds-notice { position: relative; margin: 12px 0; padding: 8px 12px 8px 40px; border: 1px solid var(--ink, #151515); background: var(--paper, #fbfaf7); color: var(--ink, #151515); font: 400 0.9rem/1.45 'Barlow Semi Condensed', 'Segoe UI', sans-serif; } .ds-notice::before { content: ''; position: absolute; left: 10px; top: 11px; width: 18px; height: 12px; border: 1px solid var(--ink-2, #4a4945); background: repeating-linear-gradient(135deg, var(--ink-2, #4a4945) 0 1.5px, transparent 1.5px 4px); } .ds-notice strong { font-weight: 600; }"
-    },
-    {
-      "name": "Claves de estado de la leyenda",
+      "name": "Escenarios",
       "kind": "chip",
-      "description": "Muestras de 18 × 12 px: trama, cuadrícula, línea doble y discontinua; nunca un tono nuevo.",
-      "html": "<ul class=\"ds-keys\"><li><span class=\"ds-sw ds-sw-partial\"></span><b>Parcial.</b></li><li><span class=\"ds-sw ds-sw-nodata\"></span><b>Sin dato en la fuente.</b></li><li><span class=\"ds-sw ds-sw-block\"></span><b>Bloque.</b></li><li><span class=\"ds-sw ds-sw-anom\"></span><b>Sin actas.</b></li></ul>",
-      "css": ".ds-keys { list-style: none; margin: 0; padding: 12px 0 0; border-top: 1px dashed var(--rule-soft, #d9d6cd); display: grid; gap: 6px; font: 400 0.84rem/1.45 'Barlow Semi Condensed', 'Segoe UI', sans-serif; color: var(--ink-2, #4a4945); } .ds-keys li { display: grid; grid-template-columns: 18px 1fr; gap: 8px; } .ds-keys b { color: var(--ink, #151515); font-weight: 600; } .ds-sw { display: inline-block; width: 18px; height: 12px; border: 1px solid color-mix(in srgb, var(--ink, #151515) 45%, transparent); } .ds-sw-partial { background: repeating-linear-gradient(135deg, var(--paper, #fbfaf7) 0 1.5px, var(--ink, #151515) 1.5px 2.5px, transparent 2.5px 5px), var(--rule, #8a8a84); } .ds-sw-nodata { background: repeating-linear-gradient(45deg, var(--rule, #8a8a84) 0 1px, transparent 1px 4px), repeating-linear-gradient(135deg, var(--rule, #8a8a84) 0 1px, transparent 1px 4px), var(--paper, #fbfaf7); } .ds-sw-block { background: var(--paper, #fbfaf7); border: 3px double var(--ink, #151515); } .ds-sw-anom { background: var(--paper, #fbfaf7); border: 1.5px dashed var(--ink-2, #4a4945); }"
+      "refersTo": "chip-scenario",
+      "description": "Píldoras para elegir un ejemplo o una elección real; la elegida en tinta.",
+      "html": "<div class=\"ds-chips\"><button class=\"ds-chip\" aria-pressed=\"true\">Reparto</button><button class=\"ds-chip\" aria-pressed=\"false\">Umbral</button><button class=\"ds-chip\" aria-pressed=\"false\">Tope de 8 puntos</button></div>",
+      "css": ".ds-chips { display: flex; flex-wrap: wrap; gap: 8px; } .ds-chip { font: 800 0.98rem/1.1 Gabarito, 'Segoe UI', system-ui, sans-serif; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--line, #e2dff2); background: var(--surface, #fff); color: var(--ink, #252338); cursor: pointer; transition: background-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), border-color 0.2s cubic-bezier(0.22, 1, 0.36, 1), transform 0.3s cubic-bezier(0.34, 1.4, 0.64, 1); } .ds-chip:hover:not([aria-pressed=\"true\"]) { border-color: var(--f-pr, #f2629a); transform: translateY(-2px); } .ds-chip[aria-pressed=\"true\"] { background: var(--ink, #252338); border-color: var(--ink, #252338); color: var(--ground, #f4f2fc); } .ds-chip:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; }"
     },
     {
-      "name": "Cuadro (tabla ordenable)",
+      "name": "Interruptor de vista",
       "kind": "custom",
-      "refersTo": "table-row-hover",
-      "description": "Encabezados en label dentro de botones, filas con filete suave y cifras a la derecha.",
-      "html": "<table class=\"ds-table\"><thead><tr><th><button type=\"button\">Municipio</button></th><th class=\"num\"><button type=\"button\">Votos</button></th></tr></thead><tbody><tr><td>Guadalajara</td><td class=\"num\">512,340</td></tr><tr><td>Zapopan</td><td class=\"num\">488,120</td></tr></tbody></table>",
-      "css": ".ds-table { width: 100%; border-collapse: collapse; font: 400 0.95rem/1.45 'Barlow Semi Condensed', 'Segoe UI', sans-serif; font-variant-numeric: tabular-nums lining-nums; color: var(--ink, #151515); } .ds-table th { text-align: left; border-bottom: 1px solid var(--ink, #151515); padding: 0; } .ds-table th button { all: unset; box-sizing: border-box; width: 100%; cursor: pointer; padding: 8px 8px 6px; font: 600 0.78rem/1.2 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-2, #4a4945); } .ds-table th button:hover { color: var(--ink, #151515); } .ds-table th button:focus-visible { outline: 2px solid var(--annot, #b0367c); outline-offset: -2px; } .ds-table td { padding: 7px 8px; border-bottom: 1px solid var(--rule-soft, #d9d6cd); } .ds-table .num { text-align: right; } .ds-table tbody tr:hover { background: var(--paper-2, #f2f0ea); }"
+      "refersTo": "mode-switch",
+      "description": "Una píldora con dos lados; el elegido en tinta.",
+      "html": "<div class=\"ds-mode\"><button aria-pressed=\"true\">Lo que pasa<small>con los distritos</small></button><button aria-pressed=\"false\">Con plurinominales<small>la Cámara completa</small></button></div>",
+      "css": ".ds-mode { display: grid; grid-template-columns: 1fr 1fr; gap: 6px; padding: 6px; border-radius: 999px; background: var(--ground, #f4f2fc); max-width: 520px; } .ds-mode button { font: 800 1rem/1.1 Gabarito, 'Segoe UI', system-ui, sans-serif; padding: 10px 8px; border: 0; border-radius: 999px; background: transparent; color: var(--ink-2, #4a4763); cursor: pointer; transition: background-color 0.25s cubic-bezier(0.22, 1, 0.36, 1), color 0.25s cubic-bezier(0.22, 1, 0.36, 1), transform 0.3s cubic-bezier(0.34, 1.4, 0.64, 1); } .ds-mode button small { display: block; font: 400 0.78rem/1.2 'Atkinson Hyperlegible Next', system-ui, sans-serif; opacity: 0.85; margin-top: 2px; } .ds-mode button[aria-pressed=\"true\"] { background: var(--ink, #252338); color: var(--ground, #f4f2fc); } .ds-mode button:hover:not([aria-pressed=\"true\"]) { color: var(--ink, #252338); } .ds-mode button:active { transform: scale(0.97); } .ds-mode button:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; }"
     },
     {
-      "name": "Pie de carta",
+      "name": "Navegación de piezas",
+      "kind": "nav",
+      "refersTo": "nav-pill",
+      "description": "Marca con figurita y píldoras de piezas; la actual en tinta, las pendientes como texto.",
+      "html": "<nav class=\"ds-nav\"><a class=\"ds-brand\" href=\"#\">Observatorio <b>electoral</b></a><ul><li><a href=\"#\" aria-current=\"page\">Plurinominales</a></li><li><a href=\"#\">Otra pieza</a></li><li><span class=\"ds-soon\">Calendario <small>pronto</small></span></li></ul></nav>",
+      "css": ".ds-nav { display: flex; flex-wrap: wrap; align-items: center; gap: 12px 24px; } .ds-brand { font: 800 1.15rem/1 Gabarito, 'Segoe UI', system-ui, sans-serif; color: var(--ink, #252338); text-decoration: none; } .ds-brand b { color: var(--pr-ink, #b0255c); } .ds-nav ul { list-style: none; display: flex; gap: 8px; margin: 0; padding: 2px; } .ds-nav li a, .ds-nav li span { display: inline-block; padding: 7px 14px; border-radius: 999px; font: 700 0.92rem/1.2 Gabarito, 'Segoe UI', system-ui, sans-serif; text-decoration: none; white-space: nowrap; } .ds-nav li a { background: var(--surface, #fff); color: var(--ink, #252338); box-shadow: 0 14px 32px -20px rgb(37 35 56 / 0.45); } .ds-nav li a[aria-current=\"page\"] { background: var(--ink, #252338); color: var(--ground, #f4f2fc); box-shadow: none; } .ds-nav li a:hover:not([aria-current]) { color: var(--pr-ink, #b0255c); } .ds-nav li a:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; } .ds-soon { color: var(--ink-3, #66637f); } .ds-soon small { font: 400 0.75rem/1 'Atkinson Hyperlegible Next', system-ui, sans-serif; }"
+    },
+    {
+      "name": "Tarjeta de pieza",
+      "kind": "card",
+      "refersTo": "card",
+      "description": "Superficie blanca redondeada con sombra suave; sube 2 px en hover.",
+      "html": "<a class=\"ds-card\" href=\"#\"><h2>¿Cómo se reparten los diputados plurinominales?</h2><p>Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente.</p></a>",
+      "css": ".ds-card { display: block; max-width: 560px; padding: 24px; border-radius: 20px; background: var(--surface, #fff); color: var(--ink, #252338); text-decoration: none; box-shadow: 0 14px 32px -20px rgb(37 35 56 / 0.45); transition: transform 0.3s cubic-bezier(0.22, 1, 0.36, 1); } .ds-card:hover { transform: translateY(-2px); } .ds-card:focus-visible { outline: 3px solid var(--focus, #6d55e8); outline-offset: 3px; } .ds-card h2 { margin: 0; font: 800 1.45rem/1.08 Gabarito, 'Segoe UI', system-ui, sans-serif; letter-spacing: -0.02em; } .ds-card p { margin: 8px 0 0; font: 400 1.125rem/1.6 'Atkinson Hyperlegible Next', system-ui, sans-serif; color: var(--ink-2, #4a4763); }"
+    },
+    {
+      "name": "Barra de curules",
       "kind": "custom",
-      "description": "Fuente, Método, Datos y cita, Autor en retícula auto-fit con filete de tinta arriba.",
-      "html": "<footer class=\"ds-colophon\"><div><h2>Fuente</h2><p>INE, consultado el 2 de agosto de 2026.</p></div><div><h2>Método</h2><p>Las casillas sin votos se marcan; no se rellenan.</p></div><div><h2>Datos y cita</h2><p><a href=\"#\">CSV por sección</a> · CC BY 4.0.</p></div><div><h2>Autor</h2><p>Por Álvaro López Sánchez · elcerebrohabla.</p></div></footer>",
-      "css": ".ds-colophon { display: grid; grid-template-columns: repeat(auto-fit, minmax(240px, 1fr)); gap: 16px 32px; padding: 24px; border-top: 1px solid var(--ink, #151515); font: 400 0.88rem/1.45 'Barlow Semi Condensed', 'Segoe UI', sans-serif; color: var(--ink-2, #4a4945); background: var(--paper, #fbfaf7); } .ds-colophon h2 { margin: 0 0 4px; font: 600 0.78rem/1.2 'Barlow Condensed', 'Arial Narrow', sans-serif; letter-spacing: 0.08em; text-transform: uppercase; color: var(--ink, #151515); } .ds-colophon p { margin: 0 0 8px; } .ds-colophon a { color: inherit; text-decoration-thickness: 1px; text-underline-offset: 3px; text-decoration-color: var(--rule, #8a8a84); } .ds-colophon a:hover { color: var(--annot-ink, #8f2563); text-decoration-color: var(--annot, #b0367c); } .ds-colophon a:focus-visible { outline: 2px solid var(--annot, #b0367c); outline-offset: 2px; }"
+      "refersTo": "figure-bar",
+      "description": "Segmentos por grupo divididos en distrito y plurinominal; «Otros» rayado; mayoría punteada.",
+      "html": "<div class=\"ds-bar\"><div class=\"ds-seg ds-a\"><div class=\"ds-d\"></div><div class=\"ds-p\"></div></div><div class=\"ds-seg ds-b\"><div class=\"ds-d\"></div><div class=\"ds-p\"></div></div><div class=\"ds-seg ds-other\"></div><span class=\"ds-maj\"></span></div>",
+      "css": ".ds-bar { position: relative; display: flex; height: 56px; max-width: 560px; border-radius: 14px; overflow: hidden; background: var(--ground, #f4f2fc); } .ds-seg { display: flex; box-shadow: inset -2px 0 0 var(--surface, #fff); transition: width 0.7s cubic-bezier(0.34, 1.4, 0.64, 1); } .ds-d { background: var(--f-district, #9a96cf); } .ds-p { background: var(--f-pr, #f2629a); } .ds-a { width: 46%; } .ds-a .ds-d { width: 70%; } .ds-a .ds-p { width: 30%; } .ds-b { width: 34%; } .ds-b .ds-d { width: 45%; } .ds-b .ds-p { width: 55%; } .ds-other { width: 20%; background: repeating-linear-gradient(135deg, color-mix(in srgb, #9a96cf 55%, #fff) 0 4px, #fff 4px 8px); box-shadow: none; } .ds-maj { position: absolute; left: 50%; top: 0; bottom: 0; border-left: 3px dotted var(--ink, #252338); }"
     }
   ],
   "narrative": {
-    "northStar": "Hoja cartográfica",
-    "overview": "Cada pieza es una hoja impresa de levantamiento, en la tradición de las cartas del INEGI y los planos por sección del INE: papel, tinta, filetes de 1 px, un marco con coordenadas, cuadros al margen y un pie de carta con fuente, método, datos y autor. La hoja se numera («Hoja 01 · Ayuntamientos 2024») y cada hoja nueva hereda el mismo marco.\n\nLa densidad es de documento técnico, no de tablero: el mapa ocupa la mancha, el margen lleva buscador, modo, ficha y leyenda, y el cuadro (tabla) va debajo como alternativa completa al mapa. El único color de interfaz es el magenta de anotación; todo lo demás es tinta sobre papel. Los colores de partido son datos, no decoración.\n\nRechazo confirmado (THESIS de la Hoja 01): el panel lateral de «noche electoral» con barras de colores.",
+    "northStar": "Explicación con figuritas",
+    "overview": "Las reglas se entienden moviendo gente. Los votantes y las curules son figuritas propias del Observatorio, un frijolito con dos ojos y una sonrisa, dibujado una sola vez como símbolo SVG y repetido donde haga falta: en la marca, en el hemiciclo de la portada, en la multitud de la figura y en la lista de piezas. Cuando la persona toca algo, las figuritas se acomodan; esa respuesta es la explicación. El mundo viene de las explicaciones interactivas en la línea de Nicky Case, con personajes propios (D-054).\n\nEl suelo es lavanda pálido y el contenido vive en superficies blancas redondeadas con una sombra suave. La tinta es un añil casi negro; los botones son píldoras, y la opción elegida se llena de tinta. El único color que lleva significado es el de las tres funciones de las figuras: votos en menta, curules de distrito en lavanda, plurinominales en rosa. La letra de títulos, botones y cifras es Gabarito, gorda y amable; el texto de lectura es Atkinson Hyperlegible Next. La densidad es baja: una pregunta grande, una figura que se mueve, pocos controles y prosa corta.\n\nRechazos confirmados (THESIS): la hoja de papel y tinta del mundo anterior («Hoja cartográfica») y el aspecto institucional de gobierno.",
     "keyCharacteristics": [
-      "Papel y tinta, sin esquinas redondeadas ni sombras de reposo.",
-      "Filetes de 1 px en tinta para estructura; filetes suaves para subdivisiones.",
-      "Marco del mapa con marcas de grado que se recalculan al mover el mapa.",
-      "Rotulación condensada (Barlow Condensed) para rótulos y cifras; texto en Barlow Semi Condensed.",
-      "Magenta de anotación como único acento: selección, foco, cursor, hover de enlace.",
-      "Estados del dato con trama y forma de línea, nunca con más tonos.",
-      "Modo claro y oscuro por `prefers-color-scheme`; los mismos nombres de token."
+      "Figuritas propias como unidad visual: una figurita es gente (votos) o una curul.",
+      "Tres colores de función y ninguno más con significado; ningún color de partido en ninguna parte.",
+      "Suelo lavanda, superficies blancas de 20 px de radio, una sola sombra suave.",
+      "Píldoras de tinta para navegación, botones, escenarios e interruptor.",
+      "Gabarito para la voz gorda y las cifras; Atkinson Hyperlegible Next para leer.",
+      "Estados marcados por forma (rayado, punteado, tenue), nunca por un tono nuevo.",
+      "Movimiento con rebote al acomodarse; todo se apaga con `prefers-reduced-motion`.",
+      "Modo claro y oscuro por `prefers-color-scheme`, con valores propios para cada token."
     ],
     "rules": [
-      { "name": "The One Accent Rule", "body": "El magenta es el único color de interfaz. Ningún botón, rótulo ni fondo usa un color de partido, y el magenta nunca representa un dato.", "section": "colors" },
-      { "name": "The Same Ink For All Rule", "body": "Ningún partido recibe más saturación, grosor, orden o realce que otro. Un color de partido nuevo entra solo por `config/parties.json` con su fuente.", "section": "colors" },
-      { "name": "The Pattern Not Hue Rule", "body": "Los estados del dato se distinguen por trama y forma de línea: parcial = trama diagonal papel/tinta encima del color del ganador; sin dato en la fuente = cuadrícula cruzada en filete sobre papel; bloque = línea doble; sin actas = línea discontinua. Nunca un tono nuevo.", "section": "colors" },
-      { "name": "The Condensed Lettering Rule", "body": "Rótulos, cifras y títulos van en Barlow Condensed; el texto que se lee de corrido va en Barlow Semi Condensed. No se agregan otras familias.", "section": "typography" },
-      { "name": "The Tabular Figures Rule", "body": "Toda cifra se compone en numerales tabulares; las columnas numéricas se alinean a la derecha.", "section": "typography" },
-      { "name": "The Paper Has No Lift Rule", "body": "Ninguna superficie se levanta en reposo ni en hover. La única sombra es la de una lista que de verdad flota sobre otro contenido.", "section": "elevation" }
+      { "name": "The Three Functions Rule", "section": "colors", "body": "Menta, lavanda y rosa son los únicos colores de dato, y significan votos, distrito y plurinominal, siempre los mismos en todas las piezas. Nunca representan a un partido. No hay colores de partido en ninguna parte del sitio (D-050): los partidos se nombran con texto, todos con la misma tinta, el mismo tamaño y el mismo trato." },
+      { "name": "The Form Not Hue Rule", "section": "colors", "body": "Un estado se marca con forma, nunca con un tono nuevo. «Otros» va rayado a 135° (color de función mezclado con superficie, franjas de 4 px) y sus figuritas al 45 % de opacidad; la mitad más una es una línea punteada de 3 px en tinta; un partido que no llega al umbral queda en menta mezclada al 45 % con la superficie; una pieza pendiente lleva su figurita en lavanda mezclada al 45 % con el suelo." },
+      { "name": "The Pink Ink Rule", "section": "colors", "body": "El rosa de relleno no se usa para texto sobre el suelo; el texto rosa usa la tinta rosa." },
+      { "name": "The Gabarito Digits Rule", "section": "typography", "body": "Todo dígito sale de Gabarito por la cara «Cifras», también dentro del texto de Atkinson, porque el cero de Atkinson viene tachado. Las tablas además usan `tabular-nums lining-nums` y alinean cifras a la derecha." },
+      { "name": "The Two Voices Rule", "section": "typography", "body": "Gabarito para lo que se dice fuerte (preguntas, títulos, botones, cifras); Atkinson para lo que se lee de corrido. No entra una tercera familia." },
+      { "name": "The One Soft Shadow Rule", "section": "elevation", "body": "Hay una sola sombra y es difusa. Nada lleva sombra dura desplazada ni contorno grueso de tinta; lo elegido se distingue por relleno de tinta, no por más sombra." },
+      { "name": "The Row Not Side Rule", "section": "components", "body": "El hemiciclo agrupa por fila, nunca por lado: ninguna función ni grupo ocupa la izquierda o la derecha, para que no se lea como espectro político." }
     ],
     "dos": [
-      "**Do** tomar todo color, tipo y espacio de los tokens de `site/assets/site.css`; una hoja nueva solo agrega su propio CSS de pieza.",
-      "**Do** dar a cada hoja cabecera con número de hoja, marco, cuadros al margen, tabla alternativa y pie de carta con fuente, método, datos y autor.",
-      "**Do** leer los colores de partido de `config/parties.json` y aplicarles la misma opacidad y la misma rampa.",
-      "**Do** marcar estados del dato con trama o forma de línea, repetida igual en mapa, leyenda y aviso.",
-      "**Do** usar el magenta solo para selección, foco y respuesta de hover.",
-      "**Do** escribir la interfaz en español de México y los identificadores de código en inglés."
+      "**Do** tomar todo color, tipo, radio, espacio y curva de los tokens de `site/assets/site.css`; una pieza nueva solo agrega su propio CSS.",
+      "**Do** representar gente y curules con la figurita del símbolo `#figurita`, coloreada por clase de función.",
+      "**Do** usar menta para votos, lavanda para distrito y rosa para plurinominal, igual en todas las piezas.",
+      "**Do** marcar estados con forma: rayado para «Otros», punteado para la mayoría, opacidad o mezcla al 45 % para lo que queda fuera.",
+      "**Do** acomodar el hemiciclo por filas.",
+      "**Do** poner cada valor dinámico (anchos, retrasos, posiciones) por CSSOM desde un módulo; la CSP es estricta (`style-src 'self'`) y no hay estilos en línea en el HTML.",
+      "**Do** apagar transiciones y animaciones de figuritas con `prefers-reduced-motion: reduce`.",
+      "**Do** revisar cada pieza en claro y oscuro; el modo oscuro va por `prefers-color-scheme` con sus propios valores de token.",
+      "**Do** escribir la interfaz en español de México y los identificadores en inglés."
     ],
     "donts": [
-      "**Don't** usar un color de partido, ni uno parecido, para la interfaz.",
-      "**Don't** agregar un tono nuevo para un estado del dato.",
-      "**Don't** redondear esquinas ni poner sombras en cuadros, botones o fichas.",
-      "**Don't** cargar fuentes de un CDN; las fuentes y las librerías se autoalojan.",
-      "**Don't** construir el panel de «noche electoral» con barras de colores que la Hoja 01 rechazó."
+      "**Don't** usar un color de partido, ni uno parecido, en ninguna parte; los partidos se distinguen por nombre.",
+      "**Don't** agregar un cuarto color de dato ni un tono nuevo para un estado.",
+      "**Don't** acomodar figuritas o curules por lado (izquierda contra derecha).",
+      "**Don't** volver al papel y la tinta, a los filetes de carta técnica ni al aspecto institucional de gobierno.",
+      "**Don't** usar sombras duras desplazadas ni más de una sombra.",
+      "**Don't** dejar que un dígito salga de Atkinson.",
+      "**Don't** usar la palabra «jugar» en los textos.",
+      "**Don't** cargar fuentes ni librerías de un CDN."
     ]
   }
 }

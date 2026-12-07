@@ -1,62 +1,68 @@
 ---
 name: Observatorio electoral de Jalisco
-description: Hojas cartográficas de datos electorales por sección, con fuente a la vista.
+description: Las reglas de la elección de 2027 explicadas con figuritas que se acomodan cuando tocas algo.
 colors:
-  paper: "#fbfaf7"
-  paper-2: "#f2f0ea"
-  ink: "#151515"
-  ink-2: "#4a4945"
-  ink-3: "#6b6a64"
-  rule: "#8a8a84"
-  rule-soft: "#d9d6cd"
-  annot: "#b0367c"
-  annot-ink: "#8f2563"
-  water: "#cfdde3"
-  earth: "#efede6"
-  tie: "#d8d5cc"
+  ground: "#f4f2fc"
+  surface: "#ffffff"
+  ink: "#252338"
+  ink-2: "#4a4763"
+  ink-3: "#66637f"
+  line: "#e2dff2"
+  f-vote: "#3cc49b"
+  f-district: "#9a96cf"
+  f-pr: "#f2629a"
+  on-fill: "#1d1b2e"
+  pr-ink: "#b0255c"
+  focus: "#6d55e8"
 typography:
   display:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "clamp(1.6rem, 1.1rem + 2vw, 2.6rem)"
-    fontWeight: 600
-    lineHeight: 1.02
-    letterSpacing: "-0.01em"
-  figure:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "3.1rem"
-    fontWeight: 700
-    lineHeight: 0.9
-    letterSpacing: "-0.01em"
-  headline:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "1.6rem"
-    fontWeight: 600
-    lineHeight: 1.05
-  title:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "1.35rem"
-    fontWeight: 600
-    lineHeight: 1.15
-  body:
-    fontFamily: "Barlow Semi Condensed, Segoe UI, sans-serif"
-    fontSize: "17px"
-    fontWeight: 400
-    lineHeight: 1.45
-    fontFeature: "\"tnum\" 1, \"lnum\" 1"
-  label:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "0.78rem"
-    fontWeight: 600
-    lineHeight: 1.2
-    letterSpacing: "0.08em"
-  tick:
-    fontFamily: "Barlow Condensed, Arial Narrow, sans-serif"
-    fontSize: "10.5px"
-    fontWeight: 500
+    fontFamily: "Cifras, Gabarito, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(2.2rem, 1.4rem + 3.4vw, 4rem)"
+    fontWeight: 850
     lineHeight: 1
-    letterSpacing: "0.02em"
+    letterSpacing: "-0.02em"
+  headline:
+    fontFamily: "Cifras, Gabarito, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(1.45rem, 1.15rem + 1.2vw, 2rem)"
+    fontWeight: 800
+    lineHeight: 1.08
+    letterSpacing: "-0.02em"
+  title:
+    fontFamily: "Cifras, Gabarito, Segoe UI, system-ui, sans-serif"
+    fontSize: "1.2rem"
+    fontWeight: 800
+    lineHeight: 1.2
+    letterSpacing: "-0.02em"
+  numeral:
+    fontFamily: "Cifras, Gabarito, Segoe UI, system-ui, sans-serif"
+    fontSize: "1.25rem"
+    fontWeight: 850
+    lineHeight: 1
+  lede:
+    fontFamily: "Cifras, Atkinson Hyperlegible Next, Segoe UI, system-ui, sans-serif"
+    fontSize: "clamp(1.1rem, 1rem + 0.4vw, 1.3rem)"
+    fontWeight: 400
+    lineHeight: 1.55
+  body:
+    fontFamily: "Cifras, Atkinson Hyperlegible Next, Segoe UI, system-ui, sans-serif"
+    fontSize: "1.125rem"
+    fontWeight: 400
+    lineHeight: 1.6
+  label:
+    fontFamily: "Cifras, Gabarito, Segoe UI, system-ui, sans-serif"
+    fontSize: "0.98rem"
+    fontWeight: 800
+    lineHeight: 1.1
+  note:
+    fontFamily: "Cifras, Atkinson Hyperlegible Next, Segoe UI, system-ui, sans-serif"
+    fontSize: "0.9rem"
+    fontWeight: 400
+    lineHeight: 1.5
 rounded:
-  none: "0px"
+  focus: "8px"
+  bar: "14px"
+  card: "20px"
+  pill: "999px"
 spacing:
   s-1: "4px"
   s-2: "8px"
@@ -67,185 +73,221 @@ spacing:
   s-7: "48px"
   s-8: "72px"
 components:
-  box:
-    backgroundColor: "{colors.paper}"
-    padding: "16px 24px"
+  card:
+    backgroundColor: "{colors.surface}"
+    rounded: "{rounded.card}"
+    padding: "24px"
+  nav-pill:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    rounded: "{rounded.pill}"
+    padding: "7px 14px"
+  nav-pill-current:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.ground}"
+  button-go:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.ground}"
+    typography: "{typography.label}"
+    rounded: "{rounded.pill}"
+    padding: "12px 18px"
+  chip-scenario:
+    backgroundColor: "{colors.surface}"
+    textColor: "{colors.ink}"
+    typography: "{typography.label}"
+    rounded: "{rounded.pill}"
+    padding: "10px 16px"
+  chip-scenario-pressed:
+    backgroundColor: "{colors.ink}"
+    textColor: "{colors.ground}"
+  mode-switch:
+    backgroundColor: "{colors.ground}"
+    rounded: "{rounded.pill}"
+    padding: "6px"
   mode-option:
     textColor: "{colors.ink-2}"
-    typography: "{typography.label}"
-    padding: "9px 4px"
-    rounded: "{rounded.none}"
-  mode-option-checked:
+    rounded: "{rounded.pill}"
+    padding: "10px 8px"
+  mode-option-pressed:
     backgroundColor: "{colors.ink}"
-    textColor: "{colors.paper}"
-  search-input:
+    textColor: "{colors.ground}"
+  button-ghost:
     textColor: "{colors.ink}"
-    typography: "{typography.body}"
-    padding: "10px 0 8px"
-    rounded: "{rounded.none}"
-  select:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    padding: "8px 10px"
-    rounded: "{rounded.none}"
-  notice:
-    backgroundColor: "{colors.paper}"
-    textColor: "{colors.ink}"
-    padding: "8px 12px 8px 40px"
-    rounded: "{rounded.none}"
-  table-row-hover:
-    backgroundColor: "{colors.paper-2}"
+    rounded: "{rounded.pill}"
+    padding: "7px 12px"
+  figure-bar:
+    backgroundColor: "{colors.ground}"
+    rounded: "{rounded.bar}"
+    height: "56px"
 ---
 
 # Design System: Observatorio electoral de Jalisco
 
 ## Overview
 
-**Creative North Star: "Hoja cartográfica"**
+**Creative North Star: "Explicación con figuritas"**
 
-Cada pieza es una hoja impresa de levantamiento, en la tradición de las cartas del INEGI y los planos por sección del INE: papel, tinta, filetes de 1 px, un marco con coordenadas, cuadros al margen y un pie de carta con fuente, método, datos y autor. La hoja se numera («Hoja 01 · Ayuntamientos 2024») y cada hoja nueva hereda el mismo marco.
+Las reglas se entienden moviendo gente. Los votantes y las curules son figuritas propias del Observatorio, un frijolito con dos ojos y una sonrisa, dibujado una sola vez como símbolo SVG y repetido donde haga falta: en la marca, en el hemiciclo de la portada, en la multitud de la figura y en la lista de piezas. Cuando la persona toca algo, las figuritas se acomodan; esa respuesta es la explicación. El mundo viene de las explicaciones interactivas en la línea de Nicky Case, con personajes propios (D-054).
 
-La densidad es de documento técnico, no de tablero: el mapa ocupa la mancha, el margen lleva buscador, modo, ficha y leyenda, y el cuadro (tabla) va debajo como alternativa completa al mapa. El único color de interfaz es el magenta de anotación; todo lo demás es tinta sobre papel. Los colores de partido son datos, no decoración.
+El suelo es lavanda pálido y el contenido vive en superficies blancas redondeadas con una sombra suave. La tinta es un añil casi negro; los botones son píldoras, y la opción elegida se llena de tinta. El único color que lleva significado es el de las tres funciones de las figuras: votos en menta, curules de distrito en lavanda, plurinominales en rosa. La letra de títulos, botones y cifras es Gabarito, gorda y amable; el texto de lectura es Atkinson Hyperlegible Next. La densidad es baja: una pregunta grande, una figura que se mueve, pocos controles y prosa corta.
 
-Rechazo confirmado (THESIS de la Hoja 01): el panel lateral de «noche electoral» con barras de colores.
+Rechazos confirmados (THESIS): la hoja de papel y tinta del mundo anterior («Hoja cartográfica») y el aspecto institucional de gobierno.
 
 **Key Characteristics:**
-- Papel y tinta, sin esquinas redondeadas ni sombras de reposo.
-- Filetes de 1 px en tinta para estructura; filetes suaves para subdivisiones.
-- Marco del mapa con marcas de grado que se recalculan al mover el mapa.
-- Rotulación condensada (Barlow Condensed) para rótulos y cifras; texto en Barlow Semi Condensed.
-- Magenta de anotación como único acento: selección, foco, cursor, hover de enlace.
-- Estados del dato con trama y forma de línea, nunca con más tonos.
-- Modo claro y oscuro por `prefers-color-scheme`; los mismos nombres de token.
+- Figuritas propias como unidad visual: una figurita es gente (votos) o una curul.
+- Tres colores de función y ninguno más con significado; ningún color de partido en ninguna parte.
+- Suelo lavanda, superficies blancas de 20 px de radio, una sola sombra suave.
+- Píldoras de tinta para navegación, botones, escenarios e interruptor.
+- Gabarito para la voz gorda y las cifras; Atkinson Hyperlegible Next para leer.
+- Estados marcados por forma (rayado, punteado, tenue), nunca por un tono nuevo.
+- Movimiento con rebote al acomodarse; todo se apaga con `prefers-reduced-motion`.
+- Modo claro y oscuro por `prefers-color-scheme`, con valores propios para cada token.
 
 ## Colors
 
-Papel cálido casi blanco, tinta casi negra y una sola tinta de anotación magenta; los colores de partido viven fuera del sistema de interfaz.
+Lavanda pálido de fondo, blanco de superficie, tinta añil y tres colores de función saturados que solo significan qué parte de la regla es cada figurita.
 
 ### Primary
-- **Magenta de anotación** (annot): selección en el mapa (contorno de sección y municipio), anillo de foco de 2 px, `::selection`, cursor del buscador, borde inferior del buscador con foco. No pertenece a ningún partido.
-- **Magenta de anotación, tinta** (annot-ink): color de texto en hover de enlaces, del botón «cerrar» y de los resúmenes desplegables; la variante legible del acento sobre papel.
+- **Menta de votos** (f-vote): votos y votantes. Segmentos de la barra de votos, figuritas de votantes, pasos 2 a 4 del explicador, pulgar del deslizador (`accent-color`).
+- **Lavanda de distrito** (f-district): curules de mayoría relativa. Parte de distrito en la barra de curules, figuritas de las dos filas exteriores del hemiciclo, paso 1, color por omisión de una figurita.
+- **Rosa plurinominal** (f-pr): curules de representación proporcional. Parte plurinominal de la barra, filas interiores del hemiciclo, pasos 5 a 7, figurita de la marca, viñetas de lista, subrayado de enlaces, cursor de texto y `::selection` (al 35 %).
+
+### Secondary
+- **Rosa para texto** (pr-ink): la versión legible del rosa (5:1 sobre el suelo). La palabra «electoral» de la marca y el hover de las píldoras de navegación.
+- **Violeta de foco** (focus): anillo de foco de 3 px con 3 px de separación en todo elemento enfocable. No es un color de dato.
 
 ### Neutral
-- **Papel** (paper): fondo de página, cuadros, avisos, menús; halo de rótulos del mapa; base de las rampas de color.
-- **Papel segundo** (paper-2): hover de filas y opciones, pista de barras, fondo del mapa base, `code`.
-- **Tinta** (ink): texto, filetes estructurales (cabecera, marco, pie, cuadros), opción de modo activa, límites municipales.
-- **Tinta segunda** (ink-2): texto secundario, rótulos de marcas, línea del polígono sin actas, base de la rampa de participación.
-- **Tinta tercera** (ink-3): placeholders y texto de «próximamente».
-- **Filete** (rule): subrayado de enlaces en reposo, trama de «sin dato», scrollbar.
-- **Filete suave** (rule-soft): divisores entre cuadros, filas de tabla y opciones de lista.
-- **Agua** (water) y **Tierra** (earth): capas del mapa base, siempre apagadas bajo los datos.
-- **Empate** (tie): relleno de secciones empatadas y de candidaturas que no aparecen en la boleta.
+- **Suelo lavanda** (ground): fondo de página, pista de la barra, fondo del interruptor, texto sobre píldoras de tinta.
+- **Superficie** (surface): tarjetas, figura, tabla, píldoras de navegación y escenarios en reposo; filete de 2 px entre segmentos de la barra.
+- **Tinta** (ink): texto principal, píldoras elegidas y botón «Ver la pieza», línea punteada de mayoría, bandas que unen las dos barras (al 6 y 12 %).
+- **Tinta segunda** (ink-2): lede, texto secundario, opciones del interruptor en reposo, rótulos de grupo.
+- **Tinta tercera** (ink-3): notas, citas, encabezados de tabla, piezas pendientes, pie de página.
+- **Filete** (line): divisores de tabla y de controles, borde de 2 px de escenarios y del botón «Acomodar otra vez», borde superior del pie.
+- **Tinta sobre relleno** (on-fill): ojos y sonrisa de la figurita y cifras sobre los segmentos de color.
 
-Los valores de modo oscuro están en `site/assets/site.css` y en `.impeccable/design.json`.
-
-### Colores de partido (datos, no interfaz)
-Viven en `config/parties.json`, medidos sobre los emblemas oficiales del INE, con fuente por color; partidos locales sin emblema e independientes en gris declarado. Todos se pintan con la misma opacidad (0.86 en el relleno de sección) y las coaliciones toman el color del integrante con más votos propios en el estado, misma regla para todas. Las rampas de porcentaje mezclan papel con el color del partido en siete pasos idénticos para todos.
+Los valores de modo oscuro (suelo #17152a, superficie #221f39, funciones algo más claras) están en `site/assets/site.css` y en `.impeccable/design.json`.
 
 ### Named Rules
-**The One Accent Rule.** El magenta es el único color de interfaz. Ningún botón, rótulo ni fondo usa un color de partido, y el magenta nunca representa un dato.
+**The Three Functions Rule.** Menta, lavanda y rosa son los únicos colores de dato, y significan votos, distrito y plurinominal, siempre los mismos en todas las piezas. Nunca representan a un partido. No hay colores de partido en ninguna parte del sitio (D-050): los partidos se nombran con texto, todos con la misma tinta, el mismo tamaño y el mismo trato.
 
-**The Same Ink For All Rule.** Ningún partido recibe más saturación, grosor, orden o realce que otro. Un color de partido nuevo entra solo por `config/parties.json` con su fuente.
+**The Form Not Hue Rule.** Un estado se marca con forma, nunca con un tono nuevo. «Otros» va rayado a 135° (color de función mezclado con superficie, franjas de 4 px) y sus figuritas al 45 % de opacidad; la mitad más una es una línea punteada de 3 px en tinta; un partido que no llega al umbral queda en menta mezclada al 45 % con la superficie; una pieza pendiente lleva su figurita en lavanda mezclada al 45 % con el suelo.
 
-**The Pattern Not Hue Rule.** Los estados del dato se distinguen por trama y forma de línea: parcial = trama diagonal papel/tinta encima del color del ganador; sin dato en la fuente = cuadrícula cruzada en filete sobre papel; bloque = línea doble; sin actas = línea discontinua. Nunca un tono nuevo.
+**The Pink Ink Rule.** El rosa de relleno no se usa para texto sobre el suelo; el texto rosa usa la tinta rosa.
 
 ## Typography
 
-**Display Font:** Barlow Condensed (con Arial Narrow), autoalojada, pesos 500/600/700
-**Body Font:** Barlow Semi Condensed (con Segoe UI), autoalojada, pesos 400/500/600
+**Display Font:** Gabarito (variable, 400 a 900, autoalojada), con Segoe UI y system-ui
+**Body Font:** Atkinson Hyperlegible Next (400, 400 itálica, 700, autoalojada), con Segoe UI y system-ui
+**Digits:** «Cifras», una cara de Gabarito limitada a U+0030-0039 que va primero en ambas pilas
 
-**Character:** Rotulación de carta técnica: condensada, firme, sin adorno. Todas las cifras en numerales tabulares y de caja alta (`tnum`, `lnum` en `body`), para que las columnas alineen.
+**Character:** Gabarito es gorda, redonda y amable: hace la pregunta en voz alta y pone las cifras. Atkinson Hyperlegible Next es para leer sin esfuerzo, pensada para baja visión. Juntas suenan a alguien que explica, no a una ventanilla.
 
 ### Hierarchy
-- **Display**: la pregunta de la hoja en la cabecera, máximo 28ch, `text-wrap: balance`.
-- **Figure**: el folio de la ficha (número de sección); en ficha municipal baja a 2.2rem.
-- **Headline**: títulos de bloque de página (cuadro por municipio); el resumen estatal usa 1.4rem.
-- **Title**: h2 de páginas de texto (metodología, sobre, correcciones).
-- **Body**: texto corrido; prosa a 70ch, descripción de cabecera a 62ch. Tamaños secundarios: 0.95rem tabla, 0.85-0.9rem notas y avisos, 0.82rem pie de ficha.
-- **Label**: títulos de cuadro, encabezados de tabla, encabezados del pie, identificador de hoja; mayúsculas, 0.06-0.09em de tracking.
-- **Tick**: marcas de coordenadas del marco y barra de escala.
+- **Display** (850, clamp 2.2 a 4rem, 1): la pregunta de la página, máximo 16ch en la portada y 20ch en un explicador, `text-wrap: balance`.
+- **Headline** (800, clamp 1.45 a 2rem, 1.08): h2 de secciones; en la lista de piezas, clamp 1.25 a 1.6rem.
+- **Title** (800, 1.2rem, 1.2): h3 y títulos menores; el título de la figura sube a 850 y 1.35rem.
+- **Numeral** (850, 1.25rem, 1): la lectura del deslizador y las siglas sobre los segmentos (1.05rem).
+- **Lede** (400, clamp 1.1 a 1.3rem, 1.55): entrada bajo la pregunta, 48ch en portada y 60ch en un explicador, tinta segunda.
+- **Body** (400, 1.125rem, 1.6): prosa a 760 px; pasos a 66ch; resumen de la figura a 1.1rem.
+- **Label** (800, 0.98rem, 1.1): botones, escenarios, interruptor, rótulos de grupo; navegación a 700 y 0.92rem. Sin mayúsculas sostenidas ni tracking abierto.
+- **Note** (400, 0.85 a 0.95rem): notas de la figura, citas legales, pie, piezas pendientes.
 
 ### Named Rules
-**The Condensed Lettering Rule.** Rótulos, cifras y títulos van en Barlow Condensed; el texto que se lee de corrido va en Barlow Semi Condensed. No se agregan otras familias.
+**The Gabarito Digits Rule.** Todo dígito sale de Gabarito por la cara «Cifras», también dentro del texto de Atkinson, porque el cero de Atkinson viene tachado. Las tablas además usan `tabular-nums lining-nums` y alinean cifras a la derecha.
 
-**The Tabular Figures Rule.** Toda cifra se compone en numerales tabulares; las columnas numéricas se alinean a la derecha.
+**The Two Voices Rule.** Gabarito para lo que se dice fuerte (preguntas, títulos, botones, cifras); Atkinson para lo que se lee de corrido. No entra una tercera familia.
 
 ## Layout
 
-Hoja de dos columnas en escritorio: mapa flexible a la izquierda y margen de 360 px a la derecha, separados por un filete de tinta. La hoja ocupa exactamente la altura bajo la cabecera (`100svh` menos la altura medida de la cabecera, mínimo 560 px), de modo que el marco cierra dentro de la primera pantalla; el margen hace scroll propio. Debajo: el cuadro por municipio y el pie de carta.
+Columna única centrada de 1040 px como máximo, con margen lateral `clamp(16px, 4vw, 40px)`; los explicadores se estrechan a 820 px y la prosa a 760 px. La cabecera es una fila flexible: marca a la izquierda, píldoras de piezas a la derecha con scroll horizontal oculto si no caben.
 
-El marco reserva 22 px por lado para las marcas de grado; el mapa lleva su propio contorno de tinta dentro. Estado de carga arriba a la izquierda y barra de escala abajo a la izquierda, ambos dentro del marco.
+La portada pone texto y hemiciclo lado a lado (columnas 1 : 1.05, 32 px de separación, centrados en vertical); por debajo de 820 px se apilan y las píldoras se alinean a la izquierda. En un explicador la figura va enseguida de la pregunta y la entrada, dentro de una sola tarjeta con relleno `clamp(16px, 4vw, 28px)`; luego la tabla, los pasos y el colofón (retícula `auto-fit` de 260 px mínimo).
 
-Por debajo de 900 px: una columna, mapa arriba a 68svh (mínimo 420 px), marco de 16 px, sin marcas laterales, y una tira de leyenda compacta sobre el mapa; los cuadros siguen en orden buscador, ficha, modo, leyenda. Por debajo de 640 px la cabecera pasa a una columna y los rellenos bajan de 24 a 16 px.
+Por debajo de 520 px: la lista de piezas aprieta su separación a 4 px y su relleno a 16 px, la barra baja de 56 a 48 px, la tabla usa nombres cortos y el deslizador pasa a dos columnas. Desde 600 px la multitud de figuritas crece de 15 a 19 px y de 8 a 10 por renglón.
 
-Ritmo de espaciado en la escala s-1 a s-8 (4 a 72 px). Cabecera, cuadros y pie usan s-4/s-5 de relleno; el pie es una retícula `auto-fit` de columnas de 240 px mínimo.
+Ritmo de espaciado en la escala s-1 a s-8 (4 a 72 px): s-4/s-5 dentro de tarjetas, s-7 entre secciones, s-8 al final de la página.
 
 ## Elevation & Depth
 
-Plano por definición. La profundidad se expresa con filetes y con el orden de capas del mapa (base apagada, relleno de sección, tramas, límites, selección con halo de papel de 7 px bajo el contorno magenta). Los controles de MapLibre se aplanan al idioma de la hoja: sin radio, sin sombra, filete de tinta.
+Capas tonales con una sola sombra. El suelo lavanda es el plano de abajo; las superficies blancas flotan con una sombra difusa que cae hacia abajo y casi no se extiende a los lados. La selección baja de nivel: una píldora elegida se llena de tinta y pierde la sombra. El hover de una tarjeta de pieza la sube 2 px.
 
 ### Shadow Vocabulary
-- **Menú desplegable** (`box-shadow: 0 8px 18px -10px rgb(0 0 0 / 0.35)`): solo para la lista de resultados del buscador, que flota sobre el margen.
+- **Sombra de superficie** (`box-shadow: 0 14px 32px -20px rgb(37 35 56 / 0.45)`; en oscuro `0 14px 32px -18px rgb(0 0 0 / 0.7)`): tarjetas de pieza, figura, tabla, tarjeta del hemiciclo y píldoras de navegación en reposo.
 
 ### Named Rules
-**The Paper Has No Lift Rule.** Ninguna superficie se levanta en reposo ni en hover. La única sombra es la de una lista que de verdad flota sobre otro contenido.
+**The One Soft Shadow Rule.** Hay una sola sombra y es difusa. Nada lleva sombra dura desplazada ni contorno grueso de tinta; lo elegido se distingue por relleno de tinta, no por más sombra.
 
 ## Shapes
 
-Esquinas rectas en todo (0 px), incluidos campos, selects y controles del mapa. Filetes de 1 px (`--hair`): tinta para estructura (cabecera, marco, pie, contorno de cuadros y de la opción de modo), filete suave para subdivisiones, discontinuo para separar las claves de estado en la leyenda, punteado en la tabla de datos crudos. Las muestras de leyenda son rectángulos de 18 × 12 px con borde de tinta al 45 %.
+Todo es redondo. Tarjetas a 20 px, barras a 14 px, píldoras a 999 px, anillo de foco a 8 px. La figurita es la forma madre: un frijol de 20 × 26 con la parte de abajo un poco más ancha, y su silueta se repite en las muestras de la leyenda (12 × 15 px, radios 7/7/6/6), en las claves del pie del hemiciclo y en los números de los pasos (40 × 50 px, radios 20/20/17/17). Los filetes son de 1 px en `line` para tablas y separadores, y de 2 px para bordes de botón sin relleno.
 
 ## Components
 
-### Cabecera de hoja
-Pregunta en display a la izquierda; a la derecha el identificador de hoja en label (nombre del observatorio en negrita y «Hoja NN · tema»). Cierra con filete de tinta. Es el bloque de título de la carta, no un kicker.
+### Figurita
+La unidad del mundo. Símbolo SVG `#figurita` (cuerpo en `currentColor`, ojos y sonrisa en tinta sobre relleno), repetido con `<use>`. El color lo pone la clase de función (`role-vote`, `role-district`, `role-pr`, `role-soon`), nunca un atributo. Tamaños observados: 15 a 19 px en la multitud, 16 × 21 en el hemiciclo, 22 px en navegación pendiente, 26 px en la marca, 34 px en la tarjeta de pieza. Respuesta: la de la marca se ladea (−3 px, −6°) en hover; la de una pieza da un brinco de 8 px.
 
-### Cuadros al margen
-- **Estructura:** relleno 16 × 24 px, separados por filete suave; título en label.
-- **Notas:** 0.85rem en tinta segunda debajo del control.
+### Hemiciclo de la portada
+Cincuenta figuritas, cada una 10 diputaciones, en cuatro filas concéntricas (9, 11, 14, 16): las dos de afuera son las 30 de distrito y las dos de adentro las 20 plurinominales. Al cargar llegan revueltas desde abajo y se sientan en su lugar (0.9 s con rebote, 16 ms entre una y otra, primero distrito y 350 ms después las plurinominales); el botón fantasma «Acomodar otra vez» repite la llegada. Las posiciones finales están en el HTML; el script solo anima.
 
-### Buscador
-- **Style:** sin caja; solo un filete inferior de 2 px en tinta, texto 1.05rem peso 500, cursor magenta.
-- **Focus:** el filete inferior cambia a magenta; sin contorno adicional.
-- **Resultados:** lista con filete de tinta (sin borde superior), filas separadas por filete suave, fila activa en papel segundo, tipo de resultado en label a la derecha.
+**The Row Not Side Rule.** El hemiciclo agrupa por fila, nunca por lado: ninguna función ni grupo ocupa la izquierda o la derecha, para que no se lea como espectro político.
 
-### Selector de modo
-Tres opciones iguales dentro de un contorno de tinta, divididas por filetes. Activa: tinta llena con texto papel. Hover: papel segundo. Foco: anillo magenta de 2 px hacia dentro. Transición de color 140 ms ease-out.
+### Figura «Votos contra curules»
+- **Tarjeta:** superficie, radio 20 px, sombra de superficie.
+- **Interruptor de vista:** una píldora en suelo con dos mitades; la elegida en tinta con texto suelo, la otra en tinta segunda. Cada opción lleva una línea pequeña en Atkinson.
+- **Barras:** 56 px de alto, radio 14 px, pista en suelo; un segmento por partido o grupo, separado por un filete de superficie de 2 px; la de curules divide cada segmento en distrito (lavanda) y plurinominal (rosa). Siglas en Gabarito 850, valor en Atkinson; se ocultan si el segmento es angosto. Los anchos cambian en 0.7 s con rebote.
+- **Bandas:** polígonos en tinta al 6 y 12 % que unen cada segmento de votos con su segmento de curules.
+- **Mayoría:** línea punteada vertical de 3 px en tinta, a la mitad de la barra.
+- **Multitud:** un grupo de figuritas por partido bajo sus siglas; al cambiar algo se sientan con `sentar` (0.55 s, 6 ms de retraso escalonado, tope 600 ms). «Otros» tenue.
+- **Leyenda:** muestras con silueta de figurita y la línea punteada de mayoría.
 
-### Ficha
-Folio (número grande en figure) con municipio y distrito a la derecha; veredicto en una frase; barras por candidatura con pista de 6 px en papel segundo y relleno del color de partido; porcentaje en Barlow Condensed 600; el ganador lleva el sufijo «· ganó» en label. Datos en lista de definición alineada a la derecha y tabla cruda desplegable.
+### Buttons
+- **Shape:** píldora (999 px).
+- **Primario («Ver la pieza»):** tinta con texto suelo, Gabarito 800 a 0.98rem, 12 × 18 px.
+- **Fantasma («Acomodar otra vez»):** sin relleno, borde de 2 px en filete; en hover el borde pasa a rosa.
+- **Press:** el interruptor se encoge a 0.97; las transiciones de color duran 0.2 a 0.25 s con la curva suave.
 
-### Aviso de estado
-Caja de filete de tinta sobre papel con la muestra de la trama correspondiente a la izquierda (18 × 12 px) y la explicación en texto. La misma trama que el mapa y la leyenda: el aviso nombra el estado con su forma, no con color.
+### Chips (escenarios)
+- **Style:** píldora en superficie, borde de 2 px en filete, Gabarito 800, 10 × 16 px.
+- **State:** hover sube 2 px y el borde pasa a rosa; elegido (`aria-pressed="true"`) en tinta con texto suelo. Agrupados por fuente (ejemplos y elecciones reales) con un rótulo encima.
 
-### Leyenda
-Lista de candidaturas con muestra, nombre y conteo de secciones; rampa de siete pasos con extremos rotulados en modo porcentaje o participación; claves de estado separadas por filete discontinuo.
+### Inputs / Fields
+- **Deslizador:** nativo con `accent-color` menta; rótulo en Gabarito 800 y lectura a la derecha en numeral, 5ch mínimo.
 
-### Cuadro (tabla)
-Encabezados en label dentro de botones de ordenación, fijos arriba; flecha de orden dibujada con dos filetes. Filas con filete suave, hover en papel segundo, cifras a la derecha. Ancho mínimo 760 px con scroll horizontal en móvil.
+### Cards / Containers
+- **Corner Style:** 20 px.
+- **Background:** superficie; el colofón usa superficie al 60 % sobre el suelo, sin sombra.
+- **Shadow Strategy:** sombra de superficie (ver Elevation & Depth).
+- **Internal Padding:** 24 px; tarjetas de pieza 24 px en escritorio y 16 px en teléfono.
 
-### Pie de carta
-Cuatro columnas fijas: Fuente, Método, Datos y cita, Autor. Encabezados en label, texto a 0.88rem en tinta segunda, filete de tinta arriba. Toda hoja lo lleva.
+### Navigation
+- **Marca:** figurita rosa de 26 px y «Observatorio **electoral**» en Gabarito 800 1.15rem, con «electoral» en tinta rosa.
+- **Píldoras de piezas:** superficie con sombra, Gabarito 700 a 0.92rem, 7 × 14 px; la página actual en tinta sin sombra; hover en tinta rosa. Las piezas que aún no existen son texto en tinta tercera con «pronto» pequeño, sin enlace.
 
-### Marco con marcas de grado
-Rótulos de coordenadas en tick con un trazo de 1 × 6 px hacia el mapa; laterales rotados 90°. Se recalculan al mover el mapa y aparecen con 160 ms de opacidad. Barra de escala alterna tinta y papel.
+### Lista de piezas
+La pieza que existe es una tarjeta con figurita de 34 px, título, descripción y el botón primario; las pendientes son renglones compactos en una línea, sin superficie, para que mande la que ya existe.
+
+### Pasos
+Lista ordenada donde cada número va dentro de una silueta de figurita de 40 × 50 px, coloreada por lo que trata el paso: 1 distritos, 2 a 4 votos, 5 a 7 plurinominales. La cita legal va debajo en nota.
 
 ## Do's and Don'ts
 
 ### Do:
-- **Do** tomar todo color, tipo y espacio de los tokens de `site/assets/site.css`; una hoja nueva solo agrega su propio CSS de pieza.
-- **Do** dar a cada hoja cabecera con número de hoja, marco, cuadros al margen, tabla alternativa y pie de carta con fuente, método, datos y autor.
-- **Do** leer los colores de partido de `config/parties.json` y aplicarles la misma opacidad y la misma rampa.
-- **Do** marcar estados del dato con trama o forma de línea, repetida igual en mapa, leyenda y aviso.
-- **Do** usar el magenta solo para selección, foco y respuesta de hover.
-- **Do** escribir la interfaz en español de México y los identificadores de código en inglés.
+- **Do** tomar todo color, tipo, radio, espacio y curva de los tokens de `site/assets/site.css`; una pieza nueva solo agrega su propio CSS.
+- **Do** representar gente y curules con la figurita del símbolo `#figurita`, coloreada por clase de función.
+- **Do** usar menta para votos, lavanda para distrito y rosa para plurinominal, igual en todas las piezas.
+- **Do** marcar estados con forma: rayado para «Otros», punteado para la mayoría, opacidad o mezcla al 45 % para lo que queda fuera.
+- **Do** acomodar el hemiciclo por filas.
+- **Do** poner cada valor dinámico (anchos, retrasos, posiciones) por CSSOM desde un módulo; la CSP es estricta (`style-src 'self'`) y no hay estilos en línea en el HTML.
+- **Do** apagar transiciones y animaciones de figuritas con `prefers-reduced-motion: reduce`.
+- **Do** revisar cada pieza en claro y oscuro; el modo oscuro va por `prefers-color-scheme` con sus propios valores de token.
+- **Do** escribir la interfaz en español de México y los identificadores en inglés.
 
 ### Don't:
-- **Don't** usar un color de partido, ni uno parecido, para la interfaz.
-- **Don't** agregar un tono nuevo para un estado del dato.
-- **Don't** redondear esquinas ni poner sombras en cuadros, botones o fichas.
-- **Don't** cargar fuentes de un CDN; las fuentes y las librerías se autoalojan.
-- **Don't** construir el panel de «noche electoral» con barras de colores que la Hoja 01 rechazó.
-
-### Pendientes conocidos (no son reglas)
-- La rotulación del mapa aún usa glifos Noto Sans Medium; falta generar glifos condensados para que el mapa hable el mismo idioma que la hoja.
-- Falta la imagen de vista previa para X (`twitter:card` sigue en `summary` sin imagen).
+- **Don't** usar un color de partido, ni uno parecido, en ninguna parte; los partidos se distinguen por nombre.
+- **Don't** agregar un cuarto color de dato ni un tono nuevo para un estado.
+- **Don't** acomodar figuritas o curules por lado (izquierda contra derecha).
+- **Don't** volver al papel y la tinta, a los filetes de carta técnica ni al aspecto institucional de gobierno.
+- **Don't** usar sombras duras desplazadas ni más de una sombra.
+- **Don't** dejar que un dígito salga de Atkinson.
+- **Don't** usar la palabra «jugar» en los textos.
+- **Don't** cargar fuentes ni librerías de un CDN.

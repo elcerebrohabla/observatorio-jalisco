@@ -103,8 +103,9 @@ Gabarito y Atkinson Hyperlegible Next (los dígitos salen de Gabarito, porque el
 Atkinson viene tachado). *Por qué así:* Álvaro pidió que quien llega desde WhatsApp se
 sienta acompañado y con ganas, sin que parezca gobierno ni campaña. Las figuritas solo
 usan los tres colores de función de D-050 (votos menta, distritos lavanda,
-plurinominales rosa); el hemiciclo de la portada mezcla parejo distrito y plurinominal
-para no sugerir izquierda ni derecha.
+plurinominales rosa); el hemiciclo de la portada agrupa por filas (distrito afuera,
+plurinominal adentro), nunca por lados, para no sugerir izquierda ni derecha. La figura
+de plurinominales dibuja también la Cámara en figuritas (una por cada 5 curules).
 
 ## Técnica y seguridad
 
