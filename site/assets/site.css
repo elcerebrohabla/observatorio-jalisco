@@ -52,6 +52,7 @@
   --f-district: #9a96cf;
   --f-pr: #f2629a;
   --on-fill: #1d1b2e;
+  --pr-ink: #b0255c;   /* rosa para texto: 5:1 sobre el suelo */
   --focus: #6d55e8;
 
   --f-display: "Cifras", "Gabarito", "Segoe UI", system-ui, sans-serif;
@@ -77,6 +78,7 @@
     --f-district: #9c98d6;
     --f-pr: #f56fa3;
     --focus: #a996ff;
+    --pr-ink: #f78bb5;
     --shadow: 0 14px 32px -18px rgb(0 0 0 / 0.7);
   }
 }
@@ -120,7 +122,7 @@ p { margin: 0 0 var(--s-4); }
   padding: var(--s-4) clamp(16px, 4vw, 40px);
 }
 .brand { display: inline-flex; align-items: center; gap: var(--s-2); text-decoration: none; font: 800 1.15rem/1 var(--f-display); letter-spacing: -0.01em; }
-.brand b { font-weight: 800; color: var(--f-pr); }
+.brand b { font-weight: 800; color: var(--pr-ink); }
 .brand-fig { width: 26px; color: var(--f-pr); transition: transform 0.4s var(--bounce); }
 .brand:hover .brand-fig { transform: translateY(-3px) rotate(-6deg); }
 
@@ -130,7 +132,7 @@ p { margin: 0 0 var(--s-4); }
 .pieces-nav a, .pieces-nav span { display: inline-block; padding: 7px 14px; border-radius: 999px; font: 700 0.92rem/1.2 var(--f-display); text-decoration: none; white-space: nowrap; }
 .pieces-nav a { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
 .pieces-nav a[aria-current="page"] { background: var(--ink); color: var(--ground); box-shadow: none; }
-.pieces-nav a:hover:not([aria-current]) { color: var(--f-pr); }
+.pieces-nav a:hover:not([aria-current]) { color: var(--pr-ink); }
 .pieces-nav .is-soon { color: var(--ink-3); }
 .pieces-nav small { font: 400 0.75rem/1 var(--f-text); }
 
