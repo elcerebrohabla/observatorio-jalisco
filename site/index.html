@@ -5,24 +5,59 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
 <title>Observatorio electoral 2027</title>
-<meta name="description" content="Para entender la elección del 6 de junio de 2027: qué se elige, cómo cuenta tu voto y qué dice la ley, con fuentes oficiales a la vista. Por Álvaro López Sánchez (elcerebrohabla).">
+<meta name="description" content="Para entender la elección del 6 de junio de 2027: qué se elige, cómo cuenta tu voto y qué dice la ley, con ejemplos que puedes mover y fuentes oficiales a la vista. Por Álvaro López Sánchez (elcerebrohabla).">
+<meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
+<meta property="og:title" content="Observatorio electoral 2027">
+<meta property="og:description" content="La elección del 6 de junio de 2027, explicada con ejemplos que puedes mover.">
+<meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="assets/site.css">
+
 </head>
 <body>
-<header class="sheet-head">
-  <div>
-    <h1>Observatorio electoral</h1>
-    <p class="dek">Para entender la elección del 6 de junio de 2027: qué se elige, cómo cuenta tu voto y qué dice la ley. Con la ley y las cifras oficiales a la vista, y el mismo trato para todos los partidos.</p>
-  </div>
-  <p class="sheet-id"><strong>Por Álvaro López Sánchez</strong>elcerebrohabla</p>
+<!--
+THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
+STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
+FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
+FORM: explicación para jugar (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><defs>
+  <symbol id="figurita" viewBox="0 0 20 26">
+    <path class="fig-body" d="M10 1.5c4.8 0 8 3.6 8 8.3v8.6c0 4.2-3.3 6.6-8 6.6s-8-2.4-8-6.6V9.8c0-4.7 3.2-8.3 8-8.3Z"/>
+    <circle class="fig-eye" cx="7" cy="10" r="1.45"/><circle class="fig-eye" cx="13" cy="10" r="1.45"/>
+    <path class="fig-smile" d="M7.6 14.2q2.4 2 4.8 0"/>
+  </symbol>
+</defs></svg>
+<header class="site-head">
+  <a class="brand" href=""><svg class="figurita brand-fig" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Observatorio <b>electoral</b></span></a>
+  <nav class="pieces-nav" aria-label="Piezas del Observatorio"><ul><li><a href="explica/plurinominales/">Plurinominales</a></li><li><span class="is-soon">Qué voto donde vivo <small>pronto</small></span></li><li><span class="is-soon">Qué hace cada cargo <small>pronto</small></span></li><li><span class="is-soon">Calendario <small>pronto</small></span></li><li><span class="is-soon">Cómo votar <small>pronto</small></span></li></ul></nav>
 </header>
-<main class="prose">
-  <ul class="sheets">
-    <li><a href="explica/plurinominales/"><span class="n">Explica 01</span><span><strong>¿Cómo se reparten los diputados plurinominales?</strong><span class="d">Dos barras, votos contra curules, con la ley vigente: mira cómo las plurinominales acercan la Cámara a como votó la gente.</span></span></a></li>
+<main class="page home">
+  <section class="hero">
+    <div class="hero-text">
+      <h1>La elección de 2027, explicada para jugar</h1>
+      <p class="lede">El 6 de junio de 2027 se vota. Aquí entiendes qué eliges, cómo cuenta tu voto y qué dice la ley moviendo tú mismo los ejemplos, con fuentes oficiales a la vista. Mismo trato para todos los partidos.</p>
+    </div>
+    <figure class="hero-plaza">
+      <svg class="plaza" viewBox="0 0 320 160" role="img" aria-label="Un hemiciclo de 50 figuritas: 30 de distrito y 20 plurinominales. Cada figurita representa 10 diputaciones."><use href="#figurita" class="seat role-district" x="101.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="79.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="57.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="35.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="13.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="17.6" y="108.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="40.3" y="108.3" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="63.3" y="108.7" width="13" height="17"/><use href="#figurita" class="seat role-district" x="86.8" y="109.4" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="29.5" y="76.4" width="13" height="17"/><use href="#figurita" class="seat role-district" x="54.2" y="77.7" width="13" height="17"/><use href="#figurita" class="seat role-district" x="111.4" y="110.9" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="80.0" y="79.8" width="13" height="17"/><use href="#figurita" class="seat role-district" x="48.7" y="48.7" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="76.2" y="52.3" width="13" height="17"/><use href="#figurita" class="seat role-district" x="107.4" y="83.6" width="13" height="17"/><use href="#figurita" class="seat role-district" x="74.0" y="26.3" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="105.5" y="58.4" width="13" height="17"/><use href="#figurita" class="seat role-district" x="104.5" y="34.2" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="103.9" y="10.6" width="13" height="17"/><use href="#figurita" class="seat role-district" x="137.4" y="92.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="137.0" y="69.4" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="136.8" y="47.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="136.7" y="24.7" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="136.6" y="2.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="170.4" y="2.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="170.3" y="24.7" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="170.2" y="47.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="170.0" y="69.4" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="169.6" y="92.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="203.1" y="10.6" width="13" height="17"/><use href="#figurita" class="seat role-district" x="202.5" y="34.2" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="201.5" y="58.4" width="13" height="17"/><use href="#figurita" class="seat role-district" x="233.0" y="26.3" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="199.6" y="83.6" width="13" height="17"/><use href="#figurita" class="seat role-district" x="230.8" y="52.3" width="13" height="17"/><use href="#figurita" class="seat role-district" x="258.3" y="48.7" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="227.0" y="79.8" width="13" height="17"/><use href="#figurita" class="seat role-district" x="195.6" y="110.9" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="252.8" y="77.7" width="13" height="17"/><use href="#figurita" class="seat role-district" x="277.5" y="76.4" width="13" height="17"/><use href="#figurita" class="seat role-district" x="220.2" y="109.4" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="243.7" y="108.7" width="13" height="17"/><use href="#figurita" class="seat role-district" x="266.7" y="108.3" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="289.4" y="108.0" width="13" height="17"/><use href="#figurita" class="seat role-district" x="271.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="205.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="227.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-district" x="249.5" y="141.5" width="13" height="17"/><use href="#figurita" class="seat role-pr" x="293.5" y="141.5" width="13" height="17"/></svg>
+      <figcaption>La Cámara de Diputados: cada figurita son 10 diputaciones. <span class="k k-district">30 de distrito</span> y <span class="k k-pr">20 plurinominales</span>. <button type="button" class="replay" data-replay>Acomodar otra vez</button></figcaption>
+    </figure>
+  </section>
+  <ul class="pieces">
+    <li class="piece"><a href="explica/plurinominales/"><svg class="figurita role-pr" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><div><h2>¿Cómo se reparten los diputados plurinominales?</h2><p>Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente. Con ejemplos y con las elecciones de 2015 a 2024.</p><span class="go">Abrir y jugar</span></div></a></li>
+    <li class="piece is-soon"><svg class="figurita role-soon" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><div><h2>¿Qué voto donde vivo?</h2><p>Escribe la sección de tu credencial y mira qué boletas te tocan el 6 de junio.</p><span class="when">Próximamente</span></div></li>
+    <li class="piece is-soon"><svg class="figurita role-soon" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><div><h2>¿Qué hace cada cargo?</h2><p>Qué decide una diputación, un ayuntamiento o una regiduría, con la ley en la mano.</p><span class="when">Próximamente</span></div></li>
+    <li class="piece is-soon"><svg class="figurita role-soon" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><div><h2>¿Cuándo pasa cada cosa?</h2><p>De las precampañas a la toma de protesta, con las fechas oficiales.</p><span class="when">Próximamente</span></div></li>
+    <li class="piece is-soon"><svg class="figurita role-soon" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><div><h2>¿Cómo voto el 6 de junio?</h2><p>Qué llevar, cómo marcar la boleta y qué hace válido o nulo tu voto.</p><span class="when">Próximamente</span></div></li>
   </ul>
-  <p class="soon">Próximas piezas: qué se vota donde vives, qué hace cada cargo y el calendario de la elección.</p>
-  <p><a href="sobre.html">Quién hace esto</a> · <a href="correcciones.html">Correcciones</a></p>
 </main>
+<footer class="site-foot">
+  <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
+  <p><a href="sobre.html">Quién hace esto</a> · <a href="correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
+</footer>
+<script type="module" src="assets/js/plaza.mjs"></script>
 </body>
 </html>

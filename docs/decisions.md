@@ -92,6 +92,20 @@ desglosa van en «Otros», declarados. Los votos se muestran sobre la votación 
 página dice que el tope se mide sobre la votación nacional emitida. Falta 2012 (el
 acuerdo del IFE no se encontró en el DOF).
 
+**D-054 · Identidad nueva: «Explicación para jugar»** — 2026-12-07 · Álvaro eligió la
+dirección en /impeccable (segunda tirada, después de descartar «Cordel de papel picado»);
+Claude la construyó
+Reemplaza «Hoja cartográfica» (D-021 en lo visual), que se parecía a otra aplicación del
+autor por el papel y la tinta. Inspirada en las explicaciones interactivas de Nicky Case,
+con personajes propios: la gente son figuritas (un frijolito con ojos) que se acomodan
+cuando tocas algo. Suelo lavanda pálido, superficies blancas redondeadas, tinta añil,
+Gabarito y Atkinson Hyperlegible Next (los dígitos salen de Gabarito, porque el cero de
+Atkinson viene tachado). *Por qué así:* Álvaro pidió que quien llega desde WhatsApp se
+sienta acompañado y con ganas, sin que parezca gobierno ni campaña. Las figuritas solo
+usan los tres colores de función de D-050 (votos menta, distritos lavanda,
+plurinominales rosa); el hemiciclo de la portada mezcla parejo distrito y plurinominal
+para no sugerir izquierda ni derecha.
+
 ## Técnica y seguridad
 
 **D-030 · Sitio estático, Python para datos, MapLibre para mapas** — 2026-12-05 · Álvaro

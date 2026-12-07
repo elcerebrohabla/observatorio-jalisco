@@ -141,7 +141,12 @@ function renderTable(res) {
     const cells = [["th", name], ["td", pct(p.votes / res.valid)], ["td", p.majority], ["td", p.other ? "—" : p.pr], ["td", p.total], ["td", pct(p.total / 500)], ["td", limit]];
     cells.forEach(([tag, text], k) => {
       const el = document.createElement(tag);
-      el.textContent = String(text);
+      if (k === 0 && res.election && !p.other) {
+        // En el teléfono, siglas; el nombre completo queda en el título.
+        const long = Object.assign(document.createElement("span"), { className: "name-long", textContent: name });
+        const short = Object.assign(document.createElement("abbr"), { className: "name-short", textContent: p.id, title: name });
+        el.append(long, short);
+      } else el.textContent = String(text);
       if (tag === "th") el.scope = "row";
       if (k > 0 && k < 6) el.className = "num";
       tr.append(el);

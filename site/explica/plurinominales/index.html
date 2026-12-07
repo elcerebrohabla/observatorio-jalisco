@@ -5,6 +5,7 @@
 <meta name="viewport" content="width=device-width, initial-scale=1">
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
 <title>¿Cómo se reparten los diputados plurinominales? · Observatorio electoral</title>
 <meta name="description" content="Una figura interactiva que compara votos y curules y explica, con la ley vigente, cómo se asignan las 200 diputaciones de representación proporcional de la Cámara de Diputados.">
 <meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
@@ -15,21 +16,32 @@
 <link rel="stylesheet" href="explica.css">
 </head>
 <body>
-<header class="sheet-head">
-  <div>
-    <h1>¿Cómo se reparten los diputados plurinominales?</h1>
-    <p class="dek">La Cámara de Diputados tiene 500 curules: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
-  </div>
-  <p class="sheet-id"><a href="../../"><strong>Observatorio electoral</strong></a>Explicador 01 · Cámara de Diputados</p>
+<!--
+THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
+STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
+FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
+FORM: explicación para jugar (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><defs>
+  <symbol id="figurita" viewBox="0 0 20 26">
+    <path class="fig-body" d="M10 1.5c4.8 0 8 3.6 8 8.3v8.6c0 4.2-3.3 6.6-8 6.6s-8-2.4-8-6.6V9.8c0-4.7 3.2-8.3 8-8.3Z"/>
+    <circle class="fig-eye" cx="7" cy="10" r="1.45"/><circle class="fig-eye" cx="13" cy="10" r="1.45"/>
+    <path class="fig-smile" d="M7.6 14.2q2.4 2 4.8 0"/>
+  </symbol>
+</defs></svg>
+<header class="site-head">
+  <a class="brand" href="../../"><svg class="figurita brand-fig" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Observatorio <b>electoral</b></span></a>
+  <nav class="pieces-nav" aria-label="Piezas del Observatorio"><ul><li><a href="../../explica/plurinominales/" aria-current="page">Plurinominales</a></li><li><span class="is-soon">Qué voto donde vivo <small>pronto</small></span></li><li><span class="is-soon">Qué hace cada cargo <small>pronto</small></span></li><li><span class="is-soon">Calendario <small>pronto</small></span></li><li><span class="is-soon">Cómo votar <small>pronto</small></span></li></ul></nav>
 </header>
+<main class="page explainer">
+  <h1>¿Cómo se reparten los diputados plurinominales?</h1>
+  <p class="lede">La Cámara de Diputados tiene 500 curules: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
 
-<main class="explainer">
   <section class="figure-wrap" aria-label="Figura interactiva">
     <figure class="vs" aria-labelledby="fig-title">
-      <figcaption class="vs-head">
-        <span class="vs-fig">Fig 1</span>
-        <span id="fig-title" class="vs-title">Votos contra curules</span>
-      </figcaption>
+      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra curules</span></figcaption>
       <div class="mode" role="group" aria-label="Qué curules contar">
         <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 curules</small></button>
         <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 curules</small></button>
@@ -58,7 +70,7 @@
         </div>
       </div>
       <div class="source-group">
-        <p class="group-label" id="g-real">Elecciones reales · cifras oficiales del INE</p>
+        <p class="group-label" id="g-real">Elecciones reales, con cifras oficiales del INE</p>
         <div class="scenarios" role="group" aria-labelledby="g-real">
           <button type="button" data-scenario="2015" aria-pressed="false">2015</button><button type="button" data-scenario="2018" aria-pressed="false">2018</button><button type="button" data-scenario="2021" aria-pressed="false">2021</button><button type="button" data-scenario="2024" aria-pressed="false">2024</button>
         </div>
@@ -72,14 +84,16 @@
 
   <section class="seats" aria-labelledby="seats-title">
     <h2 id="seats-title" data-scenario-title>Sin topes: las 200 se reparten según los votos</h2>
-    <table data-seats>
-      <thead><tr><th scope="col">Partido</th><th scope="col" class="num">Votos</th><th scope="col" class="num">Distritos</th><th scope="col" class="num">Plurinominales</th><th scope="col" class="num">Total</th><th scope="col" class="num">% de la Cámara</th><th scope="col">Límite</th></tr></thead>
-      <tbody></tbody>
-    </table>
+    <div class="table-scroll">
+      <table data-seats>
+        <thead><tr><th scope="col">Partido</th><th scope="col" class="num">Votos</th><th scope="col" class="num">Distritos</th><th scope="col" class="num"><span class="name-long">Plurinominales</span><abbr class="name-short" title="Plurinominales">Pluris</abbr></th><th scope="col" class="num">Total</th><th scope="col" class="num"><span class="name-long">% de la Cámara</span><abbr class="name-short" title="Porcentaje de la Cámara">% Cám.</abbr></th><th scope="col">Límite</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
     <div class="source" data-source hidden></div>
   </section>
 
-  <section class="steps prose" aria-labelledby="steps-title">
+  <section class="steps" aria-labelledby="steps-title">
     <h2 id="steps-title">Cómo funciona, paso a paso</h2>
     <ol>
       <li><strong>300 curules se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
@@ -92,21 +106,21 @@
     </ol>
     <p class="note">En la realidad, los triunfos de distrito de una coalición se cuentan para el partido que registró a cada candidatura según su convenio. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
   </section>
-</main>
 
-<footer class="colophon">
-  <div>
-    <h2>Fuente</h2>
-    <p>Constitución Política de los Estados Unidos Mexicanos, arts. 52 a 54 (última reforma DOF 07-10-2026). Ley General de Instituciones y Procedimientos Electorales, arts. 14 a 20 (última reforma DOF 02-06-2026). Consultadas el 7 de diciembre de 2026 en diputados.gob.mx. Elecciones reales: acuerdos de asignación del Consejo General del INE publicados en el Diario Oficial (INE/CG804/2015, INE/CG1181/2018, INE/CG1443/2021, INE/CG2129/2024).</p>
-  </div>
-  <div>
-    <h2>Método</h2>
-    <p>En los ejemplos, la figura calcula el reparto nacional con la fórmula de la ley (umbral, cociente natural, resto mayor y límites); los partidos y sus votos son ficticios. En las elecciones reales muestra las cifras del INE sin recalcularlas; una prueba automática comprueba que la misma fórmula reproduce las plurinominales que asignó el INE en cada año.</p>
-  </div>
-  <div>
-    <h2>Autor</h2>
-    <p>Por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a>. <a href="../../sobre.html">Sobre este sitio</a> · <a href="../../correcciones.html">Correcciones</a>.</p>
-  </div>
+  <aside class="colophon" aria-label="Fuente y método">
+    <div>
+      <h2>Fuente</h2>
+      <p>Constitución Política de los Estados Unidos Mexicanos, arts. 52 a 54 (última reforma DOF 07-10-2026). Ley General de Instituciones y Procedimientos Electorales, arts. 14 a 20 (última reforma DOF 02-06-2026). Consultadas el 7 de diciembre de 2026 en diputados.gob.mx. Elecciones reales: acuerdos de asignación del Consejo General del INE publicados en el Diario Oficial (INE/CG804/2015, INE/CG1181/2018, INE/CG1443/2021, INE/CG2129/2024).</p>
+    </div>
+    <div>
+      <h2>Método</h2>
+      <p>En los ejemplos, la figura calcula el reparto nacional con la fórmula de la ley (umbral, cociente natural, resto mayor y límites); los partidos y sus votos son ficticios. En las elecciones reales muestra las cifras del INE sin recalcularlas; una prueba automática comprueba que la misma fórmula reproduce las plurinominales que asignó el INE en cada año.</p>
+    </div>
+  </aside>
+</main>
+<footer class="site-foot">
+  <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
+  <p><a href="../../sobre.html">Quién hace esto</a> · <a href="../../correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
 </footer>
 <script type="module" src="figure.mjs"></script>
 </body>

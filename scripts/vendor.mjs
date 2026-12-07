@@ -14,16 +14,14 @@ const nm = (p) => join(root, "node_modules", p);
 const pkgVersion = (name) => JSON.parse(readFileSync(nm(`${name}/package.json`), "utf8")).version;
 
 const files = [
-  ...[500, 600, 700].map((w) => ({
-    pkg: "@fontsource/barlow-condensed",
-    from: `@fontsource/barlow-condensed/files/barlow-condensed-latin-${w}-normal.woff2`,
-    to: `site/assets/fonts/barlow-condensed-latin-${w}-normal.woff2`,
+  { pkg: "@fontsource-variable/gabarito", from: "@fontsource-variable/gabarito/files/gabarito-latin-wght-normal.woff2", to: "site/assets/fonts/gabarito-latin-wght-normal.woff2" },
+  { pkg: "@fontsource-variable/gabarito", from: "@fontsource-variable/gabarito/LICENSE", to: "site/assets/fonts/OFL-gabarito.txt" },
+  ...["400-normal", "400-italic", "700-normal"].map((v) => ({
+    pkg: "@fontsource/atkinson-hyperlegible-next",
+    from: `@fontsource/atkinson-hyperlegible-next/files/atkinson-hyperlegible-next-latin-${v}.woff2`,
+    to: `site/assets/fonts/atkinson-hyperlegible-next-latin-${v}.woff2`,
   })),
-  ...[400, 500, 600].map((w) => ({
-    pkg: "@fontsource/barlow-semi-condensed",
-    from: `@fontsource/barlow-semi-condensed/files/barlow-semi-condensed-latin-${w}-normal.woff2`,
-    to: `site/assets/fonts/barlow-semi-condensed-latin-${w}-normal.woff2`,
-  })),
+  { pkg: "@fontsource/atkinson-hyperlegible-next", from: "@fontsource/atkinson-hyperlegible-next/LICENSE", to: "site/assets/fonts/OFL-atkinson-hyperlegible-next.txt" },
 ];
 
 const manifest = {};

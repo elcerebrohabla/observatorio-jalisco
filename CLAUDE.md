@@ -62,6 +62,7 @@ La CI (`.github/workflows/ci.yml`) corre todo lo anterior y falla si una página
 
 ## Técnica
 - HTML, CSS y JS sin framework. Sin servidor ni base de datos. Cloudflare Pages.
+- Identidad «Explicación para jugar» (D-054): `site/assets/site.css` y `DESIGN.md`. Las páginas se generan con `figures/lib/plaza.mjs` (figurita y armazón común); no edites los HTML de `site/` a mano.
 - Fuentes copiadas en `site/assets/fonts/`, sin CDN.
 - Textos del sitio en español de México; código, archivos e identificadores en inglés.
 

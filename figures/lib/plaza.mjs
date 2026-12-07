@@ -1,0 +1,105 @@
+// «Explicación para jugar»: las reglas se entienden moviendo gente. La gente son
+// figuritas propias del Observatorio (un frijolito con ojos), dibujadas una vez como
+// <symbol> y repetidas con <use>. Este módulo arma el armazón común de cada página.
+// Todo es HTML y SVG escritos en el build; el color lo pone la hoja de estilos.
+
+export const PIECES = [
+  { id: "plurinominales", title: "¿Cómo se reparten los diputados plurinominales?", short: "Plurinominales", href: "explica/plurinominales/", ready: true,
+    blurb: "Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente. Con ejemplos y con las elecciones de 2015 a 2024." },
+  { id: "donde-vivo", title: "¿Qué voto donde vivo?", short: "Qué voto donde vivo",
+    blurb: "Escribe la sección de tu credencial y mira qué boletas te tocan el 6 de junio." },
+  { id: "cargos", title: "¿Qué hace cada cargo?", short: "Qué hace cada cargo",
+    blurb: "Qué decide una diputación, un ayuntamiento o una regiduría, con la ley en la mano." },
+  { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario",
+    blurb: "De las precampañas a la toma de protesta, con las fechas oficiales." },
+  { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar",
+    blurb: "Qué llevar, cómo marcar la boleta y qué hace válido o nulo tu voto." },
+];
+
+export const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
+
+const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
+
+/** La figurita, una sola vez por página. El cuerpo toma `currentColor`. */
+export const SPRITE = `<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><defs>
+  <symbol id="figurita" viewBox="0 0 20 26">
+    <path class="fig-body" d="M10 1.5c4.8 0 8 3.6 8 8.3v8.6c0 4.2-3.3 6.6-8 6.6s-8-2.4-8-6.6V9.8c0-4.7 3.2-8.3 8-8.3Z"/>
+    <circle class="fig-eye" cx="7" cy="10" r="1.45"/><circle class="fig-eye" cx="13" cy="10" r="1.45"/>
+    <path class="fig-smile" d="M7.6 14.2q2.4 2 4.8 0"/>
+  </symbol>
+</defs></svg>`;
+
+export const figurita = (cls = "", attrs = "") => `<svg class="figurita ${cls}" viewBox="0 0 20 26" aria-hidden="true" focusable="false"${attrs}><use href="#figurita"/></svg>`;
+
+/** Hemiciclo de 50 figuritas (cada una, 10 diputaciones): 30 de distrito y 20
+ *  plurinominales, mezcladas parejo para no sugerir izquierda ni derecha. */
+export function hemicycle() {
+  const rows = [6, 8, 10, 12, 14];
+  const cx = 160, cy = 150, r0 = 52, gap = 22, w = 13, h = 17;
+  const seats = [];
+  rows.forEach((n, k) => {
+    const r = r0 + k * gap;
+    for (let i = 0; i < n; i++) {
+      const a = Math.PI - (Math.PI * i) / (n - 1);
+      seats.push({ x: cx + r * Math.cos(a) - w / 2, y: cy - r * Math.sin(a) - h / 2, a });
+    }
+  });
+  // Orden por ángulo para repartir funciones: 3 de cada 5 son de distrito.
+  seats.sort((p, q) => q.a - p.a);
+  const uses = seats.map((s, i) => {
+    const role = [0, 1, 3].includes(i % 5) ? "role-district" : "role-pr";
+    return `<use href="#figurita" class="seat ${role}" x="${s.x.toFixed(1)}" y="${s.y.toFixed(1)}" width="${w}" height="${h}"/>`;
+  }).join("");
+  return `<svg class="plaza" viewBox="0 0 320 160" role="img" aria-label="Un hemiciclo de 50 figuritas: 30 de distrito y 20 plurinominales. Cada figurita representa 10 diputaciones.">${uses}</svg>`;
+}
+
+const CONTRACT = `<!--
+THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
+STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
+FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
+FORM: explicación para jugar (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->`;
+
+function nav({ base, active }) {
+  const items = PIECES.map((p) => {
+    if (p.ready) return `<li><a href="${base}${p.href}"${p.id === active ? ' aria-current="page"' : ""}>${esc(p.short)}</a></li>`;
+    return `<li><span class="is-soon">${esc(p.short)} <small>pronto</small></span></li>`;
+  }).join("");
+  return `<nav class="pieces-nav" aria-label="Piezas del Observatorio"><ul>${items}</ul></nav>`;
+}
+
+/** Armazón común: cabecera con marca y piezas, contenido y pie con la firma. */
+export function page({ base, title, description, active = null, css = [], scripts = [], body, draft = null, og = null }) {
+  return `<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="${CSP}">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<title>${esc(title)}</title>
+<meta name="description" content="${esc(description)}">
+<meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
+${og ? `<meta property="og:title" content="${esc(og.title)}">\n<meta property="og:description" content="${esc(og.description)}">\n<meta name="twitter:card" content="summary">\n` : ""}<link rel="stylesheet" href="${base}assets/site.css">
+${css.map((c) => `<link rel="stylesheet" href="${c}">`).join("\n")}
+</head>
+<body>
+${CONTRACT}
+${draft ? `<!-- BORRADOR: ${esc(draft)} -->\n` : ""}${SPRITE}
+<header class="site-head">
+  <a class="brand" href="${base}">${figurita("brand-fig")}<span>Observatorio <b>electoral</b></span></a>
+  ${nav({ base, active })}
+</header>
+${body}
+<footer class="site-foot">
+  <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
+  <p><a href="${base}sobre.html">Quién hace esto</a> · <a href="${base}correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
+</footer>
+${scripts.map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
+</body>
+</html>
+`;
+}

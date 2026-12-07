@@ -10,7 +10,7 @@
     "vendor": "node scripts/vendor.mjs",
     "lint": "eslint site scripts test figures",
     "test": "node --test",
-    "build:figures": "node figures/plurinominales/build.mjs"
+    "build:figures": "node figures/pages/build.mjs && node figures/plurinominales/build.mjs"
   },
   "keywords": [],
   "author": "",
@@ -18,8 +18,8 @@
   "type": "module",
   "devDependencies": {
     "@eslint/js": "9.39.5",
-    "@fontsource/barlow-condensed": "5.3.0",
-    "@fontsource/barlow-semi-condensed": "5.3.0",
+    "@fontsource-variable/gabarito": "5.3.1",
+    "@fontsource/atkinson-hyperlegible-next": "5.3.1",
     "eslint": "9.39.5",
     "globals": "17.15.0",
     "http-server": "14.1.1"

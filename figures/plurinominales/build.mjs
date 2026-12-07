@@ -9,6 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import { SCENARIOS } from "../../site/explica/plurinominales/scenarios.mjs";
+import { page } from "../lib/plaza.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
 const OUT = join(ROOT, "site", "explica", "plurinominales");
@@ -22,10 +23,7 @@ copyFileSync(join(ROOT, "config", "history", "camara-diputados.json"), join(ROOT
 const history = JSON.parse(readFileSync(join(ROOT, "config", "history", "camara-diputados.json"), "utf8"));
 
 const figure = `<figure class="vs" aria-labelledby="fig-title">
-      <figcaption class="vs-head">
-        <span class="vs-fig">Fig 1</span>
-        <span id="fig-title" class="vs-title">Votos contra curules</span>
-      </figcaption>
+      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra curules</span></figcaption>
       <div class="mode" role="group" aria-label="Qué curules contar">
         <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 curules</small></button>
         <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 curules</small></button>
@@ -47,35 +45,20 @@ const figure = `<figure class="vs" aria-labelledby="fig-title">
       <p class="vs-note" data-note></p>
     </figure>`;
 
-const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
 const src = rules.sources;
 
-const page = `<!DOCTYPE html>
-<html lang="es-MX">
-<head>
-<meta charset="utf-8">
-<meta name="viewport" content="width=device-width, initial-scale=1">
-<meta http-equiv="Content-Security-Policy" content="${CSP}">
-<meta name="referrer" content="strict-origin-when-cross-origin">
-<title>¿Cómo se reparten los diputados plurinominales? · Observatorio electoral</title>
-<meta name="description" content="Una figura interactiva que compara votos y curules y explica, con la ley vigente, cómo se asignan las 200 diputaciones de representación proporcional de la Cámara de Diputados.">
-<meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
-<meta property="og:title" content="¿Cómo se reparten los diputados plurinominales?">
-<meta property="og:description" content="Mueve los votos y mira cómo cambian las 500 curules, con la ley vigente.">
-<meta name="twitter:card" content="summary">
-<link rel="stylesheet" href="../../assets/site.css">
-<link rel="stylesheet" href="explica.css">
-</head>
-<body>
-<header class="sheet-head">
-  <div>
-    <h1>¿Cómo se reparten los diputados plurinominales?</h1>
-    <p class="dek">La Cámara de Diputados tiene 500 curules: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
-  </div>
-  <p class="sheet-id"><a href="../../"><strong>Observatorio electoral</strong></a>Explicador 01 · Cámara de Diputados</p>
-</header>
+const html = page({
+  base: "../../",
+  active: "plurinominales",
+  title: "¿Cómo se reparten los diputados plurinominales? · Observatorio electoral",
+  description: "Una figura interactiva que compara votos y curules y explica, con la ley vigente, cómo se asignan las 200 diputaciones de representación proporcional de la Cámara de Diputados.",
+  og: { title: "¿Cómo se reparten los diputados plurinominales?", description: "Mueve los votos y mira cómo cambian las 500 curules, con la ley vigente." },
+  css: ["explica.css"],
+  scripts: ["figure.mjs"],
+  body: `<main class="page explainer">
+  <h1>¿Cómo se reparten los diputados plurinominales?</h1>
+  <p class="lede">La Cámara de Diputados tiene 500 curules: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
 
-<main class="explainer">
   <section class="figure-wrap" aria-label="Figura interactiva">
     ${figure}
     <div class="controls">
@@ -86,7 +69,7 @@ const page = `<!DOCTYPE html>
         </div>
       </div>
       <div class="source-group">
-        <p class="group-label" id="g-real">Elecciones reales · cifras oficiales del INE</p>
+        <p class="group-label" id="g-real">Elecciones reales, con cifras oficiales del INE</p>
         <div class="scenarios" role="group" aria-labelledby="g-real">
           ${history.elections.map((e) => `<button type="button" data-scenario="${e.year}" aria-pressed="false">${e.year}</button>`).join("")}
         </div>
@@ -100,14 +83,16 @@ const page = `<!DOCTYPE html>
 
   <section class="seats" aria-labelledby="seats-title">
     <h2 id="seats-title" data-scenario-title>${SCENARIOS[0].title}</h2>
-    <table data-seats>
-      <thead><tr><th scope="col">Partido</th><th scope="col" class="num">Votos</th><th scope="col" class="num">Distritos</th><th scope="col" class="num">Plurinominales</th><th scope="col" class="num">Total</th><th scope="col" class="num">% de la Cámara</th><th scope="col">Límite</th></tr></thead>
-      <tbody></tbody>
-    </table>
+    <div class="table-scroll">
+      <table data-seats>
+        <thead><tr><th scope="col">Partido</th><th scope="col" class="num">Votos</th><th scope="col" class="num">Distritos</th><th scope="col" class="num"><span class="name-long">Plurinominales</span><abbr class="name-short" title="Plurinominales">Pluris</abbr></th><th scope="col" class="num">Total</th><th scope="col" class="num"><span class="name-long">% de la Cámara</span><abbr class="name-short" title="Porcentaje de la Cámara">% Cám.</abbr></th><th scope="col">Límite</th></tr></thead>
+        <tbody></tbody>
+      </table>
+    </div>
     <div class="source" data-source hidden></div>
   </section>
 
-  <section class="steps prose" aria-labelledby="steps-title">
+  <section class="steps" aria-labelledby="steps-title">
     <h2 id="steps-title">Cómo funciona, paso a paso</h2>
     <ol>
       <li><strong>300 curules se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
@@ -120,26 +105,19 @@ const page = `<!DOCTYPE html>
     </ol>
     <p class="note">En la realidad, los triunfos de distrito de una coalición se cuentan para el partido que registró a cada candidatura según su convenio. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
   </section>
-</main>
 
-<footer class="colophon">
-  <div>
-    <h2>Fuente</h2>
-    <p>${src.CPEUM.name}, arts. 52 a 54 (última reforma ${src.CPEUM.last_reform}). ${src.LGIPE.name}, arts. 14 a 20 (última reforma ${src.LGIPE.last_reform}). Consultadas el 7 de diciembre de 2026 en diputados.gob.mx. Elecciones reales: acuerdos de asignación del Consejo General del INE publicados en el Diario Oficial (${history.elections.map((e) => `${e.agreement}`).join(", ")}).</p>
-  </div>
-  <div>
-    <h2>Método</h2>
-    <p>En los ejemplos, la figura calcula el reparto nacional con la fórmula de la ley (umbral, cociente natural, resto mayor y límites); los partidos y sus votos son ficticios. En las elecciones reales muestra las cifras del INE sin recalcularlas; una prueba automática comprueba que la misma fórmula reproduce las plurinominales que asignó el INE en cada año.</p>
-  </div>
-  <div>
-    <h2>Autor</h2>
-    <p>Por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a>. <a href="../../sobre.html">Sobre este sitio</a> · <a href="../../correcciones.html">Correcciones</a>.</p>
-  </div>
-</footer>
-<script type="module" src="figure.mjs"></script>
-</body>
-</html>
-`;
+  <aside class="colophon" aria-label="Fuente y método">
+    <div>
+      <h2>Fuente</h2>
+      <p>${src.CPEUM.name}, arts. 52 a 54 (última reforma ${src.CPEUM.last_reform}). ${src.LGIPE.name}, arts. 14 a 20 (última reforma ${src.LGIPE.last_reform}). Consultadas el 7 de diciembre de 2026 en diputados.gob.mx. Elecciones reales: acuerdos de asignación del Consejo General del INE publicados en el Diario Oficial (${history.elections.map((e) => `${e.agreement}`).join(", ")}).</p>
+    </div>
+    <div>
+      <h2>Método</h2>
+      <p>En los ejemplos, la figura calcula el reparto nacional con la fórmula de la ley (umbral, cociente natural, resto mayor y límites); los partidos y sus votos son ficticios. En las elecciones reales muestra las cifras del INE sin recalcularlas; una prueba automática comprueba que la misma fórmula reproduce las plurinominales que asignó el INE en cada año.</p>
+    </div>
+  </aside>
+</main>`,
+});
 
-writeFileSync(join(OUT, "index.html"), page, "utf8");
+writeFileSync(join(OUT, "index.html"), html, "utf8");
 console.log("wrote site/explica/plurinominales/index.html");
