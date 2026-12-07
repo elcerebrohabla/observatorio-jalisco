@@ -10,8 +10,8 @@ export const PIECES = [
     blurb: "Escribe la sección de tu credencial y mira qué boletas te tocan el 6 de junio." },
   { id: "cargos", title: "¿Qué hace cada cargo?", short: "Qué hace cada cargo", href: "explica/cargos/", ready: true,
     blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y cuánto ganan, con la ley en la mano." },
-  { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario",
-    blurb: "De las precampañas a la toma de protesta, con las fechas oficiales." },
+  { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario", href: "explica/calendario/", ready: true,
+    blurb: "Una figurita camina por el camino del proceso electoral hasta el día de hoy: precampañas, campañas, jornada, cómputos y toma de posesión, con las fechas oficiales." },
   { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar",
     blurb: "Qué llevar, cómo marcar la boleta y qué hace válido o nulo tu voto." },
 ];

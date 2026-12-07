@@ -35,7 +35,7 @@
 .maqueta-tabs button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
 
 .maqueta { overflow: hidden; }
-.maqueta svg { display: block; width: 100%; height: auto; }
+.maqueta svg { display: block; width: 100%; height: auto; overflow: hidden; }
 
 /* Edificios: se pueden tocar; el elegido se tiñe de lavanda. */
 .bldg { cursor: pointer; outline: none; }

@@ -121,6 +121,18 @@ periodo municipal siguiente a abril de 2026. Los sueldos que no tienen fuente of
 legible se declaran como hueco (diputación local de Jalisco) o se explica quién los fija
 (ayuntamientos, gubernaturas). Las figuritas no son a escala y lo dice la página.
 
+**D-057 · Tercera pieza: «¿Cuándo pasa cada cosa?», un camino con estaciones** —
+2026-12-07 · Álvaro eligió el camino con estaciones (*anatomy*), los calendarios federal y
+de Jalisco y la descarga de los documentos; Claude, el método
+Un camino sobre un tablero va del 1 de septiembre de 2026 al 15 de noviembre de 2027 y
+cada día ocupa la misma distancia, para no deformar el tiempo (por eso la jornada, la
+reflexión y los cómputos quedan juntos, y la página lo explica). Una figurita camina hasta
+el día de hoy al abrir la página y hasta el inicio de cada etapa al elegirla. Las fechas
+federales vienen del calendario del Tribunal Electoral, que cita la LGIPE y los acuerdos
+del INE, y de la página del INE; las de Jalisco, del calendario integral del IEPC. Las
+fechas se copian, no se calculan; donde una etapa no tiene fecha de cierre (el fin del
+proceso local) se dice. La página aclara que cada estado tiene su propio calendario.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

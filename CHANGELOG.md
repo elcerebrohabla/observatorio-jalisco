@@ -11,6 +11,8 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 
 - «¿Qué hace cada cargo?»: maqueta interactiva con cuatro edificios y una ficha por cargo (diputación federal, diputación local, gubernatura y ayuntamiento): qué decide, cuántos son, cuánto duran, reelección, lo que no puede hacer y cuánto gana, con ley y artículo, para todo el país y con detalle de Jalisco (D-056).
 
+- «¿Cuándo pasa cada cosa?»: camino animado con nueve etapas, del arranque del proceso a la toma de posesión, con las fechas oficiales federales (Tribunal Electoral, INE) y de Jalisco (IEPC); una figurita camina hasta el día de hoy (D-057).
+
 ### Diseño
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.
 
