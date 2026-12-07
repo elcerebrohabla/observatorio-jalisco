@@ -1,0 +1,45 @@
+{
+  "_note": "Reglas de integración de la Cámara de Diputados por los principios de mayoría relativa y representación proporcional. Cada número cita su artículo. Texto consultado el 7 de diciembre de 2026 en los documentos oficiales de la Cámara de Diputados (diputados.gob.mx/LeyesBiblio): CPEUM, última reforma publicada DOF 07-10-2026; LGIPE, última reforma publicada DOF 02-06-2026. La reforma constitucional que cambiaba la elección de las 200 diputaciones de representación proporcional fue desechada por la Cámara el 11 de marzo de 2026 y el decreto publicado en el DOF el 23 de abril de 2026 no modificó estas reglas.",
+  "consulted": "2026-12-07",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "last_reform": "DOF 07-10-2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/CPEUM.pdf"
+    },
+    "LGIPE": {
+      "name": "Ley General de Instituciones y Procedimientos Electorales",
+      "last_reform": "DOF 02-06-2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf"
+    }
+  },
+  "seats_total": { "value": 500, "cite": "CPEUM art. 52; LGIPE art. 14.1" },
+  "seats_majority": { "value": 300, "cite": "CPEUM art. 52 y 53: diputaciones de mayoría relativa en 300 distritos uninominales" },
+  "seats_pr": { "value": 200, "cite": "CPEUM art. 52 y 54: diputaciones de representación proporcional por listas regionales" },
+  "circumscriptions": { "value": 5, "seats_each": 40, "cite": "CPEUM art. 53; LGIPE art. 18.2 d) y 19.1 c): cinco circunscripciones de cuarenta diputaciones" },
+  "min_districts_to_register_lists": { "value": 200, "cite": "CPEUM art. 54 fr. I" },
+  "threshold": {
+    "value": 0.03,
+    "base": "valid_vote",
+    "cite": "CPEUM art. 54 fr. II: al menos el 3% de la votación válida emitida para las listas regionales"
+  },
+  "valid_vote": {
+    "definition": "votos totales − votos nulos − votos por candidaturas no registradas",
+    "cite": "LGIPE art. 15.1"
+  },
+  "national_vote": {
+    "definition": "votación total emitida − votos de partidos sin el 3% − votos por candidaturas independientes − votos nulos",
+    "cite": "LGIPE art. 15.2",
+    "note": "En la figura no hay candidaturas independientes ni votos por candidaturas no registradas, así que la votación nacional emitida es la suma de los votos de los partidos que pasan el umbral."
+  },
+  "natural_quotient": { "definition": "votación nacional emitida ÷ 200", "cite": "LGIPE art. 16.2" },
+  "largest_remainder": { "cite": "LGIPE art. 16.3 y 17.1 b)" },
+  "max_seats_per_party": { "value": 300, "cite": "CPEUM art. 54 fr. IV" },
+  "overrepresentation_points": {
+    "value": 0.08,
+    "cite": "CPEUM art. 54 fr. V: ningún partido puede tener un porcentaje de la Cámara que exceda en ocho puntos su porcentaje de votación nacional emitida, salvo que lo supere solo con sus triunfos de mayoría"
+  },
+  "reassignment": {
+    "cite": "CPEUM art. 54 fr. VI; LGIPE art. 17.2 y 18.1: las diputaciones que se descuentan se reparten entre los demás partidos con la votación nacional efectiva, nuevo cociente natural y resto mayor"
+  }
+}

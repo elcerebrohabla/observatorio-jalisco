@@ -1,0 +1,127 @@
+{
+  "description": "Asignación oficial de la Cámara de Diputados por elección. Cifras copiadas de cada acuerdo del Consejo General del INE publicado en el DOF; no se calculan. Votos: cómputo total de la elección de RP. Distritos: constancias de mayoría relativa después de los medios de impugnación (integración de la Cámara). Plurinominales: punto SEGUNDO del acuerdo.",
+  "consulted": "2026-12-07",
+  "elections": [
+    {
+      "year": 2015,
+      "period": "2015-2018",
+      "agreement": "INE/CG804/2015",
+      "dof_date": "2015-09-02",
+      "dof_url": "https://dof.gob.mx/nota_detalle.php?codigo=5406021",
+      "sha256_doc": "35406513aa89c427cde8d89c38aae68d49e0e15cd19f123a423634eff7346f18",
+      "total_votes": 39864082,
+      "null_votes": 1900449,
+      "unregistered_votes": 52371,
+      "independent_votes": 225029,
+      "valid_votes": 37911262,
+      "national_votes": 35695416,
+      "parties": [
+        { "id": "PAN", "name": "Partido Acción Nacional", "votes": 8377535, "vne_pct": 23.46949816, "majority": 55, "pr": 53 },
+        { "id": "PRI", "name": "Partido Revolucionario Institucional", "votes": 11636957, "vne_pct": 32.60070425, "majority": 155, "pr": 48, "capped": "8", "cap": 203 },
+        { "id": "PRD", "name": "Partido de la Revolución Democrática", "votes": 4335321, "vne_pct": 12.14531580, "majority": 28, "pr": 27 },
+        { "id": "PT", "name": "Partido del Trabajo", "votes": 1134101 },
+        { "id": "PVEM", "name": "Partido Verde Ecologista de México", "votes": 2757170, "vne_pct": 7.72415707, "majority": 29, "pr": 18 },
+        { "id": "MC", "name": "Movimiento Ciudadano", "votes": 2431063, "vne_pct": 6.81057478, "majority": 10, "pr": 15 },
+        { "id": "NA", "name": "Nueva Alianza", "votes": 1486626, "vne_pct": 4.16475326, "majority": 1, "pr": 10 },
+        { "id": "Morena", "name": "Morena", "votes": 3345712, "vne_pct": 9.37294581, "majority": 14, "pr": 21 },
+        { "id": "PH", "name": "Partido Humanista", "votes": 856716 },
+        { "id": "PES", "name": "Encuentro Social", "votes": 1325032, "vne_pct": 3.71205087, "majority": 0, "pr": 8 }
+      ],
+      "notes": [
+        "El PRI pasaba en 17 curules el tope de 8 puntos (220 contra 203) y se le descontaron de sus plurinominales.",
+        "De los 155 distritos del PRI, 132 los ganó la coalición PRI-PVEM y le corresponden por el convenio de coalición.",
+        "El acuerdo desglosa 292 distritos; los otros 8 no aparecen por partido en su tabla. El mismo acuerdo menciona que la elección de un distrito se anuló."
+      ]
+    },
+    {
+      "year": 2018,
+      "period": "2018-2021",
+      "agreement": "INE/CG1181/2018",
+      "dof_date": "2018-09-12",
+      "dof_url": "https://dof.gob.mx/nota_detalle.php?codigo=5537707",
+      "sha256_doc": "d4e1eb0557ac31686d4a0faed01ba7544636d65913ef481c7e4a4b3e98c97705",
+      "total_votes": 56284477,
+      "null_votes": 2241811,
+      "unregistered_votes": 32938,
+      "independent_votes": 538964,
+      "valid_votes": 54009728,
+      "national_votes": 50726383,
+      "parties": [
+        { "id": "PAN", "name": "Partido Acción Nacional", "votes": 10093012, "vne_pct": 19.8970, "majority": 40, "pr": 41 },
+        { "id": "PRI", "name": "Partido Revolucionario Institucional", "votes": 9307233, "vne_pct": 18.3479, "majority": 7, "pr": 38 },
+        { "id": "PRD", "name": "Partido de la Revolución Democrática", "votes": 2967452, "vne_pct": 5.8499, "majority": 9, "pr": 12 },
+        { "id": "PT", "name": "Partido del Trabajo", "votes": 2210988, "vne_pct": 4.3587, "majority": 58, "pr": 3, "capped": "8", "cap": 61 },
+        { "id": "PVEM", "name": "Partido Verde Ecologista de México", "votes": 2694654, "vne_pct": 5.3121, "majority": 5, "pr": 11 },
+        { "id": "MC", "name": "Movimiento Ciudadano", "votes": 2484185, "vne_pct": 4.8972, "majority": 17, "pr": 10 },
+        { "id": "NA", "name": "Nueva Alianza", "votes": 1390882 },
+        { "id": "Morena", "name": "Morena", "votes": 20968859, "vne_pct": 41.3372, "majority": 106, "pr": 85 },
+        { "id": "PES", "name": "Encuentro Social", "votes": 1353499 }
+      ],
+      "notes": [
+        "El PT pasaba el tope de 8 puntos (67 contra 61) y se le descontaron 6 plurinominales.",
+        "Los 58 distritos del PT los ganó la coalición PT-Morena-Encuentro Social y le corresponden por el convenio de coalición.",
+        "El acuerdo desglosa 242 distritos; los otros 58 no aparecen por partido en su tabla."
+      ]
+    },
+    {
+      "year": 2021,
+      "period": "2021-2024",
+      "agreement": "INE/CG1443/2021",
+      "dof_date": "2021-09-01",
+      "dof_url": "https://dof.gob.mx/nota_detalle.php?codigo=5628464",
+      "sha256_doc": "dea12c2f4d3ee6e704ca22232281e9b6e08bbd089e99ddba2f03407830fa3f0d",
+      "total_votes": 49143523,
+      "null_votes": 1673046,
+      "unregistered_votes": 41925,
+      "independent_votes": 44311,
+      "valid_votes": 47428552,
+      "national_votes": 43946629,
+      "parties": [
+        { "id": "PAN", "name": "Partido Acción Nacional", "votes": 8967785, "vne_pct": 20.4061, "majority": 73, "majority_for_caps": 74, "pr": 41 },
+        { "id": "PRI", "name": "Partido Revolucionario Institucional", "votes": 8715191, "vne_pct": 19.8313, "majority": 30, "majority_for_caps": 31, "pr": 40 },
+        { "id": "PRD", "name": "Partido de la Revolución Democrática", "votes": 1792348, "vne_pct": 4.0785, "majority": 7, "majority_for_caps": 5, "pr": 8 },
+        { "id": "PT", "name": "Partido del Trabajo", "votes": 1594635, "vne_pct": 3.6286, "majority": 30, "majority_for_caps": 31, "pr": 7 },
+        { "id": "PVEM", "name": "Partido Verde Ecologista de México", "votes": 2670677, "vne_pct": 6.0771, "majority": 31, "majority_for_caps": 32, "pr": 12 },
+        { "id": "MC", "name": "Movimiento Ciudadano", "votes": 3449804, "vne_pct": 7.8500, "majority": 7, "majority_for_caps": 7, "pr": 16 },
+        { "id": "Morena", "name": "Morena", "votes": 16756189, "vne_pct": 38.1285, "majority": 122, "majority_for_caps": 120, "pr": 76 },
+        { "id": "PES", "name": "Encuentro Solidario", "votes": 1352388 },
+        { "id": "RSP", "name": "Redes Sociales Progresistas", "votes": 868444 },
+        { "id": "FXM", "name": "Fuerza por México", "votes": 1216780 }
+      ],
+      "notes": [
+        "Ningún partido llegó a un tope.",
+        "Para revisar los topes, el INE contó los distritos de las coaliciones según la afiliación de cada candidatura; la integración de la Cámara usa las constancias. Por eso hay diferencias de uno o dos distritos por partido.",
+        "Cifras del acuerdo del INE; no incluyen cambios posteriores por sentencias del Tribunal Electoral."
+      ]
+    },
+    {
+      "year": 2024,
+      "period": "2024-2027",
+      "agreement": "INE/CG2129/2024",
+      "dof_date": "2024-09-02",
+      "dof_url": "https://dof.gob.mx/nota_detalle.php?codigo=5737808",
+      "sha256_doc": "b67a5defbca8577595c1eb0a07f21820d25b41ca7aaabd5fba4e20de04ce0187",
+      "total_votes": 59447863,
+      "null_votes": 2189171,
+      "unregistered_votes": 49305,
+      "independent_votes": 72012,
+      "valid_votes": 57209387,
+      "national_votes": 55688199,
+      "parties": [
+        { "id": "PAN", "name": "Partido Acción Nacional", "votes": 10046629, "vne_pct": 18.04085817, "majority": 32, "majority_for_caps": 31, "pr": 40 },
+        { "id": "PRI", "name": "Partido Revolucionario Institucional", "votes": 6622242, "vne_pct": 11.89164333, "majority": 9, "majority_for_caps": 10, "pr": 26 },
+        { "id": "PRD", "name": "Partido de la Revolución Democrática", "votes": 1449176 },
+        { "id": "PT", "name": "Partido del Trabajo", "votes": 3253564, "vne_pct": 5.842465834, "majority": 38, "majority_for_caps": 34, "pr": 13 },
+        { "id": "PVEM", "name": "Partido Verde Ecologista de México", "votes": 4992286, "vne_pct": 8.964710818, "majority": 57, "majority_for_caps": 40, "pr": 20 },
+        { "id": "MC", "name": "Movimiento Ciudadano", "votes": 6495521, "vne_pct": 11.66408883, "majority": 1, "majority_for_caps": 1, "pr": 26 },
+        { "id": "Morena", "name": "Morena", "votes": 24277957, "vne_pct": 43.59623302, "majority": 161, "majority_for_caps": 182, "pr": 75, "capped": "8", "cap": 257 }
+      ],
+      "notes": [
+        "Morena pasaba en 12 curules el tope de 8 puntos (269 contra 257, contando sus distritos según la afiliación de cada candidatura) y se le descontaron de sus plurinominales.",
+        "Para revisar los topes, el INE contó los distritos de las coaliciones según la afiliación de cada candidatura; la integración de la Cámara usa las constancias. Por eso Morena tiene 161 distritos en la Cámara y 182 en la revisión del tope.",
+        "Los topes se aplican a cada partido, no a la coalición (CPEUM art. 54 fr. IV y V).",
+        "El PRD (2.53% de la votación válida) no recibió plurinominales; ganó 1 distrito. Una candidatura independiente ganó otro."
+      ]
+    }
+  ]
+}

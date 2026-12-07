@@ -1,0 +1,16 @@
+# Cambios y correcciones
+
+Toda corrección de datos o de textos publicados se registra aquí y en `site/correcciones.html`.
+
+## [Sin publicar] — 2026-12-07
+
+### Agregado
+- Explica 01: «¿Cómo se reparten los diputados plurinominales?», con la figura «Votos contra curules»: dos barras (votos y Cámara) y un interruptor entre solo distritos y con plurinominales. Ejemplos con partidos ficticios calculados con la fórmula vigente (CPEUM art. 54; LGIPE arts. 15 a 18, consultadas el 7 de diciembre de 2026) y las elecciones de 2015, 2018, 2021 y 2024 con las cifras de los acuerdos de asignación del INE.
+- Reglas de la Cámara de Diputados en `config/rules/camara-diputados.json` y cifras oficiales en `config/history/camara-diputados.json`, con artículo, acuerdo y fecha de consulta. Fórmula en `site/assets/js/rp.mjs`; una prueba comprueba que reproduce las plurinominales asignadas por el INE en los cuatro años.
+- Portada, página «Sobre» (borrador) y página de correcciones.
+
+### Seguridad y calidad
+- Sin librerías de terceros en el navegador; política de seguridad de contenido sin `unsafe-inline` ni `blob:`; texto de los datos insertado sin `innerHTML`.
+- Dependencias con versiones exactas y auditadas; fuentes reproducibles con `npm run vendor`.
+- ESLint, pruebas en Node e integración continua en GitHub Actions; publicación en Cloudflare Pages solo desde la CI y sin borradores pendientes. Dependabot.
+- Registro de decisiones (`docs/decisions.md`).

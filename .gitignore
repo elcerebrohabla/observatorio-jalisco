@@ -1,0 +1,33 @@
+# Descargas originales: pesan y se reproducen con `pipeline.download`
+data/raw/
+
+# Intermedios del pipeline
+data/work/
+
+# Python
+.venv/
+__pycache__/
+*.pyc
+.pytest_cache/
+.ruff_cache/
+
+# Node (solo para servir el sitio en local)
+node_modules/
+
+# Sistema
+.DS_Store
+Thumbs.db
+
+# Secretos
+.env
+.env.*
+.claude/settings.local.json
+
+# Impeccable: borradores de decisión y capturas locales
+.impeccable/review/
+.impeccable/decision/
+.impeccable/mocks/
+
+# Referencias locales del autor (no se publican)
+CLAUDE.local.md
+.reference-dir

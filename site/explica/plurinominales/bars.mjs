@@ -1,0 +1,99 @@
+// Modelo de la figura «Votos contra curules». Lógica pura, sin DOM: la usan la página
+// (figure.mjs) y las pruebas (test/bars.test.mjs). Todo número sale de allocate()
+// (rp.mjs), que sigue la ley citada en config/rules/camara-diputados.json.
+
+import { allocate } from "../../assets/js/rp.mjs";
+import { nullVotesOf } from "./scenarios.mjs";
+
+export const MODES = { districts: "districts", full: "full" };
+
+/** Reparto de un escenario. `shareA` (0–1) mueve los votos de A; los demás conservan su
+ *  proporción entre sí y los triunfos de distrito no cambian. */
+export function compute(scenario, rules, shareA = null) {
+  let parties = scenario.parties;
+  if (shareA != null) {
+    const total = parties.reduce((a, p) => a + p.votes, 0);
+    const rest = total - parties[0].votes;
+    const a = Math.round(shareA * total);
+    parties = parties.map((p, i) => (i === 0 ? { ...p, votes: a } : { ...p, votes: Math.round(p.votes * (total - a) / rest) }));
+  }
+  return allocate({ parties, nullVotes: nullVotesOf(scenario) }, rules);
+}
+
+/** Una elección real (config/history/camara-diputados.json) con la forma de allocate():
+ *  los partidos con plurinominales y un renglón «Otros» con los votos y distritos del
+ *  resto (partidos sin derecho a plurinominales, independientes y distritos que el
+ *  acuerdo no desglosa). Los distritos son las constancias; nada se recalcula. */
+export function fromElection(e) {
+  const withPr = e.parties.filter((p) => p.pr != null);
+  const parties = withPr.map((p) => ({
+    id: p.id, name: p.name, votes: p.votes, majority: p.majority, pr: p.pr, total: p.majority + p.pr,
+    qualifies: true, capped: Boolean(p.capped), cap: p.cap ?? null, share: p.votes / e.national_votes,
+  }));
+  const votes = parties.reduce((a, p) => a + p.votes, 0);
+  const majority = parties.reduce((a, p) => a + p.majority, 0);
+  parties.push({
+    id: "Otros", name: "Otros", other: true, votes: e.valid_votes - votes, majority: 300 - majority, pr: 0,
+    total: 300 - majority, qualifies: true, capped: false, cap: null, share: 0,
+  });
+  return { valid: e.valid_votes, parties, election: e };
+}
+
+/** Las dos barras: votos (% de la votación válida) y Cámara (% de curules).
+ *  En modo «districts» la Cámara son solo las 300 de distrito. */
+export function bars(res, mode) {
+  const seatsTotal = mode === MODES.districts ? 300 : 500;
+  const rows = res.parties.map((p) => {
+    const seats = mode === MODES.districts ? p.majority : p.total;
+    const pr = mode === MODES.districts ? 0 : p.pr;
+    return {
+      id: p.id,
+      other: Boolean(p.other),
+      votes: p.votes / res.valid,
+      seats,
+      majority: p.majority,
+      pr,
+      chamber: seats / seatsTotal,
+      qualifies: p.qualifies,
+      capped: mode === MODES.full && p.capped,
+      cap: p.cap,
+    };
+  });
+  const gap = Math.max(...rows.filter((r) => !r.other).map((r) => Math.abs(r.chamber - r.votes)));
+  return { seatsTotal, majority: Math.floor(seatsTotal / 2) + 1, rows, gap };
+}
+
+const pt = (x) => Math.round(x * 100);
+
+/** Una o dos frases que dicen qué se ve. */
+export function summary(res, mode) {
+  const d = bars(res, MODES.districts);
+  const f = bars(res, MODES.full);
+  // El partido más sobrerrepresentado con solo distritos: es el que cuenta la historia.
+  const over = (r) => (r.other ? -Infinity : r.chamber - r.votes);
+  const i = d.rows.reduce((best, r, k) => (over(r) > over(d.rows[best]) ? k : best), 0);
+  const rd = d.rows[i], rf = f.rows[i];
+  if (res.election) {
+    if (mode === MODES.districts) {
+      return `Si solo contaran los distritos, ${rd.id} tendría el ${pt(rd.chamber)}% de la Cámara con el ${pt(rd.votes)}% de los votos. La distancia más grande entre votos y Cámara es de ${pt(d.gap)} puntos.`;
+    }
+    let text = `Con las plurinominales, ${rf.id} queda con el ${pt(rf.chamber)}% de la Cámara.`;
+    for (const p of res.parties.filter((x) => x.capped)) {
+      text += p.cap === 300
+        ? ` ${p.id} recibió menos plurinominales por el tope de 300 curules.`
+        : ` ${p.id} recibió menos plurinominales por el tope de 8 puntos: ${(p.share * 100).toFixed(1)}% de la votación nacional emitida más 8 puntos.`;
+    }
+    text += ` La distancia más grande entre votos y Cámara pasa de ${pt(d.gap)} a ${pt(f.gap)} puntos.`;
+    return text;
+  }
+  if (mode === MODES.districts) {
+    return `Si solo contaran los distritos, ${rd.id} tendría el ${pt(rd.chamber)}% de la Cámara con el ${pt(rd.votes)}% de los votos. La distancia más grande entre votos y Cámara es de ${pt(d.gap)} puntos.`;
+  }
+  let text = `Con las plurinominales, ${rf.id} pasa del ${pt(rd.chamber)}% al ${pt(rf.chamber)}% de la Cámara.`;
+  if (rf.capped && rf.cap === 300) text += " Se detiene en el tope de 300 curules.";
+  else if (rf.capped) text += ` Se detiene en el tope: ${pt(rf.votes)}% de votos más 8 puntos.`;
+  const out = f.rows.find((r) => !r.qualifies);
+  if (out) text += ` ${out.id} no llega al 3% y no recibe plurinominales.`;
+  text += ` La distancia más grande entre votos y Cámara baja de ${pt(d.gap)} a ${pt(f.gap)} puntos.`;
+  return text;
+}

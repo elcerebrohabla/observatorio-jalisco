@@ -1,0 +1,145 @@
+/* Explicadores: la figura del kit dentro de la hoja del Observatorio. */
+
+.explainer { max-width: 760px; margin: 0 auto; padding: var(--s-5) var(--s-4) var(--s-7); }
+
+/* Figura «Votos contra curules». Color por función, nunca por partido (los partidos reales
+   ocupan casi todos los tonos; D-050): votos en azul agua, curules de distrito en gris,
+   plurinominales en el magenta de anotación del sitio. */
+.figure-wrap {
+  --c-vote: #6fa3b8;
+  --c-district: #9a9890;
+  --c-pr: var(--annot);
+  --fill-vote: color-mix(in srgb, var(--c-vote) 55%, var(--paper));
+  --fill-district: color-mix(in srgb, var(--c-district) 55%, var(--paper));
+  --fill-pr: color-mix(in srgb, var(--c-pr) 50%, var(--paper));
+}
+@media (prefers-color-scheme: dark) {
+  .figure-wrap {
+    --c-vote: #5b93a8; --c-district: #77756e;
+    --fill-vote: color-mix(in srgb, var(--c-vote) 60%, var(--paper));
+    --fill-district: color-mix(in srgb, var(--c-district) 60%, var(--paper));
+    --fill-pr: color-mix(in srgb, var(--c-pr) 45%, var(--paper));
+  }
+}
+
+.vs { margin: 0; border: var(--hair) solid var(--ink); padding: var(--s-4); }
+.vs-head { display: flex; gap: var(--s-3); align-items: baseline; margin-bottom: var(--s-4); }
+.vs-fig { font: 600 0.78rem/1 var(--f-label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.vs-title { font: 600 1.2rem/1.1 var(--f-label); color: var(--ink); }
+
+.mode { display: grid; grid-template-columns: 1fr 1fr; border: var(--hair) solid var(--ink); margin-bottom: var(--s-5); }
+.mode button {
+  font: 600 1rem/1.15 var(--f-label); letter-spacing: 0.03em;
+  padding: 10px 8px; border: 0; background: transparent; color: var(--ink-2); cursor: pointer;
+}
+.mode button small { display: block; font-weight: 500; font-size: 0.78rem; letter-spacing: 0.05em; text-transform: uppercase; opacity: 0.8; }
+.mode button + button { border-left: var(--hair) solid var(--ink); }
+.mode button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.mode button:hover:not([aria-pressed="true"]) { background: var(--paper-2); color: var(--ink); }
+.mode button:focus-visible { outline: 2px solid var(--annot); outline-offset: -4px; }
+
+.bar-title { margin: 0 0 var(--s-2); font: 600 0.85rem/1.2 var(--f-label); letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink); }
+.bar-title span:not([data-chamber-title]) { font-weight: 500; color: var(--ink-3); }
+.bar-title-below { margin: var(--s-2) 0 0; display: flex; flex-wrap: wrap; justify-content: space-between; gap: var(--s-1) var(--s-3); }
+.bar-title span.majority-label { color: var(--ink-2); }
+
+.bar { position: relative; display: flex; height: 52px; }
+.seg {
+  position: relative; display: flex; flex-direction: column; justify-content: center; align-items: center;
+  min-width: 0; overflow: hidden; box-shadow: inset -2px 0 0 var(--paper);
+  transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1);
+  color: var(--ink); font-family: var(--f-label); line-height: 1;
+}
+.seg:last-child { box-shadow: none; }
+.seg-vote { background: var(--fill-vote); }
+.seg-vote.is-out { background: color-mix(in srgb, var(--fill-vote) 45%, var(--paper)); }
+.seg-id { position: relative; font-weight: 700; font-size: 1rem; }
+.seg-val { position: relative; font-weight: 500; font-size: 0.85rem; margin-top: 3px; font-variant-numeric: tabular-nums; }
+.seg.is-narrow .seg-val { display: none; }
+.seg.is-tiny .seg-id { display: none; }
+
+/* Curules: el segmento del partido lleva dentro sus partes de distrito y plurinominales. */
+.parts { position: absolute; inset: 0 2px 0 0; display: flex; }
+.seg:last-child .parts { right: 0; }
+.part-district, .part-pr { height: 100%; transition: width 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.part-district { background: var(--fill-district); }
+.part-pr { background: var(--fill-pr); }
+
+.majority { position: absolute; left: 50%; top: -6px; bottom: -6px; border-left: 2px dashed var(--ink); pointer-events: none; }
+
+/* Bandas entre las barras: siguen a cada partido de sus votos a sus curules. */
+.bands { display: block; width: 100%; height: 44px; }
+.bands polygon { fill: var(--ink); fill-opacity: 0.07; stroke: var(--paper); stroke-width: 0.4; vector-effect: non-scaling-stroke; transition: all 0.6s cubic-bezier(0.22, 1, 0.36, 1); }
+.bands polygon:nth-child(even) { fill-opacity: 0.14; }
+
+.vs-legend { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); padding: 0; margin: var(--s-4) 0 0; font: 500 0.85rem/1.2 var(--f-label); letter-spacing: 0.03em; color: var(--ink-2); }
+.vs-legend li { display: flex; align-items: center; gap: var(--s-2); }
+.key { display: inline-block; width: 14px; height: 14px; }
+.key-vote { background: var(--fill-vote); }
+.key-district { background: var(--fill-district); }
+.key-pr { background: var(--fill-pr); }
+.key-majority { width: 0; border-left: 2px dashed var(--ink); }
+
+.vs-summary { margin: var(--s-4) 0 0; font-size: 1.05rem; line-height: 1.45; color: var(--ink); min-height: 4.4em; }
+.vs-note { margin: var(--s-3) 0 0; font-size: 0.85rem; color: var(--ink-3); }
+
+@media (prefers-reduced-motion: reduce) {
+  .seg, .part-district, .part-pr, .bands polygon { transition: none; }
+}
+
+.controls { display: grid; gap: var(--s-3); margin-top: var(--s-4); }
+.scenarios { display: grid; grid-template-columns: repeat(4, 1fr); border: var(--hair) solid var(--ink); }
+.scenarios button {
+  font: 600 0.92rem/1.15 var(--f-label); letter-spacing: 0.03em;
+  padding: 10px 6px; border: 0; background: transparent; color: var(--ink-2); cursor: pointer;
+}
+.scenarios button + button { border-left: var(--hair) solid var(--ink); }
+.scenarios button[aria-pressed="true"] { background: var(--ink); color: var(--paper); }
+.scenarios button:hover:not([aria-pressed="true"]) { background: var(--paper-2); color: var(--ink); }
+.scenarios button:focus-visible { outline: 2px solid var(--annot); outline-offset: -4px; }
+
+.slider { display: grid; grid-template-columns: auto 1fr auto; gap: var(--s-3); align-items: center; font: 600 0.82rem/1.2 var(--f-label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-2); }
+.slider input { width: 100%; accent-color: var(--annot); }
+.slider output { font: 700 1.1rem/1 var(--f-label); color: var(--ink); min-width: 5ch; text-align: right; }
+
+.seats { margin-top: var(--s-6); }
+.seats h2 { font: 600 1.35rem/1.15 var(--f-label); margin: 0 0 var(--s-3); }
+.seats table { width: 100%; border-collapse: collapse; font-size: 0.95rem; }
+.seats th, .seats td { padding: 7px 8px; border-bottom: var(--hair) solid var(--rule-soft); text-align: left; }
+.seats thead th { font: 600 0.78rem/1.2 var(--f-label); letter-spacing: 0.07em; text-transform: uppercase; color: var(--ink-2); border-bottom-color: var(--ink); }
+.seats tbody th { font-weight: 500; }
+.seats .num { text-align: right; }
+.seats tr.is-focus td, .seats tr.is-focus th { background: var(--paper-2); }
+.seats tr.is-focus td:last-child { color: var(--annot-ink); font-weight: 600; }
+
+.steps { padding: var(--s-6) 0 0; max-width: 70ch; }
+.steps ol { padding-left: 1.3em; }
+.steps li { margin-bottom: var(--s-3); }
+.cite { display: block; font: 500 0.78rem/1.4 var(--f-label); letter-spacing: 0.05em; text-transform: uppercase; color: var(--ink-3); margin-top: 2px; }
+.note { color: var(--ink-2); font-size: 0.92rem; border-top: var(--hair) solid var(--rule-soft); padding-top: var(--s-3); }
+
+@media (max-width: 640px) {
+  .scenarios { grid-template-columns: repeat(2, 1fr); }
+  .scenarios button:nth-child(3) { border-left: 0; }
+  .scenarios button:nth-child(n+3) { border-top: var(--hair) solid var(--ink); }
+  .slider { grid-template-columns: 1fr auto; }
+  .slider span { grid-column: 1 / -1; }
+  .vs { padding: var(--s-3); }
+  .bar { height: 44px; }
+  .seg-val { font-size: 0.75rem; }
+  .seats table { font-size: 0.85rem; }
+}
+
+/* Dos grupos de botones: ejemplos ficticios y elecciones reales. */
+.source-group { display: grid; gap: var(--s-1); }
+.group-label { margin: 0; font: 600 0.78rem/1.2 var(--f-label); letter-spacing: 0.06em; text-transform: uppercase; color: var(--ink-3); }
+.seg.is-other { background: color-mix(in srgb, var(--fill-district) 35%, var(--paper)); }
+.seg-vote.is-other { background: color-mix(in srgb, var(--fill-vote) 35%, var(--paper)); }
+.seg-seats.is-other .part-district { background: repeating-linear-gradient(135deg, var(--fill-district) 0 3px, transparent 3px 7px); }
+.seats tr.is-other th, .seats tr.is-other td { color: var(--ink-2); font-style: italic; }
+.source { margin-top: var(--s-4); font-size: 0.9rem; color: var(--ink-2); }
+.source p { margin: 0 0 var(--s-2); }
+.source ul { margin: 0; padding-left: 1.2em; }
+.source li { margin-bottom: var(--s-1); }
+.slider[hidden] { display: none; }
+.seg-id { white-space: nowrap; }
