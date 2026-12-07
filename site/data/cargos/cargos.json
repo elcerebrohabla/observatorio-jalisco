@@ -1,0 +1,128 @@
+{
+  "description": "Qué hace cada cargo que se vota el 6 de junio de 2027. Cada afirmación cita la ley y el artículo de su fuente (ver «sources»). Primero lo que vale en todo el país (Constitución federal) y después el detalle de Jalisco. Nada se escribe de memoria: cada cita se cotejó con el texto vigente consultado en la fecha indicada.",
+  "consulted": "2026-12-07",
+  "sources": {
+    "CPEUM": { "name": "Constitución Política de los Estados Unidos Mexicanos", "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc", "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa" },
+    "DOF-2014": { "name": "Decreto de reforma político-electoral a la Constitución federal", "version": "DOF del 10 de febrero de 2014", "url": "https://dof.gob.mx/nota_detalle.php?codigo=5332025", "sha256": "0db941af2d4f649cd38f85f70b664a0d73381fb7cf67cd8347dfe8d173ddad3f" },
+    "DOF-2025": { "name": "Decreto de reforma constitucional en materia de no reelección y nepotismo electoral", "version": "DOF del 1 de abril de 2025 (sus transitorios están en el texto de la CPEUM)", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc" },
+    "DOF-2026": { "name": "Decreto de reforma a los artículos 115, 116 y 134 constitucionales", "version": "DOF del 23 de abril de 2026 (sus transitorios están en el texto de la CPEUM)", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc" },
+    "CPEJ": { "name": "Constitución Política del Estado de Jalisco", "version": "versión del Congreso del Estado con fecha 04-12-26", "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm", "sha256": "18188357bbd66be3c2bcc49a23ae61a8b0a8baf75ffd8825e1183211c70466ed" },
+    "LGAPM": { "name": "Ley del Gobierno y la Administración Pública Municipal del Estado de Jalisco", "version": "versión del Congreso del Estado con fecha 15-04-26", "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm", "sha256": "0c520063181b64ffd11f2c59bbe8878f48bb2811c4a14ecffa19a2e152082fd1" },
+    "CEJ": { "name": "Código Electoral del Estado de Jalisco", "version": "versión del Congreso del Estado con fecha 30-09-26", "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm", "sha256": "d5995386576d698d1d69bfbc519dadb3bb3da28642616709f35c762f8cebbbee" },
+    "PEF-2026": { "name": "Presupuesto de Egresos de la Federación para el Ejercicio Fiscal 2026", "version": "DOF del 21 de noviembre de 2025; el de 2027 no estaba publicado en el DOF al 7 de diciembre de 2026", "url": "https://dof.gob.mx/nota_detalle.php?codigo=5773717", "sha256": "97b12f3ce421f7cf7f11aef31ef615d11825366347698e6cff10eafd4aa997d4" },
+    "INE-2027": { "name": "INE, Proceso Electoral Concurrente 2026-2027: cargos por entidad", "version": "página consultada el 7 de diciembre de 2026", "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/" }
+  },
+  "cargos": [
+    {
+      "id": "camara",
+      "name": "Diputación federal",
+      "building": "Cámara de Diputados",
+      "where": "Se vota en todo el país.",
+      "national": {
+        "cuantos": [{ "text": "500 en todo el país: 300 de distrito y 200 plurinominales.", "cite": [["CPEUM", "art. 52"]] }],
+        "dura": [{ "text": "3 años. La Cámara se renueva completa.", "cite": [["CPEUM", "art. 51"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, hasta cuatro periodos seguidos y postulada por el mismo partido o coalición, salvo renuncia antes de la mitad del periodo. Desde las elecciones de 2030 ya no habrá reelección inmediata.", "cite": [["DOF-2014", "art. 59"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 59"]] }],
+        "decide": [
+          { "text": "Con el Senado, hace y cambia las leyes federales, como las de los impuestos federales.", "cite": [["CPEUM", "arts. 50, 72 y 73 fr. VII"]] },
+          { "text": "Aprueba cada año el Presupuesto de Egresos de la Federación: en qué se gasta el dinero federal. Esto lo decide sola, sin el Senado.", "cite": [["CPEUM", "art. 74 fr. IV"]] },
+          { "text": "Revisa cómo se gastó el dinero del año anterior (la Cuenta Pública), a través de la Auditoría Superior de la Federación.", "cite": [["CPEUM", "art. 74 fr. VI"]] },
+          { "text": "Aprueba el Plan Nacional de Desarrollo.", "cite": [["CPEUM", "art. 74 fr. VII"]] },
+          { "text": "Decide si se puede proceder penalmente contra ciertos servidores públicos y acusa en los juicios políticos.", "cite": [["CPEUM", "art. 74 fr. V"]] }
+        ],
+        "no": [
+          { "text": "No arregla calles ni alumbrado, ni recoge la basura: esos servicios son del municipio.", "cite": [["CPEUM", "art. 115 fr. III"]] },
+          { "text": "No hace las leyes de tu estado: lo que la Constitución no da expresamente a la federación les toca a los estados.", "cite": [["CPEUM", "art. 124"]] }
+        ],
+        "gana": [
+          { "text": "Dieta de $1,326,944 al año, unos $110,579 al mes antes de impuestos. Con prestaciones, $1,710,677 brutos al año. Cifras del presupuesto de 2026.", "cite": [["PEF-2026", "anexo 23.3.4"]] },
+          { "text": "Nadie en el servicio público puede ganar más que la persona titular de la Presidencia de la República.", "cite": [["CPEUM", "art. 127 fr. II"]] }
+        ]
+      },
+      "figures": { "district": 6, "pr": 4 }
+    },
+    {
+      "id": "congreso",
+      "name": "Diputación local",
+      "building": "Congreso del Estado",
+      "where": "Se vota en 31 estados; en Coahuila no toca en 2027.",
+      "whereCite": [["INE-2027", "cargos por entidad"]],
+      "national": {
+        "cuantos": [{ "text": "Cada estado tiene su propio congreso. El número depende de la población: no menos de 7, 9 u 11 según cuántos habitantes tenga el estado. Se eligen por distrito y por representación proporcional.", "cite": [["CPEUM", "art. 116 fr. II"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, hasta cuatro periodos seguidos. Desde las elecciones de 2030 se prohíbe la reelección inmediata.", "cite": [["DOF-2014", "art. 116 fr. II"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 116 fr. II"]] }],
+        "decide": [
+          { "text": "Hace las leyes de su estado y aprueba cada año el presupuesto estatal.", "cite": [["CPEUM", "art. 116 fr. II"]] },
+          { "text": "Aprueba las leyes de ingresos de los municipios y revisa y fiscaliza sus cuentas.", "cite": [["CPEUM", "art. 115 fr. IV"]] },
+          { "text": "Revisa la cuenta pública del estado con su entidad de fiscalización.", "cite": [["CPEUM", "art. 116 fr. II"]] }
+        ],
+        "no": [
+          { "text": "No arregla tu calle ni pone el alumbrado: eso es del ayuntamiento.", "cite": [["CPEUM", "art. 115 fr. III"]] },
+          { "text": "No hace leyes federales: esas son del Congreso de la Unión.", "cite": [["CPEUM", "arts. 73 y 124"]] }
+        ]
+      },
+      "jalisco": {
+        "cuantos": [{ "text": "38: 20 de distrito y 18 plurinominales.", "cite": [["CPEJ", "art. 18"]] }],
+        "dura": [{ "text": "3 años. Se instala el 1 de noviembre del año de la elección.", "cite": [["CPEJ", "arts. 17 y 24"]] }],
+        "reeleccion": [{ "text": "Hasta cuatro periodos seguidos, postulada por el mismo partido o coalición.", "cite": [["CPEJ", "art. 22"]] }],
+        "decide": [
+          { "text": "Hace las leyes en todo lo que le toca al estado.", "cite": [["CPEJ", "art. 35 fr. I"]] },
+          { "text": "Fija cada año los gastos del estado y las contribuciones del estado y de los municipios.", "cite": [["CPEJ", "art. 35 fr. IV"]] },
+          { "text": "Autoriza préstamos del estado y de los municipios, con dos terceras partes de los votos.", "cite": [["CPEJ", "art. 35 fr. VI"]] },
+          { "text": "Fija la división territorial y el nombre de los municipios.", "cite": [["CPEJ", "art. 35 fr. III"]] },
+          { "text": "Revisa y fiscaliza la cuenta pública del estado y de los municipios.", "cite": [["CPEJ", "art. 35 Bis"]] }
+        ],
+        "gana": [{ "text": "Sin cifra por ahora: no encontramos el tabulador oficial de 2026 del Congreso de Jalisco en un documento legible. La Constitución obliga a que sea público.", "cite": [["CPEUM", "art. 127 fr. V"]], "gap": true }]
+      },
+      "figures": { "district": 4, "pr": 4 }
+    },
+    {
+      "id": "gubernatura",
+      "name": "Gubernatura",
+      "building": "Palacio de Gobierno",
+      "where": "Se vota en 17 estados: Aguascalientes, Baja California, Baja California Sur, Campeche, Chihuahua, Colima, Guerrero, Michoacán, Nayarit, Nuevo León, Querétaro, Quintana Roo, San Luis Potosí, Sinaloa, Sonora, Tlaxcala y Zacatecas. En Jalisco no toca en 2027.",
+      "whereCite": [["INE-2027", "cargos por entidad"]],
+      "national": {
+        "cuantos": [{ "text": "Una persona por estado, al frente del Poder Ejecutivo estatal.", "cite": [["CPEUM", "art. 116"]] }],
+        "dura": [{ "text": "No más de 6 años. Su mandato puede revocarse.", "cite": [["CPEUM", "art. 116 fr. I"]] }],
+        "reeleccion": [{ "text": "Nunca. Quien fue electo para gobernar un estado no puede volver a ese cargo, ni siquiera como interino.", "cite": [["CPEUM", "art. 116 fr. I"]] }],
+        "decide": [{ "text": "Encabeza el gobierno del estado. Sus facultades exactas las fija la constitución de cada estado.", "cite": [["CPEUM", "art. 116"]] }],
+        "no": [{ "text": "No hace las leyes: el poder ejecutivo y el legislativo no pueden quedar en la misma persona. Las leyes del estado las aprueba su congreso.", "cite": [["CPEUM", "art. 116"]] }],
+        "gana": [{ "text": "Lo fija el presupuesto de cada estado. Nadie en el servicio público puede ganar más que la Presidencia de la República.", "cite": [["CPEUM", "arts. 116 fr. II y 127 fr. II"]] }]
+      },
+      "figures": { "district": 1, "pr": 0 }
+    },
+    {
+      "id": "ayuntamiento",
+      "name": "Ayuntamiento",
+      "building": "Presidencia municipal",
+      "where": "Se vota en 29 estados. En la Ciudad de México se eligen alcaldías y concejales; en Durango y Veracruz no toca elegir ayuntamientos en 2027.",
+      "whereCite": [["INE-2027", "cargos por entidad"], ["CPEUM", "art. 122"]],
+      "national": {
+        "cuantos": [{ "text": "Cada municipio lo gobierna un ayuntamiento: una presidencia municipal, una sindicatura y hasta quince regidurías. El tope de quince aplica desde el periodo que sigue a la reforma de abril de 2026; los que tenían menos se quedan igual.", "cite": [["CPEUM", "art. 115 fr. I"], ["DOF-2026", "transitorio sexto"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, por un periodo más. Desde las elecciones de 2030 se prohíbe la reelección consecutiva.", "cite": [["DOF-2014", "art. 115 fr. I"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 115 fr. I"]] }],
+        "decide": [
+          { "text": "Da los servicios públicos: agua potable y drenaje, alumbrado, basura, mercados, panteones, rastro, calles, parques y jardines, y seguridad pública con policía preventiva y tránsito.", "cite": [["CPEUM", "art. 115 fr. III"]] },
+          { "text": "Aprueba el bando de policía y gobierno y los reglamentos del municipio.", "cite": [["CPEUM", "art. 115 fr. II"]] },
+          { "text": "Aprueba su presupuesto de egresos, con el tabulador de sueldos.", "cite": [["CPEUM", "art. 115 fr. IV"]] },
+          { "text": "Planea el desarrollo urbano, autoriza el uso del suelo y da las licencias de construcción.", "cite": [["CPEUM", "art. 115 fr. V"]] }
+        ],
+        "no": [{ "text": "No fija solo sus impuestos: propone cuotas y tarifas, pero la ley de ingresos del municipio la aprueba el congreso del estado.", "cite": [["CPEUM", "art. 115 fr. IV"]] }]
+      },
+      "jalisco": {
+        "cuantos": [{ "text": "125 ayuntamientos, cada uno con presidencia, sindicatura y regidurías según su población: hasta 50 mil habitantes, 7 de mayoría y hasta 4 plurinominales; de 50 mil a 500 mil, 9 y hasta 5; más de 500 mil, 9 y hasta 6. En 2027 se eligen 1,231 regidurías.", "cite": [["CPEJ", "art. 73 fr. II"], ["CEJ", "art. 29"], ["INE-2027", "Jalisco"]] }],
+        "dura": [{ "text": "3 años, desde el 1 de octubre del año de la elección.", "cite": [["CPEJ", "art. 73 fr. III"]] }],
+        "reeleccion": [{ "text": "Una vez más, por el mismo partido o coalición. La presidencia y la sindicatura deben dejar el cargo 90 días antes de la elección si quieren reelegirse.", "cite": [["CPEJ", "art. 73 fr. IV"], ["CEJ", "art. 12"]] }],
+        "roles": [
+          { "role": "Presidencia municipal", "text": "Ejecuta lo que acuerda el ayuntamiento, dirige los servicios públicos y tiene al mando la policía preventiva. Vota en las sesiones y desempata.", "cite": [["LGAPM", "arts. 47 fr. I, II y IV, 48 fr. I y 101"]] },
+          { "role": "Sindicatura", "text": "Representa legalmente al municipio en contratos y juicios, y vota en las sesiones.", "cite": [["CPEJ", "art. 86"], ["LGAPM", "arts. 52 fr. II y III y 53 fr. I"]] },
+          { "role": "Regidurías", "text": "Votan en las sesiones, proponen reglamentos y vigilan los servicios en sus comisiones.", "cite": [["LGAPM", "art. 50 fr. I, II y VI"]] }
+        ],
+        "no": [
+          { "text": "Las regidurías no ejecutan: no pueden hacer tareas de gobierno por su cuenta.", "cite": [["LGAPM", "art. 49 fr. X"]] },
+          { "text": "La sindicatura no puede hacer actos de la administración ni contratar a nombre del ayuntamiento, salvo por orden expresa de este.", "cite": [["LGAPM", "art. 52 fr. IV"]] }
+        ],
+        "gana": [{ "text": "Cada ayuntamiento fija los sueldos en su presupuesto y debe publicar su tabulador. No hay una cifra única para Jalisco.", "cite": [["CPEUM", "arts. 115 fr. IV y 127 fr. V"], ["LGAPM", "art. 47 fr. XII"]] }]
+      },
+      "figures": { "district": 5, "pr": 2 }
+    }
+  ]
+}

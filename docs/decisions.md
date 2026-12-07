@@ -107,6 +107,20 @@ plurinominales rosa); el hemiciclo de la portada agrupa por filas (distrito afue
 plurinominal adentro), nunca por lados, para no sugerir izquierda ni derecha. La figura
 de plurinominales dibuja también la Cámara en figuritas (una por cada 5 curules).
 
+**D-056 · Segunda pieza: «¿Qué hace cada cargo?», con una maqueta** — 2026-12-07 ·
+Álvaro eligió los cargos (los que se votan en 2027), la maqueta isométrica con la skill
+*anatomy* y el contenido de las fichas; Claude, el método
+Cuatro edificios en una plaza: Cámara de Diputados, Congreso del Estado, Palacio de
+Gobierno y Presidencia municipal. Cada ficha dice primero lo que vale en todo el país
+(Constitución federal) y después el detalle de Jalisco, porque el sitio no se limita a
+Jalisco. Cada afirmación cita ley y artículo; los textos están en
+`config/cargos/cargos.json` y las cifras por estado vienen de la página del INE. Dos
+reglas que cambian en 2026-2030 se explican con su transitorio: la reelección todavía se
+permite en 2027 y se prohíbe desde 2030, y el tope de quince regidurías aplica desde el
+periodo municipal siguiente a abril de 2026. Los sueldos que no tienen fuente oficial
+legible se declaran como hueco (diputación local de Jalisco) o se explica quién los fija
+(ayuntamientos, gubernaturas). Las figuritas no son a escala y lo dice la página.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

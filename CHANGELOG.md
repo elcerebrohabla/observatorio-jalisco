@@ -9,6 +9,8 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - Reglas de la Cámara de Diputados en `config/rules/camara-diputados.json` y cifras oficiales en `config/history/camara-diputados.json`, con artículo, acuerdo y fecha de consulta. Fórmula en `site/assets/js/rp.mjs`; una prueba comprueba que reproduce las plurinominales asignadas por el INE en los cuatro años.
 - Portada, página «Sobre» (borrador) y página de correcciones.
 
+- «¿Qué hace cada cargo?»: maqueta interactiva con cuatro edificios y una ficha por cargo (diputación federal, diputación local, gubernatura y ayuntamiento): qué decide, cuántos son, cuánto duran, reelección, lo que no puede hacer y cuánto gana, con ley y artículo, para todo el país y con detalle de Jalisco (D-056).
+
 ### Diseño
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.
 

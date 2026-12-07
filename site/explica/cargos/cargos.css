@@ -1,0 +1,106 @@
+/* «¿Qué hace cada cargo?» · la maqueta en el mundo «Explicación con figuritas».
+   El kit de anatomy pinta con sus variables; aquí se anclan a la tinta añil y a las
+   superficies del sitio, para que la maqueta viva en la misma hoja. El edificio elegido
+   se tiñe de lavanda; las figuritas usan solo los colores de función (D-050). */
+
+.cargos { max-width: 1040px; padding-top: var(--s-4); }
+.cargos > h1, .cargos > .lede { max-width: 760px; }
+
+.maqueta-wrap {
+  margin-top: var(--s-5); padding: clamp(14px, 3vw, 24px);
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+  --anatomy-page: var(--surface); --anatomy-card: var(--surface); --anatomy-paper: var(--surface);
+  --anatomy-face: var(--surface); --anatomy-top: var(--surface);
+  --anatomy-shade-0: color-mix(in srgb, var(--ink) 16%, var(--surface));
+  --anatomy-shade-1: color-mix(in srgb, var(--ink) 11%, var(--surface));
+  --anatomy-shade-2: color-mix(in srgb, var(--ink) 7%, var(--surface));
+  --anatomy-shade-3: color-mix(in srgb, var(--ink) 4%, var(--surface));
+  --anatomy-hi: var(--ink);
+  --anatomy-mid: color-mix(in srgb, var(--ink) 55%, var(--surface));
+  --anatomy-lo: color-mix(in srgb, var(--ink) 32%, var(--surface));
+  --anatomy-faint: color-mix(in srgb, var(--ink) 16%, var(--surface));
+  --anatomy-dot: var(--ink);
+  --anatomy-halo: var(--ink); --anatomy-halo-opacity: 0.18;
+  --anatomy-mono: var(--f-text);
+  color: var(--ink);
+}
+
+.maqueta-tabs { display: flex; flex-wrap: wrap; gap: var(--s-2); margin-bottom: var(--s-3); }
+.maqueta-tabs button {
+  font: 800 0.98rem/1.1 var(--f-display);
+  padding: 10px 16px; border-radius: 999px; border: 2px solid var(--line); background: var(--surface); color: var(--ink); cursor: pointer;
+  transition: background-color 0.2s var(--ease), border-color 0.2s var(--ease), transform 0.3s var(--bounce);
+}
+.maqueta-tabs button:hover:not([aria-selected="true"]) { border-color: var(--f-pr); transform: translateY(-2px); }
+.maqueta-tabs button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+
+.maqueta { overflow: hidden; }
+.maqueta svg { display: block; width: 100%; height: auto; }
+
+/* Edificios: se pueden tocar; el elegido se tiñe de lavanda. */
+.bldg { cursor: pointer; outline: none; }
+.bldg .iso-fill, .bldg .iso-shade, .bldg .iso-top { transition: fill 0.35s var(--ease); }
+.bldg:hover .bldg-body > .iso-top, .bldg:focus-visible .bldg-body > .iso-top { fill: color-mix(in srgb, var(--f-district) 22%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-fill { fill: color-mix(in srgb, var(--f-district) 26%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-top { fill: color-mix(in srgb, var(--f-district) 34%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-shade[data-shade="0"] { fill: color-mix(in srgb, var(--f-district) 62%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-shade[data-shade="1"] { fill: color-mix(in srgb, var(--f-district) 52%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-shade[data-shade="2"] { fill: color-mix(in srgb, var(--f-district) 42%, var(--surface)); }
+.bldg.is-on .bldg-body > .iso-shade[data-shade="3"] { fill: color-mix(in srgb, var(--f-district) 34%, var(--surface)); }
+.bldg:focus-visible .bldg-body > .iso-line { stroke: var(--focus); }
+
+/* Figuritas: las del edificio elegido a color pleno y con un brinco; las demás, tenues. */
+.crowd .fig { transform-box: fill-box; transform-origin: 50% 100%; opacity: 0.38; transition: opacity 0.3s var(--ease); }
+.crowd.is-on .fig { opacity: 1; }
+.crowd.hop .fig { animation: brinco-maqueta 0.6s var(--bounce) backwards; }
+.crowd.hop .fig:nth-child(2) { animation-delay: 40ms; }
+.crowd.hop .fig:nth-child(3) { animation-delay: 80ms; }
+.crowd.hop .fig:nth-child(4) { animation-delay: 120ms; }
+.crowd.hop .fig:nth-child(5) { animation-delay: 160ms; }
+.crowd.hop .fig:nth-child(6) { animation-delay: 200ms; }
+.crowd.hop .fig:nth-child(7) { animation-delay: 240ms; }
+.crowd.hop .fig:nth-child(8) { animation-delay: 280ms; }
+.crowd.hop .fig:nth-child(9) { animation-delay: 320ms; }
+.crowd.hop .fig:nth-child(10) { animation-delay: 360ms; }
+@keyframes brinco-maqueta { 0% { transform: translateY(0); } 35% { transform: translateY(-6px); } 70% { transform: translateY(1px); } 100% { transform: translateY(0); } }
+
+.maqueta-legend { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); padding: 0; margin: var(--s-3) 0 0; font-size: 0.92rem; color: var(--ink-2); }
+.maqueta-legend li { display: flex; align-items: center; gap: var(--s-2); }
+.key { display: inline-block; width: 12px; height: 15px; border-radius: 7px 7px 6px 6px; }
+.key-district { background: var(--f-district); }
+.key-pr { background: var(--f-pr); }
+.maqueta-note { margin: var(--s-2) 0 0; font-size: 0.88rem; color: var(--ink-3); }
+
+/* Ficha del cargo elegido */
+.ficha { margin-top: var(--s-6); max-width: 900px; }
+.ficha-head h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
+.ficha-where { margin-top: var(--s-2); color: var(--ink-2); max-width: 70ch; }
+.scope { margin-top: var(--s-5); }
+.scope h3 { display: inline-block; font: 800 0.9rem/1 var(--f-display); padding: 7px 12px; border-radius: 999px; background: var(--ground); color: var(--ink-2); margin-bottom: var(--s-3); }
+.facts { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--s-3); }
+.fact { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--s-4) var(--s-5); }
+.fact h4 { margin: 0 0 var(--s-2); font: 800 1.05rem/1.2 var(--f-display); }
+.fact ul { margin: 0; padding-left: 1.1em; }
+.fact li { margin-bottom: var(--s-2); }
+.fact li::marker { color: var(--f-district); }
+.fact-no li::marker { color: var(--f-pr); }
+.fact li.is-gap { color: var(--ink-2); font-style: italic; }
+.fact-decide, .fact-roles { grid-column: 1 / -1; }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+.ficha-where .cite { display: inline; }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .crowd.hop .fig { animation: none; }
+  .bldg .iso-fill, .bldg .iso-shade, .bldg .iso-top, .maqueta-tabs button { transition: none; }
+}
+@media (max-width: 520px) {
+  .maqueta-wrap { padding: var(--s-3); }
+  .maqueta { margin: 0 calc(var(--s-3) * -1); }
+  .fact { padding: var(--s-3) var(--s-4); }
+  .facts { grid-template-columns: 1fr; }
+}
