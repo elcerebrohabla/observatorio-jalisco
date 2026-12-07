@@ -109,6 +109,12 @@ de plurinominales dibuja también la Cámara en figuritas (una por cada 5 curule
 
 ## Técnica y seguridad
 
+**D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
+Nada se sube a Cloudflare ni a otro hospedaje mientras no estén terminadas todas las
+piezas previstas. Reemplaza el criterio de publicar cada pieza en cuanto esté lista. El
+repositorio en GitHub sigue al día; el job de despliegue de la CI queda sin uso hasta
+entonces.
+
 **D-030 · Sitio estático, Python para datos, MapLibre para mapas** — 2026-12-05 · Álvaro
 eligió el camino; herramientas propuestas por Claude.
 *Python, MapLibre y PMTiles salieron con D-053; vuelven si una pieza los necesita.*
