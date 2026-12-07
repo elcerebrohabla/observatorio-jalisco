@@ -194,3 +194,8 @@ p { margin: 0 0 var(--s-4); }
   .piece .figurita { width: 28px; }
   .replay { display: block; margin: var(--s-3) 0 0; }
 }
+
+@media (max-width: 520px) {
+  .pieces { gap: var(--s-1); }
+  .piece.is-soon { padding: var(--s-2) var(--s-4); line-height: 1.5; }
+}

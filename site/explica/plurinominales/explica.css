@@ -157,3 +157,11 @@
   .slider { grid-template-columns: 1fr auto; }
   .slider span { grid-column: 1 / -1; }
 }
+
+/* Ajustes de la revisión final: límite en una línea, figuritas legibles en escritorio. */
+.seats td:last-child { white-space: nowrap; }
+@media (min-width: 600px) {
+  .crowd { gap: var(--s-4) var(--s-5); }
+  .crowd-figs { grid-template-columns: repeat(10, 19px); gap: 4px 3px; }
+  .crowd .figurita { width: 19px; }
+}
