@@ -92,7 +92,7 @@ desglosa van en «Otros», declarados. Los votos se muestran sobre la votación 
 página dice que el tope se mide sobre la votación nacional emitida. Falta 2012 (el
 acuerdo del IFE no se encontró en el DOF).
 
-**D-054 · Identidad nueva: «Explicación para jugar»** — 2026-12-07 · Álvaro eligió la
+**D-054 · Identidad nueva: «Explicación con figuritas»** — 2026-12-07 · Álvaro eligió la
 dirección en /impeccable (segunda tirada, después de descartar «Cordel de papel picado»);
 Claude la construyó
 Reemplaza «Hoja cartográfica» (D-021 en lo visual), que se parecía a otra aplicación del

@@ -1,4 +1,4 @@
-// «Explicación para jugar»: las reglas se entienden moviendo gente. La gente son
+// «Explicación con figuritas»: las reglas se entienden moviendo gente. La gente son
 // figuritas propias del Observatorio (un frijolito con ojos), dibujadas una vez como
 // <symbol> y repetidas con <use>. Este módulo arma el armazón común de cada página.
 // Todo es HTML y SVG escritos en el build; el color lo pone la hoja de estilos.
@@ -58,7 +58,7 @@ THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son f
 OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
 STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
 FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
-FORM: explicación para jugar (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
+FORM: explicación con figuritas (elección de Impeccable en la segunda tirada); seed: none (unavailable), clave de la tirada 9c5139ae, re-tirada 1.
 FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
 -->`;
 

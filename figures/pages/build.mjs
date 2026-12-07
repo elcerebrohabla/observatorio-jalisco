@@ -14,7 +14,7 @@ const write = (name, html) => { writeFileSync(join(SITE, name), html, "utf8"); c
 // ------------------------------------------------------------------ portada
 const pieces = PIECES.map((p) => {
   if (p.ready) {
-    return `<li class="piece"><a href="${p.href}">${figurita("role-pr")}<div><h2>${p.title}</h2><p>${p.blurb}</p><span class="go">Abrir y jugar</span></div></a></li>`;
+    return `<li class="piece"><a href="${p.href}">${figurita("role-pr")}<div><h2>${p.title}</h2><p>${p.blurb}</p><span class="go">Abrir la explicación</span></div></a></li>`;
   }
   return `<li class="piece is-soon">${figurita("role-soon")}<div><h2>${p.title}</h2><p>${p.blurb}</p><span class="when">Próximamente</span></div></li>`;
 }).join("\n    ");
@@ -28,7 +28,7 @@ write("index.html", page({
   body: `<main class="page home">
   <section class="hero">
     <div class="hero-text">
-      <h1>La elección de 2027, explicada para jugar</h1>
+      <h1>La elección de 2027, explicada con ejemplos que puedes mover</h1>
       <p class="lede">El 6 de junio de 2027 se vota. Aquí entiendes qué eliges, cómo cuenta tu voto y qué dice la ley moviendo tú mismo los ejemplos, con fuentes oficiales a la vista. Mismo trato para todos los partidos.</p>
     </div>
     <figure class="hero-plaza">
@@ -58,7 +58,7 @@ write("sobre.html", page({
     <li>Mismo trato y mismos criterios para todos los partidos. Nunca recomienda un voto.</li>
     <li>No publica encuestas ni pronósticos.</li>
     <li>Las reglas se explican con el texto vigente de la ley, citando su artículo.</li>
-    <li>Los ejemplos para jugar con las reglas usan partidos ficticios. Cuando aparecen partidos reales, es con cifras oficiales y su fuente.</li>
+    <li>Los ejemplos para probar las reglas usan partidos ficticios. Cuando aparecen partidos reales, es con cifras oficiales y su fuente.</li>
     <li>Los colores del sitio marcan funciones (votos, distritos, plurinominales), nunca partidos.</li>
     <li>Cada cifra lleva su fuente y su fecha de consulta. Lo que la fuente no dice, se dice; no se rellena.</li>
     <li>El código es abierto y las correcciones son públicas.</li>
