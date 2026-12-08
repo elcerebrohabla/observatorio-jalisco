@@ -6,8 +6,8 @@
 export const PIECES = [
   { id: "plurinominales", title: "¿Cómo se reparten los diputados plurinominales?", short: "Plurinominales", href: "explica/plurinominales/", ready: true,
     blurb: "Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente. Con ejemplos y con las elecciones de 2015 a 2024." },
-  { id: "donde-vivo", title: "¿Qué voto donde vivo?", short: "Qué voto donde vivo",
-    blurb: "Escribe la sección de tu credencial y mira qué boletas te tocan el 6 de junio." },
+  { id: "donde-vivo", title: "¿Qué voto donde vivo?", short: "Qué voto donde vivo", href: "explica/donde-vivo/", ready: true,
+    blurb: "Elige tu estado y mira qué boletas te tocan el 6 de junio, con los municipios que eligen a sus autoridades por sistemas normativos propios. Pronto, por sección." },
   { id: "cargos", title: "¿Qué hace cada cargo?", short: "Qué hace cada cargo", href: "explica/cargos/", ready: true,
     blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y cuánto ganan, con la ley en la mano." },
   { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario", href: "explica/calendario/", ready: true,

@@ -1,0 +1,79 @@
+/* «¿Qué voto donde vivo?» · las boletas de tu estado en el mundo «Explicación con figuritas».
+   La figurita (menta: quien vota) sostiene un abanico de boletas; cada boleta abajo es una
+   ficha con su número, su cargo y su fuente. Sin colores de partido. */
+
+.donde { max-width: 900px; padding-top: var(--s-4); }
+.donde > h1, .donde > .lede { max-width: 760px; }
+
+.donde-wrap { margin-top: var(--s-5); padding: clamp(16px, 3vw, 28px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+
+.pick { display: grid; gap: var(--s-2); max-width: 420px; }
+.pick label { font: 800 1rem/1.2 var(--f-display); }
+.select-wrap { position: relative; }
+.select-wrap::after { content: ""; position: absolute; right: 18px; top: 50%; width: 9px; height: 9px; border-right: 2.5px solid var(--ink); border-bottom: 2.5px solid var(--ink); transform: translateY(-70%) rotate(45deg); pointer-events: none; }
+.pick select {
+  appearance: none; width: 100%; min-height: 52px; padding: 12px 46px 12px 18px; border-radius: 999px;
+  border: 2px solid var(--line); background: var(--ground); color: var(--ink); font: 800 1.08rem/1.2 var(--f-display); cursor: pointer;
+}
+.pick select:hover { border-color: var(--f-district); }
+.seccion-soon { margin: var(--s-3) 0 0; font-size: 0.9rem; color: var(--ink-3); font-style: italic; max-width: 62ch; }
+
+/* La figurita con su abanico de boletas. */
+.mano { position: relative; display: flex; align-items: flex-end; justify-content: center; gap: 0; height: 150px; margin: var(--s-5) 0 var(--s-2); }
+.mano-fig { width: 62px; position: relative; z-index: 2; margin-right: -6px; }
+.abanico { position: relative; width: 150px; height: 130px; }
+.carta {
+  position: absolute; left: 24px; bottom: 8px; width: 74px; height: 98px; padding: 8px 6px; border-radius: 6px;
+  background: #fbfaf5; color: #252338; border: 2px solid #252338; box-shadow: 0 6px 14px -10px rgb(37 35 56 / 0.6);
+  font: 800 0.62rem/1.1 var(--f-display); text-align: center; overflow: hidden; transform-origin: 50% 110%;
+  animation: reparte 0.5s var(--bounce) backwards;
+}
+.carta::after { content: ""; position: absolute; left: 14px; right: 14px; bottom: 14px; height: 22px; border: 1.5px solid #252338; border-radius: 3px; }
+/* Ángulos del abanico según cuántas boletas son. */
+.de-2.carta-1 { transform: rotate(-10deg); } .de-2.carta-2 { transform: rotate(10deg); }
+.de-3.carta-1 { transform: rotate(-18deg); } .de-3.carta-2 { transform: rotate(0deg); } .de-3.carta-3 { transform: rotate(18deg); }
+.de-4.carta-1 { transform: rotate(-24deg); } .de-4.carta-2 { transform: rotate(-8deg); } .de-4.carta-3 { transform: rotate(8deg); } .de-4.carta-4 { transform: rotate(24deg); }
+.de-5.carta-1 { transform: rotate(-28deg); } .de-5.carta-2 { transform: rotate(-14deg); } .de-5.carta-3 { transform: rotate(0deg); } .de-5.carta-4 { transform: rotate(14deg); } .de-5.carta-5 { transform: rotate(28deg); }
+.carta-2 { animation-delay: 80ms; } .carta-3 { animation-delay: 160ms; } .carta-4 { animation-delay: 240ms; } .carta-5 { animation-delay: 320ms; }
+@keyframes reparte { from { opacity: 0; translate: -30px 20px; rotate: -30deg; } }
+
+.donde-title { margin: var(--s-3) 0 var(--s-4); text-align: center; font-size: clamp(1.35rem, 1.1rem + 1.2vw, 1.9rem); }
+
+.boletas { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-3); }
+.boleta { display: grid; grid-template-columns: 44px 1fr; gap: var(--s-3); align-items: start; padding: var(--s-4); border-radius: 16px; background: var(--ground); animation: aparece 0.4s var(--ease) backwards; }
+.boleta:nth-child(2) { animation-delay: 60ms; } .boleta:nth-child(3) { animation-delay: 120ms; } .boleta:nth-child(4) { animation-delay: 180ms; } .boleta:nth-child(5) { animation-delay: 240ms; }
+@keyframes aparece { from { opacity: 0; translate: 0 8px; } }
+.boleta-n { display: grid; place-items: center; width: 40px; height: 40px; border-radius: 50%; background: var(--f-vote); color: #10261f; font: 850 1.2rem/1 var(--f-display); }
+.boleta h3 { margin: 0 0 var(--s-1); font: 850 1.2rem/1.2 var(--f-display); }
+.boleta p { margin: 0; }
+.boleta-link { display: inline-block; margin-top: var(--s-2); font: 800 0.92rem/1.2 var(--f-display); }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+
+.excepciones { margin-top: var(--s-5); padding-top: var(--s-4); border-top: 2px dashed var(--line); }
+.excepciones h3 { margin: 0 0 var(--s-2); font: 850 1.15rem/1.2 var(--f-display); }
+.excepciones p { margin: 0 0 var(--s-1); max-width: 66ch; }
+.ex-list { margin: var(--s-3) 0 0; padding-left: 1.1em; }
+.ex-list li { margin-bottom: var(--s-3); }
+.ex-list li::marker { color: var(--f-pr); }
+.mun-label { display: block; margin-top: var(--s-4); font: 800 0.98rem/1.2 var(--f-display); }
+.mun-input { margin-top: var(--s-2); width: 100%; max-width: 420px; min-height: 48px; padding: 10px 16px; border-radius: 999px; border: 2px solid var(--line); background: var(--ground); color: var(--ink); font: 400 1rem/1.3 var(--f-text); }
+.mun-out { margin-top: var(--s-3) !important; padding: var(--s-3) var(--s-4); border-radius: 14px; font-weight: 700; }
+.mun-out:empty { display: none; }
+.mun-out[data-kind="si"] { background: color-mix(in srgb, var(--f-vote) 20%, var(--surface)); }
+.mun-out[data-kind="no"] { background: color-mix(in srgb, var(--f-district) 22%, var(--surface)); }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .carta, .boleta { animation: none; }
+}
+@media (max-width: 520px) {
+  .donde-wrap { padding: var(--s-4) var(--s-3); }
+  .boleta { grid-template-columns: 36px 1fr; padding: var(--s-3); gap: var(--s-2); }
+  .boleta-n { width: 34px; height: 34px; font-size: 1rem; }
+  .mano { height: 130px; }
+  .mano-fig { width: 52px; }
+}

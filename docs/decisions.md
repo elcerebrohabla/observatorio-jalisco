@@ -151,6 +151,22 @@ diciembre, art. 331). El voto desde el extranjero se explica solo para lo que ap
 en lo federal (art. 329) y diputaciones locales de representación proporcional en
 Jalisco (Código Electoral, art. 7).
 
+**D-059 · Quinta pieza: «¿Qué voto donde vivo?», nacional, primero por estado** —
+2026-12-08 · Álvaro pidió la pieza nacional y por sección, e investigar Oaxaca; Claude, el
+método
+La persona elige su estado y ve sus boletas: siempre la diputación federal y, según los
+cargos que publica el INE para 2027, gubernatura, diputación local, ayuntamiento, alcaldía
+(Ciudad de México) o cuarto orden de gobierno (Campeche y Tlaxcala). Una clave del INE que
+el sitio no conoce hace fallar la prueba en lugar de inventar una boleta. Los municipios
+sin boleta de ayuntamiento se toman de documentos oficiales de los institutos locales:
+Oaxaca (152 por partidos y 418 por sistemas normativos indígenas, del visor del IEEPCO,
+igual al conteo del INE), Chiapas (Oxchuc y Belisario Domínguez), Michoacán (Cherán),
+Guerrero (Ayutla de los Libres y Ñuu Savi) y Morelos (Xoxocotla, Hueyapan y Coatetelco).
+La búsqueda por sección (municipio y distritos federal y local) espera el catálogo de
+secciones del INE; su servidor de cartografía no respondía el 8 de diciembre de 2026 y la
+página lo declara. Cuando llegue, el cruce de municipios se hace por nombre, porque las
+claves del IEEPCO no son las del INE, y se comprueba contra el conteo de presidencias del INE.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

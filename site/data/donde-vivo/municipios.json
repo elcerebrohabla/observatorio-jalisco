@@ -1,0 +1,785 @@
+{
+  "updated": "2026-12-08",
+  "note": "Municipios donde el 6 de junio de 2027 no hay boleta de ayuntamiento porque eligen a sus autoridades por sistemas normativos propios (o, en un caso de Chiapas, por una controversia de límites). En Oaxaca se lista al revés: los 152 municipios que sí eligen por partidos; los otros 418 eligen por sistemas normativos indígenas. Las claves municipales del IEEPCO son las del propio instituto y no necesariamente las del INE: el cruce con la cartografía del INE se hace por nombre y se comprueba contra el conteo del INE.",
+  "sources": {
+    "IEEPCO-PP": {
+      "name": "IEEPCO, visor de fichas de Sistemas Normativos Indígenas 2025-2026: municipios del régimen de partidos políticos",
+      "version": "consultado el 8 de diciembre de 2026",
+      "url": "https://www.ieepco.org.mx/fichas_sni/recur/mun_pp.php?anio=2025-2026",
+      "sha256": "e02414850f231c8391377c2a193351345f17660504e3d8b542c6947023dcd4b4"
+    },
+    "IEEPCO-SNI": {
+      "name": "IEEPCO, visor de fichas de Sistemas Normativos Indígenas 2025-2026: municipios del régimen de sistemas normativos",
+      "version": "consultado el 8 de diciembre de 2026",
+      "url": "https://www.ieepco.org.mx/fichas_sni/recur/generajson.php?anio=2025-2026",
+      "sha256": "d638e9efe957111c0ba1f1b578995d018f9a2df1055c90845fa4a534c08bb4e8"
+    },
+    "IEEPCO-CG-SNI-17-2025": {
+      "name": "IEEPCO, acuerdo IEEPCO-CG-SNI-17/2025, actualización del Catálogo de Municipios sujetos al Régimen de Sistemas Normativos Indígenas 2024-2025",
+      "version": "junio de 2025",
+      "url": "https://www.ieepco.org.mx/archivos/acuerdos/2025/IEEPCO_CG_SNI_17_2025.pdf",
+      "sha256": "058e30d298253caf4c044cfd24e46477329c42cf055ccbb8f70e00ed92ca299f"
+    },
+    "IEPC-CHIS": {
+      "name": "IEPC Chiapas, Convocatoria para integrar los consejos distritales y municipales electorales del Proceso Electoral Local Ordinario 2026-2027",
+      "version": "consultada el 8 de diciembre de 2026",
+      "url": "https://www.iepc-chiapas.org.mx/archivos/PELO2027/ODES2027/Convocatoria_2026-2027.pdf",
+      "sha256": "dc2c2d21a02ae343cc2fde4f02c3ab7d4bbe8c5fffe565362b0525ea6302fe54"
+    },
+    "IEM-CG-13-2026": {
+      "name": "Instituto Electoral de Michoacán, acuerdo IEM-CG-13/2026 (nota 1)",
+      "version": "febrero de 2026",
+      "url": "https://iem.org.mx/public/uploads/docs/20260219200150_6ad39a06-628b-4269-887d-2c76a5b57baf.pdf",
+      "sha256": "0bdb2f1bce8d6e4181af4fed9f53fe8484c03e98bf3772ac12a3416b06dff3a6"
+    },
+    "IEPC-GRO": {
+      "name": "IEPC Guerrero, Memoria de los procesos electivos municipales por sistemas normativos propios de Ayutla de los Libres y Ñuu Savi 2024",
+      "version": "consultada el 8 de diciembre de 2026",
+      "url": "https://www.iepcgro.mx/principal/uploads/publicaciones/revista/f96f5bea8b89a303/Memoria_PEA_municipales_SNP_Ayutla_NuuSavi_2024.pdf",
+      "sha256": "ca357d04ccb2f319dfd7cfd86b8b2a47b57309e8e5db867c0954e562047f302f"
+    },
+    "IMPEPAC-XOX": {
+      "name": "IMPEPAC, informe final de la elección de autoridades del Municipio Indígena de Xoxocotla, periodo 2025-2027",
+      "version": "octubre de 2024",
+      "url": "https://impepac.mx/wp-content/uploads/2024/10/INFORME_FINAL_ELECCI%C3%93N_XOXOCOTLA_2024_TS_OBS_CEE.pdf",
+      "sha256": "34e0c92bd274d1a5e9ed28bafb64d3d416929f3d90df23a46e60094904af19ea"
+    },
+    "IMPEPAC-HUE": {
+      "name": "IMPEPAC, informe final del proceso de elección de autoridades municipales del Municipio Indígena de Hueyapan, periodo 2025-2027",
+      "version": "octubre de 2024",
+      "url": "https://impepac.mx/wp-content/uploads/2024/10/INFORME%20FINAL%20SOBRE%20EL%20PROCESO%20DE%20ELECCI%C3%93N%20DE%20AUTORIDADES%20MUNICIPALES%20DEL%20MUN%20IND%20DE%20HUEYAPAN.pdf",
+      "sha256": "8ae532d14ff7ee7eb5b0169b2e08e5912c45017ea373ada6112f92606c1e3799"
+    },
+    "IMPEPAC-COA": {
+      "name": "IMPEPAC, informe de la elección de autoridades municipales de Coatetelco, periodo 2025-2027",
+      "version": "diciembre de 2024",
+      "url": "https://impepac.mx/wp-content/uploads/2024/12/02%20INFORME%20COATETELCO%20ELECCI%C3%93N%20DE%20AUTORIDADES%20FINAL.pdf",
+      "sha256": "439a06e7e7d8229dc90858637ec1f6599f1703cabf359bbad797fe15bface430"
+    }
+  },
+  "states": {
+    "Oaxaca": {
+      "text": "De 570 municipios, 152 eligen ayuntamiento por partidos políticos el 6 de junio. Los otros 418 eligen a sus autoridades por sistemas normativos indígenas, en asambleas con sus propias fechas: ahí no hay boleta de ayuntamiento, pero sí de diputación federal y local.",
+      "cite": [
+        [
+          "IEEPCO-PP",
+          "152 municipios del régimen de partidos políticos"
+        ],
+        [
+          "IEEPCO-SNI",
+          "418 municipios de sistemas normativos"
+        ],
+        [
+          "IEEPCO-CG-SNI-17-2025",
+          "catálogo 2024-2025"
+        ]
+      ],
+      "partidos": [
+        {
+          "clave_ieepco": "002",
+          "nombre": "ACATLAN DE PEREZ FIGUEROA"
+        },
+        {
+          "clave_ieepco": "005",
+          "nombre": "ASUNCION CUYOTEPEJI"
+        },
+        {
+          "clave_ieepco": "006",
+          "nombre": "ASUNCION IXTALTEPEC"
+        },
+        {
+          "clave_ieepco": "007",
+          "nombre": "ASUNCION NOCHIXTLAN"
+        },
+        {
+          "clave_ieepco": "008",
+          "nombre": "ASUNCION OCOTLAN"
+        },
+        {
+          "clave_ieepco": "011",
+          "nombre": "AYOTZINTEPEC"
+        },
+        {
+          "clave_ieepco": "012",
+          "nombre": "EL BARRIO DE LA SOLEDAD"
+        },
+        {
+          "clave_ieepco": "015",
+          "nombre": "CHAHUITES"
+        },
+        {
+          "clave_ieepco": "016",
+          "nombre": "CHALCATONGO DE HIDALGO"
+        },
+        {
+          "clave_ieepco": "017",
+          "nombre": "CIENEGA DE ZIMATLAN"
+        },
+        {
+          "clave_ieepco": "024",
+          "nombre": "COSOLAPA"
+        },
+        {
+          "clave_ieepco": "026",
+          "nombre": "CUILAPAM DE GUERRERO"
+        },
+        {
+          "clave_ieepco": "028",
+          "nombre": "HEROICA CIUDAD DE EJUTLA DE CRESPO"
+        },
+        {
+          "clave_ieepco": "030",
+          "nombre": "EL ESPINAL"
+        },
+        {
+          "clave_ieepco": "031",
+          "nombre": "FRESNILLO DE TRUJANO"
+        },
+        {
+          "clave_ieepco": "032",
+          "nombre": "GUADALUPE DE RAMIREZ"
+        },
+        {
+          "clave_ieepco": "037",
+          "nombre": "HEROICA CIUDAD DE HUAJUAPAN DE LEON"
+        },
+        {
+          "clave_ieepco": "038",
+          "nombre": "HUAUTEPEC"
+        },
+        {
+          "clave_ieepco": "039",
+          "nombre": "HUAUTLA DE JIMENEZ"
+        },
+        {
+          "clave_ieepco": "041",
+          "nombre": "CIUDAD IXTEPEC"
+        },
+        {
+          "clave_ieepco": "043",
+          "nombre": "HEROICA CIUDAD DE JUCHITAN DE ZARAGOZA"
+        },
+        {
+          "clave_ieepco": "044",
+          "nombre": "LOMA BONITA"
+        },
+        {
+          "clave_ieepco": "048",
+          "nombre": "MAGDALENA OCOTLAN"
+        },
+        {
+          "clave_ieepco": "051",
+          "nombre": "MAGDALENA TEQUISISTLAN"
+        },
+        {
+          "clave_ieepco": "052",
+          "nombre": "MAGDALENA TLACOTEPEC"
+        },
+        {
+          "clave_ieepco": "055",
+          "nombre": "MARISCALA DE JUAREZ"
+        },
+        {
+          "clave_ieepco": "056",
+          "nombre": "MARTIRES DE TACUBAYA"
+        },
+        {
+          "clave_ieepco": "057",
+          "nombre": "MATIAS ROMERO AVENDAÑO"
+        },
+        {
+          "clave_ieepco": "059",
+          "nombre": "MIAHUATLAN DE PORFIRIO DIAZ"
+        },
+        {
+          "clave_ieepco": "066",
+          "nombre": "OAXACA DE JUAREZ"
+        },
+        {
+          "clave_ieepco": "067",
+          "nombre": "OCOTLAN DE MORELOS"
+        },
+        {
+          "clave_ieepco": "069",
+          "nombre": "PINOTEPA DE DON LUIS"
+        },
+        {
+          "clave_ieepco": "071",
+          "nombre": "PUTLA VILLA DE GUERRERO"
+        },
+        {
+          "clave_ieepco": "072",
+          "nombre": "REFORMA DE PINEDA"
+        },
+        {
+          "clave_ieepco": "076",
+          "nombre": "SALINA CRUZ"
+        },
+        {
+          "clave_ieepco": "077",
+          "nombre": "SAN AGUSTIN AMATENGO"
+        },
+        {
+          "clave_ieepco": "078",
+          "nombre": "SAN AGUSTIN ATENANGO"
+        },
+        {
+          "clave_ieepco": "085",
+          "nombre": "SAN ANDRES CABECERA NUEVA"
+        },
+        {
+          "clave_ieepco": "086",
+          "nombre": "SAN ANDRES DINICUITI"
+        },
+        {
+          "clave_ieepco": "087",
+          "nombre": "SAN ANDRES HUAXPALTEPEC"
+        },
+        {
+          "clave_ieepco": "099",
+          "nombre": "SAN ANDRES ZAUTLA"
+        },
+        {
+          "clave_ieepco": "100",
+          "nombre": "SAN ANTONINO CASTILLO VELASCO"
+        },
+        {
+          "clave_ieepco": "115",
+          "nombre": "SAN BARTOLOME AYAUTLA"
+        },
+        {
+          "clave_ieepco": "121",
+          "nombre": "SAN BLAS ATEMPA"
+        },
+        {
+          "clave_ieepco": "127",
+          "nombre": "SAN DIONISIO DEL MAR"
+        },
+        {
+          "clave_ieepco": "131",
+          "nombre": "SAN FELIPE JALAPA DE DIAZ"
+        },
+        {
+          "clave_ieepco": "133",
+          "nombre": "SAN FELIPE USILA"
+        },
+        {
+          "clave_ieepco": "138",
+          "nombre": "SAN FRANCISCO DEL MAR"
+        },
+        {
+          "clave_ieepco": "140",
+          "nombre": "SAN FRANCISCO IXHUATAN"
+        },
+        {
+          "clave_ieepco": "147",
+          "nombre": "SAN FRANCISCO TELIXTLAHUACA"
+        },
+        {
+          "clave_ieepco": "154",
+          "nombre": "SAN JACINTO AMILPAS"
+        },
+        {
+          "clave_ieepco": "157",
+          "nombre": "SAN JERONIMO SILACAYOAPILLA"
+        },
+        {
+          "clave_ieepco": "164",
+          "nombre": "SAN JOSE CHILTEPEC"
+        },
+        {
+          "clave_ieepco": "166",
+          "nombre": "SAN JOSE ESTANCIA GRANDE"
+        },
+        {
+          "clave_ieepco": "167",
+          "nombre": "SAN JOSE INDEPENDENCIA"
+        },
+        {
+          "clave_ieepco": "170",
+          "nombre": "SAN JOSE TENANGO"
+        },
+        {
+          "clave_ieepco": "175",
+          "nombre": "SAN JUAN BAUTISTA CUICATLAN"
+        },
+        {
+          "clave_ieepco": "178",
+          "nombre": "SAN JUAN BAUTISTA LO DE SOTO"
+        },
+        {
+          "clave_ieepco": "179",
+          "nombre": "SAN JUAN BAUTISTA SUCHITEPEC"
+        },
+        {
+          "clave_ieepco": "181",
+          "nombre": "SAN JUAN BAUTISTA TLACOATZINTEPEC"
+        },
+        {
+          "clave_ieepco": "182",
+          "nombre": "SAN JUAN BAUTISTA TUXTEPEC"
+        },
+        {
+          "clave_ieepco": "183",
+          "nombre": "SAN JUAN BAUTISTA VALLE NACIONAL"
+        },
+        {
+          "clave_ieepco": "184",
+          "nombre": "SAN JUAN CACAHUATEPEC"
+        },
+        {
+          "clave_ieepco": "189",
+          "nombre": "SAN JUAN COATZOSPAM"
+        },
+        {
+          "clave_ieepco": "190",
+          "nombre": "SAN JUAN COLORADO"
+        },
+        {
+          "clave_ieepco": "199",
+          "nombre": "SAN JUAN GUICHICOVI"
+        },
+        {
+          "clave_ieepco": "200",
+          "nombre": "SAN JUAN IHUALTEPEC"
+        },
+        {
+          "clave_ieepco": "225",
+          "nombre": "SAN LORENZO"
+        },
+        {
+          "clave_ieepco": "232",
+          "nombre": "SAN LUCAS OJITLAN"
+        },
+        {
+          "clave_ieepco": "237",
+          "nombre": "SAN MARCOS ARTEAGA"
+        },
+        {
+          "clave_ieepco": "245",
+          "nombre": "SAN MARTIN ZACATEPEC"
+        },
+        {
+          "clave_ieepco": "252",
+          "nombre": "SAN MATEO RIO HONDO"
+        },
+        {
+          "clave_ieepco": "258",
+          "nombre": "SAN MIGUEL AHUEHUETITLAN"
+        },
+        {
+          "clave_ieepco": "260",
+          "nombre": "SAN MIGUEL AMATITLAN"
+        },
+        {
+          "clave_ieepco": "276",
+          "nombre": "SAN MIGUEL SOYALTEPEC"
+        },
+        {
+          "clave_ieepco": "283",
+          "nombre": "SAN MIGUEL TLACAMAMA"
+        },
+        {
+          "clave_ieepco": "288",
+          "nombre": "SAN NICOLAS HIDALGO"
+        },
+        {
+          "clave_ieepco": "292",
+          "nombre": "SAN PABLO HUITZO"
+        },
+        {
+          "clave_ieepco": "293",
+          "nombre": "SAN PABLO HUIXTEPEC"
+        },
+        {
+          "clave_ieepco": "296",
+          "nombre": "SAN PABLO VILLA DE MITLA"
+        },
+        {
+          "clave_ieepco": "298",
+          "nombre": "SAN PEDRO AMUZGOS"
+        },
+        {
+          "clave_ieepco": "300",
+          "nombre": "SAN PEDRO ATOYAC"
+        },
+        {
+          "clave_ieepco": "303",
+          "nombre": "SAN PEDRO COMITANCILLO"
+        },
+        {
+          "clave_ieepco": "305",
+          "nombre": "SAN PEDRO HUAMELULA"
+        },
+        {
+          "clave_ieepco": "306",
+          "nombre": "SAN PEDRO HUILOTEPEC"
+        },
+        {
+          "clave_ieepco": "307",
+          "nombre": "SAN PEDRO IXCATLAN"
+        },
+        {
+          "clave_ieepco": "310",
+          "nombre": "SAN PEDRO JICAYAN"
+        },
+        {
+          "clave_ieepco": "316",
+          "nombre": "SAN PEDRO MIXTEPEC"
+        },
+        {
+          "clave_ieepco": "322",
+          "nombre": "SAN PEDRO POCHUTLA"
+        },
+        {
+          "clave_ieepco": "325",
+          "nombre": "SAN PEDRO TAPANATEPEC"
+        },
+        {
+          "clave_ieepco": "332",
+          "nombre": "VILLA DE TUTUTEPEC DE MELCHOR OCAMPO"
+        },
+        {
+          "clave_ieepco": "334",
+          "nombre": "SAN PEDRO Y SAN PABLO TEPOSCOLULA"
+        },
+        {
+          "clave_ieepco": "342",
+          "nombre": "SAN SEBASTIAN IXCAPA"
+        },
+        {
+          "clave_ieepco": "360",
+          "nombre": "SANTA ANA ZEGACHE"
+        },
+        {
+          "clave_ieepco": "364",
+          "nombre": "SANTA CATARINA JUQUILA"
+        },
+        {
+          "clave_ieepco": "376",
+          "nombre": "SANTA CRUZ AMILPAS"
+        },
+        {
+          "clave_ieepco": "378",
+          "nombre": "SANTA CRUZ ITUNDUJIA"
+        },
+        {
+          "clave_ieepco": "382",
+          "nombre": "SANTA CRUZ TACACHE DE MINA"
+        },
+        {
+          "clave_ieepco": "386",
+          "nombre": "SANTA CRUZ XOXOCOTLAN"
+        },
+        {
+          "clave_ieepco": "388",
+          "nombre": "SANTA GERTRUDIS"
+        },
+        {
+          "clave_ieepco": "392",
+          "nombre": "SANTA LUCIA DEL CAMINO"
+        },
+        {
+          "clave_ieepco": "407",
+          "nombre": "SANTA MARIA CORTIJO"
+        },
+        {
+          "clave_ieepco": "414",
+          "nombre": "SANTA MARIA HUATULCO"
+        },
+        {
+          "clave_ieepco": "415",
+          "nombre": "SANTA MARIA HUAZOLOTITLAN"
+        },
+        {
+          "clave_ieepco": "416",
+          "nombre": "SANTA MARIA IPALAPA"
+        },
+        {
+          "clave_ieepco": "418",
+          "nombre": "SANTA MARIA JACATEPEC"
+        },
+        {
+          "clave_ieepco": "419",
+          "nombre": "SANTA MARIA JALAPA DEL MARQUES"
+        },
+        {
+          "clave_ieepco": "422",
+          "nombre": "SANTA MARIA MIXTEQUILLA"
+        },
+        {
+          "clave_ieepco": "427",
+          "nombre": "SANTA MARIA PETAPA"
+        },
+        {
+          "clave_ieepco": "432",
+          "nombre": "SANTA MARIA TECOMAVACA"
+        },
+        {
+          "clave_ieepco": "435",
+          "nombre": "SANTA MARIA TEOPOXCO"
+        },
+        {
+          "clave_ieepco": "437",
+          "nombre": "SANTA MARIA TEXCATITLAN"
+        },
+        {
+          "clave_ieepco": "440",
+          "nombre": "SANTA MARIA TONAMECA"
+        },
+        {
+          "clave_ieepco": "442",
+          "nombre": "SANTA MARIA XADANI"
+        },
+        {
+          "clave_ieepco": "448",
+          "nombre": "SANTA MARIA ZACATEPEC"
+        },
+        {
+          "clave_ieepco": "456",
+          "nombre": "SANTIAGO AYUQUILILLA"
+        },
+        {
+          "clave_ieepco": "457",
+          "nombre": "SANTIAGO CACALOXTEPEC"
+        },
+        {
+          "clave_ieepco": "459",
+          "nombre": "VILLA DE SANTIAGO CHAZUMBA"
+        },
+        {
+          "clave_ieepco": "463",
+          "nombre": "SANTIAGO HUAJOLOTITLAN"
+        },
+        {
+          "clave_ieepco": "468",
+          "nombre": "SANTIAGO JAMILTEPEC"
+        },
+        {
+          "clave_ieepco": "470",
+          "nombre": "SANTIAGO JUXTLAHUACA"
+        },
+        {
+          "clave_ieepco": "473",
+          "nombre": "SANTIAGO LAOLLAGA"
+        },
+        {
+          "clave_ieepco": "475",
+          "nombre": "SANTIAGO LLANO GRANDE"
+        },
+        {
+          "clave_ieepco": "481",
+          "nombre": "SANTIAGO NILTEPEC"
+        },
+        {
+          "clave_ieepco": "484",
+          "nombre": "SANTIAGO PINOTEPA NACIONAL"
+        },
+        {
+          "clave_ieepco": "485",
+          "nombre": "SANTIAGO SUCHILQUITONGO"
+        },
+        {
+          "clave_ieepco": "486",
+          "nombre": "SANTIAGO TAMAZOLA"
+        },
+        {
+          "clave_ieepco": "487",
+          "nombre": "SANTIAGO TAPEXTLA"
+        },
+        {
+          "clave_ieepco": "490",
+          "nombre": "SANTIAGO TETEPEC"
+        },
+        {
+          "clave_ieepco": "506",
+          "nombre": "SANTO DOMINGO ARMENTA"
+        },
+        {
+          "clave_ieepco": "507",
+          "nombre": "SANTO DOMINGO CHIHUITAN"
+        },
+        {
+          "clave_ieepco": "509",
+          "nombre": "SANTO DOMINGO INGENIO"
+        },
+        {
+          "clave_ieepco": "513",
+          "nombre": "SANTO DOMINGO PETAPA"
+        },
+        {
+          "clave_ieepco": "515",
+          "nombre": "SANTO DOMINGO TEHUANTEPEC"
+        },
+        {
+          "clave_ieepco": "520",
+          "nombre": "SANTO DOMINGO TONALA"
+        },
+        {
+          "clave_ieepco": "525",
+          "nombre": "SANTO DOMINGO ZANATEPEC"
+        },
+        {
+          "clave_ieepco": "534",
+          "nombre": "SILACAYOAPAM"
+        },
+        {
+          "clave_ieepco": "536",
+          "nombre": "VILLA SOLA DE VEGA"
+        },
+        {
+          "clave_ieepco": "537",
+          "nombre": "SOLEDAD ETLA"
+        },
+        {
+          "clave_ieepco": "539",
+          "nombre": "VILLA DE TAMAZULAPAM DEL PROGRESO"
+        },
+        {
+          "clave_ieepco": "543",
+          "nombre": "VILLA TEJUPAM DE LA UNION"
+        },
+        {
+          "clave_ieepco": "545",
+          "nombre": "TEOTITLAN DE FLORES MAGON"
+        },
+        {
+          "clave_ieepco": "549",
+          "nombre": "HEROICA VILLA TEZOATLAN DE SEGURA Y LUNA, CUNA DE LA INDEPENDENCIA DE OAXACA"
+        },
+        {
+          "clave_ieepco": "550",
+          "nombre": "TLACOLULA DE MATAMOROS"
+        },
+        {
+          "clave_ieepco": "553",
+          "nombre": "HEROICA CIUDAD DE TLAXIACO"
+        },
+        {
+          "clave_ieepco": "555",
+          "nombre": "TRINIDAD ZAACHILA"
+        },
+        {
+          "clave_ieepco": "557",
+          "nombre": "UNION HIDALGO"
+        },
+        {
+          "clave_ieepco": "558",
+          "nombre": "VALERIO TRUJANO"
+        },
+        {
+          "clave_ieepco": "560",
+          "nombre": "VILLA DE ETLA"
+        },
+        {
+          "clave_ieepco": "566",
+          "nombre": "VILLA DE ZAACHILA"
+        },
+        {
+          "clave_ieepco": "568",
+          "nombre": "ZAPOTITLAN LAGUNAS"
+        },
+        {
+          "clave_ieepco": "570",
+          "nombre": "ZIMATLAN DE ALVAREZ"
+        }
+      ]
+    },
+    "Chiapas": {
+      "sin_boleta": [
+        {
+          "nombre": "Oxchuc",
+          "text": "Elige a sus autoridades municipales por usos y costumbres desde la consulta validada en 2019; el IEPC no instala consejo municipal electoral ahí.",
+          "cite": [
+            [
+              "IEPC-CHIS",
+              "excepciones a los 123 consejos municipales (acuerdo IEPC/CG-A/002/2019)"
+            ]
+          ]
+        },
+        {
+          "nombre": "Belisario Domínguez",
+          "text": "El IEPC no instala consejo municipal electoral ahí por la sentencia de la Suprema Corte sobre los límites entre Chiapas y Oaxaca (controversia constitucional 121/2012).",
+          "cite": [
+            [
+              "IEPC-CHIS",
+              "excepciones a los 123 consejos municipales"
+            ]
+          ]
+        }
+      ]
+    },
+    "Michoacán": {
+      "sin_boleta": [
+        {
+          "nombre": "Cherán",
+          "text": "Su ayuntamiento se rige por su sistema normativo interno de usos y costumbres.",
+          "cite": [
+            [
+              "IEM-CG-13-2026",
+              "nota 1"
+            ]
+          ]
+        }
+      ]
+    },
+    "Guerrero": {
+      "sin_boleta": [
+        {
+          "nombre": "Ayutla de los Libres",
+          "text": "Elige a su gobierno municipal por su sistema normativo propio (usos y costumbres).",
+          "cite": [
+            [
+              "IEPC-GRO",
+              "capítulo II"
+            ]
+          ]
+        },
+        {
+          "nombre": "Ñuu Savi",
+          "text": "Elige a su ayuntamiento por su sistema normativo propio desde el acuerdo 108/SE/04-11-2023 del IEPC Guerrero.",
+          "cite": [
+            [
+              "IEPC-GRO",
+              "capítulo sobre Ñuu Savi"
+            ]
+          ]
+        }
+      ]
+    },
+    "Morelos": {
+      "sin_boleta": [
+        {
+          "nombre": "Xoxocotla",
+          "text": "Municipio indígena que elige a sus autoridades por su sistema normativo interno; las actuales son del periodo 2025-2027.",
+          "cite": [
+            [
+              "IMPEPAC-XOX",
+              "informe final"
+            ]
+          ]
+        },
+        {
+          "nombre": "Hueyapan",
+          "text": "Municipio indígena que elige a sus autoridades por su sistema normativo interno; las actuales son del periodo 2025-2027.",
+          "cite": [
+            [
+              "IMPEPAC-HUE",
+              "informe final"
+            ]
+          ]
+        },
+        {
+          "nombre": "Coatetelco",
+          "text": "Municipio indígena que elige a sus autoridades por usos y costumbres; las actuales son del periodo 2025-2027.",
+          "cite": [
+            [
+              "IMPEPAC-COA",
+              "informe"
+            ]
+          ]
+        }
+      ]
+    }
+  }
+}
