@@ -77,14 +77,14 @@
 .etapa { margin-top: var(--s-6); max-width: 900px; }
 .etapa h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
 .etapa-what { margin-top: var(--s-2); font-size: 1.1rem; color: var(--ink-2); max-width: 64ch; }
-.etapa-layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(300px, 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
+.etapa-layers { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
 .etapa-layer { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--s-4) var(--s-5); }
 .etapa-layer h3 { margin: 0 0 var(--s-2); font: 800 0.95rem/1.2 var(--f-display); color: var(--ink-2); }
 .etapa-layer .when { margin: 0 0 var(--s-2); font: 850 1.25rem/1.2 var(--f-display); color: var(--ink); }
 .etapa-layer p { margin: 0 0 var(--s-2); }
 .cite { display: block; font-size: 0.82rem; color: var(--ink-3); }
 
-.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
 .colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
 .colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
 .colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
@@ -93,6 +93,12 @@
   .band, .station .sign > .iso-top, .station .sign > .iso-fill, .etapas button, .layer-switch button { transition: none; }
 }
 @media (max-width: 520px) {
+  /* En el teléfono las etapas van en dos columnas, completas, sin desplazarse de lado. */
+  .etapas { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; padding: var(--s-2) 0 var(--s-1); }
+  .etapas button { width: 100%; min-width: 0; height: 100%; padding: 9px 10px; }
+  .etapas .n { font-size: 1.1rem; }
+  .etapas .t { font-size: 0.9rem; }
+  .etapas .d { display: none; }
   .camino-wrap { padding: var(--s-3); }
   .camino { margin: 0 calc(var(--s-3) * -1); }
   .etapa-layer { padding: var(--s-3) var(--s-4); }

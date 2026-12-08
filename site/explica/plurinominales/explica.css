@@ -137,7 +137,7 @@
 .cite { display: block; font-size: 0.85rem; color: var(--ink-3); margin-top: 4px; }
 .note { color: var(--ink-2); font-size: 0.98rem; padding-top: var(--s-4); border-top: 1px solid var(--line); }
 
-.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(260px, 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); }
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); }
 .colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
 .colophon p { font-size: 0.92rem; color: var(--ink-2); margin: 0; }
 
@@ -164,4 +164,10 @@
   .crowd { gap: var(--s-4) var(--s-5); }
   .crowd-figs { grid-template-columns: repeat(10, 19px); gap: 4px 3px; }
   .crowd .figurita { width: 19px; }
+}
+@media (max-width: 380px) {
+  .table-scroll { padding: var(--s-1); }
+  .seats table { font-size: 0.8rem; }
+  .seats th, .seats td { padding: 7px 2px; }
+  .seats thead th { font-size: 0.7rem; }
 }

@@ -139,7 +139,7 @@
 #derechos li { break-inside: avoid; }
 .nota { margin-top: var(--s-4); font-size: 0.95rem; color: var(--ink-2); max-width: 70ch; }
 
-.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(280px, 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
 .colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
 .colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
 .colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
@@ -155,6 +155,13 @@
   .boleta-mini { display: block; }
 }
 @media (max-width: 520px) {
+  /* En el teléfono los pasos van en dos columnas, completos, sin desplazarse de lado. */
+  .pasos { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); overflow: visible; padding: 0 0 var(--s-3); }
+  .pasos button { width: 100%; height: 100%; border-radius: 16px; padding: 8px 10px 8px 8px; font-size: 0.88rem; text-align: left; }
+  .pasos .n { flex: none; }
+  #derechos ul { columns: 1; }
+  .paso-bar { display: grid; grid-template-columns: 1fr 1.3fr 1fr; gap: 6px; }
+  .paso-bar .nav-btn { padding: 10px 6px; font-size: 0.88rem; }
   .casilla-wrap { padding: var(--s-3); }
   .casilla { margin: 0 calc(var(--s-3) * -1); }
   .cuadros { grid-template-columns: repeat(2, 1fr); }

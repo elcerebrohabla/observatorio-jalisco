@@ -16,6 +16,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «¿Cómo voto el 6 de junio?»: maqueta de una casilla por la que una figurita recorre los seis pasos (fila, credencial, boletas, mampara, urnas y tinta), boleta de práctica con partidos ficticios que dice si un voto es válido o nulo y por qué artículo, y lo que hay que saber ese día: qué llevar y horario, dónde votar y casillas especiales, derechos en la casilla y voto desde el extranjero. LGIPE vigente (última reforma DOF 02-06-2026) y Código Electoral de Jalisco (D-058).
 
 ### Diseño
+- Adaptación completa a teléfonos: menú de hamburguesa por debajo de 820 px; las etapas del calendario y los pasos de la casilla van en dos columnas en lugar de cortarse en una fila; los cuadros de fuentes y fichas ya no se salen a 320 px; la tabla de plurinominales cabe sin desplazarse.
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.
 
 ### Seguridad y calidad

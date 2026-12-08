@@ -62,7 +62,7 @@ function nav({ base, active }) {
     if (p.ready) return `<li><a href="${base}${p.href}"${p.id === active ? ' aria-current="page"' : ""}>${esc(p.short)}</a></li>`;
     return `<li><span class="is-soon">${esc(p.short)} <small>pronto</small></span></li>`;
   }).join("");
-  return `<nav class="pieces-nav" aria-label="Piezas del Observatorio"><ul>${items}</ul></nav>`;
+  return `<nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><ul>${items}</ul></nav>`;
 }
 
 /** Armazón común: cabecera con marca y piezas, contenido y pie con la firma. */
@@ -84,8 +84,9 @@ ${css.map((c) => `<link rel="stylesheet" href="${c}">`).join("\n")}
 <body>
 ${CONTRACT}
 ${draft ? `<!-- BORRADOR: ${esc(draft)} -->\n` : ""}${SPRITE}
-<header class="site-head">
+<header class="site-head" data-menu>
   <a class="brand" href="${base}">${figurita("brand-fig")}<span>Observatorio <b>electoral</b></span></a>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" hidden><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menú</span></button>
   ${nav({ base, active })}
 </header>
 ${body}
@@ -93,7 +94,7 @@ ${body}
   <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
   <p><a href="${base}sobre.html">Quién hace esto</a> · <a href="${base}correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
 </footer>
-${scripts.map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
+${[`${base}assets/js/menu.mjs`, ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
 </body>
 </html>
 `;

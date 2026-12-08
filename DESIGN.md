@@ -199,11 +199,11 @@ Los valores de modo oscuro (suelo #17152a, superficie #221f39, funciones algo m�
 
 ## Layout
 
-Columna única centrada de 1040 px como máximo, con margen lateral `clamp(16px, 4vw, 40px)`; los explicadores se estrechan a 820 px y la prosa a 760 px. La cabecera es una fila flexible: marca a la izquierda, píldoras de piezas a la derecha con scroll horizontal oculto si no caben.
+Columna única centrada de 1040 px como máximo, con margen lateral `clamp(16px, 4vw, 40px)`; los explicadores se estrechan a 820 px y la prosa a 760 px. La cabecera es una fila flexible: marca a la izquierda, píldoras de piezas a la derecha. Por debajo de 820 px las píldoras se esconden tras un botón «Menú» en píldora (hamburguesa de tres rayas que se vuelve X); al abrirlo, la lista baja a todo lo ancho como una tarjeta de renglones de 48 px, con «aquí estás» en la pieza actual. Se cierra con Escape, al tocar fuera o al ensanchar la pantalla; sin JavaScript la lista se ve completa (`site/assets/js/menu.mjs`).
 
-La portada pone texto y hemiciclo lado a lado (columnas 1 : 1.05, 32 px de separación, centrados en vertical); por debajo de 820 px se apilan y las píldoras se alinean a la izquierda. En un explicador la figura va enseguida de la pregunta y la entrada, dentro de una sola tarjeta con relleno `clamp(16px, 4vw, 28px)`; luego la tabla, los pasos y el colofón (retícula `auto-fit` de 260 px mínimo).
+La portada pone texto y hemiciclo lado a lado (columnas 1 : 1.05, 32 px de separación, centrados en vertical); por debajo de 820 px se apilan y las píldoras se alinean a la izquierda. En un explicador la figura va enseguida de la pregunta y la entrada, dentro de una sola tarjeta con relleno `clamp(16px, 4vw, 28px)`; luego la tabla, los pasos y el colofón (retícula `auto-fit` de 260 a 300 px mínimo, que nunca rebasa el ancho disponible: `minmax(min(280px, 100%), 1fr)`).
 
-Por debajo de 520 px: la lista de piezas aprieta su separación a 4 px y su relleno a 16 px, la barra baja de 56 a 48 px, la tabla usa nombres cortos y el deslizador pasa a dos columnas. Desde 600 px la multitud de figuritas crece de 15 a 19 px y de 8 a 10 por renglón.
+Nada se corta ni se desplaza de lado a 320 px. Por debajo de 520 px las filas de fichas (etapas del calendario, pasos de la casilla) pasan a dos columnas completas en lugar de desplazarse de lado. Por debajo de 520 px: la lista de piezas aprieta su separación a 4 px y su relleno a 16 px, la barra baja de 56 a 48 px, la tabla usa nombres cortos y el deslizador pasa a dos columnas. Desde 600 px la multitud de figuritas crece de 15 a 19 px y de 8 a 10 por renglón.
 
 Ritmo de espaciado en la escala s-1 a s-8 (4 a 72 px): s-4/s-5 dentro de tarjetas, s-7 entre secciones, s-8 al final de la página.
 
