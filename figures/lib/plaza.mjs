@@ -12,8 +12,8 @@ export const PIECES = [
     blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y cuánto ganan, con la ley en la mano." },
   { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario", href: "explica/calendario/", ready: true,
     blurb: "Una figurita camina por el camino del proceso electoral hasta el día de hoy: precampañas, campañas, jornada, cómputos y toma de posesión, con las fechas oficiales." },
-  { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar",
-    blurb: "Qué llevar, cómo marcar la boleta y qué hace válido o nulo tu voto." },
+  { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar", href: "explica/como-votar/", ready: true,
+    blurb: "Una figurita recorre la casilla de la fila a la tinta, y una boleta de práctica te dice si tu voto vale o es nulo, con el artículo de la ley." },
 ];
 
 export const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";

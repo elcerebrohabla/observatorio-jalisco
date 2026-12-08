@@ -1,0 +1,629 @@
+{
+  "updated": "2026-12-07",
+  "sources": {
+    "LGIPE": {
+      "name": "Ley General de Instituciones y Procedimientos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf",
+      "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80"
+    },
+    "CEJ": {
+      "name": "Código Electoral del Estado de Jalisco",
+      "version": "versión del Congreso del Estado con fecha 30-09-26",
+      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm",
+      "sha256": "d5995386576d698d1d69bfbc519dadb3bb3da28642616709f35c762f8cebbbee"
+    },
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    },
+    "INE-2027": {
+      "name": "INE, Proceso Electoral Concurrente 2026-2027: cargos por entidad",
+      "version": "página consultada el 7 de diciembre de 2026",
+      "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/"
+    }
+  },
+  "steps": [
+    {
+      "id": "fila",
+      "name": "Llega y fórmate",
+      "text": "Se vota en el orden en que se llega a la mesa. La casilla recibe votos desde las 8:00 y cierra a las 18:00. Si a las 18:00 ya estás en la fila, votas: la casilla cierra cuando vota la última persona formada a esa hora.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 278, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 273, párr. 6"
+        ],
+        [
+          "LGIPE",
+          "art. 285"
+        ]
+      ]
+    },
+    {
+      "id": "credencial",
+      "name": "Muestra tu credencial",
+      "text": "Das tu credencial para votar a la mesa directiva y te buscan en la lista nominal de la casilla. También vota quien trae una resolución del Tribunal Electoral que le reconoce ese derecho aunque no aparezca en la lista o no tenga credencial.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 278, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 279, párr. 1"
+        ]
+      ]
+    },
+    {
+      "id": "boletas",
+      "name": "Recibe tus boletas",
+      "text": "La presidencia de la mesa te da una boleta por cada elección. Si un partido lo pide, un representante puede firmar o sellar las boletas; si alguna no trae firma ni sello, tu voto vale igual.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 279, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 273, párr. 3"
+        ]
+      ],
+      "jalisco": {
+        "text": "En Jalisco, en 2027, se vota en tres elecciones: diputación federal, diputación local y ayuntamiento, cada una con su boleta y su urna.",
+        "cite": [
+          [
+            "INE-2027",
+            "cargos por entidad: Jalisco"
+          ],
+          [
+            "LGIPE",
+            "art. 279, párrs. 1 y 3"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mampara",
+      "name": "Marca en secreto",
+      "text": "Pasas a la mampara, que por fuera dice «El voto es libre y secreto». Ahí marcas el cuadro del partido o candidatura que quieres, o escribes el nombre de una candidatura no registrada. Si no sabes leer o no puedes marcar, te puede acompañar una persona de tu confianza.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 253, párr. 7"
+        ],
+        [
+          "LGIPE",
+          "art. 279, párrs. 1 y 2"
+        ]
+      ]
+    },
+    {
+      "id": "urnas",
+      "name": "Dobla y deposita",
+      "text": "Doblas cada boleta y la metes en la urna de su elección. Si una boleta cae en la urna de otra elección, al contar se separa y se cuenta donde corresponde.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 279, párr. 3"
+        ],
+        [
+          "LGIPE",
+          "art. 292"
+        ]
+      ]
+    },
+    {
+      "id": "tinta",
+      "name": "Tinta y credencial",
+      "text": "La secretaría anota «votó» en la lista nominal, marca tu credencial, te pone líquido indeleble en el pulgar derecho y te devuelve la credencial. Listo.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 279, párr. 4"
+        ]
+      ]
+    }
+  ],
+  "mesa": {
+    "text": "La mesa directiva la forman personas que viven en la sección, no partidos: una presidencia, una secretaría, dos escrutadores y tres suplentes. Cuando hay elección federal y local el mismo día se instala una sola casilla para ambas, con una secretaría y un escrutador más para la elección local. En 2027 las 32 entidades tienen elección local, así que en todo el país la casilla es única.",
+    "cite": [
+      [
+        "LGIPE",
+        "art. 81, párr. 1"
+      ],
+      [
+        "LGIPE",
+        "art. 82, párrs. 1 y 2"
+      ],
+      [
+        "LGIPE",
+        "art. 83, párr. 1, inciso a)"
+      ],
+      [
+        "INE-2027",
+        "cargos por entidad"
+      ]
+    ]
+  },
+  "boleta": {
+    "title": "Diputación (boleta de práctica)",
+    "parties": [
+      {
+        "id": "A",
+        "name": "Partido A"
+      },
+      {
+        "id": "B",
+        "name": "Partido B"
+      },
+      {
+        "id": "C",
+        "name": "Partido C"
+      },
+      {
+        "id": "D",
+        "name": "Partido D"
+      },
+      {
+        "id": "E",
+        "name": "Partido E"
+      },
+      {
+        "id": "I",
+        "name": "Candidatura independiente",
+        "independent": true
+      }
+    ],
+    "coalitions": [
+      {
+        "id": "BC",
+        "name": "Coalición B y C",
+        "members": [
+          "B",
+          "C"
+        ]
+      }
+    ],
+    "outcomes": {
+      "empty": {
+        "verdict": "nulo",
+        "title": "Nulo: no marcaste ningún cuadro",
+        "text": "Una boleta que entra a la urna sin ningún cuadro marcado cuenta como voto nulo.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 288, párr. 2, inciso a)"
+          ]
+        ]
+      },
+      "valid": {
+        "verdict": "válido",
+        "title": "Válido para {name}",
+        "text": "Una marca en un solo cuadro es un voto válido para ese partido. Cómo califica la mesa una marca poco clara lo fijan los criterios del INE, que este sitio todavía no tiene con documento.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 291, párr. 1, inciso a)"
+          ]
+        ]
+      },
+      "independent": {
+        "verdict": "válido",
+        "title": "Válido para la candidatura independiente",
+        "text": "Una marca en el solo cuadro de una candidatura independiente es un voto válido para ella.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 436, párr. 1"
+          ],
+          [
+            "CEJ",
+            "art. 744"
+          ]
+        ]
+      },
+      "coalition": {
+        "verdict": "válido",
+        "title": "Válido para la candidatura de la {name}",
+        "text": "Si marcas dos o más partidos que van en la misma coalición, el voto cuenta para su candidatura común y en el acta se anota por separado.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 288, párr. 3"
+          ],
+          [
+            "LGIPE",
+            "art. 290, párr. 2"
+          ],
+          [
+            "CEJ",
+            "art. 305"
+          ]
+        ]
+      },
+      "multi": {
+        "verdict": "nulo",
+        "title": "Nulo: marcaste partidos que no van juntos",
+        "text": "Marcar dos o más cuadros de partidos que no van en coalición anula el voto.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 288, párr. 2, inciso b)"
+          ],
+          [
+            "LGIPE",
+            "art. 291, párr. 1, inciso b)"
+          ]
+        ]
+      },
+      "writein": {
+        "verdict": "se cuenta aparte",
+        "title": "Candidatura no registrada",
+        "text": "Puedes escribir el nombre de alguien que no aparece en la boleta. Ese voto se anota en el acta por separado y no suma a ningún partido.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 279, párr. 1"
+          ],
+          [
+            "LGIPE",
+            "art. 291, párr. 1, inciso c)"
+          ]
+        ]
+      },
+      "mixed": {
+        "verdict": "la ley no lo dice expresamente",
+        "title": "Caso que la ley no menciona",
+        "text": "La ley no menciona de forma expresa qué pasa si marcas un cuadro y además escribes un nombre. Lo califica la mesa con los criterios del INE, que este sitio todavía no tiene con documento.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 291"
+          ]
+        ],
+        "gap": true
+      }
+    }
+  },
+  "topics": [
+    {
+      "id": "llevar",
+      "title": "Qué llevar y a qué hora",
+      "items": [
+        {
+          "text": "Tu credencial para votar. Es requisito para votar, junto con estar en el Registro Federal de Electores.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 9, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "Si tu credencial tiene un error en la sección pero apareces en la lista nominal de tu domicilio, te dejan votar.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 278, párrs. 2 y 3"
+            ]
+          ]
+        },
+        {
+          "text": "La mesa empieza a instalar la casilla a las 7:30. No se reciben votos antes de las 8:00.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 273, párrs. 2 y 6"
+            ]
+          ]
+        },
+        {
+          "text": "La votación cierra a las 18:00. Solo cierra antes si ya votó toda la lista nominal, y sigue abierta hasta que vote quien estaba formado a las 18:00.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 285"
+            ]
+          ]
+        },
+        {
+          "text": "El día de las elecciones federales es no laborable en todo el país.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 22, párr. 2"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "donde",
+      "title": "Dónde votar",
+      "items": [
+        {
+          "text": "Votas en la sección de tu domicilio. El número de sección viene en tu credencial.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 9, párr. 2"
+            ],
+            [
+              "LGIPE",
+              "art. 156, párr. 1, inciso b)"
+            ]
+          ]
+        },
+        {
+          "text": "Se instala una casilla por cada 750 electores o fracción de la sección. Si hay varias, quedan una junto a otra y la lista se divide por orden alfabético: busca la de tu apellido.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 253, párr. 3"
+            ]
+          ]
+        },
+        {
+          "text": "La lista con la ubicación de las casillas se publica a más tardar el 15 de abril de 2027, con una segunda publicación con ajustes entre el 15 y el 25 de mayo. Se pega en los lugares más concurridos del distrito y en los medios electrónicos del INE.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 256, párr. 1, incisos e) y f)"
+            ],
+            [
+              "LGIPE",
+              "art. 257, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "Las casillas no pueden estar en casas de servidores públicos de confianza ni de dirigentes o candidatos, ni en templos, locales de partidos o cantinas.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 255, párr. 1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "especial",
+      "title": "Si ese día estás lejos de tu sección",
+      "items": [
+        {
+          "text": "Puedes votar en una casilla especial. Cada distrito tiene hasta diez. Además de tu credencial, muestras el pulgar derecho para comprobar que no votaste en otra casilla.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 258, párrs. 1 y 3"
+            ],
+            [
+              "LGIPE",
+              "art. 284, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "En la elección federal de 2027 solo se eligen diputaciones. Si estás fuera de tu sección pero dentro de tu distrito, votas por diputación de mayoría y de representación proporcional.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 284, párr. 2, inciso a)"
+            ]
+          ]
+        },
+        {
+          "text": "Si estás fuera de tu distrito, sea en tu estado o en otro de tu misma circunscripción, solo votas por diputación de representación proporcional.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 284, párr. 2, incisos b) y c)"
+            ]
+          ]
+        },
+        {
+          "text": "Si estás fuera de tu circunscripción, la ley solo te da boletas de senaduría y de presidencia, que no se eligen en 2027: no hay boleta federal para ti.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 284, párr. 2, inciso d)"
+            ]
+          ]
+        },
+        {
+          "text": "Qué boletas locales te tocan en una casilla especial lo fijan los acuerdos del INE para la casilla única. Este sitio todavía no los tiene con documento.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 253, párr. 1"
+            ]
+          ],
+          "gap": true
+        }
+      ]
+    },
+    {
+      "id": "extranjero",
+      "title": "Si vives en el extranjero",
+      "items": [
+        {
+          "text": "La LGIPE prevé el voto desde el extranjero para presidencia, senadurías y, si la constitución del estado lo determina, gubernatura. Las diputaciones federales no están en esa lista, y en 2027 no se elige presidencia ni Senado: en la elección federal no hay voto desde el extranjero. Algunas leyes estatales lo amplían a otros cargos; Jalisco, por ejemplo, a diputaciones de representación proporcional.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 329, párr. 1"
+            ],
+            [
+              "CEJ",
+              "art. 7, párrs. 3 y 4"
+            ]
+          ]
+        },
+        {
+          "text": "Las 32 entidades tienen elección local en 2027 y diecisiete eligen gubernatura. Si vives fuera, pregunta al instituto electoral del estado de tu credencial si su constitución o su ley electoral te deja votar desde el extranjero.",
+          "cite": [
+            [
+              "INE-2027",
+              "cargos por entidad"
+            ],
+            [
+              "LGIPE",
+              "art. 329, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "Si la ley lo permite, se vota por correo, en módulos de embajadas o consulados o por internet, según lo que determine el INE.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 329, párr. 2"
+            ]
+          ]
+        },
+        {
+          "text": "Para votar desde el extranjero hay que pedir el registro en la lista de electores residentes en el extranjero. La LGIPE fija del 1 de septiembre al 15 de diciembre del año anterior a la elección para enviar la solicitud; lo enviado después no se tramita. Si los acuerdos del INE o del IEPC para 2027 fijan otros plazos, este sitio todavía no los tiene con documento.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 331, párrs. 1 y 5"
+            ]
+          ],
+          "gap": true
+        }
+      ],
+      "jalisco": [
+        {
+          "text": "Si eres de Jalisco y vives fuera del país, en 2027 puedes votar por las diputaciones locales de representación proporcional. Necesitas una credencial para votar registrada en Jalisco.",
+          "cite": [
+            [
+              "CEJ",
+              "art. 7, párrs. 3 y 4"
+            ]
+          ]
+        },
+        {
+          "text": "Cómo se recibe ese voto lo decide el Consejo General del IEPC, que puede convenir con el INE.",
+          "cite": [
+            [
+              "CEJ",
+              "art. 7, párr. 4"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "derechos",
+      "title": "Tus derechos en la casilla",
+      "items": [
+        {
+          "text": "Tu voto es libre, secreto, directo, personal e intransferible. Nadie puede presionarte ni obligarte a votar de una forma.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 7, párr. 2"
+            ]
+          ]
+        },
+        {
+          "text": "Votas sin discriminación por discapacidad, edad, origen, género, condición social o de salud, religión u opiniones.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 7, párr. 5"
+            ]
+          ]
+        },
+        {
+          "text": "Si no sabes leer o no puedes marcar la boleta, te puede acompañar una persona de tu confianza.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 279, párr. 2"
+            ]
+          ]
+        },
+        {
+          "text": "La presidencia de la mesa cuida el orden, el libre acceso y el secreto del voto. Puede pedir ayuda a la policía y retirar a quien altere la votación.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 280, párr. 1"
+            ],
+            [
+              "LGIPE",
+              "art. 281, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "No pueden entrar personas armadas, encapuchadas o intoxicadas. Policías, militares, dirigentes de partido, candidaturas y representantes populares solo entran a votar.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 280, párrs. 5 y 6"
+            ]
+          ]
+        },
+        {
+          "text": "Los partidos pueden tener representantes en la casilla. Miran y pueden entregar por escrito los incidentes, pero no pueden hacer el trabajo de la mesa.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 259, párr. 1"
+            ],
+            [
+              "LGIPE",
+              "art. 280, párrs. 3 y 4"
+            ],
+            [
+              "LGIPE",
+              "art. 282"
+            ]
+          ]
+        },
+        {
+          "text": "Quien integra la mesa vive en la sección, tiene credencial y no puede ser servidor público de confianza con mando superior ni tener cargo de dirección en un partido.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 83, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "Al cerrar, la misma mesa cuenta los votos ahí, en la casilla: boletas sobrantes, personas que votaron, votos por partido y votos nulos.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 288, párr. 1"
+            ],
+            [
+              "LGIPE",
+              "art. 290, párr. 1"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "En 2027 no hay elección de personas juzgadoras: la reforma constitucional del 2 de junio de 2026 la pasó a 2028.",
+      "cite": [
+        [
+          "CPEUM",
+          "transitorio segundo del decreto DOF 02-06-2026"
+        ]
+      ]
+    }
+  ]
+}

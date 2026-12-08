@@ -133,6 +133,24 @@ del INE, y de la página del INE; las de Jalisco, del calendario integral del IE
 fechas se copian, no se calculan; donde una etapa no tiene fecha de cierre (el fin del
 proceso local) se dice. La página aclara que cada estado tiene su propio calendario.
 
+**D-058 · Cuarta pieza: «¿Cómo voto el 6 de junio?», casilla y boleta de práctica** —
+2026-12-07 · Álvaro eligió la casilla con figurita y la boleta de práctica, los cuatro
+temas (qué llevar y horario, dónde votar, derechos en la casilla, voto desde el
+extranjero) y la descarga de la LGIPE; Claude, el método
+Una maqueta de casilla en el patio de una escuela: la figurita que vota (menta) recorre
+los seis pasos de los artículos 278, 279 y 285 de la LGIPE y la mesa la atienden seis figuritas lavanda
+(casilla única: en 2027 las 32 entidades tienen elección local, art. 82, párr. 2). La
+boleta de práctica usa cinco partidos ficticios, uno de ellos en coalición ficticia con
+otro, y una candidatura independiente; la calificación vive en
+`site/explica/como-votar/boleta.mjs`, probada contra los arts. 288, 290 y 291. Cuando
+la ley no resuelve un caso (marcar un cuadro y además escribir un nombre) la boleta lo
+dice en lugar de adivinar; los criterios del INE para votos dudosos, las boletas locales
+en casilla especial y los plazos de registro desde el extranjero que fijen el INE o el
+IEPC quedan como huecos declarados (la ley sí fija del 1 de septiembre al 15 de
+diciembre, art. 331). El voto desde el extranjero se explica solo para lo que aplica en 2027: nada
+en lo federal (art. 329) y diputaciones locales de representación proporcional en
+Jalisco (Código Electoral, art. 7).
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

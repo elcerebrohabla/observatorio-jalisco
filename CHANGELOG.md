@@ -13,6 +13,8 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 
 - «¿Cuándo pasa cada cosa?»: camino animado con nueve etapas, del arranque del proceso a la toma de posesión, con las fechas oficiales federales (Tribunal Electoral, INE) y de Jalisco (IEPC); una figurita camina hasta el día de hoy (D-057).
 
+- «¿Cómo voto el 6 de junio?»: maqueta de una casilla por la que una figurita recorre los seis pasos (fila, credencial, boletas, mampara, urnas y tinta), boleta de práctica con partidos ficticios que dice si un voto es válido o nulo y por qué artículo, y lo que hay que saber ese día: qué llevar y horario, dónde votar y casillas especiales, derechos en la casilla y voto desde el extranjero. LGIPE vigente (última reforma DOF 02-06-2026) y Código Electoral de Jalisco (D-058).
+
 ### Diseño
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.
 
