@@ -1,0 +1,413 @@
+{
+  "updated": "2026-12-08",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    }
+  },
+  "stops": {
+    "iniciativa": {
+      "name": "Quien propone"
+    },
+    "origen": {
+      "name": "Cámara de Diputados"
+    },
+    "congreso": {
+      "name": "Congreso de la Unión"
+    },
+    "revisora": {
+      "name": "Senado"
+    },
+    "ejecutivo": {
+      "name": "Presidencia"
+    },
+    "legislaturas": {
+      "name": "Congresos de los estados"
+    },
+    "dof": {
+      "name": "Diario Oficial"
+    }
+  },
+  "who": [
+    {
+      "text": "La presidenta o el presidente de la República.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71 fr. I"
+        ]
+      ]
+    },
+    {
+      "text": "Las diputadas, diputados, senadoras y senadores.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71 fr. II"
+        ]
+      ]
+    },
+    {
+      "text": "Los congresos de los estados y de la Ciudad de México.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71 fr. III"
+        ]
+      ]
+    },
+    {
+      "text": "La ciudadanía, si la firma al menos el 0.13 % de la lista nominal.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71 fr. IV"
+        ]
+      ]
+    }
+  ],
+  "routes": [
+    {
+      "id": "simple",
+      "name": "Sin cambios",
+      "lede": "El camino más corto: las dos cámaras aprueban el mismo texto y el Ejecutivo lo publica.",
+      "steps": [
+        {
+          "stop": "iniciativa",
+          "title": "Alguien presenta una iniciativa",
+          "text": "Una iniciativa es una propuesta de ley. En este ejemplo empieza en la Cámara de Diputados, pero puede empezar en cualquiera de las dos; las de impuestos, préstamos o reclutamiento de tropas siempre empiezan en Diputados.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71"
+            ],
+            [
+              "CPEUM",
+              "art. 72, apartado H"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "La primera cámara la estudia y la vota",
+          "text": "Pasa a una comisión, que prepara un dictamen; luego la discute y la vota el pleno. Las votaciones de una ley son nominales: queda registrado cómo votó cada quien.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado I"
+            ],
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ]
+        },
+        {
+          "stop": "revisora",
+          "title": "La otra cámara la revisa",
+          "text": "Si la primera cámara aprueba el proyecto, pasa a la otra para su discusión. Aquí la aprueba sin cambios.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado A"
+            ]
+          ]
+        },
+        {
+          "stop": "ejecutivo",
+          "title": "Llega al Ejecutivo",
+          "text": "Si no tiene observaciones, la publica de inmediato. Si en 30 días no la devuelve con observaciones, se considera aprobada.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartados A y B"
+            ]
+          ]
+        },
+        {
+          "stop": "dof",
+          "title": "Se publica en el Diario Oficial",
+          "text": "Al publicarse en el Diario Oficial de la Federación, la ley ya puede aplicarse. Si el Ejecutivo no la publica a tiempo, la manda publicar la presidencia de la cámara de origen.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "cambios",
+      "name": "La otra cámara la cambia",
+      "lede": "Cuando la cámara revisora modifica el proyecto, regresa a la de origen, pero solo para discutir los cambios.",
+      "steps": [
+        {
+          "stop": "iniciativa",
+          "title": "Alguien presenta una iniciativa",
+          "text": "La propuesta llega a la Cámara de Diputados.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "La primera cámara la aprueba",
+          "text": "La comisión dictamina y el pleno vota.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartados A e I"
+            ]
+          ]
+        },
+        {
+          "stop": "revisora",
+          "title": "La otra cámara la modifica",
+          "text": "El Senado aprueba el proyecto, pero cambia o agrega artículos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado E"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "Regresa solo por los cambios",
+          "text": "La cámara de origen discute únicamente lo que se modificó; no puede tocar los artículos ya aprobados por las dos. Si acepta los cambios por mayoría absoluta de los votos presentes, el proyecto completo pasa al Ejecutivo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado E"
+            ]
+          ]
+        },
+        {
+          "stop": "ejecutivo",
+          "title": "Llega al Ejecutivo",
+          "text": "Sin observaciones, la publica.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado A"
+            ]
+          ]
+        },
+        {
+          "stop": "dof",
+          "title": "Se publica en el Diario Oficial",
+          "text": "La ley entra al Diario Oficial de la Federación.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado B"
+            ]
+          ]
+        }
+      ],
+      "note": {
+        "text": "Si la cámara de origen rechaza los cambios y la revisora insiste, el proyecto espera al siguiente periodo de sesiones, salvo que ambas acuerden publicar solo lo que ya aprobaron.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 72, apartado E"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "veto",
+      "name": "El Ejecutivo la regresa",
+      "lede": "El Ejecutivo puede regresar una ley con observaciones. Para superarlo, cada cámara necesita dos terceras partes.",
+      "steps": [
+        {
+          "stop": "iniciativa",
+          "title": "Alguien presenta una iniciativa",
+          "text": "La propuesta llega a la Cámara de Diputados.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "La primera cámara la aprueba",
+          "text": "La comisión dictamina y el pleno vota.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartados A e I"
+            ]
+          ]
+        },
+        {
+          "stop": "revisora",
+          "title": "La otra cámara la aprueba",
+          "text": "El Senado la aprueba sin cambios y la manda al Ejecutivo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado A"
+            ]
+          ]
+        },
+        {
+          "stop": "ejecutivo",
+          "title": "El Ejecutivo la devuelve con observaciones",
+          "text": "La rechaza en todo o en parte y la regresa a la cámara de origen con sus observaciones. A esto se le suele llamar veto.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "La primera cámara la confirma",
+          "text": "Para seguir adelante necesita dos terceras partes del total de votos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ]
+        },
+        {
+          "stop": "revisora",
+          "title": "La otra cámara también la confirma",
+          "text": "Con la misma mayoría de dos terceras partes, el proyecto ya es ley.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ]
+        },
+        {
+          "stop": "ejecutivo",
+          "title": "Vuelve al Ejecutivo para promulgarse",
+          "text": "Ahora debe promulgarla.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ]
+        },
+        {
+          "stop": "dof",
+          "title": "Se publica en el Diario Oficial",
+          "text": "Si el Ejecutivo no la publica en el plazo, la manda publicar la presidencia de la cámara de origen.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado B"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "constitucion",
+      "name": "Reforma a la Constitución",
+      "lede": "Cambiar la Constitución pide más: dos terceras partes en el Congreso y la aprobación de la mayoría de los congresos de los estados.",
+      "steps": [
+        {
+          "stop": "iniciativa",
+          "title": "Alguien presenta una reforma constitucional",
+          "text": "Una reforma a la Constitución no puede presentarse como iniciativa preferente del Ejecutivo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71"
+            ]
+          ]
+        },
+        {
+          "stop": "origen",
+          "title": "Una cámara la aprueba con dos terceras partes",
+          "text": "Se requieren las dos terceras partes de las personas presentes.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 135"
+            ]
+          ]
+        },
+        {
+          "stop": "revisora",
+          "title": "La otra cámara, también con dos terceras partes",
+          "text": "El Congreso de la Unión debe acordarla con esa mayoría.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 135"
+            ]
+          ]
+        },
+        {
+          "stop": "legislaturas",
+          "title": "La aprueban los congresos de los estados",
+          "text": "Necesita la aprobación de la mayoría de los 32 congresos locales (los 31 estados y la Ciudad de México): al menos 17.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 135"
+            ]
+          ],
+          "approve": 17
+        },
+        {
+          "stop": "congreso",
+          "title": "El Congreso cuenta los votos y declara aprobada la reforma",
+          "text": "El Congreso de la Unión o, en sus recesos, la Comisión Permanente hace el cómputo de los votos de los congresos y la declaratoria.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 135"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "El Ejecutivo puede marcar hasta dos iniciativas como preferentes al abrir cada periodo de sesiones; cada cámara debe votarlas en 30 días.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71"
+        ]
+      ]
+    },
+    {
+      "text": "El presupuesto federal no sigue este camino: lo aprueba sola la Cámara de Diputados, cada año, a más tardar el 15 de noviembre.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 74 fr. IV"
+        ]
+      ]
+    },
+    {
+      "text": "Una iniciativa rechazada en la cámara donde empezó no puede volver a presentarse en las sesiones de ese año.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 72, apartado G"
+        ]
+      ]
+    }
+  ]
+}

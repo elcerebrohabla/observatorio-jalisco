@@ -31,3 +31,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Cómo se reparte el poder (`config/poderes/`)
 `poderes.json`: las nueve casillas de poderes por niveles de gobierno, con artículo de la CPEUM por afirmación (texto vigente con reformas al DOF del 7 de octubre de 2026, consultado el 7 de diciembre de 2026, SHA-256 en el archivo). Solo lo que la Constitución federal establece para todos los estados y municipios.
+
+## Cómo se hace una ley (`config/leyes/`)
+`leyes.json`: quién puede proponer, los pasos de cuatro caminos de un proyecto y otras reglas, con artículo de la CPEUM (arts. 71, 72, 74 y 135; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo).

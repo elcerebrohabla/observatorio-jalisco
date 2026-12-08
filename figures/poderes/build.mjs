@@ -89,7 +89,7 @@ const html = page({
   <aside class="serie-next" aria-label="Lo que sigue en la serie">
     <h2>Lo que sigue en «Cómo funciona México»</h2>
     <ul>
-      <li><b>Cómo se hace una ley</b>, de la iniciativa al Diario Oficial <small>pronto</small></li>
+      <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
       <li><b>El Poder Judicial</b>, quién lo elige y qué resuelve <small>pronto</small></li>
       <li><b>Los órganos autónomos</b>, que no dependen de ningún poder <small>pronto</small></li>
     </ul>

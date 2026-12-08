@@ -19,6 +19,8 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 
 - Serie «Cómo funciona México», pieza 1: «¿Cómo se reparte el poder?», maqueta de tres poderes por tres niveles de gobierno; cada casilla dice quién la integra, qué hace y a quién vigila, con artículo de la Constitución (D-060).
 
+- «Cómo funciona México», pieza 2: «¿Cómo se hace una ley?», una figurita lleva un proyecto por las dos cámaras, el Ejecutivo y el Diario Oficial en cuatro caminos (sin cambios, con cambios, con veto y reforma constitucional), con el artículo de la Constitución en cada paso (D-061).
+
 ### Diseño
 - Adaptación completa a teléfonos: menú de hamburguesa por debajo de 820 px; las etapas del calendario y los pasos de la casilla van en dos columnas en lugar de cortarse en una fila; los cuadros de fuentes y fichas ya no se salen a 320 px; la tabla de plurinominales cabe sin desplazarse.
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.

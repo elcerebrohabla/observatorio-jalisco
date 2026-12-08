@@ -178,6 +178,16 @@ Constitución federal establece para todos; las constituciones estatales no se r
 municipio no divide su poder en tres: la casilla del Judicial municipal queda vacía y la
 página lo explica. Sigue: cómo se hace una ley, Poder Judicial y órganos autónomos.
 
+**D-061 · «Cómo funciona México» 2: «¿Cómo se hace una ley?»** — 2026-12-08 · Álvaro
+pidió seguir con la serie; Claude, el método
+Una maqueta con el atril de la iniciativa, la Cámara de Diputados, el Senado, la
+Presidencia, la imprenta del Diario Oficial y 32 congresos locales sin nombre. Una figurita
+lleva el proyecto por cuatro caminos de los artículos 71, 72 y 135 de la Constitución: sin
+cambios, con cambios en la cámara revisora, con veto y reforma constitucional (en esta, 17
+congresos locales se encienden en un orden fijo y salteado, para no sugerir estados). Los
+trámites internos de cada cámara, que fijan la ley orgánica y los reglamentos, no se
+describen. Los edificios se comparten con la pieza 1 en `figures/lib/edificios.mjs`.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
