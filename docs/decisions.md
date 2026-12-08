@@ -167,6 +167,17 @@ secciones del INE; su servidor de cartografía no respondía el 8 de diciembre d
 página lo declara. Cuando llegue, el cruce de municipios se hace por nombre, porque las
 claves del IEEPCO no son las del INE, y se comprueba contra el conteo de presidencias del INE.
 
+**D-060 · Serie «Cómo funciona México»; primera pieza: «¿Cómo se reparte el poder?»** —
+2026-12-08 · Álvaro pidió una sección que explique el sistema político y eligió los temas
+(poderes y niveles, cómo se hace una ley, Poder Judicial y órganos autónomos), la retícula
+de tres por tres, el formato de serie y solo lo nacional; Claude, el método
+Una serie de piezas cortas que se construyen una a una. La primera es una maqueta de tres
+poderes por tres niveles de gobierno con una ficha por casilla: quién la integra, qué hace
+y a quién vigila (los contrapesos se iluminan en rosa sobre la maqueta). Solo lo que la
+Constitución federal establece para todos; las constituciones estatales no se resumen. El
+municipio no divide su poder en tres: la casilla del Judicial municipal queda vacía y la
+página lo explica. Sigue: cómo se hace una ley, Poder Judicial y órganos autónomos.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

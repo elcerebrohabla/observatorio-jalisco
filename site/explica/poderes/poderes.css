@@ -1,0 +1,120 @@
+/* «¿Cómo se reparte el poder?» · la retícula de poderes y niveles en el mundo «Explicación con
+   figuritas». El kit de anatomy pinta con sus variables, ancladas a la tinta y superficies
+   del sitio. Lo elegido se tiñe de lavanda; lo que vigila, de rosa; lo que no existe, punteado. */
+
+.poderes { max-width: 1040px; padding-top: var(--s-4); }
+.poderes > h1, .poderes > .lede { max-width: 760px; }
+.serie { margin: 0 0 var(--s-2); display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow); font: 800 0.85rem/1 var(--f-display); color: var(--ink-2); }
+.sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
+
+.ideas { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: var(--s-3); }
+.ideas li { padding: var(--s-3) var(--s-4); border-radius: 16px; background: color-mix(in srgb, var(--surface) 70%, transparent); font-size: 0.98rem; }
+
+.maqueta-wrap {
+  margin-top: var(--s-5); padding: clamp(14px, 3vw, 24px);
+  background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow);
+  --anatomy-page: var(--surface); --anatomy-card: var(--surface); --anatomy-paper: var(--surface);
+  --anatomy-face: var(--surface); --anatomy-top: var(--surface);
+  --anatomy-shade-0: color-mix(in srgb, var(--ink) 16%, var(--surface));
+  --anatomy-shade-1: color-mix(in srgb, var(--ink) 11%, var(--surface));
+  --anatomy-shade-2: color-mix(in srgb, var(--ink) 7%, var(--surface));
+  --anatomy-shade-3: color-mix(in srgb, var(--ink) 4%, var(--surface));
+  --anatomy-hi: var(--ink);
+  --anatomy-mid: color-mix(in srgb, var(--ink) 55%, var(--surface));
+  --anatomy-lo: color-mix(in srgb, var(--ink) 32%, var(--surface));
+  --anatomy-faint: color-mix(in srgb, var(--ink) 16%, var(--surface));
+  --anatomy-dot: var(--ink);
+  --anatomy-halo: var(--ink); --anatomy-halo-opacity: 0.18;
+  --anatomy-mono: var(--f-text);
+  color: var(--ink);
+}
+.maqueta svg { display: block; width: 100%; height: auto; }
+.band > .iso-top { fill: color-mix(in srgb, var(--ink) 6%, var(--surface)); }
+.engrave .iso-face-text { font-family: var(--f-display); font-weight: 800; letter-spacing: 0.06em; }
+.lot-empty { fill: none; stroke: color-mix(in srgb, var(--ink) 40%, var(--surface)); stroke-width: 1.2; stroke-dasharray: 3 3; }
+
+.obj { cursor: pointer; outline: none; }
+.obj .obj-body > .iso-fill, .obj .obj-body > .iso-top, .obj .obj-body > .iso-shade { transition: fill 0.35s var(--ease); }
+.obj:hover .obj-body > .iso-top { fill: color-mix(in srgb, var(--f-district) 22%, var(--surface)); }
+.obj.is-on .obj-body > .iso-fill { fill: color-mix(in srgb, var(--f-district) 28%, var(--surface)); }
+.obj.is-on .obj-body > .iso-top { fill: color-mix(in srgb, var(--f-district) 36%, var(--surface)); }
+.obj.is-on .obj-body > .iso-shade { fill: color-mix(in srgb, var(--f-district) 55%, var(--surface)); }
+.obj.is-check .obj-body > .iso-fill { fill: color-mix(in srgb, var(--f-pr) 18%, var(--surface)); }
+.obj.is-check .obj-body > .iso-top { fill: color-mix(in srgb, var(--f-pr) 26%, var(--surface)); }
+.obj.is-check .obj-body > .iso-shade { fill: color-mix(in srgb, var(--f-pr) 42%, var(--surface)); }
+.obj.is-empty.is-on .lot-empty { stroke: var(--f-district); stroke-width: 2; }
+.walker { pointer-events: none; }
+
+.leyenda { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-4); padding: 0; margin: var(--s-3) 0 0; font-size: 0.9rem; color: var(--ink-2); }
+.leyenda li { display: flex; align-items: center; gap: var(--s-2); }
+.key { display: inline-block; width: 14px; height: 14px; border-radius: 4px; }
+.key-on { background: color-mix(in srgb, var(--f-district) 55%, var(--surface)); }
+.key-check { background: color-mix(in srgb, var(--f-pr) 45%, var(--surface)); }
+.key-empty { border: 1.5px dashed var(--ink-3); }
+
+/* La retícula como tabla: también sirve para elegir sin tocar la maqueta. */
+.reticula { width: 100%; margin-top: var(--s-4); border-collapse: separate; border-spacing: 6px; table-layout: fixed; }
+.reticula th { font: 800 0.9rem/1.2 var(--f-display); color: var(--ink-2); text-align: left; padding: 4px; }
+.reticula thead th { text-align: center; }
+.reticula thead th:first-child { width: 22%; }
+.reticula th small { display: block; font: 400 0.75rem/1.2 var(--f-text); color: var(--ink-3); }
+.reticula td { padding: 0; }
+.reticula button {
+  width: 100%; min-height: 56px; padding: 8px; border-radius: 12px; border: 2px solid var(--line); background: var(--surface); color: var(--ink);
+  font: 700 0.86rem/1.2 var(--f-display); cursor: pointer; transition: border-color 0.2s var(--ease), background-color 0.2s var(--ease);
+}
+.reticula button:hover { border-color: var(--f-district); }
+.reticula button.is-empty { border-style: dashed; color: var(--ink-3); font-weight: 600; }
+.reticula button.is-check { background: color-mix(in srgb, var(--f-pr) 16%, var(--surface)); border-color: color-mix(in srgb, var(--f-pr) 60%, var(--surface)); }
+.reticula button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+
+/* Ficha */
+.ficha { margin-top: var(--s-6); max-width: 900px; }
+.ficha-tag { display: flex; gap: 6px; margin: 0 0 var(--s-2); }
+.ficha-tag span { padding: 5px 11px; border-radius: 999px; background: var(--surface); font: 800 0.8rem/1 var(--f-display); color: var(--ink-2); box-shadow: var(--shadow); }
+.ficha h2 { font-size: clamp(1.6rem, 1.2rem + 1.6vw, 2.4rem); }
+.ficha-note { margin-top: var(--s-2); max-width: 64ch; color: var(--ink-2); font-size: 1.05rem; }
+.ficha-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
+.fact { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--s-4) var(--s-5); }
+.fact h3 { margin: 0 0 var(--s-2); font: 800 1.05rem/1.2 var(--f-display); }
+.fact ul { margin: 0; padding-left: 1.1em; }
+.fact li { margin-bottom: var(--s-3); }
+.fact li::marker { color: var(--f-district); }
+.fact-checks { grid-column: 1 / -1; }
+.fact-checks li::marker { color: var(--f-pr); }
+.targets { display: flex; flex-wrap: wrap; gap: 6px; margin-top: 6px; }
+.target { font: 700 0.82rem/1.1 var(--f-display); padding: 6px 10px; border-radius: 999px; border: 2px solid color-mix(in srgb, var(--f-pr) 50%, var(--surface)); background: color-mix(in srgb, var(--f-pr) 12%, var(--surface)); color: var(--ink); cursor: pointer; }
+.target:hover { border-color: var(--f-pr); }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+
+.nota { margin-top: var(--s-5); color: var(--ink-2); max-width: 70ch; font-size: 0.95rem; }
+.serie-next { margin-top: var(--s-6); padding: var(--s-4) var(--s-5); border-radius: var(--radius); border: 2px dashed var(--line); max-width: 900px; }
+.serie-next h2 { font-size: 1.1rem; margin-bottom: var(--s-2); }
+.serie-next ul { margin: 0; padding-left: 1.1em; }
+.serie-next li { margin-bottom: var(--s-1); }
+.serie-next small { color: var(--ink-3); margin-left: 4px; }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .obj .obj-body > *, .reticula button { transition: none; }
+}
+@media (max-width: 520px) {
+  .maqueta-wrap { padding: var(--s-3); }
+  .maqueta { margin: 0 calc(var(--s-3) * -1); }
+  .reticula { border-spacing: 4px; }
+  .reticula thead th:first-child { width: 24%; }
+  .reticula th { font-size: 0.78rem; padding: 2px; }
+  .reticula th small { display: none; }
+  .reticula button { min-height: 52px; padding: 6px 4px; font-size: 0.74rem; border-radius: 10px; }
+  .fact { padding: var(--s-3) var(--s-4); }
+}
+@media (max-width: 360px) {
+  .reticula { border-spacing: 3px; }
+  .reticula thead th:first-child { width: 20%; }
+  .reticula th { font-size: 0.7rem; }
+  .reticula button { padding: 5px 2px; font-size: 0.66rem; hyphens: auto; overflow-wrap: anywhere; }
+}

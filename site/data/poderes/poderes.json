@@ -1,0 +1,594 @@
+{
+  "updated": "2026-12-08",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    }
+  },
+  "intro": [
+    {
+      "text": "Todo el poder público viene del pueblo y existe para su beneficio.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 39"
+        ]
+      ]
+    },
+    {
+      "text": "México es una república federal: los estados son libres en su régimen interior y se unen en una federación junto con la Ciudad de México.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 40"
+        ]
+      ]
+    },
+    {
+      "text": "El poder se divide en tres: uno hace las leyes (Legislativo), otro las ejecuta (Ejecutivo) y otro resuelve los conflictos (Judicial). Nunca pueden juntarse dos de ellos en una sola persona o grupo.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 49"
+        ],
+        [
+          "CPEUM",
+          "art. 116"
+        ]
+      ]
+    },
+    {
+      "text": "Lo que la Constitución no da expresamente a la federación les toca a los estados.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 124"
+        ]
+      ]
+    }
+  ],
+  "levels": [
+    {
+      "id": "federal",
+      "name": "Federal",
+      "short": "Todo el país"
+    },
+    {
+      "id": "estatal",
+      "name": "Estatal",
+      "short": "Tu estado"
+    },
+    {
+      "id": "municipal",
+      "name": "Municipal",
+      "short": "Tu municipio"
+    }
+  ],
+  "powers": [
+    {
+      "id": "ejecutivo",
+      "name": "Ejecutivo",
+      "verb": "ejecuta"
+    },
+    {
+      "id": "legislativo",
+      "name": "Legislativo",
+      "verb": "legisla"
+    },
+    {
+      "id": "judicial",
+      "name": "Judicial",
+      "verb": "juzga"
+    }
+  ],
+  "cells": {
+    "federal-ejecutivo": {
+      "title": "Presidencia de la República",
+      "short": "Presidencia",
+      "who": [
+        {
+          "text": "Una sola persona, electa por voto directo, que dura seis años, cuyo mandato puede revocarse y que nunca puede volver a ocupar el cargo.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 80, 81 y 83"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Promulga y hace cumplir las leyes que aprueba el Congreso.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 89 fr. I"
+            ]
+          ]
+        },
+        {
+          "text": "Nombra a las secretarías de Estado y dirige la administración federal.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 89 fr. II"
+            ]
+          ]
+        },
+        {
+          "text": "Dirige la política exterior y firma tratados, que luego aprueba el Senado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 89 fr. X"
+            ]
+          ]
+        },
+        {
+          "text": "Manda a las Fuerzas Armadas y a la Guardia Nacional.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 89 fr. VI"
+            ]
+          ]
+        },
+        {
+          "text": "Cada año propone el presupuesto federal a la Cámara de Diputados.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 74 fr. IV"
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "Puede regresar al Congreso, con observaciones, una ley que no comparte (veto).",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ],
+          "targets": [
+            "federal-legislativo"
+          ]
+        }
+      ]
+    },
+    "federal-legislativo": {
+      "title": "Congreso de la Unión",
+      "short": "Congreso de la Unión",
+      "who": [
+        {
+          "text": "Dos cámaras: la de Diputados, con 500 integrantes que se renuevan completos cada tres años, y el Senado, con 128.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 50, 51, 52 y 56"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Hace y cambia las leyes federales; un proyecto pasa por las dos cámaras.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72"
+            ]
+          ]
+        },
+        {
+          "text": "La Cámara de Diputados aprueba cada año el Presupuesto de Egresos de la Federación.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 74 fr. IV"
+            ]
+          ]
+        },
+        {
+          "text": "La Cámara de Diputados revisa cómo se gastó el dinero, con la Auditoría Superior de la Federación.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 74 fr. VI y 79"
+            ]
+          ]
+        },
+        {
+          "text": "El Senado aprueba los tratados internacionales.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 76 fr. I"
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "Puede superar el veto presidencial si dos terceras partes de cada cámara confirman la ley.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 72, apartado C"
+            ]
+          ],
+          "targets": [
+            "federal-ejecutivo"
+          ]
+        },
+        {
+          "text": "El Senado aprueba nombramientos del Ejecutivo, como embajadas y altos mandos militares.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 76 fr. II y 89 frs. III y IV"
+            ]
+          ],
+          "targets": [
+            "federal-ejecutivo"
+          ]
+        },
+        {
+          "text": "Puede llevar a juicio político a secretarías de Estado, ministras y ministros de la Corte, juezas y jueces, entre otros cargos.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 74 fr. V, 76 fr. VII y 110"
+            ]
+          ],
+          "targets": [
+            "federal-judicial"
+          ]
+        }
+      ]
+    },
+    "federal-judicial": {
+      "title": "Poder Judicial de la Federación",
+      "short": "Poder Judicial federal",
+      "who": [
+        {
+          "text": "La Suprema Corte, con nueve ministras y ministros; el Tribunal Electoral, y tribunales y juzgados federales.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 94"
+            ]
+          ]
+        },
+        {
+          "text": "Quienes los integran se eligen por voto directo de la ciudadanía.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 96"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Protege a las personas cuando una autoridad viola sus derechos humanos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 103 fr. I"
+            ]
+          ]
+        },
+        {
+          "text": "Resuelve los conflictos entre la federación, los estados y los municipios, y entre poderes.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. I"
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "La Suprema Corte puede invalidar una ley que contradice la Constitución, con al menos seis votos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. II"
+            ]
+          ],
+          "targets": [
+            "federal-legislativo",
+            "estatal-legislativo"
+          ]
+        },
+        {
+          "text": "Resuelve los conflictos entre el Ejecutivo y el Congreso.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. I, inciso c)"
+            ]
+          ],
+          "targets": [
+            "federal-ejecutivo",
+            "federal-legislativo"
+          ]
+        }
+      ]
+    },
+    "estatal-ejecutivo": {
+      "title": "Gubernatura",
+      "short": "Gubernatura",
+      "who": [
+        {
+          "text": "Una persona electa por voto directo, por no más de seis años; su mandato puede revocarse y nunca puede volver al cargo. En la Ciudad de México se llama Jefatura de Gobierno.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 116 fr. I y 122, apartado A, fr. III"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Encabeza el gobierno del estado; sus facultades las fija la constitución de cada estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116"
+            ]
+          ]
+        },
+        {
+          "text": "Envía cada año la cuenta pública al congreso del estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. II"
+            ]
+          ]
+        }
+      ],
+      "checks": []
+    },
+    "estatal-legislativo": {
+      "title": "Congreso del estado",
+      "short": "Congreso local",
+      "who": [
+        {
+          "text": "Diputaciones de distrito y plurinominales; cuántas depende de la población del estado, con un mínimo de 7, 9 u 11.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. II"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Hace las leyes del estado: todo lo que la Constitución no reserva a la federación.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 124"
+            ]
+          ]
+        },
+        {
+          "text": "Aprueba cada año el presupuesto del estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. II"
+            ]
+          ]
+        },
+        {
+          "text": "Revisa cómo gastan el estado y los municipios, con su entidad de fiscalización.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. II"
+            ]
+          ]
+        },
+        {
+          "text": "Expide las leyes municipales que enmarcan lo que puede reglamentar cada ayuntamiento.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. II"
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "Revisa la cuenta pública del gobierno del estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. II"
+            ]
+          ],
+          "targets": [
+            "estatal-ejecutivo"
+          ]
+        },
+        {
+          "text": "Con dos terceras partes de sus integrantes puede suspender un ayuntamiento o revocar el mandato de alguno de sus miembros, por causas graves y dándoles oportunidad de defenderse.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. I"
+            ]
+          ],
+          "targets": [
+            "municipal-ejecutivo",
+            "municipal-legislativo"
+          ]
+        }
+      ]
+    },
+    "estatal-judicial": {
+      "title": "Poder Judicial del estado",
+      "short": "Poder Judicial local",
+      "who": [
+        {
+          "text": "Los tribunales que establezca la constitución de cada estado. Sus magistradas, magistrados, juezas y jueces se eligen por voto directo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. III"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Resuelve los juicios que se rigen por las leyes del estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 116 fr. III"
+            ]
+          ]
+        }
+      ],
+      "checks": [
+        {
+          "text": "Si dos poderes del estado entran en conflicto, la Suprema Corte resuelve la controversia.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. I, inciso h)"
+            ]
+          ],
+          "targets": [
+            "estatal-ejecutivo",
+            "estatal-legislativo"
+          ]
+        }
+      ]
+    },
+    "municipal-ejecutivo": {
+      "title": "Presidencia municipal",
+      "short": "Presidencia municipal",
+      "who": [
+        {
+          "text": "Encabeza el ayuntamiento, que se elige por voto directo y gobierna el municipio sin autoridad intermedia con el estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. I"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "Presta los servicios del municipio: agua y drenaje, alumbrado, basura, mercados, panteones, rastro, calles y parques, y policía preventiva y tránsito.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. III"
+            ]
+          ]
+        },
+        {
+          "text": "Cobra el predial y recibe participaciones federales para la hacienda municipal.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. IV"
+            ]
+          ]
+        }
+      ],
+      "checks": []
+    },
+    "municipal-legislativo": {
+      "title": "Ayuntamiento: regidurías y sindicatura",
+      "short": "Regidurías y sindicatura",
+      "note": "En el municipio el poder no se divide en tres: lo ejerce el ayuntamiento completo, con la presidencia, la sindicatura y hasta quince regidurías.",
+      "who": [
+        {
+          "text": "Una sindicatura y hasta quince regidurías, que se eligen junto con la presidencia municipal.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. I"
+            ]
+          ]
+        }
+      ],
+      "does": [
+        {
+          "text": "No hace leyes: aprueba bandos de policía y gobierno y reglamentos, dentro de las leyes municipales del estado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. II"
+            ]
+          ]
+        },
+        {
+          "text": "Algunas decisiones sobre el patrimonio del municipio necesitan dos terceras partes del ayuntamiento.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. II, inciso b)"
+            ]
+          ]
+        }
+      ],
+      "checks": []
+    },
+    "municipal-judicial": {
+      "title": "No hay poder judicial municipal",
+      "short": "No existe",
+      "empty": true,
+      "who": [],
+      "does": [
+        {
+          "text": "Los municipios no tienen tribunales propios. Las leyes del estado pueden crear órganos para resolver los conflictos entre la administración municipal y la gente.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 115 fr. II, inciso a)"
+            ]
+          ]
+        },
+        {
+          "text": "Un conflicto entre un municipio y su estado o la federación lo resuelve la Suprema Corte.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. I, incisos b) e i)"
+            ]
+          ]
+        }
+      ],
+      "checks": []
+    }
+  },
+  "note_cdmx": {
+    "text": "La Ciudad de México también divide su poder en tres. En lugar de municipios tiene alcaldías.",
+    "cite": [
+      [
+        "CPEUM",
+        "art. 122, apartado A, frs. I y VI"
+      ]
+    ]
+  }
+}
