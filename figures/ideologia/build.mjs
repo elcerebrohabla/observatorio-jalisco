@@ -40,7 +40,7 @@ const html = page({
     <h2>Antes de empezar</h2>
     <ul>
       <li><b>No es una recomendación de voto.</b> No te decimos qué partido se parece más a ti: los puntos se ven en el mapa y tú sacas tus conclusiones.</li>
-      <li><b>Dos ejes no alcanzan para describir a nadie.</b> Son una forma de ordenar ideas, no una etiqueta.</li>
+      <li><b>Dos ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
       <li><b>Tus respuestas no salen de tu teléfono.</b> No se guardan ni se envían a ningún lado.</li>
     </ul>
   </aside>
