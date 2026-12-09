@@ -8,7 +8,7 @@ Sitio estático de educación cívica rumbo a la elección del **6 de junio de 2
 Votantes que quieren entender antes de decidir; llegan desde un enlace, casi siempre en el teléfono, y no dominan la jerga electoral. Público secundario: maestros, periodistas y organizaciones civiles que usan las piezas para explicar.
 
 ## Fuera de alcance
-Resultados electorales por sección o por territorio, mapas de quién ganó, encuestas, pronósticos, comparación de propuestas, fichas propias de candidatos o textos que describan a un partido. Excepción acotada (D-052): la composición oficial de la Cámara por partido en elecciones pasadas, solo nacional y con las cifras del INE, para ilustrar la regla de plurinominales.
+Resultados electorales por sección o por territorio, mapas de quién ganó, encuestas, pronósticos, comparación de propuestas, fichas propias de candidatos o textos que describan a un partido. Excepciones acotadas: la composición oficial de la Cámara por partido en elecciones pasadas, solo nacional y con las cifras del INE, para ilustrar la regla de plurinominales (D-052); y la ubicación de los partidos con registro nacional en dos ejes en «¿Dónde te ubicas en política?», solo con Chapel Hill y sus propios documentos calificados con rúbrica y citas, sin recomendar voto (D-062).
 
 ## Reglas de credibilidad (no negociables)
 1. **Neutralidad.** Mismo trato y mismos criterios para todos los partidos. Nunca se recomienda un voto. Los ejemplos usan partidos ficticios; los partidos reales aparecen solo con cifras oficiales, en el orden del documento oficial y sin colores propios (D-050, D-052).

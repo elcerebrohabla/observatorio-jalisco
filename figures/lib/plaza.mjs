@@ -18,6 +18,8 @@ export const PIECES = [
     blurb: "Primera pieza de «Cómo funciona México»: los tres poderes en la federación, los estados y los municipios. Toca un edificio y mira qué hace, quién lo integra y a quién vigila." },
   { id: "leyes", title: "¿Cómo se hace una ley?", short: "Cómo se hace una ley", href: "explica/leyes/", ready: true,
     blurb: "Segunda pieza de «Cómo funciona México»: sigue a la figurita que lleva un proyecto por las dos cámaras y el Ejecutivo hasta el Diario Oficial, con cambios, veto o reforma constitucional." },
+  { id: "ideologia", title: "¿Dónde te ubicas en política?", short: "Dónde te ubicas", href: "explica/ideologia/", ready: true,
+    blurb: "Contesta 20 afirmaciones y mira dónde quedas en el eje económico y el social, junto a los partidos según tres fuentes: especialistas, sus documentos básicos y sus plataformas. No es una recomendación de voto." },
 ];
 
 export const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";

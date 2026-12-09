@@ -21,6 +21,9 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 
 - «Cómo funciona México», pieza 2: «¿Cómo se hace una ley?», una figurita lleva un proyecto por las dos cámaras, el Ejecutivo y el Diario Oficial en cuatro caminos (sin cambios, con cambios, con veto y reforma constitucional), con el artículo de la Constitución en cada paso (D-061).
 
+- «¿Dónde te ubicas en política?»: 20 afirmaciones ubican a la persona en un eje económico y uno social, junto a los ocho partidos con registro nacional según tres fuentes separadas: Chapel Hill América Latina 2020, sus documentos básicos y sus plataformas 2024, calificados con una rúbrica pública y una cita textual por calificación (D-062).
+- El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
+
 ### Diseño
 - Adaptación completa a teléfonos: menú de hamburguesa por debajo de 820 px; las etapas del calendario y los pasos de la casilla van en dos columnas en lugar de cortarse en una fila; los cuadros de fuentes y fichas ya no se salen a 320 px; la tabla de plurinominales cabe sin desplazarse.
 - Identidad propia «Explicación con figuritas» (D-054): figuritas que se acomodan en la Cámara, suelo lavanda, Gabarito y Atkinson Hyperlegible. Reemplaza el aspecto de papel y tinta. Sistema documentado en `DESIGN.md`.

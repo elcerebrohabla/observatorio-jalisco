@@ -1,4 +1,4 @@
-// Menú de hamburguesa para pantallas angostas. Sin JavaScript, el menú se ve como lista;
+// Menú de hamburguesa mientras las piezas no quepan en una fila (hasta 1180 px). Sin JavaScript, el menú se ve como lista;
 // con él, la cabecera queda en data-menu="closed" y el botón lo abre y lo cierra. Se
 // cierra con Escape, al tocar fuera o al cambiar a una pantalla ancha.
 
@@ -19,5 +19,5 @@ if (head && btn && nav) {
     if (e.key === "Escape" && head.dataset.menu === "open") { set(false); btn.focus(); }
   });
   document.addEventListener("click", (e) => { if (head.dataset.menu === "open" && !head.contains(e.target)) set(false); });
-  matchMedia("(min-width: 821px)").addEventListener("change", (e) => { if (e.matches) set(false); });
+  matchMedia("(min-width: 1181px)").addEventListener("change", (e) => { if (e.matches) set(false); });
 }

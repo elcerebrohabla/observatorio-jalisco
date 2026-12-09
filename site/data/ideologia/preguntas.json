@@ -1,0 +1,50 @@
+{
+  "updated": "2026-12-09",
+  "scale": {
+    "answers": [
+      { "id": "md", "label": "Muy en desacuerdo", "value": 0 },
+      { "id": "d", "label": "En desacuerdo", "value": 0.25 },
+      { "id": "n", "label": "Ni de acuerdo ni en desacuerdo", "value": 0.5 },
+      { "id": "a", "label": "De acuerdo", "value": 0.75 },
+      { "id": "ma", "label": "Muy de acuerdo", "value": 1 }
+    ],
+    "note": "Cada respuesta se convierte a un punto de 0 a 10 en el eje de la pregunta: si estar de acuerdo lleva al extremo 10, «muy de acuerdo» vale 10; si lleva al extremo 0, vale 0. La posición en cada eje es el promedio de sus preguntas contestadas."
+  },
+  "axes": {
+    "econ": { "name": "Económico", "low": "Izquierda: el Estado tiene un papel activo en la economía", "high": "Derecha: un papel más reducido del Estado", "ches": "lrecon" },
+    "social": { "name": "Social", "low": "Libertario: más libertades personales y nuevos derechos", "high": "Tradicional: orden, tradición y autoridad moral del Estado", "ches": "galtan" }
+  },
+  "rubric": {
+    "values": [0, 2.5, 5, 7.5, 10],
+    "rules": [
+      "Se califica solo lo que el documento dice por escrito. No se usa lo que el partido haya hecho, votado o declarado fuera del documento.",
+      "Cada calificación lleva una cita textual del documento y su página. Sin cita no hay calificación.",
+      "Si el documento no toca el tema, la pregunta queda sin calificar. No se adivina.",
+      "10 o 0 solo si el documento toma la postura de forma explícita y central; 7.5 o 2.5 si la toma con matices o de paso; 5 si mezcla las dos posturas o se declara neutral.",
+      "Las mismas reglas y las mismas preguntas para todos los partidos."
+    ],
+    "min_items": 3
+  },
+  "questions": [
+    { "id": "e1", "axis": "econ", "ches": "redistribution", "agree_to": 0, "text": "El gobierno debe reducir la diferencia entre ricos y pobres, aunque eso signifique cobrar más impuestos a quienes más ganan.", "low": "Favorece claramente redistribuir el ingreso, por ejemplo con impuestos progresivos o transferencias a quienes menos tienen.", "high": "Rechaza la redistribución o defiende que la desigualdad se resuelve solo con crecimiento y mercado." },
+    { "id": "e2", "axis": "econ", "ches": "redistribution", "agree_to": 10, "text": "Los programas sociales que dan dinero directo a las personas deberían reducirse.", "low": "Defiende ampliar o garantizar las transferencias y programas sociales universales.", "high": "Propone reducir, condicionar o focalizar al mínimo las transferencias." },
+    { "id": "e3", "axis": "econ", "ches": "spendvtax", "agree_to": 10, "text": "Es mejor bajar los impuestos aunque haya menos dinero para los servicios públicos.", "low": "Prioriza mejorar o ampliar los servicios públicos aunque requiera más recaudación.", "high": "Prioriza bajar impuestos o reducir el gasto público." },
+    { "id": "e4", "axis": "econ", "ches": "spendvtax", "agree_to": 0, "text": "El Estado debería gastar más en salud y educación públicas, aunque tenga que recaudar más.", "low": "Pide más gasto público en salud y educación como responsabilidad del Estado.", "high": "Prefiere que salud y educación dependan más del sector privado o de la elección individual." },
+    { "id": "e5", "axis": "econ", "ches": "deregulation", "agree_to": 10, "text": "Las empresas deberían operar con menos reglas y trámites del gobierno.", "low": "Defiende regular los mercados y a las empresas.", "high": "Defiende desregular, simplificar o reducir la intervención en los mercados." },
+    { "id": "e6", "axis": "econ", "ches": "deregulation", "agree_to": 0, "text": "El gobierno debe intervenir en los precios de los productos básicos cuando suben demasiado.", "low": "Acepta controles o intervención del Estado en precios y abasto.", "high": "Rechaza intervenir precios; prefiere que los fije el mercado." },
+    { "id": "e7", "axis": "econ", "ches": "lrecon", "agree_to": 0, "text": "El petróleo y la electricidad deben estar principalmente en manos del Estado.", "low": "Defiende la propiedad o rectoría pública de la energía y los sectores estratégicos.", "high": "Defiende abrir la energía y los sectores estratégicos a la inversión privada y la competencia." },
+    { "id": "e8", "axis": "econ", "ches": "lrecon", "agree_to": 10, "text": "La inversión privada debería participar más en servicios como el agua, la energía o las carreteras.", "low": "Rechaza privatizar o concesionar servicios públicos.", "high": "Promueve concesiones, asociaciones público-privadas o privatización de servicios." },
+    { "id": "e9", "axis": "econ", "ches": "lrecon", "agree_to": 10, "text": "La economía crece mejor cuando el gobierno interviene lo menos posible.", "low": "Asigna al Estado un papel rector y activo en la economía.", "high": "Asigna al Estado un papel mínimo y deja la conducción al mercado." },
+    { "id": "s1", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "Las parejas del mismo sexo deben tener los mismos derechos que cualquier pareja, incluidos el matrimonio y la adopción.", "low": "Reconoce el matrimonio igualitario y los derechos de las personas LGBT+.", "high": "Defiende el matrimonio solo entre hombre y mujer o rechaza esos derechos." },
+    { "id": "s2", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "Interrumpir un embarazo en las primeras semanas debe ser legal.", "low": "Defiende el derecho a decidir o la despenalización del aborto.", "high": "Defiende la vida desde la concepción o rechaza el aborto." },
+    { "id": "s3", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "La ley debe obligar a que mujeres y hombres ocupen por igual los cargos públicos.", "low": "Promueve la paridad y la igualdad de género con medidas obligatorias.", "high": "Rechaza las cuotas o medidas obligatorias de paridad." },
+    { "id": "s4", "axis": "social", "ches": "religious_principles", "agree_to": 10, "text": "Los valores religiosos deben orientar las leyes del país.", "low": "Defiende el Estado laico y separa la religión de las leyes.", "high": "Propone que principios religiosos o una moral trascendente guíen la política." },
+    { "id": "s5", "axis": "social", "ches": "religious_principles", "agree_to": 0, "text": "Las iglesias no deben intervenir en las decisiones del gobierno.", "low": "Rechaza la intervención de las iglesias en el gobierno.", "high": "Valora un papel público de las iglesias o de la fe en las decisiones de gobierno." },
+    { "id": "s6", "axis": "social", "ches": "crime", "agree_to": 0, "text": "La mejor forma de reducir la delincuencia es atender sus causas: empleo, educación y oportunidades.", "low": "Atribuye la inseguridad a causas sociales y propone atenderlas.", "high": "Propone sobre todo castigo, penas más altas y mano firme." },
+    { "id": "s7", "axis": "social", "ches": "crime", "agree_to": 10, "text": "Se necesitan penas más duras y más presencia de las fuerzas armadas para combatir el crimen.", "low": "Rechaza endurecer penas o militarizar la seguridad.", "high": "Propone penas más duras o mayor participación de las fuerzas armadas." },
+    { "id": "s8", "axis": "social", "ches": "ethnic_minorities", "agree_to": 0, "text": "Los pueblos indígenas y afromexicanos deben tener más derechos propios, como decidir sobre sus territorios.", "low": "Promueve ampliar la autonomía y los derechos de los pueblos indígenas y afromexicanos.", "high": "Rechaza derechos diferenciados para estos pueblos." },
+    { "id": "s9", "axis": "social", "ches": "environment", "agree_to": 0, "text": "Hay que proteger el medio ambiente aunque eso frene el crecimiento económico.", "low": "Pone la protección ambiental por encima del crecimiento.", "high": "Pone el crecimiento económico por encima de la protección ambiental." },
+    { "id": "s10", "axis": "social", "ches": "immigrate_policy", "agree_to": 10, "text": "México debe endurecer el control de la migración que entra o cruza el país.", "low": "Defiende los derechos de las personas migrantes y una política abierta.", "high": "Propone endurecer el control migratorio." },
+    { "id": "s11", "axis": "social", "ches": null, "agree_to": 0, "text": "El uso de mariguana por personas adultas debe ser legal.", "low": "Propone regular o legalizar el uso adulto de la mariguana.", "high": "Rechaza legalizar el uso de drogas." }
+  ]
+}

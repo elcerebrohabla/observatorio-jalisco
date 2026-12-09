@@ -1,0 +1,2070 @@
+{
+ "updated": "2026-12-09",
+ "order_note": "Los partidos van en el orden de su registro ante el INE, como en la página de documentos básicos del INE.",
+ "sources": {
+  "CHES-LA-2020": {
+   "name": "Chapel Hill Expert Survey, América Latina 2020 (archivo agregado v01)",
+   "url": "https://www.chesdata.eu/ches-la/",
+   "sha256": "c2e12e0a85978ad90a0ec5d373d59d129d0ce39ea759530a8023b218bc923bcf",
+   "what": "Lo que opinaron personas expertas en 2020 sobre la posición de cada partido."
+  },
+  "basicos": {
+   "name": "Documentos básicos registrados ante el INE: declaración de principios y programa de acción",
+   "what": "Lo que el partido dice de sí mismo en su ideario formal, calificado con la rúbrica del sitio."
+  },
+  "plataforma2024": {
+   "name": "Plataformas electorales 2024 registradas ante el INE",
+   "what": "Lo que el partido propuso para la elección de 2024, calificado con la misma rúbrica."
+  }
+ },
+ "documents": {
+  "pan-principios.pdf": {
+   "origin": "Copia del Instituto Electoral de Tamaulipas (documentos básicos 2023)",
+   "url": "https://ietam.org.mx/PortalN/imagenes/agrupaciones_politicas/Documentos_basicos_2023/PAN/Declaracion_de_Principios_PAN.pdf",
+   "sha256": "b0e5ceb16ac5c0bc9583d80faead5193cd6c5ff7b34a1867d615b064bdd27604"
+  },
+  "pan-programa.pdf": {
+   "origin": "Copia del Instituto Electoral de Tamaulipas (documentos básicos 2023)",
+   "url": "https://ietam.org.mx/PortalN/imagenes/agrupaciones_politicas/Documentos_basicos_2023/PAN/Programa_de_Accion_PAN.pdf",
+   "sha256": "f0f0dd46e3718aafa28d4bc06432b0ec40c985732995c4842efbda3ea36e9419"
+  },
+  "pri-principios.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/10/ine-deppp-DeclaracionPrincipios-PRI-10-oct-24.pdf",
+   "sha256": "25da69cd46191e21e24be0e1f3f9749c9a1c2aaffb9f9e989ede5fe5d8926301"
+  },
+  "pri-programa.pdf": {
+   "origin": "INE, documentos básicos (escaneo; citas leídas de la imagen)",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/10/ine-deppp-ProgramadeAccion-pri-10-oct-24-2.pdf",
+   "sha256": "6ab07b06d5d204c9ab1345f6726a78121fdd63a1a9b817b1bf752e8d182fdce7"
+  },
+  "pt-principios.pdf": {
+   "origin": "Copia del Instituto Electoral del Estado de Guanajuato",
+   "url": "https://ieeg.mx/wp-content/uploads/2024/12/Declaracion_Principios_PT.pdf",
+   "sha256": "4d97ecb9de0bfa6edd8e896601fb08777674564e28901a9bb0c4d5c4bcedcbac"
+  },
+  "pt-programa.pdf": {
+   "origin": "Copia del Instituto Electoral del Estado de Guanajuato",
+   "url": "https://ieeg.mx/wp-content/uploads/2024/12/Programa_Accion_PT.pdf",
+   "sha256": "7223aa6b2d8fd756f60984606824336f708da6ecb004474d004a6a6d9d399bf4"
+  },
+  "pvem-principios.pdf": {
+   "origin": "Copia del Instituto Electoral del Estado de Guanajuato",
+   "url": "https://www.ieeg.mx/wp-content/uploads/2023/11/Declaracion_Principios_PVEM.pdf",
+   "sha256": "4e66cc719bb19c560e2b0fc154c09b84b21d983606f4f579a374386463b23184"
+  },
+  "pvem-programa.pdf": {
+   "origin": "Copia del Instituto Electoral del Estado de Guanajuato",
+   "url": "https://ieeg.mx/wp-content/uploads/2023/11/Programa_Accion_PVEM.pdf",
+   "sha256": "548ad12f651fe1cb3c6768bee982ebc7867b9598fd22de82bfec4e400ac1b696"
+  },
+  "mc-principios.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2026/11/ine-deppp-DeclaraciondePrincipios-MC.pdf",
+   "sha256": "0efb268f72d05981df3b4ce73663de96db44cba5786569f8d636615b3589b6d9"
+  },
+  "mc-programa.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2025/10/Ine-deppp-ProgramaAccion-MC-INE-CG499-2025.pdf",
+   "sha256": "f6d8fc650ef98ef86ee6785eda7f119035d3619767429d2c542994b3d722e885"
+  },
+  "morena-principios.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/12/ine-deppp-morena-declaracion-de-principios-2024.pdf",
+   "sha256": "3a717cba5ff153dfe3fdac46770b08f716631de283d9461e7c590e041f419de2"
+  },
+  "morena-programa.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/12/ine-deppp-morena-programa-de-accion-2024.pdf",
+   "sha256": "87de1294729e93733126ef79a5862930314f756433b52912a3bfbcedbaca1b4b"
+  },
+  "somos-principios.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2026/11/ine-deppp-DeclaraciondePrincipios-SOMOS.pdf",
+   "sha256": "d36cd8107eedeaa99b3695a7c8267974fcaab0c07dc8c1697bc3f193d8764571"
+  },
+  "somos-programa.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2026/11/ine-deppp-ProgramadeAccion-SOMOS.pdf",
+   "sha256": "d3bec805b9c85751bcb2daf79391149a9cadac2a908bff5361da776afeaa832e"
+  },
+  "paz-principios.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2026/11/ine-deppp-PAZ-DeclaraciondePrincipios-CG662.pdf",
+   "sha256": "2488c4ec2d71bc048993e4d8a4ff8b2ab1b6fe8e3ad89e79b5aa3fcef8174170"
+  },
+  "paz-programa.pdf": {
+   "origin": "INE, documentos básicos",
+   "url": "https://www.ine.mx/wp-content/uploads/2026/11/ine-deppp-PAZ-ProgramadeAccion-CG662.pdf",
+   "sha256": "66dd6243a21e9ee5450abfe6aee369beeb93a56b9de29fc9c6df687d882fe181"
+  },
+  "pan-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/PAN-PlataformaElectoral-VInculos.pdf",
+   "sha256": "d222dfc113228f853f376141cc924555e0cdc1c02566167851e6da5acacccf51"
+  },
+  "pri-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/PRI-PlataformaElectoral-Vinculos.pdf",
+   "sha256": "77115562e1b5ffd166ccb497a8b8952f1c318b4ba116813aad04fec8cb56d5d9"
+  },
+  "pt-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/PT_PlataformaElectoral_Vinculos.pdf",
+   "sha256": "3d43b6bc4d7c47134f51a1376e748597abb31fba3ee9e632f2349af68d8e2f91"
+  },
+  "pvem-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/PVEM-Plataforma-Electoral-Vinculos.pdf",
+   "sha256": "a6c4fe86707dace53247322d84d87653a8757e7e66abd1181a86578fbb5ae7ca"
+  },
+  "mc-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/MC-PlataformaElectoral-VInculos.pdf",
+   "sha256": "b7962cbad4da6db28658801bf49b19637ee7b1922141f4e6c06f7a970e71b282"
+  },
+  "morena-plataforma2024.pdf": {
+   "origin": "INE, plataformas electorales 2024",
+   "url": "https://www.ine.mx/wp-content/uploads/2024/02/MORENA-PlataformaElectoral-VInculos.pdf",
+   "sha256": "7780a0ebea93e293322703c734bbc67099711373ca590f288f70f950da32d17e"
+  }
+ },
+ "parties": [
+  {
+   "id": "pan",
+   "name": "Partido Acción Nacional",
+   "short": "PAN",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 5,
+      "quote": "se requiere la acción rectora y rectificadora del Estado para atenuar las profundas desigualdades sociales de nuestro país.",
+      "file": "pan-principios.pdf",
+      "page": 9,
+      "quote2": "Rechazamos los impuestos que castigan el ahorro, la construcción de un patrimonio y la herencia a las nuevas generaciones.",
+      "file2": "pan-programa.pdf",
+      "page2": 19
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Queremos reformar el sistema fiscal para beneficiar a las personas y las comunidades, promover leyes que fomenten un crecimiento económico justo, implementar un ingreso básico universal, garantizar viviendas y servicios dignos, y mejorar el transporte público.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 67,
+      "quote2": "Menos impuestos para empresas. Reducir hasta 25% la tasa del ISR corporativo con el propósito de generar reinversión de utilidades de las empresas.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 68
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 5,
+      "quote": "Ante la crisis económica que se vive en México debido a las actuales políticas gubernamentales que solo atraen cada vez más pobreza, en Acción Nacional proponemos un Ingreso Básico Universal.",
+      "file": "pan-programa.pdf",
+      "page": 21,
+      "quote2": "El asistencialismo genera dependencia electoral de la persona destinataria de los apoyos, lo cual atenta contra su dignidad y su libertad y le impide superar eficazmente su situación de marginación.",
+      "file2": "pan-programa.pdf",
+      "page2": 7
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Queremos reformar el sistema fiscal para beneficiar a las personas y las comunidades, promover leyes que fomenten un crecimiento económico justo, implementar un ingreso básico universal, garantizar viviendas y servicios dignos, y mejorar el transporte público.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 67
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Proponemos la desregulación y simplificación administrativa del marco fiscal, así como una política tributaria sencilla y eficiente para la recaudación, caracterizada por bases gravables más amplias y tasas más bajas para así estimular la inversión y la generación de empleos.",
+      "file": "pan-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Menos impuestos para empresas. Reducir hasta 25% la tasa del ISR corporativo con el propósito de generar reinversión de utilidades de las empresas.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 68
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 5,
+      "quote": "La inversión en universidades y tecnológicos debe ser una prioridad, por lo que se debe procurar aumentar las asignaciones presupuestales",
+      "file": "pan-programa.pdf",
+      "page": 25,
+      "quote2": "Las escuelas particulares permiten ejercer el derecho de las madres y los padres de familia a elegir la educación de sus hijas e hijos, y liberan al Estado de una onerosa carga, por lo que deben ser apoyadas.",
+      "file2": "pan-programa.pdf",
+      "page2": 25
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Garantizar un presupuesto suficiente para la salud pública de las personas sin seguridad social.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 76,
+      "quote2": "Permitir a las familias elegir la educación que consideren mejor para sus hijos e hijas, ya sea pública, privada",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 11
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 10,
+      "quote": "Para que puedan florecer, requieren de una economía libre, con pocas y sencillas regulaciones, impuestos competitivos y Estado de Derecho que les permita acceder a la formalidad y al crédito.",
+      "file": "pan-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Impulsar la transformación digital de las empresas, especialmente las MIPyMEs, mediante el fomento de la innovación, el desarrollo de capacidades, el acceso al financiamiento y la simplificación de los trámites y las obligaciones fiscales.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 81
+     }
+    },
+    "e6": {},
+    "e7": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La capacidad de financiamiento de las empresas públicas es limitada. Lo mismo ocurre con su capacidad de ejecución de nuevos proyectos. La participación complementaria de los particulares es necesaria.",
+      "file": "pan-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "Reactivar y actualizar contratos de exploración, extracción de hidrocarburos y generación eléctrica, detenidos tras la cancelación de la reforma energética.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 105
+     }
+    },
+    "e8": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La inversión en infraestructura tiene una importancia estratégica para lograr el mayor beneficio de la población, por lo que debe realizarse con racionalidad, transparencia, certeza y la participación del sector privado.",
+      "file": "pan-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "Analizar e impulsar los modelos de asociación público-privadas para multiplicar la inversión de manera eficiente, responsable y sustentable contribuyendo al desarrollo y bienestar de las personas y sociedad.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 70
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 5,
+      "quote": "La acción del Estado debe complementar subsidiariamente las acciones de empresas, organizaciones civiles, familias y personas.",
+      "file": "pan-programa.pdf",
+      "page": 17,
+      "quote2": "El mercado es condición necesaria para el desarrollo económico; pero no es suficiente para garantizar el sentido humano de la economía. En consecuencia, se requiere la acción rectora y rectificadora del Estado para atenuar las profundas desigualdades sociales de nuestro país.",
+      "file2": "pan-principios.pdf",
+      "page2": 9
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Emprender medidas legislativas que desmantele al actual modelo económico populista e impulsar uno que responda a los objetivos de la economía social de mercado.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 69
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 5,
+      "quote": "Rechazamos la discriminación o desigualdad de oportunidades por razón de sexo, edad, raza, capacidad física, orientación sexual, religión, pensamiento, posición social, económica o cualquier característica o condición individual o colectiva.",
+      "file": "pan-programa.pdf",
+      "page": 9,
+      "quote2": "La adopción no es un derecho de las personas a tener una hija o un hijo, sino un derecho de la niñez a tener una familia.",
+      "file2": "pan-programa.pdf",
+      "page2": 9
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Impulsar el respeto de los derechos de personas de la diversidad sexual, con un abordaje sobre ciudadanía y combate a la discriminación.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Como fenómeno regional, la migración debe ser enfrentada conjuntamente, respetando el derecho a la movilidad humana y ordenando la migración irregular.",
+      "file": "pan-programa.pdf",
+      "page": 33
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Defendemos el derecho de las personas migrantes a recibir, en México y en el extranjero, un trato justo, respetando sus derechos humanos, acorde con el marco jurídico internacional.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 135,
+      "quote2": "orientados a adelantar flujos migratorios, fortalecer la seguridad en las fronteras y garantizar la migración ordenada y segura para todas las personas.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 136
+     }
+    },
+    "s11": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "No consideramos que la legalización de las drogas vaya a terminar con la delincuencia organizada, ya que las organizaciones criminales seguirán traficando enervantes a otros países y se diversificarán a otras actividades delictivas",
+      "file": "pan-programa.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Promoveremos a nivel internacional el debate sobre el cambio de paradigma del prohibicionismo hacia la reducción de daños y riesgos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 139
+     }
+    },
+    "s2": {
+     "basicos": {
+      "score": 10,
+      "quote": "Estamos a favor de la defensa de la vida desde la concepción y hasta la muerte natural, por lo que rechazamos el aborto, la eutanasia, la pena de muerte y cualquier investigación científica que atente contra la vida humana, la cual debe ser protegida por el Estado.",
+      "file": "pan-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Defender y cuidar la vida. Defender la vida de las personas desde la concepción hasta la muerte.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 9
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Los programas institucionales que incentivan la participación de las mujeres en el gobierno, al interior de los partidos políticos y en las organizaciones de la sociedad civil deben ser impulsados. La paridad sustantiva entre mujeres y hombres debe ser una realidad.",
+      "file": "pan-programa.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Eliminar toda forma de violencia política contra la mujer y ampliar los espacios de representación y participación en la vida pública, impulsando que todo órgano colegiado se integre de manera paritaria.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 18
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 5,
+      "quote": "Creemos en una laicidad positiva, abierta, dialogante y respetuosa de las diferentes confesiones religiosas que se constituyen legalmente en nuestro país.",
+      "file": "pan-programa.pdf",
+      "page": 16,
+      "quote2": "La objeción de conciencia por motivos éticos, morales o religiosos debe ser garantizada, respetando de manera conciliada los derechos de todas las personas.",
+      "file2": "pan-programa.pdf",
+      "page2": 16
+     }
+    },
+    "s5": {
+     "basicos": {
+      "score": 5,
+      "quote": "Creemos en una laicidad positiva, abierta, dialogante y respetuosa de las diferentes confesiones religiosas que se constituyen legalmente en nuestro país.",
+      "file": "pan-programa.pdf",
+      "page": 16,
+      "quote2": "La objeción de conciencia por motivos éticos, morales o religiosos debe ser garantizada, respetando de manera conciliada los derechos de todas las personas."
+     }
+    },
+    "s6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La lucha contra el delito pasa por la educación y la formación cívica en valores.",
+      "file": "pan-programa.pdf",
+      "page": 11
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Prevención juvenil. Establecer programas recreativos, de intervención y educativos para personas jóvenes en riesgo de caer en la delincuencia.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 57
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Estamos a favor de la defensa de la vida desde la concepción y hasta la muerte natural, por lo que rechazamos el aborto, la eutanasia, la pena de muerte y cualquier investigación científica que atente contra la vida humana",
+      "file": "pan-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Transición a un “Modelo Policial Civil”. La Guardia Nacional será una corporación con mando civil garantizado.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 59,
+      "quote2": "Esto incluye sanciones más severas para delitos como violación, trata o reclutamiento forzado, y cualquier acto que atente contra su dignidad.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 13
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La revalorización de las culturas indígenas y afro mexicanas y su plena incorporación a la nación mexicana sigue siendo un gran reto. Deben explorarse vías que garanticen el pleno ejercicio de sus derechos políticos para asegurar su continuidad y viabilidad como pueblos y comunidades.",
+      "file": "pan-programa.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Consentimiento indígena. Impulsar una legislación para regular el 1.8.3.2 derecho de los pueblos indígenas al consentimiento libre, previo e 1.8.3.3 informado en los proyectos que los afectan, y garantizar los derechos humanos establecidos en tratados internacionales, como el Convenio 169",
+      "file": "pan-plataforma2024.pdf",
+      "page": 38
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El aspecto ambiental del desarrollo sustentable presupone reconocer que el crecimiento económico debe darse dentro de los límites naturales de regeneración de los ecosistemas, evitando la sobreexplotación de los recursos naturales y la degradación y contaminación de aire, agua y suelo.",
+      "file": "pan-principios.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "implementar políticas públicas que integren una perspectiva ambiental en todos los sectores, que nos permita subir inversiones, bajar las emisiones, propiciar el crecimiento regional",
+      "file": "pan-plataforma2024.pdf",
+      "page": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "pri",
+   "name": "Partido Revolucionario Institucional",
+   "short": "PRI",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Exigimos un Estado garante de la justicia social, comprometido con la igualdad de oportunidades y el combate a la pobreza, que incentive la redistribución de la riqueza a través de políticas públicas",
+      "file": "pri-principios.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Nos comprometemos a reducir la desigualdad y fomentar la equidad social respetando los programas sociales adquiridos y ampliado y fortaleciendo los perdidos",
+      "file": "pri-plataforma2024.pdf",
+      "page": 12
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 0,
+      "quote": "es importante que el Estado Mexicano, salvaguarde dicho derecho humano, garantizando a todas y todos los mexicanos un ingreso mínimo mensual que cubra sus necesidades alimentarias, el cual debe estar aparejado con el precio de la canasta básica.",
+      "file": "pri-programa.pdf",
+      "page": 31,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Implementar el Ingreso Básico Universal y el programa de apoyo alimentario focalizado para las personas en condición de pobreza.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 29
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "México requiere con urgencia implementar una política fiscal que lo coloque en los rangos promedios que tienen los países de la OCDE, que se ubica alrededor del 34% del PIB, siendo que en la actualidad recauda menos de la mitad de ese porcentaje.",
+      "file": "pri-programa.pdf",
+      "page": 42,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Un Estado con mayores recursos podrá detonar las inversiones que son necesarias para la nueva etapa de crecimiento.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 99
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 0,
+      "quote": "Dedicar mayores recursos para ampliar y mejorar la dotación de servicios públicos vitales, porque será prioridad de los gobiernos canalizar mayores recursos para elevar la calidad de la educación y la salud de las y los mexicanos",
+      "file": "pri-programa.pdf",
+      "page": 30,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Aumentar el presupuesto para salud en nuestro país a una cifra cercana al 4% del PIB.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 36
+     }
+    },
+    "e5": {
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Ni un mercado que en su libertad avasalle; ni un Estado que, en su rectoría y regulación, inhiba las iniciativas y las inversiones.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 108,
+      "quote2": "Mejorar el clima de negocios en el país, reduciendo la tramitología y garantizando la seguridad jurídica a los inversionistas a fin de atraer más inversión extranjera y nacional.",
+      "page2": 45
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Diseñar e impulsar un nuevo mecanismo de precios de los productos agropecuarios, del ingreso objetivo y de los apoyos a la comercialización.",
+      "file": "pri-programa.pdf",
+      "page": 25,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Diseñar e impulsar un nuevo mecanismo de precios de los productos agropecuarios, del ingreso objetivo y de los apoyos a la comercialización.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 117
+     }
+    },
+    "e7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Ratificamos el dominio directo, inalienable e imprescriptible de la Nación sobre los hidrocarburos y los demás recursos naturales del subsuelo.",
+      "file": "pri-principios.pdf",
+      "page": 17
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Nuestro gobierno impulsó reformas significativas que abrieron el sector energético a la inversión y la innovación, promoviendo el desarrollo de energías renovables",
+      "file": "pri-plataforma2024.pdf",
+      "page": 132
+     }
+    },
+    "e8": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Provisión de la infraestructura necesaria para el crecimiento de la competitividad con la participación de los sectores público y privados, entre las que destacan el acceso a fuentes de energía y comunicaciones eficientes.",
+      "file": "pri-programa.pdf",
+      "page": 30,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Modificar el modelo de financiamiento para detonar todo el potencial de las asociaciones público-privadas (APP), con reglas claras y transparentes, y buscando siempre el interés superior del país.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 45
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "en el marco de una economía de mercados flexibles y competitivos, un Estado rector y promotor de la inversión y de la actividad productiva, y una sociedad civil participativa y vigorosa.",
+      "file": "pri-principios.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "A fin de cumplir con esa aspiración el Estado interviene en la economía, genera las condiciones básicas del desarrollo a través de la inversión pública y de su concurrencia en la producción",
+      "file": "pri-plataforma2024.pdf",
+      "page": 107
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "incorporando a las personas adultas mayores, niñas, niños, jóvenes, personas con discapacidad, indígenas, afromexicanos, migrantes, personas de la comunidad LGBTTTIQ+ y personas de atención prioritaria.",
+      "file": "pri-principios.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "El PRI está llamado a ser el partido que brinde respuestas a las justas aspiraciones de los jóvenes, de las mujeres en su proclama de igualdad sustantiva, del reconocimiento de la diversidad sexual",
+      "file": "pri-plataforma2024.pdf",
+      "page": 67
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Estamos comprometidos con la promoción y protección de los Derechos Humanos de todas aquellas personas migrantes que ingresan a nuestro territorio, independientemente de su situación migratoria",
+      "file": "pri-principios.pdf",
+      "page": 23
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Rechazamos la militarización de la vida pública y promoveremos una política migratoria humanitaria, que respete la dignidad de los migrantes y brinde protección preferentemente a quienes se internan en condiciones de vulnerabilidad.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 56,
+      "quote2": "Esto incluye trabajar con los países vecinos de México para combatir el crimen organizado, la migración irregular, y otras amenazas transfronterizas.",
+      "file2": "pri-plataforma2024.pdf",
+      "page2": 62
+     }
+    },
+    "s11": {},
+    "s2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "asegurar el pleno ejercicio de sus derechos, incluida la protección plena de su salud sexual y reproductiva y la no criminalización en el ejercicio de estos;",
+      "file": "pri-principios.pdf",
+      "page": 12
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 0,
+      "quote": "La paridad como principio constitucional, no es una cuota, es un mecanismo para acelerar la igualdad sustantiva. Es un piso, no un techo para la participación femenina.",
+      "file": "pri-programa.pdf",
+      "page": 32,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Impulsar la participación y representación política-paritaria entre hombres y mujeres.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 92
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos pronunciamos por un Estado laico para el siglo XXI, que por un lado garantice la libertad de creencias y el respeto a las mismas, y que por otra parte acredite una vida republicana libre de dogmas o cultos religiosos",
+      "file": "pri-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "En el marco de la plena vigencia del Estado Laico, garantizar la libertad religiosa, el pleno respeto y tolerancia de las creencias.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 54
+     }
+    },
+    "s5": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos pronunciamos por un Estado laico para el siglo XXI, que por un lado garantice la libertad de creencias y el respeto a las mismas, y que por otra parte acredite una vida republicana libre de dogmas o cultos religiosos, en donde la ética pública y el derecho funden la legitimidad del Estado.",
+      "file": "pri-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "En el marco de la plena vigencia del Estado Laico, garantizar la libertad religiosa, el pleno respeto y tolerancia de las creencias.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 54
+     }
+    },
+    "s6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Colocar la Política de Prevención Social de la Violencia y la Delincuencia como elemento central de la política integral de seguridad del Estado Mexicano.",
+      "file": "pri-programa.pdf",
+      "page": 47,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Establecer el enfoque de paz y de la cultura de la legalidad desde la educación preescolar y hasta el nivel superior, a fin de formar a las personas en la convivencia, el diálogo y la tolerancia.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 41
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Convertir a la Guardia Nacional en una institución civil encargada de preservar la paz y la tranquilidad en los territorios en donde no operan el resto de las corporaciones.",
+      "file": "pri-programa.pdf",
+      "page": 47,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Transformar la Guardia Nacional en Guardia Civil. Regresar a la seguridad civil con capacitación, recursos, evaluación y respeto a derechos humanos, fortaleciendo las corporaciones de seguridad locales",
+      "file": "pri-plataforma2024.pdf",
+      "page": 40
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 0,
+      "quote": "Garantizar la autodeterminación y el respeto a los derechos de los pueblos originarios, comunidades indígenas y afromexicanos; y",
+      "file": "pri-principios.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Respetar y garantizar los derechos de los pueblos indígenas y afromexicanos, el derecho a la consulta y el consentimiento previo, libre e informado, el derecho a la tierra y al territorio",
+      "file": "pri-plataforma2024.pdf",
+      "page": 39
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Estamos convencidos que para garantizar el bienestar de las y los mexicanos, el desarrollo humano debe desenvolverse dentro de los límites que marca la propia naturaleza.",
+      "file": "pri-principios.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Otro atributo esencial del desarrollo es que sea respetuoso del medio ambiente, evitando que las próximas generaciones dejen de tener acceso a los recursos naturales",
+      "file": "pri-plataforma2024.pdf",
+      "page": 100
+     }
+    }
+   }
+  },
+  {
+   "id": "pt",
+   "name": "Partido del Trabajo",
+   "short": "PT",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Proponemos llevar a cabo una verdadera Reforma Fiscal Integral, que sea sencilla, clara, precisa y redistributiva. El principio básico debe ser que pague más impuestos quien más gane y quien más tenga.",
+      "file": "pt-programa.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "proponemos una revolución fiscal-financiera en la que se eleven los impuestos a las utilidades y ganancias del capital, así como a la propiedad y el patrimonio.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 20
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Estamos a favor de la implantación del seguro de desempleo. La pensión universal para las y los adultos mayores debe incluir obligatoriamente el apoyo en dinero y la protección a la salud.",
+      "file": "pt-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Ingreso básico garantizado para las madres jefas de familia por su trabajo no remunerado.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 46
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Trabajamos para que el gasto público se utilice para reactivar la economía y corregir los graves desequilibrios que generó el neoliberalismo entre 1982 y 2018. Debe utilizarse para capacitar la fuerza de trabajo, para desarrollar los sistemas públicos de salud, educación, seguridad",
+      "file": "pt-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La meta de la nueva política fiscal debe ser que México pase, para finales del próximo sexenio, a recaudar no menos del 25% del PIB, comparado con la recaudación de 15.5% respecto al PIB de 2022.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 21
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe garantizar la impartición de una educación integral: ética, laica, pública, crítica, gratuita y científica, así como la formación científica y tecnológica que nos permita un desarrollo moderno y participativo, cumpliendo la exigencia de la ONU de que se destine y se ejerza por lo menos el 8 por ciento del Producto Interno Bruto",
+      "file": "pt-programa.pdf",
+      "page": 17
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Promoveremos una reforma constitucional para que se garantice canalizar cada año, al menos el 8% del PIB al sector salud (actualmente es del 5.5%).",
+      "file": "pt-plataforma2024.pdf",
+      "page": 32
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Las políticas oficiales deben regular y acotar a los monopolios y oligopolios. Estamos a favor de la defensa efectiva de los derechos de las y los consumidores.",
+      "file": "pt-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El Estado debe jugar el rol fundamental de regular la actividad económica. Por lo tanto, debe garantizar la distribución justa de la riqueza e implementar planes de desarrollo económico y social que gocen del respaldo social mayoritario.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 19
+     }
+    },
+    "e6": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Asegurar el abasto oportuno del maíz y la tortilla a costos accesibles.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 39
+     }
+    },
+    "e7": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe retomar su carácter rector de la economía Nacional. Progresivamente se podrá recuperar aquellas áreas estratégicas para el desarrollo nacional, como el sector bancario-financiero, energético y las comunicaciones, entre otras.",
+      "file": "pt-principios.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Que el Estado recobre el control pleno del excedente económico generado en los sectores estratégicos de la economía nacional (minería, hidrocarburos, energía eléctrica)",
+      "file": "pt-plataforma2024.pdf",
+      "page": 21
+     }
+    },
+    "e8": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos pronunciamos porque las aguas nacionales de mares y golfos; así como lagos, ríos, lagunas, mantos freáticos, cenotes, manglares y manantiales de agua dulce aptos para el consumo humano, sean declarados zonas protegidas y patrimonio exclusivo del pueblo mexicano, y además por combatir las privatizaciones y las concesiones a particulares, sean nacionales o extranjeros",
+      "file": "pt-programa.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "modernización y mantenimiento del sistema de carreteras federales libres, que se encuentran en mal o pésimo estado, y recuperación gradual para el Estado mexicano de las carreteras privatizadas",
+      "file": "pt-plataforma2024.pdf",
+      "page": 18
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe retomar su carácter rector de la economía Nacional. Progresivamente se podrá recuperar aquellas áreas estratégicas para el desarrollo nacional",
+      "file": "pt-principios.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El Estado debe jugar el rol fundamental de regular la actividad económica. Por lo tanto, debe garantizar la distribución justa de la riqueza e implementar planes de desarrollo económico y social",
+      "file": "pt-plataforma2024.pdf",
+      "page": 19
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "se identifican con la ética revolucionaria y la toman como base en sus relaciones recíprocas y en su conducta hacia las mujeres y hombres sin distinción de raza, color, creencias, nacionalidad o preferencia sexual.",
+      "file": "pt-principios.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "El PT promoverá en todo el país la construcción de las diversas formas de Poder Popular: organizaciones autónomas de masas; cooperativas de producción, consumo, vivienda; organizaciones estudiantiles; organizaciones populares y civiles; organismos asociativos entre ejidos, comunidades agrarias y de pueblos originarios; organizaciones feministas y de la comunidad LGBTy+.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La migración de población es un fenómeno intrínseco-constitutivo de la especie humana; y que por lo tanto no puede detenerse o dejar de existir",
+      "file": "pt-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Fortalecer una política migratoria con los países de la región, para generar condiciones favorables a una migración voluntaria y ordenada, procurando en todo momento se respeten los derechos humanos.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 61
+     }
+    },
+    "s11": {},
+    "s2": {
+     "basicos": {
+      "score": 5,
+      "quote": "velando por la elección a la maternidad en razón de la autodeterminación de la mujer y por una sociedad que proteja ese derecho en los casos previstos por la ley.",
+      "file": "pt-principios.pdf",
+      "page": 13,
+      "quote2": "En el Partido del Trabajo nos manifestamos a favor del derecho a la vida como derecho inalienable del ser humano,",
+      "file2": "pt-principios.pdf",
+      "page2": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Tenemos el derecho a contar con un gobierno que garantice la autodeterminación de las mujeres sobre su propio cuerpo, contra la explotación sexual y reproductiva",
+      "file": "pt-plataforma2024.pdf",
+      "page": 44
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "siempre teniendo en cuenta el cumplimiento irrestricto de la paridad de género, y por consiguiente, la paridad sustantiva, las cuales se configuran, entre otros, como propulsores determinantes de la democracia, cuyo fin es alcanzar la igualdad en el ejercicio del poder en la toma de decisiones,",
+      "file": "pt-programa.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se garantizará a nivel Constitucional, de las Leyes y en los Programas de Gobierno la paridad sustantiva en todos los cargos públicos, nutridos de las perspectivas y enfoques de género femenino, feministas y antipatriarcales.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 45
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El Estado debe garantizar la impartición de una educación integral: ética, laica, pública, crítica, gratuita y científica",
+      "file": "pt-programa.pdf",
+      "page": 17
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Incrementar sustancialmente el presupuesto público para todo el sistema educativo, que garantice el acceso de las y los jóvenes a la educación gratuita, laica y de calidad, en todos los niveles",
+      "file": "pt-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "s5": {},
+    "s6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Se deben desarrollar programas de formación de valores, tales como la solidaridad, la libertad, la igualdad, la equidad y el respeto mutuo, en las niñas y niños, encaminados a evitar la tendencia a la vagancia y la delincuencia infantil y juvenil.",
+      "file": "pt-programa.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Frente a los niveles históricos a los que llegaron la violencia, los asesinatos y la criminalidad en nuestro país, basados en la pobreza, la marginación y la falta de servicios educativos y de salud a las que nos llevó el neoliberalismo, la actual administración consideró necesario abandonar la visión autoritaria y el uso de la fuerza como estrategia",
+      "file": "pt-plataforma2024.pdf",
+      "page": 23
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Los gobiernos deben dar atención a las niñas y niños en condición de calle y castigar severamente la explotación laboral y sexual, la trata de menores y la pederastia.",
+      "file": "pt-programa.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Una nueva concepción de la seguridad pública, democrática, efectiva, civilista y transformadora, fundada en una participación activa de la comunidad y de la sociedad en su conjunto.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 24
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Partido del Trabajo promueve la restitución de sus tierras y territorios, y el apoyo para impulsar su desarrollo agropecuario y en todos los órdenes.",
+      "file": "pt-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Apoyar el reconocimiento de sistemas normativos indígenas, en coordinación con el sistema jurídico nacional, para garantizar el acceso a la justicia, formas de gobierno, normas y procedimientos de resolución de conflictos internos",
+      "file": "pt-plataforma2024.pdf",
+      "page": 58
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos comprometemos a construir una sociedad ecológica sustentable y sostenible, que viva en armonía con la naturaleza",
+      "file": "pt-principios.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El sistema capitalista no puede regular, y mucho menos superar, las crisis que ha desatado. No puede resolver la crisis ecológica, porque hacerlo requiere poner límites a la acumulación.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 49
+     }
+    }
+   }
+  },
+  {
+   "id": "pvem",
+   "name": "Partido Verde Ecologista de México",
+   "short": "PVEM",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El financiamiento podrá tener como fuente un impuesto único y progresivo, según los ingresos, que sustituirán el actual régimen de aportaciones.",
+      "file": "pvem-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "establecer programas y políticas enfocados en elevar el ingreso por persona por encima de la línea de pobreza extrema. Esto implica implementar medidas como la generación de empleos formales, programas de transferencias condicionadas de ingresos",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 10
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos pronunciamos por extender el sistema de seguridad social para que incremente y mejore las prestaciones en relación al desempleo, enfermedad, invalidez, cesantía en edad avanzada y vejez.",
+      "file": "pvem-programa.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "establecer programas y políticas enfocados en elevar el ingreso por persona por encima de la línea de pobreza extrema. Esto implica implementar medidas como la generación de empleos formales, programas de transferencias condicionadas de ingresos",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 10
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nuestra meta es el seguro social universal. El seguro social del futuro, habrá de proteger a las personas desde su nacimiento. El financiamiento podrá tener como fuente un impuesto único y progresivo",
+      "file": "pvem-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Propuesta: creación del Banco Nacional del Agua para garantizar el acceso al agua, ampliar el presupuesto destinado a la prevención de fugas y fomentar la captación pluvial.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 1
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promoveremos medidas que erradiquen el analfabetismo, y eleven el nivel educativo, porque se otorguen los apoyos necesarios para evitar la deserción escolar y por incrementar la escolarización.",
+      "file": "pvem-programa.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "incremento de la inversión en tecnología educativa para facilitar el acceso al aprendizaje remoto, especialmente en situaciones donde la presencialidad no es posible o está limitada.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 11
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La contaminación del agua y del aire requieren una modificación en la estrategia de crecimiento industrial. Exigimos medidas fiscales y legislaciones más drásticas que impidan la aparición sin control de empresas contaminantes.",
+      "file": "pvem-programa.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Simpliﬁcar los trámites y procesos administrativos necesarios para la creación y operación de micro y pequeñas empresas.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 6
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Consideramos que los precios de los alimentos básicos deben siempre mantenerse accesibles, para que una familia promedio de 5 personas los pueda pagar con el 50% del importe de un salario mínimo.",
+      "file": "pvem-programa.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "Tanto la teoría económica como la evidencia empírica indican que los controles de precios suelen generar escasez de productos y fomentar la aparición de mercados negros que operan fuera de la legalidad.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 167
+     }
+    },
+    "e7": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Fomentar e implementar infraestructura en dicha materia, al tiempo que se atrae más inversión privada y extranjera en el sector de energías limpias mediante un marco regulatorio claro y favorable.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 51
+     }
+    },
+    "e8": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "crear un marco legal que proteja e incentive la inversión pública y privada en materia ambiental, como energías limpias, construcciones ecológicas y manejo de residuos.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 7
+     }
+    },
+    "e9": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Estimular la competencia en la economía para controlar los precios y mejorar la calidad de los productos y servicios.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 168
+     }
+    },
+    "s1": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Línea de acción: garantizar el reconocimiento y ejercicio de los derechos de las personas que integran la comunidad de la diversidad sexual.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 281
+     }
+    },
+    "s10": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Propuesta: creación de una Fiscalía Especial para Investigar los Delitos contra los Migrantes.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 9
+     }
+    },
+    "s11": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Línea de acción: promover reformas legislativas con el ﬁn de legalizar y regular el mercado de las drogas.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 228
+     }
+    },
+    "s2": {},
+    "s3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La promoción de la paridad en la participación política es fundamental para consolidar la democracia",
+      "file": "pvem-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "se enfatizará la importancia de implementar políticas inclusivas en áreas cruciales como Educación, Empoderamiento Económico, Acceso Integral a la Salud, Prevención de la Violencia y Apoyo a Víctimas, y Promoción de la Participación Política de las Mujeres",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 243
+     }
+    },
+    "s4": {},
+    "s5": {},
+    "s6": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Violaciones, torturas, muertes, robos, asaltos y otros actos ilícitos, deben ser detenidos con la aplicación ejemplar de las leyes penales.",
+      "file": "pvem-programa.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Propuesta: implementar políticas integrales de prevención del delito, abordando las causas estructurales de la violencia y la delincuencia, como la pobreza, la desigualdad y la falta de oportunidades.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Las leyes y códigos penales deben actualizarse, estableciendo castigos proporcionales a la importancia de los delitos. Deberán establecerse sanciones más severas para las personas delincuentes que sean miembros de alguna corporación policiaca o personas empleadas del poder judicial.",
+      "file": "pvem-programa.pdf",
+      "page": 9
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "México es un país plural, con diversidad de lenguas, culturas y etnias. Propugnamos por el respeto a esa diversidad y a la identidad de tales minorías.",
+      "file": "pvem-programa.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Propuesta: reconocer en la Ley la ﬁgura de “Defensores del Medio Ambiente”, protegiéndolos e incentivando su participación, así como promover la intervención de las comunidades indígenas en la gestión y conservación de los recursos naturales.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 3
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 0,
+      "quote": "El PVEM sostiene como principio económico básico que el patrimonio principal que tiene la humanidad es la naturaleza y el medio ambiente. Este patrimonio representa la verdadera riqueza de una nación, por lo que debemos cuidarlo prioritariamente.",
+      "file": "pvem-principios.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Hacer de la protección a la biodiversidad una prioridad nacional tanto en materia legislativa como de política pública.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 4
+     }
+    }
+   }
+  },
+  {
+   "id": "mc",
+   "name": "Movimiento Ciudadano",
+   "short": "MC",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Apostamos por una reforma fiscal progresiva y redistributiva, que grave la acumulación excesiva, las herencias improductivas y establezca condiciones justas de (pre)distribución del ingreso a favor de la garantía de los derechos.",
+      "file": "mc-principios.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Modificar la ley para aumentar las tasas impositivas a los ingresos más altos y la acumulación excesiva de la riqueza intergeneracional, así como para reducir las tasas para los ingresos más bajos.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 117
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 0,
+      "quote": "La igualdad sustantiva supone igualdad de condiciones y oportunidades por lo que se debe contar con la certeza de un ingreso mínimo garantizado y de seguridad social universal.",
+      "file": "mc-principios.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Modificar la legislación para establecer un programa de Ingreso Mínimo Universal que brinde un ingreso básico temporal a todos los ciudadanos en situación de desempleo y pobreza extrema, con el fin de reducir de manera significativa la pobreza y la desigualdad",
+      "file": "mc-plataforma2024.pdf",
+      "page": 114
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 0,
+      "quote": "Movimiento Ciudadano considera oportuna una reforma fiscal que propicie el desarrollo y permita cumplir con los objetivos de incrementar la inversión pública y el gasto social, sin necesidad de desequilibrios fiscales",
+      "file": "mc-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Lo anterior servirá para incrementar los ingresos públicos tributarios que permitirá destinar más gasto público a rubros tan necesarios como son los cuidados, la salud y la educación.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 117
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La inversión en salud no debe escatimarse. Trabajaremos para garantizar un presupuesto adecuado para la construcción de un sistema universal de salud",
+      "file": "mc-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Lo anterior servirá para incrementar los ingresos públicos tributarios que permitirá destinar más gasto público a rubros tan necesarios como son los cuidados, la salud y la educación.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 117
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Buscamos intervenir en sectores estratégicos de la economía y en la regulación de las actividades en las que el mercado, por falta de controles institucionales y normativos, podría dejar de atender demandas sociales",
+      "file": "mc-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "la regulación del mercado debe evitar los monopolios tanto públicos como privados y garantizar una competencia regulada que proteja el empleo, fomente la seguridad jurídica y el crecimiento económico",
+      "file": "mc-plataforma2024.pdf",
+      "page": 91
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Estamos comprometidos con el impulso de una política de precios justos para el sector primario que reivindique la producción nacional en sincronía con el contexto internacional.",
+      "file": "mc-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El Estado mexicano garantizará la existencia y la distribución de los alimentos que componen la canasta básica nutricional con precios accesibles, como parte de las medidas que llevará a cabo para contener los ciclos inflacionarios",
+      "file": "mc-plataforma2024.pdf",
+      "page": 88
+     }
+    },
+    "e7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Buscamos intervenir en sectores estratégicos de la economía y en la regulación de las actividades en las que el mercado, por falta de controles institucionales y normativos, podría dejar de atender demandas sociales",
+      "file": "mc-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "El desarrollo eléctrico se generará desde la Comisión Federal de Electricidad (CFE) con apoyo de la inversión privada, pero sin renunciar a la soberanía energética.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 87,
+      "quote2": "Gestaremos al menos cuatro zonas de desarrollo del sector eléctrico, las cuales estarán en armonía entre la inversión privada y la pública",
+      "page2": 87
+     }
+    },
+    "e8": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Gestaremos al menos cuatro zonas de desarrollo del sector eléctrico, las cuales estarán en armonía entre la inversión privada y la pública",
+      "file": "mc-plataforma2024.pdf",
+      "page": 87
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "se requiere un modelo económico participativo mediante el cual el Estado promueva, estimule y oriente el desarrollo en beneficio de la sociedad, sin que esto signifique caer en soluciones populistas ni esquemas que favorezcan la sobrerregulación del mercado.",
+      "file": "mc-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Nuestro gobierno pondrá en marcha la política industrial que se ha aplazado y abandonado por el Estado mexicano desde hace décadas, para avanzar hacia la generación de cadenas productivas internas",
+      "file": "mc-plataforma2024.pdf",
+      "page": 83
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nuestras acciones están enfocadas en garantizar que la identidad de género de las personas sea reconocida legalmente; erradicar las terapias de conversión, así como intervenciones quirúrgicas y tratamientos médicos innecesarios y no consentidos",
+      "file": "mc-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsar en todo el país el reconocimiento del derecho de las personas transgénero a la autodeterminación de su género, incluyendo la posibilidad de cambiar su nombre y género legalmente.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 107
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 0,
+      "quote": "De igual manera, estamos a favor de construir una política humanitaria que promueve el libre tránsito por el territorio nacional",
+      "file": "mc-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La respuesta del gobierno de México ha sido una estrategia de contención militar en la frontera sur, abiertamente opuesta al más elemental respeto y garantía de los derechos humanos",
+      "file": "mc-plataforma2024.pdf",
+      "page": 24
+     }
+    },
+    "s11": {
+     "basicos": {
+      "score": 0,
+      "quote": "Impulsamos la creación de un marco legal que proteja los derechos de los consumidores y los no consumidores de algunas sustancias de uso personal adulto y/o medicinal",
+      "file": "mc-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se regulará de forma integral la producción, el procesamiento y el mercado del cannabis, tanto para usos industriales, como farmacéuticos y para el consumo adulto responsable.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 56
+     }
+    },
+    "s2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Esta atención debe incluir servicios de acompañamiento y de salud para realizar la interrupción legal del embarazo, con independencia de su edad, condición social o económica",
+      "file": "mc-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Nuestros gobiernos garantizarán servicios de salud para el acceso seguro a la interrupción legal del embarazo, así como las políticas para el acceso al derecho a decidir",
+      "file": "mc-plataforma2024.pdf",
+      "page": 67
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 0,
+      "quote": "La paridad como principio constitucional tiene como finalidad la igualdad sustantiva entre los sexos, con el objeto de que los derechos político-electorales de las y los ciudadanos se ejerzan en condiciones de igualdad, en tal virtud, en los cargos de elección popular, mujeres y hombres deberán ser representados conforme a los principios de paridad de género y paridad sustantiva.",
+      "file": "mc-programa.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Los partidos políticos e instituciones de gobierno deben regirse por la paridad sustantiva, garantizando la formación de liderazgos de mujeres, su participación real en los procesos electorales y toma de decisiones, bajo condiciones de competitividad y libres de violencia política en razón de género.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 59
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 0,
+      "quote": "En Movimiento Ciudadano estamos comprometidos con el Estado laico, porque solo así se puede garantizar la pluralidad y diversidad, dejando a un lado las diversas creencias religiosas que imperan en nuestro país.",
+      "file": "mc-programa.pdf",
+      "page": 27
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Reforzar la legislación para reforzar la separación efectiva entre la Iglesia y el Estado, garantizando que las instituciones religiosas no tengan injerencia en asuntos de gobierno ni reciban financiamiento público.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 107
+     }
+    },
+    "s5": {
+     "basicos": {
+      "score": 0,
+      "quote": "En Movimiento Ciudadano estamos comprometidos con el Estado laico, porque solo así se puede garantizar la pluralidad y diversidad, dejando a un lado las diversas creencias religiosas que imperan en nuestro país.",
+      "file": "mc-programa.pdf",
+      "page": 27
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Reforzar la legislación para reforzar la separación efectiva entre la Iglesia y el Estado, garantizando que las instituciones religiosas no tengan injerencia en asuntos de gobierno ni reciban financiamiento público.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 107
+     }
+    },
+    "s6": {
+     "basicos": {
+      "score": 0,
+      "quote": "Estamos convencidos que las medidas de carácter penal deben ser usadas como “ultima ratio”, porque cuando se llega al extremo de las sanciones previstas penalmente, solo resulta claro que el Estado ha fallado en garantizar a las personas igualdad de oportunidades.",
+      "file": "mc-programa.pdf",
+      "page": 22
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La política de seguridad ciudadana del gobierno socialdemócrata se enfocará en abordar las raíces de la inseguridad y en garantizar la convivencia social de todas las comunidades del país",
+      "file": "mc-plataforma2024.pdf",
+      "page": 51
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 0,
+      "quote": "Cuestionamos el uso y abuso de la prisión y el aumento de penas como forma de paliar la inseguridad y todas las formas de la violencia.",
+      "file": "mc-principios.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsaremos un plan gradual de retiro militar de las tareas de seguridad pública y el fortalecimiento de las policías locales, incluyendo la implementación de modelos de policía de proximidad.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 52
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Las personas indígenas y afromexicanas han sido históricamente olvidadas por la sociedad. A pesar de su inclusión en el texto constitucional, la realidad es que no han sido tomadas las medidas necesarias para garantizar su reconocimiento.",
+      "file": "mc-programa.pdf",
+      "page": 11
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se garantizará el respeto a su derecho colectivo, incluyendo el derecho de propiedad sobre sus tierras y recursos naturales.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 63
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El cambio climático y la destrucción del medio ambiente son los mayores desafíos de nuestra generación, pues profundizan todas las formas de desigualdad y niegan los derechos a las próximas generaciones de seres humanos.",
+      "file": "mc-principios.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "nuestro gobierno no impondrá obras públicas que dañen para siempre la biodiversidad, ni promoverá el uso irresponsable de energías sucias, en aras de obtener recursos de corto plazo a costa de la destrucción del medioambiente.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 84
+     }
+    }
+   }
+  },
+  {
+   "id": "morena",
+   "name": "Morena",
+   "short": "Morena",
+   "ches": true,
+   "plataforma2024": true,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "se reorientó el gasto público para atender las necesidades de los más desfavorecidos y para atenuar las desigualdades sociales",
+      "file": "morena-principios.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Se continuara recuperando la funcion rectora del Estado mexicano en políticas publicas e impulso al desarrollo con redistribucion social.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 12
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 0,
+      "quote": "proseguir, profundizar y extender los programas sociales establecidos a partir de 2018; mantener la austeridad republicana, la prosperidad compartida, el humanismo mexicano, el bienestar social",
+      "file": "morena-programa.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "el gobierno federal mantendra los programas en su totalidad, incrementara los montos de las pensiones, las becas y los apoyos correspondientes",
+      "file": "morena-plataforma2024.pdf",
+      "page": 12
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Morena postula que toda persona, independientemente de su origen, género, orientación, identidad de género, ideología, credo, cultura y posición social, debe tener asegurados, desde la cuna hasta la tumba, los derechos a la salud, la educación, la vivienda",
+      "file": "morena-programa.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Para mejorar las condiciones del sistema educativo se buscara duplicar de manera progresiva el gasto en educacion hasta alcanzar al menos el equivalente del 6% del PIB en 2030",
+      "file": "morena-plataforma2024.pdf",
+      "page": 23
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "fortalecerá los sistemas de salud y educación públicos manteniendo sus atributos de universalidad, gratuidad y calidad",
+      "file": "morena-programa.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Para mejorar las condiciones del sistema educativo se buscara duplicar de manera progresiva el gasto en educacion hasta alcanzar al menos el equivalente del 6% del PIB en 2030",
+      "file": "morena-plataforma2024.pdf",
+      "page": 23
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 0,
+      "quote": "Asimismo, el Estado debe regular los sectores estratégicos, sea mediante la participación directa en ellos o mediante el establecimiento de leyes adecuadas, así como ordenar y alentar la producción en el resto de la economía",
+      "file": "morena-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "El outsourcing, que ya ha sido acotado, debera constrenirse a casos realmente excepcionales en los que no resulte posible otra forma de relacion laboral",
+      "file": "morena-plataforma2024.pdf",
+      "page": 10
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "fortalecerá los mecanismos de abasto alimentario que permitan a las poblaciones urbanas el acceso a productos agrícolas a precios razonables y den viabilidad a los productores del campo",
+      "file": "morena-programa.pdf",
+      "page": 2
+     }
+    },
+    "e7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Asimismo, el Estado debe regular los sectores estratégicos, sea mediante la participación directa en ellos o mediante el establecimiento de leyes adecuadas",
+      "file": "morena-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Consolidar el papel del sector publico en sectores como el de la energía, las telecomunicaciones y la creacion de infraestructura.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "e8": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe ostentar el control de los servicios básicos, porque ésta es la única manera de garantizarlos en su continuidad y eficiencia y de asegurar que el conjunto de la población tenga acceso a ellos.",
+      "file": "morena-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "frenar la privatizacion de la propiedad social de tierras, aguas, bosques, biodiversidad, genoma y saberes",
+      "file": "morena-plataforma2024.pdf",
+      "page": 17
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El conflicto entre el Estado y el mercado es un falso dilema. A la larga, la pretensión de suprimir cualquiera de estos términos desemboca en desastre",
+      "file": "morena-principios.pdf",
+      "page": 3,
+      "quote2": "En materia de economía, nuestro partido es antineoliberal y de izquierda",
+      "page2": 3
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se persistira en el restablecimiento del papel rector del Estado en el desarrollo y se impedira todo intento de sobreponer el poder de minorías políticas, economicas o mediaticas por encima del interes publico.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 7
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "En morena impulsamos el reconocimiento pleno de los derechos de la población LGBTTTIQ+.",
+      "file": "morena-programa.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "promover una homologacion al marco legal de la Ciudad de Mexico en todos los otros estados del país en las materias de matrimonio igualitario, Registro Civil y seguridad social",
+      "file": "morena-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "s10": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Se buscara que los planes de desarrollo urbano tengan en cuenta la presion de los flujos migratorios que llegan a nuestro país a fin de facilitar el asentamiento de las personas migrantes extranjeras que deseen permanecer en el territorio nacional",
+      "file": "morena-plataforma2024.pdf",
+      "page": 20
+     }
+    },
+    "s11": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Se convocara al debate publico para analizar la pertinencia de transitar de logicas prohibicionistas a marcos regulatorios de diversos estupefacientes.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 25
+     }
+    },
+    "s2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "un país en el que las religiones minoritarias puedan gozar sin cortapisas de la libertad de culto y en el que sean debidamente establecidos y respetados los derechos reproductivos y de género.",
+      "file": "morena-programa.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Las demandas concretas de las mujeres organizadas en las calles, como el derecho a decidir sobre su cuerpo y el alto a la violencia de genero, no pueden atenderse de manera aislada y fragmentada",
+      "file": "morena-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "morena lucha por el reconocimiento y ejercicio de los derechos plenos a las mujeres, de su aportación al desarrollo y bienestar de los hogares y la sociedad, de su igualdad económica y los derechos que concilien el trabajo remunerado y la vida familiar; reivindica la paridad, la inclusión y la participación social,",
+      "file": "morena-programa.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "hacer de la paridad una realidad en todos los espacios de la vida publica y toma de decisiones, que considere la necesidad apremiante de que las mujeres en su diversidad esten representadas de manera efectiva",
+      "file": "morena-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "s4": {},
+    "s5": {},
+    "s6": {
+     "basicos": {
+      "score": 0,
+      "quote": "la superación de la violencia delictiva no se logrará mediante el uso prioritario de la fuerza militar o policial, sino principalmente por medio del combate a sus causas sociales y económicas profundas",
+      "file": "morena-programa.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Es fundamental persistir en la erradicacion de las causas sociales y economicas que alimentan los fenomenos delictivos; los instrumentos principales de la pacificacion son el combate a la corrupcion, los programas de desarrollo economico regional y el conjunto de políticas sociales dirigidas a la erradicacion de la pobreza, la marginacion, el desempleo",
+      "file": "morena-plataforma2024.pdf",
+      "page": 24
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Para morena, la libertad debe anteponerse a la prohibición; la educación, al castigo; la escuela, a la cárcel; la justicia, a la venganza",
+      "file": "morena-principios.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "En todos los casos se privilegiara el uso de la inteligencia policial sobre la fuerza.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 25
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 0,
+      "quote": "las comunidades indígenas puedan ejercer sus derechos al territorio, al agua, a su organización social, su cultura y su lengua",
+      "file": "morena-programa.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "se reconocera y respetara la libre determinacion y autonomía de los pueblos indígenas y afromexicanos conforme a las leyes y la posesion de sus tierras, territorios y recursos naturales",
+      "file": "morena-plataforma2024.pdf",
+      "page": 13
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Morena tiene un compromiso ineludible con la conservación y la reparación del medio ambiente, con el uso racional de los recursos naturales y con el estricto control de los impactos ambientales de las actividades productivas.",
+      "file": "morena-principios.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La política medioambiental de la Cuarta Transformacion reforzara su orientacion a los objetivos de desterrar el modelo de despojo, explotacion y muerte para construir un ambito en el que se proteja la vida por encima de cualquier interes privado.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 17
+     }
+    }
+   }
+  },
+  {
+   "id": "somos",
+   "name": "SOMOS",
+   "short": "SOMOS",
+   "ches": false,
+   "plataforma2024": false,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Promover una reforma fiscal progresiva que identifique áreas de inequidad e incremente los gravámenes del sistema impositivo, asegurando proporcionalidad y justicia en la carga contributiva hacia los ingresos más altos.",
+      "file": "somos-programa.pdf",
+      "page": 39
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Ampliar y fortalecer los programas de transferencias monetarias condicionadas, destinados a familias en situación de pobreza, garantizando que se utilicen para acceder a servicios básicos como salud y educación.",
+      "file": "somos-programa.pdf",
+      "page": 39
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 0,
+      "quote": "Consensar una reforma hacendaria progresiva que permita fortalecer los recursos públicos para garantizar la prestación de los servicios sociales y urbanos",
+      "file": "somos-programa.pdf",
+      "page": 58
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Aplicar el ingreso del IEPS de alimentos y bebidas con alto contenido de azúcar, de bebidas alcohólicas y del tabaco directamente al financiamiento del sistema de salud de cobertura universal sin condicionamiento.",
+      "file": "somos-programa.pdf",
+      "page": 58
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 5,
+      "quote": "Implementar un portal en línea que centralice todos los trámites necesarios para iniciar y operar un negocio, reduciendo la burocracia y el tiempo de respuesta",
+      "file": "somos-programa.pdf",
+      "page": 56,
+      "quote2": "Impulsar regulaciones y políticas públicas antimonopólicas destinadas a fortalecer la libre empresa y la competencia económica",
+      "page2": 57
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Establecer subsidios para la compra de insumos agrícolas y silvícolas, como semillas, fertilizantes, herramientas y combustibles, asegurando que las y los productores puedan acceder a estos recursos a precios justos.",
+      "file": "somos-programa.pdf",
+      "page": 45
+     }
+    },
+    "e7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Implementar un plan nacional para reducir la dependencia energética de otros países, promoviendo la inversión en energías limpias y renovables y garantizando la rectoría del Estado en la producción y distribución de energía.",
+      "file": "somos-programa.pdf",
+      "page": 5
+     }
+    },
+    "e8": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Impulsar el establecimiento de acuerdos público-privados para la creación de infraestructura y energía renovable",
+      "file": "somos-programa.pdf",
+      "page": 42
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 5,
+      "quote": "Impulsar políticas públicas que promuevan el acceso a oportunidades de desarrollo individual y comunitario, protejan la libre competencia bajo una rectoría estatal que vigile el interés general, sin afectar las libertades individuales ni el derecho fundamental a la propiedad privada y la libre empresa.",
+      "file": "somos-programa.pdf",
+      "page": 41,
+      "quote2": "Implementar un plan nacional para reducir la dependencia energética de otros países, promoviendo la inversión en energías limpias y renovables y garantizando la rectoría del Estado en la producción y distribución de energía.",
+      "page2": 5
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Impulsar reformas legislativas que garanticen la igualdad de derechos para la comunidad LGBTTIQ+, incluyendo el reconocimiento del matrimonio entre personas del mismo sexo, el acceso a pensiones y seguridad social, la adopción por parejas del mismo sexo",
+      "file": "somos-programa.pdf",
+      "page": 30
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 0,
+      "quote": "reconociendo el Derecho Humano a la migración. Agilizar los trámites y flexibilizar las prerrogativas que otorgan el asilo humanitario a través del Instituto Nacional de Migración",
+      "file": "somos-programa.pdf",
+      "page": 15
+     }
+    },
+    "s11": {
+     "basicos": {
+      "score": 0,
+      "quote": "Transitar de la política de la prohibición de estupefacientes hacia una política de la regulación y despenalización que permita establecer controles de calidad y seguridad para el consumo de los productos que llegan al mercado",
+      "file": "somos-programa.pdf",
+      "page": 66
+     }
+    },
+    "s2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Impulsar la homologación en todo el país el derecho a decidir la interrupción del embarazo de forma segura, legal y gratuita sin que las mujeres puedan ser criminalizadas, discriminadas ni violentadas en tanto que es un derecho reproductivo.",
+      "file": "somos-programa.pdf",
+      "page": 28
+     }
+    },
+    "s3": {
+     "basicos": {
+      "score": 0,
+      "quote": "Reforzar y garantizar las medidas de paridad en el registro de candidaturas y puestos de elección en todos los órdenes de gobierno.",
+      "file": "somos-programa.pdf",
+      "page": 27
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos comprometemos a defender la soberanía de México y fortalecer la división de poderes, pilar fundamental de la república laica y base esencial de nuestra democracia.",
+      "file": "somos-principios.pdf",
+      "page": 2
+     }
+    },
+    "s5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos comprometemos a defender la soberanía de México y fortalecer la división de poderes, pilar fundamental de la república laica y base esencial de nuestra democracia.",
+      "file": "somos-principios.pdf",
+      "page": 2
+     }
+    },
+    "s6": {
+     "basicos": {
+      "score": 0,
+      "quote": "Reconocer y reducir la desigualdad como factor de criminalidad con el acceso de la población en situación de vulnerabilidad a seguridad social, oportunidades laborales dignas y así, incrementar el índice de movilidad social será el enfoque principal para atender la inseguridad",
+      "file": "somos-programa.pdf",
+      "page": 65
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 0,
+      "quote": "Regresar gradualmente, con planeación y tiempos específicos, a la totalidad de las fuerzas armadas a sus funciones y cuarteles para la pacificación del país.",
+      "file": "somos-programa.pdf",
+      "page": 65
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 0,
+      "quote": "Reconocer legalmente los territorios ancestrales, crear áreas protegidas indígenas donde se respete su autonomía para evitar el desplazamiento y la degradación de sus tierras.",
+      "file": "somos-programa.pdf",
+      "page": 33
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Reconocer a nivel constitucional a la naturaleza como sujeto de derecho con el propósito de proteger y preservar los ecosistemas y garantizar su integridad.",
+      "file": "somos-programa.pdf",
+      "page": 71
+     }
+    }
+   }
+  },
+  {
+   "id": "paz",
+   "name": "PAZ",
+   "short": "PAZ",
+   "ches": false,
+   "plataforma2024": false,
+   "items": {
+    "e1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fomentar la inversión mediante el establecimiento de tarifas progresivas en materia del impuesto sobre la renta en retornos de inversión de capital tales como intereses y dividendos.",
+      "file": "paz-programa.pdf",
+      "page": 9
+     }
+    },
+    "e2": {
+     "basicos": {
+      "score": 5,
+      "quote": "Formular una política social orientada a garantizar universalmente una base mínima de bienestar social y no sólo acciones focalizadas o segmentadas.",
+      "file": "paz-programa.pdf",
+      "page": 5,
+      "quote2": "incrementar el acceso de los pobres a programas sociales, asistencialistas y francamente paternalistas",
+      "file2": "paz-principios.pdf",
+      "page2": 7
+     }
+    },
+    "e3": {
+     "basicos": {
+      "score": 5,
+      "quote": "Fomentar la inversión y creación de empresas dando plazos de gracia para el pago de impuestos a las empresas de nueva creación que tengan inversiones considerables, así como reducir la tasa del impuesto sobre la renta.",
+      "file": "paz-programa.pdf",
+      "page": 9,
+      "quote2": "Diseñar un esquema progresivo de impuestos ambientales que grave actividades altamente contaminantes y destine los recursos recaudados a proyectos de mitigación y adaptación climática.",
+      "file2": "paz-programa.pdf",
+      "page2": 10
+     }
+    },
+    "e4": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "es importante que el Estado realice una gran inversión para desarrollar un sistema educación preescolar con amplia cobertura y que proporcione una oferta educativa de calidad a estos sectores para amortiguar las desventajas de inicio.",
+      "file": "paz-programa.pdf",
+      "page": 26
+     }
+    },
+    "e5": {
+     "basicos": {
+      "score": 5,
+      "quote": "Impulsar la simplificación administrativa para personas físicas y microempresas, reduciendo cargas regulatorias y facilitando el cumplimiento fiscal mediante plataformas digitales intuitivas.",
+      "file": "paz-programa.pdf",
+      "page": 10,
+      "quote2": "Para ello es necesario contar con instituciones rectoras y reguladoras que mantengan el equilibrio de las fuerzas y pugnen por mantener un estado de derecho que dé certeza a las acciones que se emprendan.",
+      "page2": 9
+     }
+    },
+    "e6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fortalecer las cadenas de valor mediante plataformas digitales de comercialización que eliminen intermediarios abusivos y garanticen precios justos.",
+      "file": "paz-programa.pdf",
+      "page": 8
+     }
+    },
+    "e7": {},
+    "e8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La liberalización de la economía, el proceso profundo de privatización derivó en una nueva versión de neocolonialismo y dependencia no solo a nivel nacional sino internacional.",
+      "file": "paz-principios.pdf",
+      "page": 8
+     }
+    },
+    "e9": {
+     "basicos": {
+      "score": 5,
+      "quote": "Liberales en asuntos económicos y sociales en temas de igualdad de clase. El nuevo pacto social debe buscar el desarrollo económico, la generación de la riqueza; pero también, la redistribución equitativa de la misma",
+      "file": "paz-principios.pdf",
+      "page": 5,
+      "quote2": "Para ello es necesario contar con instituciones rectoras y reguladoras que mantengan el equilibrio de las fuerzas y pugnen por mantener un estado de derecho que dé certeza a las acciones que se emprendan.",
+      "file2": "paz-programa.pdf",
+      "page2": 9
+     }
+    },
+    "s1": {
+     "basicos": {
+      "score": 5,
+      "quote": "Combatir el estigma y la discriminación, así como crear espacios de seguridad, para el ejercicio de aquellas libertades -como las que se refiere a la libertad de pensamiento, orientación sexual o la de tipo religioso- que implican una tensión con las identidades mayoritarias.",
+      "file": "paz-programa.pdf",
+      "page": 24,
+      "quote2": "Cada persona adulta tiene el derecho de casarse con una persona del sexo opuesto, con libre consentimiento, y de formar una familia.",
+      "file2": "paz-principios.pdf",
+      "page2": 24
+     }
+    },
+    "s10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Debemos crear una sociedad y un gobierno que cuide y atienda a sus viudas, a sus huérfanas y huérfanos, a sus enfermas y enfermos, a sus moribundos, a las y los migrantes nacionales y extranjeros",
+      "file": "paz-principios.pdf",
+      "page": 10
+     }
+    },
+    "s11": {},
+    "s2": {},
+    "s3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promover políticas de discriminación positiva que contribuyan a la profesionalización de las mujeres que participan en actividades políticas con el propósito de alcanzar la igualdad sustantiva en la participación.",
+      "file": "paz-programa.pdf",
+      "page": 31
+     }
+    },
+    "s4": {
+     "basicos": {
+      "score": 5,
+      "quote": "En el Partido PAZ reconocemos que los principios esenciales del Estado Mexicano son: DEMOCRACIA: EL MEJOR SISTEMA DE GOBIERNO FEDERALISMO: LA MANERA DE DISTRIBUIR EL PODER PÚBLICO REPÚBLICA: LA HERENCIA DE JUÁREZ ESTADO LAICO: BASE DEL ESTADO MODERNO.",
+      "file": "paz-principios.pdf",
+      "page": 23,
+      "quote2": "Nuestra pretensión es ir más allá de la derecha religiosa y moralina, pero también más allá del secularismo abyecto de la izquierda.",
+      "file2": "paz-principios.pdf",
+      "page2": 4
+     }
+    },
+    "s5": {
+     "basicos": {
+      "score": 5,
+      "quote": "En el Partido PAZ reconocemos que los principios esenciales del Estado Mexicano son: DEMOCRACIA: EL MEJOR SISTEMA DE GOBIERNO FEDERALISMO: LA MANERA DE DISTRIBUIR EL PODER PÚBLICO REPÚBLICA: LA HERENCIA DE JUÁREZ ESTADO LAICO: BASE DEL ESTADO MODERNO.",
+      "file": "paz-principios.pdf",
+      "page": 23,
+      "quote2": "Nuestra pretensión es ir más allá de la derecha religiosa y moralina, pero también más allá del secularismo abyecto de la izquierda.",
+      "file2": "paz-principios.pdf",
+      "page2": 4
+     }
+    },
+    "s6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Es necesario atender las causas estructurales que dan origen a diversos delitos. De manera particular estas acciones deben orientarse a las juventudes que, en muchos de los casos, ante la falta de oportunidades educativas y una oferta laboral formal, son absorbidos por grupos delictivos.",
+      "file": "paz-programa.pdf",
+      "page": 13
+     }
+    },
+    "s7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La configuración normativa y la eficacia de las instituciones es insuficiente para desincentivar las conductas delictivas, por ejemplo, en estados como Michoacán y Morelos podemos encontrar las penas más altas para homicidio simple intencional, sin embargo, al mismo tiempo ocupan los primeros lugares en homicidios dolosos.",
+      "file": "paz-programa.pdf",
+      "page": 19
+     }
+    },
+    "s8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promover la participación de comunidades indígenas y campesinas en la toma de decisiones sobre el uso de sus territorios y recursos naturales.",
+      "file": "paz-programa.pdf",
+      "page": 8
+     }
+    },
+    "s9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Es fundamental que en la satisfacción de las actuales necesidades sociales no se pongan en riesgo los recursos para la satisfacción de las necesidades de generaciones futuras.",
+      "file": "paz-programa.pdf",
+      "page": 2
+     }
+    }
+   }
+  }
+ ],
+ "rules_by_question": {
+  "e1": "0 si el documento pide redistribuir y además cobrar más impuestos a los ingresos, ganancias o patrimonios más altos; 2.5 si favorece reducir la desigualdad o redistribuir (por gasto o programas) sin comprometer más impuestos a quien más gana, o lo matiza; 5 si también propone recortes generales de impuestos a empresas o rechaza gravar ahorro, patrimonio y herencia; los incentivos fiscales focalizados no cuentan como postura contraria.",
+  "e2": "0 si se compromete explícitamente con un ingreso básico o mínimo universal, o con mantener y ampliar los programas sociales en su conjunto; 2.5 si apoya transferencias para grupos específicos, condicionadas o focalizadas; 5 si además critica el asistencialismo o la dependencia de los apoyos; las críticas al uso clientelar o electoral de los programas no cuentan como postura contraria.",
+  "e3": "0 si propone explícitamente recaudar más (meta o reforma) para financiar más servicios o gasto social; 2.5 si pide más gasto o servicios sin hablar de recaudación, o si busca recaudar más solo por formalización o eficiencia; 5 si combina recortes de impuestos con más recaudación o gasto; 7.5 si prioriza bajar impuestos o el gasto con matices; las deducciones e incentivos focalizados y la «austeridad» como práctica de gobierno no cuentan.",
+  "e4": "0 si pide explícitamente más gasto público (meta o aumento de presupuesto) en salud o educación; 2.5 si apoya fortalecer o invertir en un subsector sin comprometer más gasto, o si lo matiza con incentivos a la inversión privada o colaboración público-privada; 5 si además defiende la elección individual o la escuela privada frente a la pública (apoyo a escuelas particulares, deducir colegiaturas, libertad de elegir escuela).",
+  "e5": "Se califica lo que el documento dice sobre reglas y trámites para las empresas y la regulación económica de los mercados (no normas ambientales o sanitarias sectoriales): 10/0 si enuncia como principio general menos regulación o que el Estado debe regular la economía; 7.5/2.5 si solo propone medidas concretas (simplificar trámites / regular monopolios, outsourcing o empresas); 5 si trae propuestas de ambos lados de peso comparable o se declara en equilibrio; null si no lo trata.",
+  "e6": "0/10 si el documento se compromete explícitamente a que el Estado garantice o controle precios como medida (o los rechaza explícitamente); 2.5/7.5 si solo propone precios justos, mecanismos de precios, subsidios o abasto sin control directo; null si no trata precios ni abasto.",
+  "e7": "0/10 si el documento defiende de forma explícita y central el control estatal de la energía y los sectores estratégicos (recuperarlos, consolidar al sector público) o su apertura a la inversión privada (promoverla, reactivar contratos); 2.5/7.5 si lo hace de paso o con matices (rectoría, dominio de la Nación, participación complementaria); 5 si combina ambos; «soberanía energética» sola no cuenta.",
+  "e8": "Se califica la participación privada en infraestructura y servicios como agua, energía, transporte o carreteras: 0/10 si el documento rechaza o promueve privatizaciones, concesiones o APP como principio general o de forma reiterada; 2.5/7.5 si lo hace de paso, en un solo sector o con matices; 5 si trae ambos lados; null si no lo trata.",
+  "e9": "0/10 si el documento asigna de forma explícita y central al Estado un papel rector (recuperar la rectoría) o uno mínimo; 2.5/7.5 si se inclina con matices (rectoría con libertad económica, política industrial / subsidiariedad, competencia en lugar de control); 5 si combina ambos lados de forma equilibrada; una declaración de equilibrio seguida de contenido de un solo lado vale 2.5 o 7.5.",
+  "s1": "0 = el documento pide expresamente el matrimonio igualitario, la adopción por parejas del mismo sexo o el reconocimiento legal concreto de derechos LGBT+ (p. ej., identidad de género); 2.5 = apoya los derechos o la no discriminación de las personas LGBT+ en términos generales o de paso, aunque tenga un apartado propio; 5 = hay a la vez apoyo a la no discriminación por orientación sexual y una postura restrictiva sobre matrimonio o adopción (\"quote\" = lado 0, \"quote2\" = lado 10); null = no lo menciona (la no discriminación sin mencionar orientación sexual no cuenta).",
+  "s10": "Solo cuenta lo que se dice sobre la migración que entra o cruza México (no la protección de mexicanos en el exterior). 0 = política abierta explícita y central (libre tránsito, rechazo de la contención, 'no existe migración ilegal', regularización); 2.5 = defensa de derechos o trato humanitario, incluso con la fórmula 'ordenada, segura y regular'; 5 = el mismo documento propone además control (combatir la migración irregular, reforzar la seguridad en fronteras, mitigar flujos), con cita de cada lado.",
+  "s11": "0 = propuesta explícita y en apartado propio de regular o legalizar el uso adulto (o de transitar de la prohibición a la regulación); 2.5 = abrir el debate o reducción de daños sin proponer legalizar; 7.5 = rechazo de la legalización con matiz (acepta uso médico); null si solo hay prevención o combate al tráfico.",
+  "s2": "0 = pide expresamente la interrupción legal del embarazo o su despenalización; 2.5 = habla del derecho a decidir sobre el cuerpo, de derechos reproductivos o de no criminalizarlos sin nombrar el aborto; 7.5 = defiende la vida desde la concepción de paso, sin nombrar el aborto; 10 = rechaza expresamente el aborto; 5 = el mismo documento afirma ambos lados (\"quote\" = lado 0, \"quote2\" = lado 10); null = no lo menciona.",
+  "s3": "No cuentan las cláusulas sobre las candidaturas y órganos internos del propio partido, que la ley exige a todos; 0 = pide garantizar o exigir por norma la paridad en los cargos públicos (constitución, leyes, \"deberán\", \"deben regirse\"); 2.5 = promueve la paridad o la participación política de las mujeres en términos generales o aspiracionales (\"impulsar\", \"debe ser una realidad\"); 10 = rechaza cuotas o paridad obligatoria; null = solo la cláusula legal interna.",
+  "s4": "No cuenta la cláusula legal de no recibir apoyo de ministros de culto ni la sola libertad religiosa; 0 = defiende de forma explícita y desarrollada el Estado laico o la separación Iglesia-Estado; 2.5 = menciona la laicidad de paso (educación laica, \"república laica\" en una lista); 5 = el documento afirma ambos lados (\"quote\" = lado 0, \"quote2\" = lado 10); 10 = propone que principios religiosos guíen la política; null = no lo trata.",
+  "s5": "0 = defensa explícita y desarrollada del Estado laico o de la separación iglesias-gobierno (punto o apartado propio); 2.5 = mención de paso de la república/Estado laico; 5 = laicidad junto con una valoración del papel público de la fe (dos citas); la libertad religiosa sola, la educación laica (art. 3o) y la cláusula legal de no recibir apoyo de ministros de culto no cuentan (null).",
+  "s6": "0 = atribuye la delincuencia a causas sociales (pobreza, desigualdad, falta de oportunidades) o a sus raíces y hace de atenderlas el enfoque principal; 2.5 = prevención o causas como una línea entre varias, o prevención prioritaria sin atribuir causas sociales; 7.5/10 = el castigo como respuesta principal; penas más duras para delitos puntuales no bastan para el lado alto.",
+  "s7": "Cuenta lo dicho sobre penas para delitos comunes o violentos y sobre el papel de las fuerzas armadas en seguridad; no cuentan las sanciones por corrupción, faltas fiscales, ambientales o maltrato animal (otros temas). 0 = rechazo explícito y central a militarizar o a endurecer penas; 2.5 = seguridad civil o menos fuerza, con matices o de paso; 7.5 = penas más duras para delitos puntuales; 5 = ambas cosas (dos citas).",
+  "s8": "0 = reconoce de forma explícita libre determinación o autonomía, derechos sobre tierras y territorios o consentimiento previo, libre e informado; 2.5 = respeto, reconocimiento cultural, participación o inclusión sin esos derechos de decisión; 7.5/10 = rechaza derechos diferenciados.",
+  "s9": "0 solo si el texto antepone de forma explícita y comparativa el ambiente al crecimiento o al interés económico (prioritariamente, por encima de, no a costa de, límites a la acumulación) en un lugar central; 2.5 para compromisos de sustentabilidad, de 'crecer dentro de los límites' o de ganar-ganar sin jerarquía explícita; 5 solo con citas de los dos lados."
+ },
+ "method": "Ronda 1: un agente de IA por partido. Ronda 2: un agente por grupo de afirmaciones, con las citas de los ocho partidos a la vista, para igualar el criterio. Se publica la ronda 2."
+}

@@ -34,3 +34,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Cómo se hace una ley (`config/leyes/`)
 `leyes.json`: quién puede proponer, los pasos de cuatro caminos de un proyecto y otras reglas, con artículo de la CPEUM (arts. 71, 72, 74 y 135; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo).
+
+## Dónde te ubicas en política (`config/ideologia/`)
+`preguntas.json`: las 20 afirmaciones, su eje, su dirección y la rúbrica. `ches.json`: posiciones de seis partidos en la Chapel Hill Expert Survey América Latina 2020 (archivo agregado v01, SHA-256 c2e12e0a…bc923bcf), copiadas sin recalcular. `partidos.json`: 243 calificaciones (segunda ronda, por pregunta) de documentos básicos y plataformas 2024 de los ocho partidos con registro nacional, cada una con cita textual, archivo y página, y la procedencia y SHA-256 de cada documento. Consultados el 9 de diciembre de 2026; originales en `data/raw/ideologia/`. Huecos declarados: SOMOS y PAZ no tienen datos de Chapel Hill ni plataforma 2024; la plataforma 2027 se agrega cuando el INE la publique.

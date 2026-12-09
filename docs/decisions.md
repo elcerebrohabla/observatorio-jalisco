@@ -188,6 +188,23 @@ congresos locales se encienden en un orden fijo y salteado, para no sugerir esta
 trámites internos de cada cámara, que fijan la ley orgánica y los reglamentos, no se
 describen. Los edificios se comparten con la pieza 1 en `figures/lib/edificios.mjs`.
 
+**D-062 · «¿Dónde te ubicas en política?»: excepción acotada para ubicar partidos** —
+2026-12-09 · Álvaro pidió la sección, eligió la excepción acotada, los dos ejes (económico
+y social), las fuentes (Chapel Hill América Latina 2020, los documentos básicos y las
+plataformas 2024 de cada partido), la rúbrica pública con citas, mostrar cada fuente por
+separado, los ocho partidos con registro nacional y 20 preguntas; Claude, el método
+Excepción a D-004 (que descartaba un test de afinidad) y a la regla de que los partidos reales aparezcan solo con cifras oficiales (D-052), solo para esta sección; sigue valiendo D-050: sin colores de partido. los partidos reales se ubican en dos
+ejes con fuentes académicas y con sus propios documentos, nunca con criterio propio del
+sitio. Las calificaciones las hizo inteligencia artificial (Claude) con instrucciones idénticas: un agente por partido y luego un agente por grupo de afirmaciones que leyó juntas las citas de los ocho partidos, para igualar el criterio; solo cuenta lo
+escrito, cada calificación lleva cita textual y página, y un tema ausente queda sin
+calificar. Cada cita se comprobó por programa contra el texto, y las del programa de acción
+del PRI (escaneado) contra la imagen. Chapel Hill se muestra en sus propios ejes; las
+fuentes no se promedian ni se comparan en número. La página no dice qué partido se parece
+más a la persona ni recomienda voto; todos los partidos son el mismo punto, sin colores,
+en el orden de su registro ante el INE. Las respuestas no salen del navegador. Los
+documentos del PAN, el PT y el PVEM vienen de copias de los institutos electorales de
+Tamaulipas y Guanajuato porque el repositorio del INE bloquea descargas automatizadas.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
