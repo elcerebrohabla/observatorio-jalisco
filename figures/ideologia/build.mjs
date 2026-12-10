@@ -39,9 +39,9 @@ const html = page({
   <aside class="aviso" aria-label="Antes de empezar">
     <h2>Antes de empezar</h2>
     <ul>
-      <li><b>No es una recomendación de voto.</b> No te decimos qué partido se parece más a ti: los puntos se ven en el mapa y tú sacas tus conclusiones.</li>
+      <li><b>Esto no es una recomendación de voto.</b> El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.</li>
       <li><b>Dos ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
-      <li><b>Tus respuestas no salen de tu teléfono.</b> No se guardan ni se envían a ningún lado.</li>
+      <li><b>Tus respuestas se quedan en tu teléfono:</b> la página no las guarda ni las envía a ningún lado.</li>
     </ul>
   </aside>
 
@@ -99,7 +99,7 @@ const html = page({
     <div>
       <h2>Cómo se calificaron los documentos</h2>
       <ul>${P.rubric.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
-      <p>Un eje con menos de ${P.rubric.min_items} afirmaciones calificadas no se ubica. Las calificaciones las hizo inteligencia artificial (Claude, de Anthropic) con instrucciones idénticas: primero un agente por partido y después, para igualar el criterio, un agente por grupo de afirmaciones que leyó juntas las citas de los ocho partidos. Cada cita se comprobó por programa contra el texto del documento, y las del programa de acción del PRI, que está escaneado, contra la imagen. Las páginas citadas son las del archivo PDF, no las impresas. Un 5 lleva dos citas, una de cada lado. En el eje social, ocho afirmaciones empujan hacia lo libertario al estar de acuerdo y tres hacia lo tradicional; quien tiende a contestar «de acuerdo» a todo queda un poco más hacia lo libertario.</p>
+      <p>Un eje con menos de ${P.rubric.min_items} afirmaciones calificadas no se ubica. Las calificaciones las hizo inteligencia artificial (Claude, de Anthropic) con instrucciones idénticas: primero un agente por partido y después, para igualar el criterio, un agente por grupo de afirmaciones que leyó juntas las citas de los ocho partidos. Cada cita se comprobó por programa contra el texto del documento, y las del programa de acción del PRI, que está escaneado, contra la imagen. Las páginas citadas son las del archivo PDF, que pueden diferir de las impresas. Un 5 lleva dos citas, una de cada lado. En el eje social, ocho afirmaciones empujan hacia lo libertario al estar de acuerdo y tres hacia lo tradicional; quien tiende a contestar «de acuerdo» a todo queda un poco más hacia lo libertario.</p>
       <h2>Documentos</h2>
       <ul class="docs">${docs}</ul>
       <p>Consultados el 9 de diciembre de 2026. Cada archivo lleva su huella SHA-256 en <code>config/ideologia/partidos.json</code>. El repositorio de documentos del INE bloquea las descargas automatizadas; por eso los del PAN, el PT y el PVEM vienen de las copias que publican los institutos electorales de Tamaulipas y Guanajuato.</p>
