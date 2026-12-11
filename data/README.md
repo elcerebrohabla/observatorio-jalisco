@@ -37,3 +37,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Dónde te ubicas en política (`config/ideologia/`)
 `preguntas.json`: las 50 afirmaciones en tres ejes, su dirección, cuáles forman la versión rápida de 25 y la rúbrica. `ches.json`: posiciones de seis partidos en la Chapel Hill Expert Survey América Latina 2020 (archivo agregado v01, SHA-256 c2e12e0a…bc923bcf), copiadas sin recalcular; el eje institucional es el promedio simple, calculado por el sitio, de hor_accountability y people_vs_elite. `partidos.json`: 547 calificaciones de documentos básicos y plataformas 2024 de los ocho partidos con registro nacional, cada una con cita textual, archivo y página, y la procedencia y SHA-256 de cada documento. Consultados el 9 de diciembre de 2026; originales en `data/raw/ideologia/`. Huecos declarados: SOMOS y PAZ no tienen datos de Chapel Hill ni plataforma 2024; la plataforma 2027 se agrega cuando el INE la publique.
+
+## Poder Judicial (`config/judicial/`)
+`judicial.json`: los órganos del Poder Judicial de la Federación, el camino de un amparo y la elección judicial, con artículo de la CPEUM (arts. 94 a 107; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo) y los transitorios del decreto del 2 de junio de 2026.

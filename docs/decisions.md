@@ -220,6 +220,16 @@ imagen generada en el teléfono muestra solo a la persona, nunca partidos, porqu
 opiniones políticas son datos personales sensibles (LFPDPPP 2025, art. 2 fr. VI). Informe
 de la investigación: `reports/Dimensiones ideológicas y VAA.md`.
 
+**D-064 · «Cómo funciona México» 3: «¿Cómo funciona el Poder Judicial?»** — 2026-12-11 ·
+Álvaro pidió seguir con la serie; Claude, el método
+Una maqueta de cuatro terrazas con los órganos del artículo 94 de la Constitución (Suprema
+Corte arriba; Tribunal Electoral, Tribunal de Disciplina y administración judicial;
+Tribunales Colegiados y Plenos Regionales; Juzgados de Distrito al frente). Dos modos: tocar
+un órgano para ver quién lo integra y qué resuelve, y seguir a una figurita que lleva un
+amparo del juzgado a la Corte (art. 107). Un apartado explica la elección judicial (art.
+96) y que la siguiente es en 2028, no en 2027 (transitorios del decreto del 2 de junio de
+2026). Solo lo que manda la Constitución; la Ley de Amparo y la ley orgánica no se resumen.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

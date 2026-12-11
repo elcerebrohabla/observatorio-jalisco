@@ -80,7 +80,7 @@ const html = page({
     <h2>«Cómo funciona México»</h2>
     <ul>
       <li><a href="../poderes/"><b>¿Cómo se reparte el poder?</b></a>, los tres poderes en los tres niveles</li>
-      <li><b>El Poder Judicial</b>, quién lo elige y qué resuelve <small>pronto</small></li>
+      <li><a href="../judicial/"><b>¿Cómo funciona el Poder Judicial?</b></a>, quién lo elige y qué resuelve</li>
       <li><b>Los órganos autónomos</b>, que no dependen de ningún poder <small>pronto</small></li>
     </ul>
   </aside>
