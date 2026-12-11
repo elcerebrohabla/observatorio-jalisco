@@ -22,6 +22,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «Cómo funciona México», pieza 2: «¿Cómo se hace una ley?», una figurita lleva un proyecto por las dos cámaras, el Ejecutivo y el Diario Oficial en cuatro caminos (sin cambios, con cambios, con veto y reforma constitucional), con el artículo de la Constitución en cada paso (D-061).
 
 - «¿Dónde te ubicas en política?»: 20 afirmaciones ubican a la persona en un eje económico y uno social, junto a los ocho partidos con registro nacional según tres fuentes separadas: Chapel Hill América Latina 2020, sus documentos básicos y sus plataformas 2024, calificados con una rúbrica pública y una cita textual por calificación (D-062).
+- «¿Dónde te ubicas en política?» suma un eje institucional (contrapesos frente a mando concentrado), versiones rápida de 25 y completa de 50 afirmaciones balanceadas por eje, y un botón para compartir que solo envía la posición redondeada y una imagen sin partidos (D-063).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

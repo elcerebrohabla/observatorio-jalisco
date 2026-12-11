@@ -205,6 +205,21 @@ en el orden de su registro ante el INE. Las respuestas no salen del navegador. L
 documentos del PAN, el PT y el PVEM vienen de copias de los institutos electorales de
 Tamaulipas y Guanajuato porque el repositorio del INE bloquea descargas automatizadas.
 
+**D-063 · Tres ejes, versiones de 25 y 50 afirmaciones y resultados para compartir** —
+2026-12-10 · Álvaro pidió dos versiones, compartir en redes y más vertientes con
+investigación en fuentes confiables, y eligió tres ejes; Claude, el método
+Se agrega un eje institucional (contrapesos frente a mando concentrado), la vertiente con
+más respaldo para México en la investigación (Moreno 2024, LAPOP 2023, DALP II 2026);
+Chapel Hill 2020 lo mide con dos variables que el sitio promedia y lo dice en la página. El
+cuestionario completo tiene 50 afirmaciones (17 económicas, 17 sociales y 16
+institucionales) y el rápido 25, como parte anidada de la completa, con las direcciones
+balanceadas en cada eje y versión. Las 30 afirmaciones nuevas se calificaron por pregunta
+con los ocho partidos a la vista. Compartir: todo se calcula en el navegador; el enlace
+lleva solo la posición redondeada en el fragmento (#), que no llega al servidor, y la
+imagen generada en el teléfono muestra solo a la persona, nunca partidos, porque las
+opiniones políticas son datos personales sensibles (LFPDPPP 2025, art. 2 fr. VI). Informe
+de la investigación: `reports/Dimensiones ideológicas y VAA.md`.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

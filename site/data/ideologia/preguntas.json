@@ -1,21 +1,66 @@
 {
-  "updated": "2026-12-09",
+  "updated": "2026-12-10",
   "scale": {
     "answers": [
-      { "id": "md", "label": "Muy en desacuerdo", "value": 0 },
-      { "id": "d", "label": "En desacuerdo", "value": 0.25 },
-      { "id": "n", "label": "Ni de acuerdo ni en desacuerdo", "value": 0.5 },
-      { "id": "a", "label": "De acuerdo", "value": 0.75 },
-      { "id": "ma", "label": "Muy de acuerdo", "value": 1 }
+      {
+        "id": "md",
+        "label": "Muy en desacuerdo",
+        "value": 0
+      },
+      {
+        "id": "d",
+        "label": "En desacuerdo",
+        "value": 0.25
+      },
+      {
+        "id": "n",
+        "label": "Ni de acuerdo ni en desacuerdo",
+        "value": 0.5
+      },
+      {
+        "id": "a",
+        "label": "De acuerdo",
+        "value": 0.75
+      },
+      {
+        "id": "ma",
+        "label": "Muy de acuerdo",
+        "value": 1
+      }
     ],
     "note": "Cada respuesta se convierte a un punto de 0 a 10 en el eje de la pregunta: si estar de acuerdo lleva al extremo 10, «muy de acuerdo» vale 10; si lleva al extremo 0, vale 0. La posición en cada eje es el promedio de sus preguntas contestadas."
   },
   "axes": {
-    "econ": { "name": "Económico", "low": "Izquierda: el Estado tiene un papel activo en la economía", "high": "Derecha: un papel más reducido del Estado", "ches": "lrecon" },
-    "social": { "name": "Social", "low": "Libertario: más libertades personales y nuevos derechos", "high": "Tradicional: orden, tradición y autoridad moral del Estado", "ches": "galtan" }
+    "econ": {
+      "name": "Económico",
+      "low": "Izquierda: el Estado tiene un papel activo en la economía",
+      "high": "Derecha: un papel más reducido del Estado",
+      "ches": "lrecon"
+    },
+    "social": {
+      "name": "Social",
+      "low": "Libertario: más libertades personales y nuevos derechos",
+      "high": "Tradicional: orden, tradición y autoridad moral del Estado",
+      "ches": "galtan"
+    },
+    "inst": {
+      "name": "Institucional",
+      "low": "Contrapesos: poder repartido, órganos autónomos y representación",
+      "high": "Mando concentrado: Ejecutivo fuerte y decisión directa de la mayoría",
+      "ches": [
+        "hor_accountability",
+        "people_vs_elite"
+      ]
+    }
   },
   "rubric": {
-    "values": [0, 2.5, 5, 7.5, 10],
+    "values": [
+      0,
+      2.5,
+      5,
+      7.5,
+      10
+    ],
     "rules": [
       "Se califica solo lo que el documento dice por escrito. No se usa lo que el partido haya hecho, votado o declarado fuera del documento.",
       "Cada calificación lleva una cita textual del documento y su página. Sin cita no hay calificación.",
@@ -26,25 +71,516 @@
     "min_items": 3
   },
   "questions": [
-    { "id": "e1", "axis": "econ", "ches": "redistribution", "agree_to": 0, "text": "El gobierno debe reducir la diferencia entre ricos y pobres, aunque eso signifique cobrar más impuestos a quienes más ganan.", "low": "Favorece claramente redistribuir el ingreso, por ejemplo con impuestos progresivos o transferencias a quienes menos tienen.", "high": "Rechaza la redistribución o defiende que la desigualdad se resuelve solo con crecimiento y mercado." },
-    { "id": "e2", "axis": "econ", "ches": "redistribution", "agree_to": 10, "text": "Los programas sociales que dan dinero directo a las personas deberían reducirse.", "low": "Defiende ampliar o garantizar las transferencias y programas sociales universales.", "high": "Propone reducir, condicionar o focalizar al mínimo las transferencias." },
-    { "id": "e3", "axis": "econ", "ches": "spendvtax", "agree_to": 10, "text": "Es mejor bajar los impuestos aunque haya menos dinero para los servicios públicos.", "low": "Prioriza mejorar o ampliar los servicios públicos aunque requiera más recaudación.", "high": "Prioriza bajar impuestos o reducir el gasto público." },
-    { "id": "e4", "axis": "econ", "ches": "spendvtax", "agree_to": 0, "text": "El Estado debería gastar más en salud y educación públicas, aunque tenga que recaudar más.", "low": "Pide más gasto público en salud y educación como responsabilidad del Estado.", "high": "Prefiere que salud y educación dependan más del sector privado o de la elección individual." },
-    { "id": "e5", "axis": "econ", "ches": "deregulation", "agree_to": 10, "text": "Las empresas deberían operar con menos reglas y trámites del gobierno.", "low": "Defiende regular los mercados y a las empresas.", "high": "Defiende desregular, simplificar o reducir la intervención en los mercados." },
-    { "id": "e6", "axis": "econ", "ches": "deregulation", "agree_to": 0, "text": "El gobierno debe intervenir en los precios de los productos básicos cuando suben demasiado.", "low": "Acepta controles o intervención del Estado en precios y abasto.", "high": "Rechaza intervenir precios; prefiere que los fije el mercado." },
-    { "id": "e7", "axis": "econ", "ches": "lrecon", "agree_to": 0, "text": "El petróleo y la electricidad deben estar principalmente en manos del Estado.", "low": "Defiende la propiedad o rectoría pública de la energía y los sectores estratégicos.", "high": "Defiende abrir la energía y los sectores estratégicos a la inversión privada y la competencia." },
-    { "id": "e8", "axis": "econ", "ches": "lrecon", "agree_to": 10, "text": "La inversión privada debería participar más en servicios como el agua, la energía o las carreteras.", "low": "Rechaza privatizar o concesionar servicios públicos.", "high": "Promueve concesiones, asociaciones público-privadas o privatización de servicios." },
-    { "id": "e9", "axis": "econ", "ches": "lrecon", "agree_to": 10, "text": "La economía crece mejor cuando el gobierno interviene lo menos posible.", "low": "Asigna al Estado un papel rector y activo en la economía.", "high": "Asigna al Estado un papel mínimo y deja la conducción al mercado." },
-    { "id": "s1", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "Las parejas del mismo sexo deben tener los mismos derechos que cualquier pareja, incluidos el matrimonio y la adopción.", "low": "Reconoce el matrimonio igualitario y los derechos de las personas LGBT+.", "high": "Defiende el matrimonio solo entre hombre y mujer o rechaza esos derechos." },
-    { "id": "s2", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "Interrumpir un embarazo en las primeras semanas debe ser legal.", "low": "Defiende el derecho a decidir o la despenalización del aborto.", "high": "Defiende la vida desde la concepción o rechaza el aborto." },
-    { "id": "s3", "axis": "social", "ches": "sociallifestyle", "agree_to": 0, "text": "La ley debe obligar a que mujeres y hombres ocupen por igual los cargos públicos.", "low": "Promueve la paridad y la igualdad de género con medidas obligatorias.", "high": "Rechaza las cuotas o medidas obligatorias de paridad." },
-    { "id": "s4", "axis": "social", "ches": "religious_principles", "agree_to": 10, "text": "Los valores religiosos deben orientar las leyes del país.", "low": "Defiende el Estado laico y separa la religión de las leyes.", "high": "Propone que principios religiosos o una moral trascendente guíen la política." },
-    { "id": "s5", "axis": "social", "ches": "religious_principles", "agree_to": 0, "text": "Las iglesias no deben intervenir en las decisiones del gobierno.", "low": "Rechaza la intervención de las iglesias en el gobierno.", "high": "Valora un papel público de las iglesias o de la fe en las decisiones de gobierno." },
-    { "id": "s6", "axis": "social", "ches": "crime", "agree_to": 0, "text": "La mejor forma de reducir la delincuencia es atender sus causas: empleo, educación y oportunidades.", "low": "Atribuye la inseguridad a causas sociales y propone atenderlas.", "high": "Propone sobre todo castigo, penas más altas y mano firme." },
-    { "id": "s7", "axis": "social", "ches": "crime", "agree_to": 10, "text": "Se necesitan penas más duras y más presencia de las fuerzas armadas para combatir el crimen.", "low": "Rechaza endurecer penas o militarizar la seguridad.", "high": "Propone penas más duras o mayor participación de las fuerzas armadas." },
-    { "id": "s8", "axis": "social", "ches": "ethnic_minorities", "agree_to": 0, "text": "Los pueblos indígenas y afromexicanos deben tener más derechos propios, como decidir sobre sus territorios.", "low": "Promueve ampliar la autonomía y los derechos de los pueblos indígenas y afromexicanos.", "high": "Rechaza derechos diferenciados para estos pueblos." },
-    { "id": "s9", "axis": "social", "ches": "environment", "agree_to": 0, "text": "Hay que proteger el medio ambiente aunque eso frene el crecimiento económico.", "low": "Pone la protección ambiental por encima del crecimiento.", "high": "Pone el crecimiento económico por encima de la protección ambiental." },
-    { "id": "s10", "axis": "social", "ches": "immigrate_policy", "agree_to": 10, "text": "México debe endurecer el control de la migración que entra o cruza el país.", "low": "Defiende los derechos de las personas migrantes y una política abierta.", "high": "Propone endurecer el control migratorio." },
-    { "id": "s11", "axis": "social", "ches": null, "agree_to": 0, "text": "El uso de mariguana por personas adultas debe ser legal.", "low": "Propone regular o legalizar el uso adulto de la mariguana.", "high": "Rechaza legalizar el uso de drogas." }
-  ]
+    {
+      "id": "e1",
+      "axis": "econ",
+      "ches": "redistribution",
+      "agree_to": 0,
+      "text": "El gobierno debe reducir la diferencia entre ricos y pobres, aunque eso signifique cobrar más impuestos a quienes más ganan.",
+      "low": "Favorece claramente redistribuir el ingreso, por ejemplo con impuestos progresivos o transferencias a quienes menos tienen.",
+      "high": "Rechaza la redistribución o defiende que la desigualdad se resuelve solo con crecimiento y mercado.",
+      "short": true
+    },
+    {
+      "id": "e2",
+      "axis": "econ",
+      "ches": "redistribution",
+      "agree_to": 10,
+      "text": "Los programas sociales que dan dinero directo a las personas deberían reducirse.",
+      "low": "Defiende ampliar o garantizar las transferencias y programas sociales universales.",
+      "high": "Propone reducir, condicionar o focalizar al mínimo las transferencias.",
+      "short": true
+    },
+    {
+      "id": "e3",
+      "axis": "econ",
+      "ches": "spendvtax",
+      "agree_to": 10,
+      "text": "Es mejor bajar los impuestos aunque haya menos dinero para los servicios públicos.",
+      "low": "Prioriza mejorar o ampliar los servicios públicos aunque requiera más recaudación.",
+      "high": "Prioriza bajar impuestos o reducir el gasto público.",
+      "short": true
+    },
+    {
+      "id": "e4",
+      "axis": "econ",
+      "ches": "spendvtax",
+      "agree_to": 0,
+      "text": "El Estado debería gastar más en salud y educación públicas, aunque tenga que recaudar más.",
+      "low": "Pide más gasto público en salud y educación como responsabilidad del Estado.",
+      "high": "Prefiere que salud y educación dependan más del sector privado o de la elección individual.",
+      "short": true
+    },
+    {
+      "id": "e5",
+      "axis": "econ",
+      "ches": "deregulation",
+      "agree_to": 10,
+      "text": "Las empresas deberían operar con menos reglas y trámites del gobierno.",
+      "low": "Defiende regular los mercados y a las empresas.",
+      "high": "Defiende desregular, simplificar o reducir la intervención en los mercados.",
+      "short": true
+    },
+    {
+      "id": "e6",
+      "axis": "econ",
+      "ches": "deregulation",
+      "agree_to": 0,
+      "text": "El gobierno debe intervenir en los precios de los productos básicos cuando suben demasiado.",
+      "low": "Acepta controles o intervención del Estado en precios y abasto.",
+      "high": "Rechaza intervenir precios; prefiere que los fije el mercado.",
+      "short": true
+    },
+    {
+      "id": "e7",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 0,
+      "text": "El petróleo y la electricidad deben estar principalmente en manos del Estado.",
+      "low": "Defiende la propiedad o rectoría pública de la energía y los sectores estratégicos.",
+      "high": "Defiende abrir la energía y los sectores estratégicos a la inversión privada y la competencia.",
+      "short": true
+    },
+    {
+      "id": "e8",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 10,
+      "text": "La inversión privada debería participar más en servicios como el agua, la energía o las carreteras.",
+      "low": "Rechaza privatizar o concesionar servicios públicos.",
+      "high": "Promueve concesiones, asociaciones público-privadas o privatización de servicios.",
+      "short": false
+    },
+    {
+      "id": "e9",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 10,
+      "text": "La economía crece mejor cuando el gobierno interviene lo menos posible.",
+      "low": "Asigna al Estado un papel rector y activo en la economía.",
+      "high": "Asigna al Estado un papel mínimo y deja la conducción al mercado.",
+      "short": true
+    },
+    {
+      "id": "e10",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 0,
+      "text": "Los aumentos al salario mínimo deben estar por encima de la inflación, aunque a las empresas les cueste más.",
+      "low": "Pide aumentos del salario mínimo por encima de la inflación o más protección laboral.",
+      "high": "Pide que los salarios los fije el mercado o advierte contra aumentos por decreto.",
+      "short": false
+    },
+    {
+      "id": "e11",
+      "axis": "econ",
+      "ches": "redistribution",
+      "agree_to": 10,
+      "text": "Las pensiones deben depender sobre todo del ahorro de cada trabajador y no de recursos del gobierno.",
+      "low": "Defiende pensiones solidarias o financiadas por el Estado.",
+      "high": "Defiende pensiones basadas en el ahorro individual.",
+      "short": false
+    },
+    {
+      "id": "e12",
+      "axis": "econ",
+      "ches": "spendvtax",
+      "agree_to": 0,
+      "text": "El gobierno debe garantizar una vivienda digna a quien no puede pagarla.",
+      "low": "Asume la vivienda como responsabilidad o derecho garantizado por el Estado.",
+      "high": "Deja la vivienda al mercado y al esfuerzo individual.",
+      "short": false
+    },
+    {
+      "id": "e13",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 10,
+      "text": "Las empresas del Estado que pierden dinero deben venderse o cerrarse.",
+      "low": "Defiende mantener y fortalecer las empresas públicas aunque no sean rentables.",
+      "high": "Propone vender, cerrar o abrir a privados las empresas públicas deficitarias.",
+      "short": false
+    },
+    {
+      "id": "e14",
+      "axis": "econ",
+      "ches": "spendvtax",
+      "agree_to": 0,
+      "text": "La salud pública debe ser gratuita para todas las personas, tengan o no un empleo formal.",
+      "low": "Propone un sistema de salud público, universal y gratuito.",
+      "high": "Propone esquemas de salud ligados al empleo, a seguros o a pago privado.",
+      "short": false
+    },
+    {
+      "id": "e15",
+      "axis": "econ",
+      "ches": "spendvtax",
+      "agree_to": 10,
+      "text": "Hay que bajar los impuestos a las empresas para atraer inversión.",
+      "low": "Rechaza bajar impuestos a las empresas o pide que paguen más.",
+      "high": "Propone bajar impuestos o dar estímulos fiscales a las empresas.",
+      "short": false
+    },
+    {
+      "id": "e16",
+      "axis": "econ",
+      "ches": "lrecon",
+      "agree_to": 0,
+      "text": "El gobierno debe construir y operar directamente grandes obras, como refinerías o trenes.",
+      "low": "Defiende que el Estado construya y opere directamente la infraestructura estratégica.",
+      "high": "Prefiere que la infraestructura la construya u opere la iniciativa privada.",
+      "short": false
+    },
+    {
+      "id": "e17",
+      "axis": "econ",
+      "ches": "deregulation",
+      "agree_to": 10,
+      "text": "La competencia entre empresas privadas da mejores servicios que el gobierno.",
+      "low": "Desconfía del mercado como proveedor de servicios y prefiere al Estado.",
+      "high": "Confía en la competencia privada como mejor proveedora de servicios.",
+      "short": false
+    },
+    {
+      "id": "s1",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 0,
+      "text": "Las parejas del mismo sexo deben tener los mismos derechos que cualquier pareja, incluidos el matrimonio y la adopción.",
+      "low": "Reconoce el matrimonio igualitario y los derechos de las personas LGBT+.",
+      "high": "Defiende el matrimonio solo entre hombre y mujer o rechaza esos derechos.",
+      "short": true
+    },
+    {
+      "id": "s2",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 0,
+      "text": "Interrumpir un embarazo en las primeras semanas debe ser legal.",
+      "low": "Defiende el derecho a decidir o la despenalización del aborto.",
+      "high": "Defiende la vida desde la concepción o rechaza el aborto.",
+      "short": true
+    },
+    {
+      "id": "s3",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 0,
+      "text": "La ley debe obligar a que mujeres y hombres ocupen por igual los cargos públicos.",
+      "low": "Promueve la paridad y la igualdad de género con medidas obligatorias.",
+      "high": "Rechaza las cuotas o medidas obligatorias de paridad.",
+      "short": false
+    },
+    {
+      "id": "s4",
+      "axis": "social",
+      "ches": "religious_principles",
+      "agree_to": 10,
+      "text": "Los valores religiosos deben orientar las leyes del país.",
+      "low": "Defiende el Estado laico y separa la religión de las leyes.",
+      "high": "Propone que principios religiosos o una moral trascendente guíen la política.",
+      "short": true
+    },
+    {
+      "id": "s5",
+      "axis": "social",
+      "ches": "religious_principles",
+      "agree_to": 0,
+      "text": "Las iglesias no deben intervenir en las decisiones del gobierno.",
+      "low": "Rechaza la intervención de las iglesias en el gobierno.",
+      "high": "Valora un papel público de las iglesias o de la fe en las decisiones de gobierno.",
+      "short": false
+    },
+    {
+      "id": "s6",
+      "axis": "social",
+      "ches": "crime",
+      "agree_to": 0,
+      "text": "La mejor forma de reducir la delincuencia es atender sus causas: empleo, educación y oportunidades.",
+      "low": "Atribuye la inseguridad a causas sociales y propone atenderlas.",
+      "high": "Propone sobre todo castigo, penas más altas y mano firme.",
+      "short": true
+    },
+    {
+      "id": "s7",
+      "axis": "social",
+      "ches": "crime",
+      "agree_to": 10,
+      "text": "Se necesitan penas más duras y más presencia de las fuerzas armadas para combatir el crimen.",
+      "low": "Rechaza endurecer penas o militarizar la seguridad.",
+      "high": "Propone penas más duras o mayor participación de las fuerzas armadas.",
+      "short": true
+    },
+    {
+      "id": "s8",
+      "axis": "social",
+      "ches": "ethnic_minorities",
+      "agree_to": 0,
+      "text": "Los pueblos indígenas y afromexicanos deben tener más derechos propios, como decidir sobre sus territorios.",
+      "low": "Promueve ampliar la autonomía y los derechos de los pueblos indígenas y afromexicanos.",
+      "high": "Rechaza derechos diferenciados para estos pueblos.",
+      "short": false
+    },
+    {
+      "id": "s9",
+      "axis": "social",
+      "ches": "environment",
+      "agree_to": 0,
+      "text": "Hay que proteger el medio ambiente aunque eso frene el crecimiento económico.",
+      "low": "Pone la protección ambiental por encima del crecimiento.",
+      "high": "Pone el crecimiento económico por encima de la protección ambiental.",
+      "short": true
+    },
+    {
+      "id": "s10",
+      "axis": "social",
+      "ches": "immigrate_policy",
+      "agree_to": 10,
+      "text": "México debe endurecer el control de la migración que entra o cruza el país.",
+      "low": "Defiende los derechos de las personas migrantes y una política abierta.",
+      "high": "Propone endurecer el control migratorio.",
+      "short": true
+    },
+    {
+      "id": "s11",
+      "axis": "social",
+      "ches": null,
+      "agree_to": 0,
+      "text": "El uso de mariguana por personas adultas debe ser legal.",
+      "low": "Propone regular o legalizar el uso adulto de la mariguana.",
+      "high": "Rechaza legalizar el uso de drogas.",
+      "short": false
+    },
+    {
+      "id": "s12",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 10,
+      "text": "El Estado debe promover a la familia formada por madre, padre e hijos como modelo.",
+      "low": "Reconoce la diversidad de familias sin privilegiar un modelo.",
+      "high": "Promueve la familia de madre, padre e hijos como modelo o base de la sociedad.",
+      "short": true
+    },
+    {
+      "id": "s13",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 10,
+      "text": "Las escuelas deben enseñar valores tradicionales antes que temas de diversidad sexual.",
+      "low": "Promueve la educación sexual integral y la diversidad en la escuela.",
+      "high": "Prioriza los valores tradicionales o el derecho de los padres frente a esos contenidos.",
+      "short": false
+    },
+    {
+      "id": "s14",
+      "axis": "social",
+      "ches": "crime",
+      "agree_to": 10,
+      "text": "Las penas por vender o consumir drogas deben endurecerse.",
+      "low": "Propone tratar las drogas como asunto de salud o reducir castigos al consumo.",
+      "high": "Propone castigar con más dureza la venta o el consumo de drogas.",
+      "short": false
+    },
+    {
+      "id": "s15",
+      "axis": "social",
+      "ches": "sociallifestyle",
+      "agree_to": 10,
+      "text": "El Estado debe proteger la vida desde la concepción.",
+      "low": "Defiende el derecho a decidir sobre el embarazo.",
+      "high": "Defiende la protección de la vida desde la concepción.",
+      "short": false
+    },
+    {
+      "id": "s16",
+      "axis": "social",
+      "ches": "galtan",
+      "agree_to": 10,
+      "text": "Se justifica limitar algunas libertades si eso ayuda a mantener el orden.",
+      "low": "Pone las libertades individuales por encima del orden.",
+      "high": "Acepta restringir libertades para preservar el orden o la seguridad.",
+      "short": true
+    },
+    {
+      "id": "s17",
+      "axis": "social",
+      "ches": "galtan",
+      "agree_to": 10,
+      "text": "Las tradiciones y costumbres del país deben tener prioridad frente a las ideas que vienen de fuera.",
+      "low": "Valora la apertura cultural y el intercambio de ideas.",
+      "high": "Prioriza las tradiciones, costumbres o identidad nacional frente a influencias externas.",
+      "short": false
+    },
+    {
+      "id": "i1",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "Los órganos autónomos, como el INE, deben ser independientes del gobierno en turno.",
+      "low": "Defiende órganos autónomos independientes del gobierno.",
+      "high": "Propone que esos órganos dependan del gobierno o se eliminen.",
+      "short": true
+    },
+    {
+      "id": "i2",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 10,
+      "text": "Si el presidente tiene el respaldo de la mayoría, los jueces y otros órganos no deberían frenarlo.",
+      "low": "Defiende que jueces y órganos de control limiten al Ejecutivo aunque tenga mayoría.",
+      "high": "Sostiene que la mayoría electoral debe prevalecer sobre esos límites.",
+      "short": true
+    },
+    {
+      "id": "i3",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "La Suprema Corte debe poder anular leyes aprobadas por el Congreso si contradicen la Constitución.",
+      "low": "Defiende el control de constitucionalidad de la Corte sobre las leyes.",
+      "high": "Propone limitar la capacidad de la Corte para anular leyes.",
+      "short": true
+    },
+    {
+      "id": "i4",
+      "axis": "inst",
+      "ches": "people_vs_elite",
+      "agree_to": 10,
+      "text": "Las decisiones más importantes del país deberían tomarse por consulta popular y no en el Congreso.",
+      "low": "Prefiere que decidan los representantes electos en el Congreso.",
+      "high": "Prefiere consultas populares, referendos u otras formas de decisión directa.",
+      "short": true
+    },
+    {
+      "id": "i5",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "La oposición debe tener espacios y recursos garantizados aunque haya perdido la elección.",
+      "low": "Defiende garantías, financiamiento o representación para la oposición y las minorías.",
+      "high": "Propone reducir esas garantías o la representación de quienes pierden.",
+      "short": true
+    },
+    {
+      "id": "i6",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 10,
+      "text": "Para resolver problemas urgentes, el Ejecutivo debería poder actuar sin esperar al Congreso.",
+      "low": "Exige que el Ejecutivo actúe dentro de los límites que fija el Congreso.",
+      "high": "Propone dar al Ejecutivo más facultades para actuar por su cuenta.",
+      "short": true
+    },
+    {
+      "id": "i7",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "La ciudadanía y los periodistas deben tener acceso a la información del gobierno, aunque eso le cause críticas.",
+      "low": "Defiende la transparencia y el acceso a la información pública.",
+      "high": "Propone limitar el acceso a la información o subordinarlo al gobierno.",
+      "short": false
+    },
+    {
+      "id": "i8",
+      "axis": "inst",
+      "ches": "people_vs_elite",
+      "agree_to": 10,
+      "text": "Elegir por voto popular a jueces y ministros hace más democrática la justicia.",
+      "low": "Prefiere que jueces y ministros se elijan por méritos y carrera judicial, no por voto.",
+      "high": "Defiende elegir a jueces y ministros por voto popular.",
+      "short": false
+    },
+    {
+      "id": "i9",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "Es mejor que el poder esté repartido entre varios partidos que concentrado en uno solo.",
+      "low": "Valora el pluralismo y la división del poder entre fuerzas políticas.",
+      "high": "Prefiere mayorías amplias de una sola fuerza para gobernar.",
+      "short": true
+    },
+    {
+      "id": "i10",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 10,
+      "text": "Un gobierno con mayoría amplia debe poder reformar la Constitución sin negociar con la oposición.",
+      "low": "Exige consensos amplios o negociación con la oposición para reformar la Constitución.",
+      "high": "Sostiene que la mayoría basta para reformar la Constitución.",
+      "short": false
+    },
+    {
+      "id": "i11",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "Debe haber órganos autónomos que vigilen la transparencia y la competencia entre empresas.",
+      "low": "Defiende órganos autónomos de transparencia y competencia económica.",
+      "high": "Propone eliminar esos órganos o pasar sus funciones al gobierno.",
+      "short": false
+    },
+    {
+      "id": "i12",
+      "axis": "inst",
+      "ches": "people_vs_elite",
+      "agree_to": 10,
+      "text": "Las y los legisladores deben votar lo que decida la mayoría del pueblo, aunque ellos no estén de acuerdo.",
+      "low": "Defiende que los representantes decidan con su propio criterio.",
+      "high": "Defiende que los representantes obedezcan la voluntad mayoritaria del pueblo.",
+      "short": false
+    },
+    {
+      "id": "i13",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "El Congreso debe poder revisar y cambiar lo que propone el presidente.",
+      "low": "Defiende un Congreso que revise y modifique las propuestas del Ejecutivo.",
+      "high": "Propone que el Congreso acompañe al Ejecutivo sin modificar sus propuestas.",
+      "short": false
+    },
+    {
+      "id": "i14",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 10,
+      "text": "Los órganos que vigilan al gobierno suelen estorbar más de lo que ayudan.",
+      "low": "Valora a los órganos de vigilancia y control del gobierno.",
+      "high": "Considera que esos órganos son costosos, inútiles o un obstáculo.",
+      "short": false
+    },
+    {
+      "id": "i15",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 0,
+      "text": "Las reglas electorales solo deben cambiar con acuerdo de varios partidos, no solo del que gobierna.",
+      "low": "Exige consenso entre partidos para cambiar las reglas electorales.",
+      "high": "Acepta que la mayoría gobernante cambie por sí sola las reglas electorales.",
+      "short": false
+    },
+    {
+      "id": "i16",
+      "axis": "inst",
+      "ches": "hor_accountability",
+      "agree_to": 10,
+      "text": "Un líder fuerte que tome decisiones sin tanto trámite le haría bien al país.",
+      "low": "Defiende instituciones y procedimientos por encima de liderazgos personales.",
+      "high": "Valora liderazgos fuertes que decidan sin tantos procedimientos.",
+      "short": true
+    }
+  ],
+  "versions": {
+    "short": {
+      "n": 25,
+      "label": "Rápida",
+      "note": "Una aproximación: con menos afirmaciones por eje, la posición es menos precisa."
+    },
+    "full": {
+      "n": 50,
+      "label": "Completa"
+    }
+  }
 }

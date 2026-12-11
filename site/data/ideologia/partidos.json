@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-09",
+ "updated": "2026-12-10",
  "order_note": "Los partidos van en el orden de su registro ante el INE, como en la página de documentos básicos del INE.",
  "sources": {
   "CHES-LA-2020": {
@@ -422,7 +422,397 @@
       "file": "pan-plataforma2024.pdf",
       "page": 100
      }
-    }
+    },
+    "e10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Los salarios deben decidirse con criterios de justicia y equidad, no solamente con base en el mercado.",
+      "file": "pan-principios.pdf",
+      "page": 11
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Mejores salarios y empleos. El incremento al salario no es suficiente, se deben promover políticas para que los empleos sean bien pagados.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 69
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 5,
+      "quote": "En particular, el Estado debe garantizar, con oportunidad y eficiencia, a quienes hoy están en su jubilación los fondos necesarios que por derecho les corresponden para vivir con dignidad.",
+      "file": "pan-programa.pdf",
+      "page": 28,
+      "quote2": "Los sistemas de ahorro para el retiro deben preservar y garantizar el ahorro para las pensiones del futuro y la inversión en el desarrollo del país. En el manejo de las cuentas individuales debe garantizarse la transparencia y la corresponsabilidad del aportante",
+      "file2": "pan-programa.pdf",
+      "page2": 28
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "procurando que la pensión universal no contributiva sea incrementada y complementada con políticas públicas que promuevan la salud física y mental",
+      "file": "pan-plataforma2024.pdf",
+      "page": 26,
+      "quote2": "Fomentar el ahorro para el retiro. Promover la implementación de mecanismos necesarios junto con otras opciones de inversión en los sistemas de ahorro para el retiro, asegurando que las personas tengan acceso a una pensión y retiro digno. Asimismo, incentivaremos de manera efectiva el ahorro voluntario.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 130
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El Estado debe asegurar a todos sus habitantes las condiciones mínimas para su adecuado desarrollo humano, en especial en el acceso a la educación, a las condiciones de salud y de vivienda propias de una vida digna",
+      "file": "pan-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Viviendas dignas para todas las personas. Impulsar iniciativas que hagan realidad el derecho a una vivienda digna para todas las personas.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 129
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La capacidad de financiamiento de las empresas públicas es limitada. Lo mismo ocurre con su capacidad de ejecución de nuevos proyectos. La participación complementaria de los particulares es necesaria.",
+      "file": "pan-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Nuevas empresas públicas. Fortaleceremos el sector energético nacional a través de la creación de empresas públicas dedicadas a las energías solar, eólica, geotérmica e hidroeléctrica a pequeña escala.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 101,
+      "quote2": "La promoción de la inversión privada en la exploración y producción de hidrocarburos, así como la optimización de procesos internos para aumentar la eficiencia y la rentabilidad",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 104
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "El poder público debe asumir el compromiso de asegurar la cobertura universal de los servicios de salud para garantizar a todas las personas el acceso, la calidad y la eficiencia de los servicios médicos, independientemente de su régimen laboral",
+      "file": "pan-programa.pdf",
+      "page": 27
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La garantía del derecho a la salud no debe estar condicionada por el estatus laboral de las personas ni por el sistema de salud al que tengan acceso, sino por la dignidad de cada persona.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 122
+     }
+    },
+    "e15": {
+     "basicos": {
+      "score": 10,
+      "quote": "Proponemos la desregulación y simplificación administrativa del marco fiscal, así como una política tributaria sencilla y eficiente para la recaudación, caracterizada por bases gravables más amplias y tasas más bajas para así estimular la inversión y la generación de empleos.",
+      "file": "pan-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "Menos impuestos para empresas. Reducir hasta 25% la tasa del ISR corporativo con el propósito de generar reinversión de utilidades de las empresas.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 68
+     }
+    },
+    "e16": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La inversión en infraestructura tiene una importancia estratégica para lograr el mayor beneficio de la población, por lo que debe realizarse con racionalidad, transparencia, certeza y la participación del sector privado.",
+      "file": "pan-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Impulsaremos la modernización y reconfiguración profunda de las Refinerías de PEMEX, enfocado a la explotación de nuevos modelos energéticos, la refinación del gas natural y los procesos de coquización.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 104,
+      "quote2": "Analizar e impulsar los modelos de asociación público-privadas para multiplicar la inversión de manera eficiente, responsable y sustentable contribuyendo al desarrollo y bienestar de las personas y sociedad.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 70
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 5,
+      "quote": "El mercado es condición necesaria para el desarrollo económico; pero no es suficiente para garantizar el sentido humano de la economía. En consecuencia, se requiere la acción rectora y rectificadora del Estado para atenuar las profundas desigualdades sociales de nuestro país.",
+      "file": "pan-principios.pdf",
+      "page": 9,
+      "quote2": "Nos oponemos a los monopolios, sean públicos o privados. Se deben fortalecer las atribuciones de la Comisión Federal de Competencia Económica, particularmente las relacionadas con el combate a las barreras legales y regulatorias, para que las personas consumidoras se vean beneficiadas de la competencia y la libre concurrencia en los mercados.",
+      "file2": "pan-programa.pdf",
+      "page2": 19
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Competencia justa. Fortalecer a la Comisión Federal de Competencia Económica (COFECE) tanto jurídica como presupuestalmente para evitar los monopolios en todos los sectores económicos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 69
+     }
+    },
+    "i1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Los órganos constitucionales autónomos deben ser fortalecidos a fin de evitar su colonización o captura por parte del Poder Ejecutivo o de algún grupo de interés.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Fortalecer el INE. Asegurar la independencia del Instituto Nacional Electoral (INE) mediante la implementación de tres medidas clave",
+      "file": "pan-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "i10": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Fortalecer la estabilidad y gobernabilidad del país a través de reformas que promuevan la colaboración y la construcción de consensos entre partidos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "i11": {
+     "basicos": {
+      "score": 0,
+      "quote": "Los órganos constitucionales autónomos deben ser fortalecidos a fin de evitar su colonización o captura por parte del Poder Ejecutivo o de algún grupo de interés.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Fortalecer al Instituto Nacional de Acceso a la Información y Protección de Datos (INAI) y garantizar su autonomía, para que sus trabajos no estén condicionados a los intereses del gobierno o de partidos políticos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 55
+     }
+    },
+    "i12": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Los instrumentos de participación ciudadana, como la consulta popular o la iniciativa ciudadana, son una alternativa valiosa para que la ciudadanía decida en temas de la mayor trascendencia.",
+      "file": "pan-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Facilitar democracia directa. Facilitar los mecanismos de democracia directa, cuyo diseño, hoy día, dificulta en lugar de facilitar la plena participación social.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Poder Legislativo debe asumir su misión de representación de la pluralidad nacional, fiscalización de las acciones de gobierno, y generación de leyes que busquen el bien común.",
+      "file": "pan-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Veto con límites. Establecer límites y contrapesos efectivos al derecho de veto presidencial.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 41
+     }
+    },
+    "i14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Los órganos constitucionales autónomos deben ser fortalecidos a fin de evitar su colonización o captura por parte del Poder Ejecutivo o de algún grupo de interés.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Garantía presupuestal a Órganos Constitucionales Autónomos. Blindar presupuestalmente a los órganos constitucionales autónomos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 43
+     }
+    },
+    "i15": {},
+    "i16": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nuestro deber es evitar que regresen esquemas de presidencialismo autoritario o de concentración del poder en una sola persona o facción.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Establecer de manera explícita las obligaciones, deberes y limitaciones de la o el Presidente en la nueva estructura gubernamental. Esto incluirá mecanismos de rendición de cuentas y sistemas de pesos y contrapesos para evitar la concentración excesiva de poder.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 41
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Creemos en la separación y el equilibrio de los poderes, en los frenos y contrapesos constitucionales y legales, y en la necesidad de que determinados ámbitos del poder público sean gestionados con criterios técnicos por órganos constitucionales verdaderamente autónomos del Poder Ejecutivo.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Revisar y adecuar los pesos y contrapesos que garantizan la democracia, con el objeto de que ninguna persona o grupo puedan concentrar un poder excesivo.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 40
+     }
+    },
+    "i3": {},
+    "i4": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Los instrumentos de participación ciudadana, como la consulta popular o la iniciativa ciudadana, son una alternativa valiosa para que la ciudadanía decida en temas de la mayor trascendencia.",
+      "file": "pan-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Facilitar los mecanismos de democracia directa, cuyo diseño, hoy día, dificulta en lugar de facilitar la plena participación social.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La democracia y la responsabilidad social deben fomentar el pluralismo, que es la convivencia de distintas maneras de pensar y actuar en diversos centros de decisión, poder e iniciativa.",
+      "file": "pan-principios.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsar reformas para evitar la subrepresentación y la sobrerrepresentación de los partidos políticos, así como el pernicioso transfuguismo, basado en el oportunismo y en la fabricación artificial de mayorías.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 42
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nuestro deber es evitar que regresen esquemas de presidencialismo autoritario o de concentración del poder en una sola persona o facción.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Definición clara de las facultades y límites de la figura del Ejecutivo Federal. Establecer de manera explícita las obligaciones, deberes y limitaciones de la o el Presidente",
+      "file": "pan-plataforma2024.pdf",
+      "page": 41
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 0,
+      "quote": "La transparencia y el acceso a la información pública del gobierno es un derecho humano y un derecho constitucional que debe tutelarse en favor de la ciudadanía en los órdenes federal, estatal y municipal",
+      "file": "pan-programa.pdf",
+      "page": 31
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Realizar las reformas al marco jurídico mexicano para que todos los gobiernos, federal, local y municipales garanticen el acceso a la información pública a partir de plataformas nacionales de datos abiertos y protocolos públicos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 54
+     }
+    },
+    "i8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "En el orden federal y local, la carrera judicial debe ser profesional y eficiente. La organización judicial debe fortalecerse a través de procesos claros de selección de personas juzgadoras",
+      "file": "pan-programa.pdf",
+      "page": 13
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nuestro deber es evitar que regresen esquemas de presidencialismo autoritario o de concentración del poder en una sola persona o facción.",
+      "file": "pan-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Revisar y adecuar los pesos y contrapesos que garantizan la democracia, con el objeto de que ninguna persona o grupo puedan concentrar un poder excesivo.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 40
+     }
+    },
+    "s12": {
+     "basicos": {
+      "score": 5,
+      "quote": "Reconocemos que la estructura familiar puede ser múltiple y variada, pues en ella se integran el padre y la madre, el padre o la madre, hijas e hijos, y en ocasiones otras personas con lazos biológicos o afectivos.",
+      "file": "pan-programa.pdf",
+      "page": 9,
+      "quote2": "La familia tiene preeminencia natural sobre las demás formas sociales, incluso el Estado.",
+      "file2": "pan-principios.pdf",
+      "page2": 6
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "El Partido Acción Nacional (PAN) reconoce a la familia como pilar esencial de la sociedad mexicana, trascendiendo las barreras sociales y culturales. Nuestra visión abarca la protección y promoción de la institución familiar",
+      "file": "pan-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "s13": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Las madres y los padres de familia tienen el derecho preferencial para determinar el tipo de educación que deben recibir sus hijas e hijos.",
+      "file": "pan-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Prevención del embarazo adolescente. Establecer programas de educación sexual y acceso a métodos anticonceptivos para prevenir el embarazo adolescente.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 10,
+      "quote2": "Buscamos despertar vocaciones en las personas jóvenes sin imponer ideologías ni adoctrinamientos, garantizando una educación objetiva y equitativa para todos los niveles educativos en México.",
+      "file2": "pan-plataforma2024.pdf",
+      "page2": 15
+     }
+    },
+    "s14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Se debe impulsar un amplio programa nacional de prevención y reducción de riesgos en torno al consumo de estupefacientes y otras sustancias psicotrópicas, así como garantizar la calidad de los servicios públicos en materia de prevención, atención, rehabilitación y reducción de daños.",
+      "file": "pan-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Promoveremos a nivel internacional el debate sobre el cambio de paradigma del prohibicionismo hacia la reducción de daños y riesgos.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 139
+     }
+    },
+    "s15": {
+     "basicos": {
+      "score": 10,
+      "quote": "Estamos a favor de la defensa de la vida desde la concepción y hasta la muerte natural, por lo que rechazamos el aborto, la eutanasia, la pena de muerte y cualquier investigación científica que atente contra la vida humana, la cual debe ser protegida por el Estado.",
+      "file": "pan-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Defender y cuidar la vida. Defender la vida de las personas desde la concepción hasta la muerte.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 9
+     }
+    },
+    "s16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La libertad no puede ser constreñida arbitrariamente por el Estado y no tiene otros límites jurídicos que los impuestos por el interés nacional, por las normas sociales y por el bien común.",
+      "file": "pan-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsaremos eliminar el arraigo y la prisión preventiva oficiosa, y armonizar la prisión preventiva justificada según estándares internacionales, garantizando un sistema de justicia más justo y respetuoso de los derechos individuales.",
+      "file": "pan-plataforma2024.pdf",
+      "page": 7
+     }
+    },
+    "s17": {}
    }
   },
   {
@@ -699,6 +1089,407 @@
       "file": "pri-plataforma2024.pdf",
       "page": 100
      }
+    },
+    "e10": {
+     "basicos": {
+      "score": 0,
+      "quote": "Debemos defender el empleo digno, de calidad, la seguridad en el trabajo y un salario remunerador por encima de la inflación.",
+      "file": "pri-principios.pdf",
+      "page": 10
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Crear las condiciones necesarias para generar empleo suficiente, digno y con salario bien remunerado.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 44
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El PRI se posiciona a favor de que los padrones de las pensiones no contributivas, siendo las pertenecientes al programa 65 y más, antecedente de la actual pensión del bienestar para adultos mayores, así como la dispersión de los recursos se hagan a través de los Estados y los Municipios",
+      "file": "pri-programa.pdf",
+      "page": 48,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Construir un sistema de protección social verdaderamente universal, que dé acceso efectivo a toda la población a los servicios de salud y educación, que cubra riesgos catastróficos y que se cuente con una pensión universal digna.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 36
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Seguir ampliando el acceso efectivo a los derechos universales a una vivienda adecuada y decorosa, a la alimentación, el derecho al agua, a un medio ambiente sano",
+      "file": "pri-principios.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Impulsar programas para asegurar una vivienda digna y accesible para todas las familias. • Fomentar el desarrollo urbano ordenado y sostenible",
+      "file": "pri-plataforma2024.pdf",
+      "page": 38
+     }
+    },
+    "e13": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Transformar a Petróleos Mexicanos (PEMEX), en una empresa integral de generación energética.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Se propone formular un programa claro para la universalización de los servicios de salud, identificar necesidades en el otorgamiento de atención médica y presentar los programas de inversión y expansión necesarios para hacerlo posible, así como la calendarización de metas.",
+      "file": "pri-programa.pdf",
+      "page": 20,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Fortalecer el sistema de salud para asegurar que todos los mexicanos reciban atención médica oportuna, gratuita y de calidad. • Garantizar el acceso universal a servicios de salud",
+      "file": "pri-plataforma2024.pdf",
+      "page": 36
+     }
+    },
+    "e15": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "El PRI entiende que fortalecer los ingresos fiscales no es una cuestión de subir las tasas del ISR y del IVA o de enderezar campañas gubernamentales rayanas en el terrorismo fiscal",
+      "file": "pri-programa.pdf",
+      "page": 44,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Otorgar incentivos fiscales y apoyo financiero a empresas que desarrollen tecnologías innovadoras, para estimular la creación y la adopción de soluciones tecnológicas avanzadas.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 34
+     }
+    },
+    "e16": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Provisión de la infraestructura necesaria para el crecimiento de la competitividad con la participación de los sectores público y privados, entre las que destacan el acceso a fuentes de energía y comunicaciones eficientes.",
+      "file": "pri-programa.pdf",
+      "page": 30,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "La presencia y acción social del Estado se produce a través de la inversión directa para el desarrollo de comunidades, regiones y de la infraestructura carretera, aeroportuaria, portuaria y de servicios.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 107,
+      "quote2": "Modificar el modelo de financiamiento para detonar todo el potencial de las asociaciones público-privadas (APP), con reglas claras y transparentes, y buscando siempre el interés superior del país.",
+      "file2": "pri-plataforma2024.pdf",
+      "page2": 45
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 5,
+      "quote": "Promovemos la rectoría del Estado, sin menoscabo de la libertad económica, que aliente la economía social de mercado",
+      "file": "pri-principios.pdf",
+      "page": 14,
+      "quote2": "en el marco de una economía de mercados flexibles y competitivos, un Estado rector y promotor de la inversión y de la actividad productiva",
+      "file2": "pri-principios.pdf",
+      "page2": 15
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Por sí mismo, el mercado, abandonado a su libre expansión, produce contradicciones y conflictos puesto que margina a grupos sociales, concentra el ingreso y busca crear estructuras que plantean el dominio de grupos sobre la distribución de sus beneficios",
+      "file": "pri-plataforma2024.pdf",
+      "page": 108,
+      "quote2": "Ni un mercado que en su libertad avasalle; ni un Estado que, en su rectoría y regulación, inhiba las iniciativas y las inversiones.",
+      "file2": "pri-plataforma2024.pdf",
+      "page2": 108
+     }
+    },
+    "i1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Los organismos constitucionales autónomos se distinguen principalmente por su independencia tanto en la toma de decisiones como en su estructura orgánica para garantizar que sus acciones y juicios tengan rasgos identitarios respecto de los poderes tradicionales o clásicos del Estado.",
+      "file": "pri-programa.pdf",
+      "page": 5,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "una Ley General para los Organismos Autónomos, con el propósito que se disponga de una regulación básica, que garantice su independencia y los mecanismos para su financiamiento, y de esa forma ponerlos a salvo de pretensiones regresivas",
+      "file": "pri-plataforma2024.pdf",
+      "page": 71
+     }
+    },
+    "i10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "que propicie la colaboración entre los mismos, así como la participación responsable y comprometida de todas las fuerzas políticas en la construcción de mayorías estables que garanticen la gobernabilidad y gobernanza democráticas.",
+      "file": "pri-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Imperativo es evitar que se caiga en un ejercicio avasallador del poder se convierta en fuerza incontrastable e irrefrenable, renuente al debate, al disenso, al acuerdo plural; evitar que sea vía de imposición abusiva",
+      "file": "pri-plataforma2024.pdf",
+      "page": 74
+     }
+    },
+    "i11": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos oponemos de manera contundente a proyectos que atenten contra los principios de la democracia, la división de poderes, el federalismo, el Estado de derecho, las instituciones, los organismos autónomos",
+      "file": "pri-principios.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "impulsando una nueva generación de reformas, entre las que destacadamente se encuentra, la de una Ley General para los Organismos Autónomos, con el propósito que se disponga de una regulación básica, que garantice su independencia y los mecanismos para su financiamiento",
+      "file": "pri-plataforma2024.pdf",
+      "page": 71
+     }
+    },
+    "i12": {
+     "basicos": {
+      "score": 5,
+      "quote": "Para propiciar la cultura deliberativa será necesario revisar la Ley Orgánica del Congreso y los Reglamentos correspondientes de ambas Cámaras, a fin de propiciar el desarrollo de discusiones que aseguren el análisis más concienzudo y profundo de los temas que se someten a la aprobación de los órganos legislativos.",
+      "file": "pri-programa.pdf",
+      "page": 4,
+      "quote2": "Promovemos una ciudadanía sustentada en la libertad, en el respeto a los Derechos Humanos, la justicia y el derecho a decidir el rumbo de la Nación a través de una democracia efectiva; de la participación social en la toma de decisiones, del referéndum, del plebiscito, de la iniciativa popular",
+      "file2": "pri-principios.pdf",
+      "page2": 22,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Para propiciar la cultura deliberativa será necesario revisar la Ley Orgánica del Congreso y los Reglamentos correspondientes de ambas Cámaras, a fin de brindar el desarrollo de discusiones que aseguren el análisis más concienzudo y profundo de los temas que se someten a la aprobación de los órganos legislativos.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 71,
+      "quote2": "en cuanto al poder ciudadano, se tiene el reto de abrir los cauces de una participación e incidencia más decisiva de la sociedad en la vida pública y política del país, de modo que detone un auténtico poder ciudadano.",
+      "file2": "pri-plataforma2024.pdf",
+      "page2": 70
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 0,
+      "quote": "La finalidad es que la persona titular del poder ejecutivo rinda el informe previsto en el artículo 69 constitucional, de manera presencial, buscando así llevar a cabo un ejercicio mucho más amplio de transparencia y de fiscalización del estado que guarda la Administración Pública, en el que los legisladores puedan cuestionar al poder ejecutivo",
+      "file": "pri-programa.pdf",
+      "page": 12,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Nos comprometemos a impulsar una reforma profunda del régimen de gobierno en México, que termine con el presidencialismo plebiscitario autoritario y excluyente. Abogamos por un sistema democrático y republicano que recupere el equilibrio de poderes, los contrapesos efectivos",
+      "file": "pri-plataforma2024.pdf",
+      "page": 11
+     }
+    },
+    "i14": {
+     "basicos": {
+      "score": 0,
+      "quote": "El fortalecimiento de los organismos constitucionales autónomos es un aspecto crucial para la consolidación de una democracia sólida y eficaz.",
+      "file": "pri-programa.pdf",
+      "page": 5,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Fortalecer los órganos dotados con autonomía constitucional y garantizar su capacidad técnica, funcional y presupuestaria.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 56
+     }
+    },
+    "i15": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Esa propuesta se correlaciona claramente con otras acciones e iniciativas como las de instaurar una sobrerrepresentación política, y de reformar el sistema electoral para disminuir la representación de las minorías, que claramente apuntan a perfilar un sistema autoritario, hiperpresidencialista y populista.",
+      "file": "pri-programa.pdf",
+      "page": 7,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Una nueva y sustancial fase de reformas electorales se detonó al inicio de la siguiente década, con la contribución que motivaron los grandes consensos entre el PRI, PAN y PRD.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 24
+     }
+    },
+    "i16": {
+     "basicos": {
+      "score": 0,
+      "quote": "Un Partido que cree en la división de poderes como máxima de la construcción democrática de las instituciones y de los contrapesos para que ningún poder o persona esté por encima de la Constitución y de las leyes que de ella emanan",
+      "file": "pri-principios.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "No caigamos en el engaño, las personas cuentan, pero las reglas del juego cuentan más.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 16
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos oponemos de manera contundente a proyectos que atenten contra los principios de la democracia, la división de poderes, el federalismo, el Estado de derecho, las instituciones, los organismos autónomos",
+      "file": "pri-principios.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Los desplantes del gobierno se dirigen, de igual forma, a la descalificación del poder judicial y de los órganos autónomos, especialmente cuando sus resoluciones no se ajustan a sus intereses y pretensiones.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 19
+     }
+    },
+    "i3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Desde luego, lo anterior supone la eventualidad de considerar, como ocurre en otros países, la creación de un Tribunal o Corte enfocado específica y únicamente a cuestiones de constitucionalidad.",
+      "file": "pri-programa.pdf",
+      "page": 6,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Fortalecer a la Suprema Corte de Justicia de la Nación como Tribunal Constitucional, así como la autonomía e independencia del Poder Judicial",
+      "file": "pri-plataforma2024.pdf",
+      "page": 54
+     }
+    },
+    "i4": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "la consulta popular, el referéndum y el plebiscito son, entre otros, mecanismos e instrumentos encaminados a que la ciudadanía potencie su condición de gran protagonista del México contemporáneo.",
+      "file": "pri-principios.pdf",
+      "page": 19
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 0,
+      "quote": "Esa propuesta se correlaciona claramente con otras acciones e iniciativas como las de instaurar una sobrerrepresentación política, y de reformar el sistema electoral para disminuir la representación de las minorías, que claramente apuntan a perfilar un sistema autoritario, hiperpresidencialista y populista.",
+      "file": "pri-programa.pdf",
+      "page": 7,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Se quiso corregir el déficit de gobernabilidad de ese modelo de gobierno, mediante la distorsionante fórmula de aceptar y propiciar la sobrerrepresentación en el Congreso, en vez de reformar las reglas del régimen de gobierno.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 9
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 0,
+      "quote": "ahí se vinculan los aspectos de la democracia representativa y del régimen presidencial de gobierno, necesariamente acotado, para generar una auténtica transición democrática.",
+      "file": "pri-programa.pdf",
+      "page": 3,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Nos comprometemos a impulsar una reforma profunda del régimen de gobierno en México, que termine con el presidencialismo plebiscitario autoritario y excluyente.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 11
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "el derecho a decidir el rumbo de la Nación a través de una democracia efectiva; de la participación social en la toma de decisiones, del referéndum, del plebiscito, de la iniciativa popular, de la transparencia, de la rendición de cuentas y del acceso a la información pública.",
+      "file": "pri-principios.pdf",
+      "page": 22
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El acceso a los datos sobre las actividades gubernamentales y de sus distintos órganos se encuentra entorpecidos por múltiples intentos deliberados de bloqueos a la integración del órgano de gobierno del Instituto Nacional de Acceso a la Información Pública (INAI), otra muestra clara de cómo se empeña este gobierno en restringir o vulnerar los derechos humanos.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 17
+     }
+    },
+    "i8": {
+     "basicos": {
+      "score": 0,
+      "quote": "Esa propuesta se correlaciona claramente con otras acciones e iniciativas como las de instaurar una sobrerrepresentación política, y de reformar el sistema electoral para disminuir la representación de las minorías, que claramente apuntan a perfilar un sistema autoritario, hiperpresidencialista y populista.",
+      "file": "pri-programa.pdf",
+      "page": 7,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "El Partido Revolucionario Institucional (PRI) se opone firmemente a la elección de jueces por voto popular, basándose en consideraciones fundamentales sobre la imparcialidad y la objetividad del sistema judicial.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 127
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos oponemos de manera contundente a proyectos que atenten contra los principios de la democracia, la división de poderes, el federalismo, el Estado de derecho, las instituciones, los organismos autónomos, de la pluralidad y la competencia política",
+      "file": "pri-principios.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Imperativo es afirmar la fuerza de la pluralidad política y propiciar un ejercicio de gobierno sujeto a mejores contrapesos, para bien de la vida democrática y republicana del país.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 74
+     }
+    },
+    "s12": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Reconocer y promover a la familia como comunidad fundacional de la sociedad, y fortalecer la perspectiva familiar en las políticas públicas.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 30
+     }
+    },
+    "s13": {},
+    "s14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El PRI se pronuncia a favor de impulsar campañas sistemáticas por la salud mental y prevención y tratamiento de adicciones, a fin de despojar de estigmas, prejuicios y discriminación; para que sea entendido como un problema de salud pública.",
+      "file": "pri-programa.pdf",
+      "page": 20,
+      "ocr": true
+     }
+    },
+    "s15": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "asegurar el pleno ejercicio de sus derechos, incluida la protección plena de su salud sexual y reproductiva y la no criminalización en el ejercicio de estos;",
+      "file": "pri-principios.pdf",
+      "page": 12
+     }
+    },
+    "s16": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Regular la prisión preventiva oficiosa para justificar la medida cautelar con estándares de derechos humanos. Y exigir la inmediata liberación de los presos políticos.",
+      "file": "pri-plataforma2024.pdf",
+      "page": 43
+     }
+    },
+    "s17": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Ampliar las oportunidades de intercambio académico y científico a través de convenios internacionales educativos y culturales.",
+      "file": "pri-programa.pdf",
+      "page": 17,
+      "ocr": true
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Brindar más oportunidades para que estudiantes, investigadoras e investigadores tengan contacto con otros países como fuente de innovación, crecimiento personal y descubrimiento de otras culturas",
+      "file": "pri-plataforma2024.pdf",
+      "page": 84
+     }
     }
    }
   },
@@ -959,6 +1750,336 @@
       "file": "pt-plataforma2024.pdf",
       "page": 49
      }
+    },
+    "e10": {
+     "basicos": {
+      "score": 0,
+      "quote": "Luchamos por la revalorización de los salarios para que mejoren las condiciones materiales de las familias trabajadoras y por un justo reparto de utilidades.",
+      "file": "pt-programa.pdf",
+      "page": 19
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La ampliación del mercado interno debe lograrse a partir de aumentos reales y sostenidos de los salarios, en particular de las y los trabajadores que ganan entre uno y tres salarios mínimos",
+      "file": "pt-plataforma2024.pdf",
+      "page": 18
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La pensión universal para las y los adultos mayores debe incluir obligatoriamente el apoyo en dinero y la protección a la salud.",
+      "file": "pt-programa.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Hacer una reforma del sistema de pensiones que se oriente a un modelo mixto de aportaciones considerando las diferentes modalidades: • Mantener el aporte individual del trabajador a su cuenta. • Restituir el aporte universal contributivo, dirigido a un sistema de reparto.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 36
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Partido del Trabajo respalda políticas que promuevan la construcción de viviendas de interés social por parte del Estado, para permitir que los sectores desposeídos y con bajos niveles de ingreso accedan a un patrimonio familiar.",
+      "file": "pt-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Toda y todo mexicano debe tener acceso universal a una vivienda digna con todos los servicios básicos de calidad, favoreciendo, particularmente, a las personas más pobres.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 41
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe retomar su carácter rector de la economía Nacional. Progresivamente se podrá recuperar aquellas áreas estratégicas para el desarrollo nacional, como el sector bancario-financiero, energético y las comunicaciones, entre otras.",
+      "file": "pt-principios.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "relanzamiento de la industria petroquímica, que fue casi desmontada en el período neoliberal; c) modernización y mantenimiento del sistema de carreteras federales libres, que se encuentran en mal o pésimo estado, y recuperación gradual para el Estado mexicano de las carreteras privatizadas;",
+      "file": "pt-plataforma2024.pdf",
+      "page": 18
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Luchamos para lograr el acceso de todo el pueblo mexicano a los servicios de salud en todos sus aspectos: preventiva, reproductiva, curativa, mental, entre otros. Mediante la asignación de más recursos económicos y el fortalecimiento de políticas públicas de salud. Que la salud de todas y todos los mexicanos sea reconocido como un derecho universal.",
+      "file": "pt-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "La salud es un derecho constitucional, no un privilegio. Por ello, nos comprometemos a continuar y profundizar la 4T en el ámbito de la salud, sea ésta preventiva, reproductiva, curativa, mental, etc. • Debemos completar y consolidar un Sistema Nacional de Salud con suficiente financiamiento público y regulado por el Estado.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 32
+     }
+    },
+    "e15": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "proponemos una revolución fiscal-financiera en la que se eleven los impuestos a las utilidades y ganancias del capital, así como a la propiedad y el patrimonio.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 20
+     }
+    },
+    "e16": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe retomar su carácter rector de la economía Nacional. Progresivamente se podrá recuperar aquellas áreas estratégicas para el desarrollo nacional, como el sector bancario-financiero, energético y las comunicaciones, entre otras.",
+      "file": "pt-principios.pdf",
+      "page": 9
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "modernización y mantenimiento del sistema de carreteras federales libres, que se encuentran en mal o pésimo estado, y recuperación gradual para el Estado mexicano de las carreteras privatizadas",
+      "file": "pt-plataforma2024.pdf",
+      "page": 18
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "el bloque de derechas que estos dos partidos encabezan se dedicó a desmantelar los pilares del Estado del Bienestar, a impulsar las privatizaciones",
+      "file": "pt-principios.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Con la firma del TLCAN de 1994, siguieron reformas adicionales de efectos profundamente graves: abrieron el SNS a la competencia del mercado disminuyendo la calidad de los servicios",
+      "file": "pt-plataforma2024.pdf",
+      "page": 30
+     }
+    },
+    "i1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos pronunciamos por el fortalecimiento, autonomía e independencia de los organismos defensores de los derechos humanos",
+      "file": "pt-principios.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "el bloque oligárquico se atrincheró en la Suprema Corte de Justicia de la Nación (SCJN), el INE y el TEPJF. Desde estas instituciones ha estado combatiendo una amplia gama de transformaciones impulsadas por los Poderes Ejecutivo y Legislativo",
+      "file": "pt-plataforma2024.pdf",
+      "page": 13
+     }
+    },
+    "i10": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "se necesita efectuar la Reforma Constitucional del Poder Judicial, que sólo será posible ganando la mayoría calificada en las dos Cámaras del Congreso Federal, y, cuando menos, 17 Congresos Estatales.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 28
+     }
+    },
+    "i11": {},
+    "i12": {
+     "basicos": {
+      "score": 10,
+      "quote": "La democracia directa y centralizada es el sustento del poder del pueblo. Este poder se ha de desarrollar política, económica y culturalmente, como condición de un México independiente, próspero, justo y democrático.",
+      "file": "pt-principios.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Incorporación amplia y plena a la Constitución y la normatividad jurídica de los mecanismos de democracia participativa, y garantizar su ejercicio efectivo, entre ellos: iniciativa popular, voz ciudadana en el cabildo, afirmativa ficta, presupuesto participativo",
+      "file": "pt-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promovemos políticas tendientes a erradicar el presidencialismo, el autoritarismo, el clientelismo, el neocorporativismo, la corrupción, el nepotismo, la impunidad y toda clase de violencia de cualquier aparato de Estado.",
+      "file": "pt-programa.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Continuar y profundizar la 4T para avanzar a la plena reforma democrática del Estado y cumplir las tareas sociales, sobre todo en cuanto a: seguridad pública y administración de justicia, independencia y equilibrio entre los tres Poderes del Estado, fortalecimiento del Poder Legislativo leal al pueblo",
+      "file": "pt-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "i14": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "el bloque oligárquico se atrincheró en la Suprema Corte de Justicia de la Nación (SCJN), el INE y el TEPJF. Desde estas instituciones ha estado combatiendo una amplia gama de transformaciones impulsadas por los Poderes Ejecutivo y Legislativo, impidiendo una reforma electoral progresista",
+      "file": "pt-plataforma2024.pdf",
+      "page": 13
+     }
+    },
+    "i15": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Llevar a cabo una nueva reforma electoral, a partir de ganar la mayoría calificada en el Congreso de la Unión, destinada a establecer una verdadera democracia representativa, participativa y transparente.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "i16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Luchamos contra cualquier tipo de corrupción e impunidad, de autoritarismo, de despotismo y abuso burocrático y policiaco del Estado, en el ámbito de los tres Poderes que lo integran y en sus tres niveles de Gobierno.",
+      "file": "pt-programa.pdf",
+      "page": 2
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El Partido del Trabajo plantea que se fortalezca la independencia y funciones de los órganos integrantes del Poder Judicial Federal y Estatal",
+      "file": "pt-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "sobre todo en cuanto a: seguridad pública y administración de justicia, independencia y equilibrio entre los tres Poderes del Estado, fortalecimiento del Poder Legislativo leal al pueblo",
+      "file": "pt-plataforma2024.pdf",
+      "page": 14,
+      "quote2": "el bloque oligárquico se atrincheró en la Suprema Corte de Justicia de la Nación (SCJN), el INE y el TEPJF. Desde estas instituciones ha estado combatiendo una amplia gama de transformaciones impulsadas por los Poderes Ejecutivo y Legislativo",
+      "file2": "pt-plataforma2024.pdf",
+      "page2": 13
+     }
+    },
+    "i3": {
+     "plataforma2024": {
+      "score": 5,
+      "quote": "dotar de fuerza legal abrogatoria a la jurisprudencia relativa a las declaratorias de leyes inconstitucionales",
+      "file": "pt-plataforma2024.pdf",
+      "page": 28,
+      "quote2": "Los supremos ministros pasaron de ser dóciles instrumentos legales a defensores a ultranza del statu quo, oponiéndose a muchas de las medidas progresistas que ha tomado el gobierno de la 4T, invalidándolas en su aplicación o, directamente, declarándolas inconstitucionales.",
+      "file2": "pt-plataforma2024.pdf",
+      "page2": 27
+     }
+    },
+    "i4": {
+     "basicos": {
+      "score": 10,
+      "quote": "Procuraremos la instrumentación del referéndum en todas sus modalidades, el plebiscito, la iniciativa popular, la revocación de mandato, la afirmativa ficta y el derecho a la voz ciudadana. Estos son procedimientos efectivos de la democracia directa y participativa",
+      "file": "pt-programa.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Incorporación amplia y plena a la Constitución y la normatividad jurídica de los mecanismos de democracia participativa, y garantizar su ejercicio efectivo, entre ellos: iniciativa popular, voz ciudadana en el cabildo, afirmativa ficta, presupuesto participativo",
+      "file": "pt-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promovemos las políticas que hagan inviables los monopolios ideológicos, económicos y políticos. Estamos por la alternancia en los poderes Ejecutivos",
+      "file": "pt-programa.pdf",
+      "page": 13
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promovemos políticas tendientes a erradicar el presidencialismo, el autoritarismo, el clientelismo, el neocorporativismo, la corrupción, el nepotismo, la impunidad",
+      "file": "pt-programa.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Eliminación del secreto burocrático y de las partidas de gastos excluidas del control parlamentario y social, para hacer transparente el funcionamiento de la administración pública.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "la exigencia a las y los servidores públicos de negociar de manera clara y transparente en comisiones amplias y representativas la resolución de los problemas de la ciudadanía.",
+      "file": "pt-programa.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Eliminación del secreto burocrático y de las partidas de gastos excluidas del control parlamentario y social, para hacer transparente el funcionamiento de la administración pública.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "i8": {
+     "basicos": {
+      "score": 10,
+      "quote": "que las Ministras y Ministros, Magistradas y Magistrados y Juezas y Jueces, así como las y los titulares de la Fiscalía General de la República y las Procuradurías Generales de las Entidades Federativas, sean electos democráticamente mediante voto libre y secreto por parte de la sociedad.",
+      "file": "pt-principios.pdf",
+      "page": 14
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "democratización del Poder Judicial a través de la elección, por voto popular, de las y los ministros, magistrados y jueces",
+      "file": "pt-plataforma2024.pdf",
+      "page": 28
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Promovemos las políticas que hagan inviables los monopolios ideológicos, económicos y políticos.",
+      "file": "pt-programa.pdf",
+      "page": 13
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Ganar la mayoría calificada en las dos cámaras del Congreso de la Unión, para poner en práctica el “PLAN C”, y llevar a cabo las reformas constitucionales del Poder Judicial, del ámbito electoral",
+      "file": "pt-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "s12": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "La reforma política democrática debe abarcar al conjunto de la sociedad y las instituciones civiles, a los sindicatos y demás organizaciones gremiales y profesionales, los ejidos y comunidades agrarias, las asociaciones civiles y deportivas, e incluso -respetando su autonomía- a las propias universidades, y desde luego a la familia en tanto que célula básica de la sociedad.",
+      "file": "pt-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "s13": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Promoveremos la educación sexual y reproductiva de las y los jóvenes, garantizando su derecho a decidir libre, informada, voluntaria y responsablemente sobre su cuerpo y su sexualidad",
+      "file": "pt-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "s14": {},
+    "s15": {
+     "basicos": {
+      "score": 5,
+      "quote": "velando por la elección a la maternidad en razón de la autodeterminación de la mujer y por una sociedad que proteja ese derecho en los casos previstos por la ley.",
+      "file": "pt-principios.pdf",
+      "page": 13,
+      "quote2": "En el Partido del Trabajo nos manifestamos a favor del derecho a la vida como derecho inalienable del ser humano,",
+      "file2": "pt-principios.pdf",
+      "page2": 13
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Tenemos el derecho a contar con un gobierno que garantice la autodeterminación de las mujeres sobre su propio cuerpo, contra la explotación sexual y reproductiva",
+      "file": "pt-plataforma2024.pdf",
+      "page": 44
+     }
+    },
+    "s16": {},
+    "s17": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "se ubica la apertura comercial que trata de degradar la identidad nacional mediante la incorporación de estereotipos del extranjero, la destrucción progresiva de las lenguas indígenas, de nuestra cultura y nuestra idiosincrasia.",
+      "file": "pt-principios.pdf",
+      "page": 1
+     }
     }
    }
   },
@@ -1166,6 +2287,184 @@
       "quote": "Hacer de la protección a la biodiversidad una prioridad nacional tanto en materia legislativa como de política pública.",
       "file": "pvem-plataforma2024.pdf",
       "page": 4
+     }
+    },
+    "e10": {
+     "basicos": {
+      "score": 0,
+      "quote": "Apoyamos la aplicación de un salario remunerador que otorgue a la y al trabajador asalariado, a la jubilada y al jubilado, a la pensionada y al pensionado, un poder adquisitivo real que se encuentre por encima de los precios.",
+      "file": "pvem-programa.pdf",
+      "page": 7
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nuestra meta es el seguro social universal. El seguro social del futuro, habrá de proteger a las personas desde su nacimiento. El financiamiento podrá tener como fuente un impuesto único y progresivo, según los ingresos, que sustituirán el actual régimen de aportaciones.",
+      "file": "pvem-programa.pdf",
+      "page": 8
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Proponemos una política habitacional que permita a todas y todos los mexicanos contar con una vivienda digna con los servicios necesarios.",
+      "file": "pvem-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Promover que las entidades federativas garanticen la disponibilidad de tierras para la construcción de viviendas con acceso a servicios públicos.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 17
+     }
+    },
+    "e13": {},
+    "e14": {
+     "basicos": {
+      "score": 5,
+      "quote": "Nuestra meta es el seguro social universal. El seguro social del futuro, habrá de proteger a las personas desde su nacimiento. El financiamiento podrá tener como fuente un impuesto único y progresivo, según los ingresos, que sustituirán el actual régimen de aportaciones.",
+      "file": "pvem-programa.pdf",
+      "page": 8,
+      "quote2": "Promoveremos la puesta en práctica de mecanismos gubernamentales y privados que permiten la creación de centros de salud para dar atención a todas y todos los mexicanos de acuerdo a sus posibilidades económicas.",
+      "file2": "pvem-programa.pdf",
+      "page2": 7
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "implementar caravanas de salud que brinden atención médica en zonas rurales, así como en zonas urbanas donde el acceso a la atención médica es limitado.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 79,
+      "quote2": "permitir la deducción de gastos médicos y medicamentos en la declaración de impuestos.",
+      "file2": "pvem-plataforma2024.pdf",
+      "page2": 83
+     }
+    },
+    "e15": {},
+    "e16": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Fomentar e implementar infraestructura en dicha materia, al tiempo que se atrae más inversión privada y extranjera en el sector de energías limpias mediante un marco regulatorio claro y favorable.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 51
+     }
+    },
+    "e17": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Estimular la competencia en la economía para controlar los precios y mejorar la calidad de los productos y servicios.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 168
+     }
+    },
+    "i1": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Promover la creación de un Banco Nacional del Agua como órgano técnico autónomo, administrativo y jurídico especializado",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 38
+     }
+    },
+    "i10": {},
+    "i11": {},
+    "i12": {},
+    "i13": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La ampliación de los cauces democráticos exige el equilibrio pleno entre los poderes federales y las diversas instancias de poder, así como la plena vigencia de las libertades",
+      "file": "pvem-programa.pdf",
+      "page": 11
+     }
+    },
+    "i14": {},
+    "i15": {},
+    "i16": {},
+    "i2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La ampliación de los cauces democráticos exige el equilibrio pleno entre los poderes federales y las diversas instancias de poder",
+      "file": "pvem-programa.pdf",
+      "page": 11
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "El papel que tienen los jueces constitucionales requiere del enfoque de un contrapeso y no debe estar sujeto a ningún otro Poder.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 222
+     }
+    },
+    "i3": {},
+    "i4": {},
+    "i5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Nos pronunciamos por la democratización del sistema político mexicano y por el fortalecimiento del pluralismo político partidista, abriendo vías de participación para todos los grupos y sectores en los procesos de conformación y ejercicio del poder.",
+      "file": "pvem-programa.pdf",
+      "page": 11
+     }
+    },
+    "i6": {},
+    "i7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Propugnaremos porque se dé transparencia en las acciones de las y los funcionarios públicos, quienes están obligadas y obligados a cumplir sus funciones con honestidad y eficiencia.",
+      "file": "pvem-programa.pdf",
+      "page": 10
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "El acceso a la información pública se ha convertido en un vehículo democratizador y un elemento imprescindible para la gobernanza de las naciones, que han apostado a los gobiernos abiertos.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 121
+     }
+    },
+    "i8": {
+     "plataforma2024": {
+      "score": 10,
+      "quote": "Establecer un esquema de elección popular en los Ministros, juzgadores y Ministerio Público, para que ciudadanía tenga activa participación conociendo su programa de trabajo",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 222
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Nos pronunciamos por la democratización del sistema político mexicano y por el fortalecimiento del pluralismo político partidista, abriendo vías de participación para todos los grupos y sectores en los procesos de conformación y ejercicio del poder.",
+      "file": "pvem-programa.pdf",
+      "page": 11
+     }
+    },
+    "s12": {},
+    "s13": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Desarrollar materiales educativos y programas de capacitación para docentes y personal educativo que promuevan la diversidad sexual y de género, fomentando la empatía, el respeto y la aceptación en las escuelas.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 11
+     }
+    },
+    "s14": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Línea de acción: promover reformas legislativas con el ﬁn de legalizar y regular el mercado de las drogas.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 228
+     }
+    },
+    "s15": {},
+    "s16": {},
+    "s17": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "El PVEM se pronuncia contra cualquier acción o decisión que vaya en detrimento de la dignidad e identidad nacional de las y los mexicanos. Por el contrario, debemos revalorar los principios, costumbres y tradiciones que son la base original de lo que ahora es México",
+      "file": "pvem-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Propuesta: crear programas de intercambio cultural entre estudiantes nacionales y extranjeros, con la ﬁnalidad de incrementar la interculturalidad.",
+      "file": "pvem-plataforma2024.pdf",
+      "page": 12
      }
     }
    }
@@ -1452,6 +2751,383 @@
       "file": "mc-plataforma2024.pdf",
       "page": 84
      }
+    },
+    "e10": {
+     "basicos": {
+      "score": 0,
+      "quote": "ofrecer a las personas un trabajo digno incluye diversas columnas que deben ser atendidas, entre las que destacan: salarios mínimos suficientes, salarios medios en ascenso",
+      "file": "mc-principios.pdf",
+      "page": 15
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsar el aumento sistemático del salario mínimo a niveles dignos y acordes con el costo de vida, asegurando que los trabajadores reciban una remuneración suficiente para salir de la pobreza y mayor poder adquisitivo.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 113
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "el otorgamiento de una pensión digna y decorosa que, en su caso y previo cumplimiento de los requisitos legales, será garantizada por el Estado.",
+      "file": "mc-programa.pdf",
+      "page": 18
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "En Movimiento Ciudadano impulsaremos la creación de un sistema universal de pensiones justo, digno y con perspectiva de género con el fin de garantizar los pisos mínimos de bienestar para las personas jubiladas.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 112
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Reivindicamos la convivencia pacífica, segura, creativa y feliz entre todas las personas, con plena garantía del acceso a la salud, a la educación, a la vivienda y a la alimentación",
+      "file": "mc-principios.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Para Movimiento Ciudadano es central garantizar el derecho a la ciudad y a la vivienda digna, por lo que se debe planear el desarrollo urbano y la infraestructura poniendo al centro a las personas",
+      "file": "mc-plataforma2024.pdf",
+      "page": 117
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La democracia social se opone tajantemente a las prácticas que privatizan y corrompen el patrimonio nacional",
+      "file": "mc-principios.pdf",
+      "page": 17
+     },
+     "plataforma2024": {
+      "score": 5,
+      "quote": "fortaleciendo a los órganos constitucionales autónomos responsables de salvaguardar su uso eficiente, así como a las empresas productivas del Estado, que responderán a sus prioridades y no a ocurrencias sexenales.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 49,
+      "quote2": "El desarrollo eléctrico se generará desde la Comisión Federal de Electricidad (CFE) con apoyo de la inversión privada, pero sin renunciar a la soberanía energética.",
+      "file2": "mc-plataforma2024.pdf",
+      "page2": 87
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Trabajaremos para garantizar un presupuesto adecuado para la construcción de un sistema universal de salud, que brinde servicios oportunos, integrales y de calidad –tanto de prevención de enfermedades como su atención– sin importar la condición socioeconómica, cultural, origen étnico, orientación sexual o identidad de género.",
+      "file": "mc-programa.pdf",
+      "page": 16
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se busca consolidar gradualmente un sistema único de salud, priorizando la atención primaria y la prevención. Nuestro enfoque se orienta hacia el acceso universal, independientemente de la condición laboral, y en la autonomía financiera del sistema.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 70
+     }
+    },
+    "e15": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "distribuya las cargas fiscales de manera más equitativa y justa; establezca mecanismos que permitan - en condiciones de equidad- la incorporación al régimen fiscal a los sectores informales de la economía; elimine las exenciones fiscales a los grandes consorcios, monopolios u oligopolios privados",
+      "file": "mc-programa.pdf",
+      "page": 25
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "No convalidaremos la evasión fiscal ni la consolidación de estados financieros para eludir obligaciones fiscales.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 80
+     }
+    },
+    "e16": {
+     "plataforma2024": {
+      "score": 5,
+      "quote": "Movimiento Ciudadano invertirá al menos 5% del PIB en infraestructura.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 82,
+      "quote2": "Gestaremos al menos cuatro zonas de desarrollo del sector eléctrico, las cuales estarán en armonía entre la inversión privada y la pública",
+      "file2": "mc-plataforma2024.pdf",
+      "page2": 87
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Buscamos intervenir en sectores estratégicos de la economía y en la regulación de las actividades en las que el mercado, por falta de controles institucionales y normativos, podría dejar de atender demandas sociales",
+      "file": "mc-programa.pdf",
+      "page": 24
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Rediseñaremos el Sistema Nacional de Salud, con todos los sistemas y los recursos actuales y también con la participación regulada del sector privado como proveedor alternativo de servicios.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 70
+     }
+    },
+    "i1": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El México moderno requiere de la construcción de un Estado auténticamente democrático y comprometido con los derechos humanos, la participación de la ciudadanía, la autonomía de las instituciones y el principio de división de poderes.",
+      "file": "mc-programa.pdf",
+      "page": 26
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Órganos constitucionales autónomos para salvaguardar áreas estratégicas de nuestra vida pública, con presupuestos suficientes y sin ninguna intervención indebida del gobierno.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 1
+     }
+    },
+    "i10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "debe realizarse una redistribución cautelosa y consensuada de facultades y competencias constitucionales, que garanticen el equilibrio y la armonía en la correlación de poderes",
+      "file": "mc-programa.pdf",
+      "page": 26
+     }
+    },
+    "i11": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Órganos constitucionales autónomos para salvaguardar áreas estratégicas de nuestra vida pública, con presupuestos suficientes y sin ninguna intervención indebida del gobierno.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "i12": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La función de los mecanismos de participación ciudadana; la revocación de mandato, los presupuestos participativos, la consulta popular, la iniciativa de inconstitucionalidad ciudadana, la garantía de audiencia pública y, en el orden municipal, las sesiones abiertas de cabildo es dar sentido y contenido democrático a la administración pública.",
+      "file": "mc-programa.pdf",
+      "page": 29
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "promoveremos reformas a la legislación para garantizar la participación ciudadana y la deliberación en la toma de decisiones públicas, y reducir los umbrales de acceso a los mecanismos de democracia directa como la consulta popular, la iniciativa ciudadana y la rendición de cuentas.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 100
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 0,
+      "quote": "Al Poder Legislativo corresponde otorgarle controles y facultades que permitan su fortalecimiento, no solo mediante el trabajo legislativo y promoción de reformas legales, sino en el cumplimiento de la representación popular.",
+      "file": "mc-programa.pdf",
+      "page": 26
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "la iniciativa socialdemócrata promoverá una reforma política para fortalecer al Congreso de la Unión y que éste sea un verdadero contrapeso y represente los intereses de la ciudadanía.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 58
+     }
+    },
+    "i14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El México moderno requiere de la construcción de un Estado auténticamente democrático y comprometido con los derechos humanos, la participación de la ciudadanía, la autonomía de las instituciones y el principio de división de poderes.",
+      "file": "mc-programa.pdf",
+      "page": 26
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Los Estados democráticos contemporáneos han promovido la creación de órganos constitucionales autónomos para evitar que algunas áreas especialmente vulnerables de la vida pública sean capturadas con fines políticos o financieros ajenos al bienestar público. Nuestro gobierno no los anulará, sino que los fortalecerá.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "i15": {},
+    "i16": {
+     "basicos": {
+      "score": 0,
+      "quote": "Ni violencia, ni autoritarismo, ni caudillismo, mucho menos tiranía: es a través de las y los ciudadanos –quienes encarnan la participación política y la militancia en partidos— y de las organizaciones políticas, gremiales, sindicales o religiosas",
+      "file": "mc-programa.pdf",
+      "page": 5
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Los gobiernos socialdemócratas nos oponemos a la concentración abusiva de los poderes públicos en una sola persona. Por definición, somos opositores de las autocracias y las dictaduras de cualquier naturaleza.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Al Poder Judicial es importante garantizarle independencia y autonomía, como características esenciales no sólo para el debido control de los excesos del poder y la división de los poderes",
+      "file": "mc-programa.pdf",
+      "page": 26
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Los gobiernos socialdemócratas nos oponemos a la concentración abusiva de los poderes públicos en una sola persona. Por definición, somos opositores de las autocracias y las dictaduras de cualquier naturaleza. Defendemos la división de poderes",
+      "file": "mc-plataforma2024.pdf",
+      "page": 48
+     }
+    },
+    "i3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La función de los mecanismos de participación ciudadana; la revocación de mandato, los presupuestos participativos, la consulta popular, la iniciativa de inconstitucionalidad ciudadana, la garantía de audiencia pública",
+      "file": "mc-programa.pdf",
+      "page": 29
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "potenciaremos las facultades de auditoría, supervisión y corrección legal del Legislativo y las de amparo y control constitucional y convencional del Poder Judicial",
+      "file": "mc-plataforma2024.pdf",
+      "page": 49
+     }
+    },
+    "i4": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La función de los mecanismos de participación ciudadana; la revocación de mandato, los presupuestos participativos, la consulta popular, la iniciativa de inconstitucionalidad ciudadana, la garantía de audiencia pública y, en el orden municipal, las sesiones abiertas de cabildo es dar sentido y contenido democrático a la administración pública.",
+      "file": "mc-programa.pdf",
+      "page": 29
+     },
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "promoveremos reformas a la legislación para garantizar la participación ciudadana y la deliberación en la toma de decisiones públicas, y reducir los umbrales de acceso a los mecanismos de democracia directa como la consulta popular",
+      "file": "mc-plataforma2024.pdf",
+      "page": 100
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Aspiramos a construir un país de iguales, basado en la pluralidad y en la diversidad de opiniones, en la deliberación y el respeto mutuo, donde no exista un liderazgo único, ni gobiernos autoritarios o una clase o un grupo predominante.",
+      "file": "mc-principios.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "promoveremos una reforma para mejorar la proporcionalidad entre los votos, la representación proporcional y la mayoría relativa que evite sobrerrepresentación de partidos y/o coaliciones",
+      "file": "mc-plataforma2024.pdf",
+      "page": 98
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Al Poder Legislativo corresponde otorgarle controles y facultades que permitan su fortalecimiento, no solo mediante el trabajo legislativo y promoción de reformas legales, sino en el cumplimiento de la representación popular.",
+      "file": "mc-programa.pdf",
+      "page": 26
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Construir en el marco constitucional los contrapesos a la visión unilateral del poder ejecutivo en la conducción de la política exterior a través, entre otras medidas, del fortalecimiento del Congreso Mexicano, en particular del Senado.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 103
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 0,
+      "quote": "El acceso a la información, la transparencia y la rendición de cuentas son elementos clave para avanzar en la construcción de una democracia sustantiva.",
+      "file": "mc-programa.pdf",
+      "page": 28
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Consolidar los órganos garantes de la transparencia, la gestión documental, la fiscalización, el control interno y la rendición de cuentas.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 46
+     }
+    },
+    "i8": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Fortalecer el servicio de carrera judicial para promover la profesionalización de los jueces y magistrados, asegurando que se basen en el mérito y la experiencia.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 95
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Aspiramos a construir un país de iguales, basado en la pluralidad y en la diversidad de opiniones, en la deliberación y el respeto mutuo, donde no exista un liderazgo único, ni gobiernos autoritarios o una clase o un grupo predominante.",
+      "file": "mc-principios.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "promoveremos una reforma para mejorar la proporcionalidad entre los votos, la representación proporcional y la mayoría relativa que evite sobrerrepresentación de partidos y/o coaliciones",
+      "file": "mc-plataforma2024.pdf",
+      "page": 98
+     }
+    },
+    "s12": {
+     "basicos": {
+      "score": 0,
+      "quote": "reconozcamos la diversidad en todas sus expresiones y modos de vida, sin restringirlas a vínculos exclusivamente filiativos, consanguíneos o incluso basados en la familia heterosexual.",
+      "file": "mc-programa.pdf",
+      "page": 5
+     }
+    },
+    "s13": {
+     "basicos": {
+      "score": 0,
+      "quote": "la impartición de educación sexual de calidad y adecuada en todos los niveles educativos y espacios públicos es fundamental para la garantía de derechos sexuales y reproductivos.",
+      "file": "mc-programa.pdf",
+      "page": 7
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Implementar dentro de las escuelas atención gratuita y especializada sobre temas de salud mental, sexual y reproductiva, prevención de adicciones, entre otros",
+      "file": "mc-plataforma2024.pdf",
+      "page": 109
+     }
+    },
+    "s14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Impulsamos la creación de un marco legal que proteja los derechos de los consumidores y los no consumidores de algunas sustancias de uso personal adulto y/o medicinal, que genere paz dentro y fuera de las comunidades marginadas durante años por el fenómeno del narcotráfico.",
+      "file": "mc-programa.pdf",
+      "page": 12
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Impulsar y avanzar en la legislación pendiente que regulariza el cannabis en México, con el objetivo de contar con un marco legal para su uso controlado y evitar la criminalización de los consumidores.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 96
+     }
+    },
+    "s15": {
+     "basicos": {
+      "score": 0,
+      "quote": "Esta atención debe incluir servicios de acompañamiento y de salud para realizar la interrupción legal del embarazo, con independencia de su edad, condición social o económica",
+      "file": "mc-programa.pdf",
+      "page": 8
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Nuestros gobiernos garantizarán servicios de salud para el acceso seguro a la interrupción legal del embarazo, así como las políticas para el acceso al derecho a decidir",
+      "file": "mc-plataforma2024.pdf",
+      "page": 67
+     }
+    },
+    "s16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La construcción del Estado socialdemócrata debe hacerse desde abajo y desde dentro, anteponiendo las libertades como un valor imprescindible.",
+      "file": "mc-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Revisar y reformar políticas de drogas, medidas cautelares y políticas de prisión preventiva, con el fin de reducir la sobrepoblación carcelaria y garantizar el respeto a los derechos humanos.",
+      "file": "mc-plataforma2024.pdf",
+      "page": 101
+     }
+    },
+    "s17": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "La existencia de instituciones o de empresas del Estado dedicadas a promover, editar, divulgar o favorecer la creación artística no debe confundirse nunca con la imposición de versiones oficiales o el rechazo a la diversidad, la divergencia o la contradicción con la cultura dominante.",
+      "file": "mc-principios.pdf",
+      "page": 12
+     }
     }
    }
   },
@@ -1699,7 +3375,235 @@
       "file": "morena-plataforma2024.pdf",
       "page": 17
      }
-    }
+    },
+    "e10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "se adoptó una política salarial de fortalecimiento de los ingresos, de la capacidad de consumo y, por ende, del mercado interno",
+      "file": "morena-principios.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "la sostenida recuperacion del poder adquisitivo del salario (que en 2024 alcanzara un 100% con respecto al inicio de la administracion): tales logros de este sexenio deben defenderse y salvaguardarse de cualquier intento de retroceso",
+      "file": "morena-plataforma2024.pdf",
+      "page": 10
+     }
+    },
+    "e11": {
+     "plataforma2024": {
+      "score": 0,
+      "quote": "transformar el modelo de seguridad social para restituir el esquema de aseguramiento colectivo a fin de mejorar significativamente las pensiones",
+      "file": "morena-plataforma2024.pdf",
+      "page": 21
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "debe tener asegurados, desde la cuna hasta la tumba, los derechos a la salud, la educación, la vivienda, el trabajo, la alimentación, la cultura, el deporte",
+      "file": "morena-programa.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "la Cuarta Transformacion garantizara el acceso de la poblacion joven al estudio, la sana alimentacion, la salud física y mental, la dignidad laboral, el bienestar economico, la vivienda, la ciencia, la cultura, el deporte y las tecnologías de la informacion y la comunicacion; procurara crear condiciones habitacionales y alimentarias gratuitas, dignas y seguras",
+      "file": "morena-plataforma2024.pdf",
+      "page": 16
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Se llevaron a cabo reformas constitucionales y legales orientadas a establecer nuevos derechos y a rescatar el sector público y el dominio de la nación sobre el territorio y los recursos naturales del país",
+      "file": "morena-principios.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Incluso con el nefasto marco legal heredado de la “reforma energetica” de 2013-2014, se ha sacado adelante a Pemex y la CFE y se les ha restituido su condicion de impulsoras del desarrollo nacional y del bienestar social.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 11
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "fortalecerá los sistemas de salud y educación públicos manteniendo sus atributos de universalidad, gratuidad y calidad",
+      "file": "morena-programa.pdf",
+      "page": 2
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Se establecera un sistema nacional publico, gratuito, universal e integral en el que todas las personas tengan acceso a todos los servicios de atencion medica individual y de salud colectiva. Todos los servicios, medicamentos e insumos seran gratuitos.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 21
+     }
+    },
+    "e15": {},
+    "e16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "se realizaron grandes obras de infraestructura para reactivar la economía en las regiones más deprimidas y para satisfacer necesidades de abasto de agua, transporte, movilidad, comercio, industria, cultura y deporte",
+      "file": "morena-principios.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 0,
+      "quote": "Consolidar el papel del sector publico en sectores como el de la energía, las telecomunicaciones y la creacion de infraestructura.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 0,
+      "quote": "El Estado debe ostentar el control de los servicios básicos, porque ésta es la única manera de garantizarlos en su continuidad y eficiencia y de asegurar que el conjunto de la población tenga acceso a ellos.",
+      "file": "morena-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Consolidar el papel del sector publico en sectores como el de la energía, las telecomunicaciones y la creacion de infraestructura.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 8
+     }
+    },
+    "i1": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Es necesario tambien reducir los poderes excesivos del Instituto Nacional Electoral y el Tribunal Electoral sobre los partidos y disminuir en forma significativa el altísimo costo del aparato burocratico",
+      "file": "morena-plataforma2024.pdf",
+      "page": 5
+     }
+    },
+    "i10": {},
+    "i11": {},
+    "i12": {
+     "basicos": {
+      "score": 10,
+      "quote": "construir un México justo, democrático, igualitario, incluyente, pacífico, independiente y regido por las decisiones mayoritarias del pueblo soberano; no busca representar al pueblo, sino ser el pueblo organizado como protagonista central en el ejercicio del poder público",
+      "file": "morena-principios.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 10,
+      "quote": "De ello derivan el postulado que reconoce el derecho del pueblo a configurar las instituciones publicas, poner y a remover a sus representantes y ser obedecido por ellos.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 3
+     }
+    },
+    "i13": {},
+    "i14": {
+     "plataforma2024": {
+      "score": 7.5,
+      "quote": "Es necesario tambien reducir los poderes excesivos del Instituto Nacional Electoral y el Tribunal Electoral sobre los partidos y disminuir en forma significativa el altísimo costo del aparato burocratico encargado de organizar, supervisar y calificar los procesos electorales",
+      "file": "morena-plataforma2024.pdf",
+      "page": 5
+     }
+    },
+    "i15": {},
+    "i16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Asimismo, morena se propone combatir frontal y decididamente de manera enunciativa más no limitativa: el autoritarismo, el sectarismo, el influyentismo, el cacicazgo, el charrismo, el machismo",
+      "file": "morena-programa.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Escuchar a la ciudadanía y enmendar los errores propios son deberes ineludibles de cualquier gobernante. Desde nuestra perspectiva etica del poder, resulta injustificable que al amparo de este se adopten actitudes arrogantes, insensibles, autoritarias o mendaces.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 4
+     }
+    },
+    "i2": {},
+    "i3": {},
+    "i4": {
+     "basicos": {
+      "score": 10,
+      "quote": "Para morena es impostergable construir en México una auténtica democracia participativa con instituciones jurídico-sociales como la consulta ciudadana, la iniciativa popular, el referéndum, el plebiscito, la revocación de mandato, los presupuestos participativos",
+      "file": "morena-programa.pdf",
+      "page": 2
+     }
+    },
+    "i5": {},
+    "i6": {},
+    "i7": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "mantener la austeridad republicana, la prosperidad compartida, el humanismo mexicano, el bienestar social, la honestidad y la plena transparencia como prácticas de gobierno",
+      "file": "morena-programa.pdf",
+      "page": 1
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "la Cuarta Transformacion ha impulsado la separacion del poder economico del poder político mediante mecanismos de transparencia, la reduccion de gastos suntuarios, la austeridad republicana y el combate a la intermediacion de terceros en programas sociales.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 7
+     }
+    },
+    "i8": {},
+    "i9": {},
+    "s12": {
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "promover una homologacion al marco legal de la Ciudad de Mexico en todos los otros estados del país en las materias de matrimonio igualitario, Registro Civil y seguridad social",
+      "file": "morena-plataforma2024.pdf",
+      "page": 15
+     }
+    },
+    "s13": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "promueve la relación entre la escuela y la comunidad como elemento organizador de los procesos de enseñanza y aprendizaje bajo los principios de inclusión, igualdad de género, interculturalidad, territorialidad",
+      "file": "morena-principios.pdf",
+      "page": 3
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "La igualdad de genero sera un valor en los programas de todos los niveles educativos, y en la cotidianidad de la vida escolar.",
+      "file": "morena-plataforma2024.pdf",
+      "page": 23
+     }
+    },
+    "s14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "la superación de la violencia delictiva no se logrará mediante el uso prioritario de la fuerza militar o policial, sino principalmente por medio del combate a sus causas sociales y económicas profundas, la atención a la salud mental y a las adicciones",
+      "file": "morena-programa.pdf",
+      "page": 6
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Se mantendra la separacion entre el combate a las adicciones y la lucha contra el narcotrafico en dos ambitos claramente diferenciados: el primero corresponde a las instituciones de Salud, Educacion, Bienestar y Cultura",
+      "file": "morena-plataforma2024.pdf",
+      "page": 24
+     }
+    },
+    "s15": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "un país en el que las religiones minoritarias puedan gozar sin cortapisas de la libertad de culto y en el que sean debidamente establecidos y respetados los derechos reproductivos y de género.",
+      "file": "morena-programa.pdf",
+      "page": 4
+     },
+     "plataforma2024": {
+      "score": 2.5,
+      "quote": "Las demandas concretas de las mujeres organizadas en las calles, como el derecho a decidir sobre su cuerpo y el alto a la violencia de genero, no pueden atenderse de manera aislada y fragmentada",
+      "file": "morena-plataforma2024.pdf",
+      "page": 14
+     }
+    },
+    "s16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Para morena, la libertad debe anteponerse a la prohibición; la educación, al castigo; la escuela, a la cárcel; la justicia, a la venganza",
+      "file": "morena-principios.pdf",
+      "page": 2
+     }
+    },
+    "s17": {}
    }
   },
   {
@@ -1872,6 +3776,248 @@
       "file": "somos-programa.pdf",
       "page": 71
      }
+    },
+    "e10": {
+     "basicos": {
+      "score": 0,
+      "quote": "Establecer un salario mínimo por hora, conforme al costo de una Canasta Básica Total, de forma que una persona que trabaje 40 horas en una semana alcance a cubrir sus necesidades y generar capacidad de ahorro",
+      "file": "somos-programa.pdf",
+      "page": 40
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "para personas adultas mayores como pensión no contributiva compensatoria e integrada al sistema único de pensiones.",
+      "file": "somos-programa.pdf",
+      "page": 49
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Promoveremos la creación de las condiciones necesarias para garantizar que todas las personas puedan disfrutar de una vida digna, asegurando el acceso efectivo a los derechos sociales fundamentales: alimentación, salud, educación, vivienda con espacios y servicios de calidad",
+      "file": "somos-principios.pdf",
+      "page": 8
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 5,
+      "quote": "Implementar un plan nacional para reducir la dependencia energética de otros países, promoviendo la inversión en energías limpias y renovables y garantizando la rectoría del Estado en la producción y distribución de energía.",
+      "file": "somos-programa.pdf",
+      "page": 5,
+      "quote2": "la regulación de espacios de competencia en sectores estratégicos como el energético y las comunicaciones",
+      "file2": "somos-principios.pdf",
+      "page2": 1
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Implementar un sistema de salud universal que garantice atención médica gratuita y de calidad para toda la población. Incluyendo la expansión de infraestructura hospitalaria en regiones marginadas y el fortalecimiento de los servicios de atención primaria.",
+      "file": "somos-programa.pdf",
+      "page": 41
+     }
+    },
+    "e15": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Ofrecer incentivos fiscales a empresas e individuos que realicen inversiones en propiedades, desarrollos industriales o comerciales, promoviendo un entorno de confianza en el respeto a la propiedad privada, social y comunal.",
+      "file": "somos-programa.pdf",
+      "page": 55
+     }
+    },
+    "e16": {
+     "basicos": {
+      "score": 5,
+      "quote": "Implementar programas de infraestructura nacional que faciliten la generación de empleo en la construcción y mantenimiento de obras públicas, priorizando proyectos en comunidades con altos niveles de desempleo",
+      "file": "somos-programa.pdf",
+      "page": 41,
+      "quote2": "Impulsar el establecimiento de acuerdos público-privados para la creación de infraestructura y energía renovable",
+      "file2": "somos-programa.pdf",
+      "page2": 42
+     }
+    },
+    "e17": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Impulsar regulaciones y políticas públicas antimonopólicas destinadas a fortalecer la libre empresa y la competencia económica que dé como resultado la eficiencia y eficacia en una mayor producción de bienes y servicios para beneficio de la población consumidora",
+      "file": "somos-programa.pdf",
+      "page": 57
+     }
+    },
+    "i1": {
+     "basicos": {
+      "score": 0,
+      "quote": "Recuperar la creación de Órganos Autónomos, frente a los poderes del Estado. Promover que el nombramiento de las personas titulares de los órganos autónomos no sea facultad de un sólo poder",
+      "file": "somos-programa.pdf",
+      "page": 6
+     }
+    },
+    "i10": {
+     "basicos": {
+      "score": 0,
+      "quote": "Todo lo anterior cristalizado a través de reformas a la Constitución, protegido mediante la integración de cláusulas pétreas y por la prohibición de reformas constitucionales por una sola fuerza política, sea partido o coalición.",
+      "file": "somos-programa.pdf",
+      "page": 6
+     }
+    },
+    "i11": {
+     "basicos": {
+      "score": 0,
+      "quote": "Requiere, asimismo, la existencia de organismos constitucionales autónomos que, como entes públicos, sirvan para vigilar, corregir, operar y establecer contrapesos a los poderes tradicionales.",
+      "file": "somos-principios.pdf",
+      "page": 2
+     }
+    },
+    "i12": {
+     "basicos": {
+      "score": 5,
+      "quote": "Reformar el sistema legislativo para que los procedimientos y procesos parlamentarios tengan un mayor rigor, eficiencia y agilidad pero defendiendo prácticas legislativas que den tiempo a la reflexión y el diálogo.",
+      "file": "somos-programa.pdf",
+      "page": 6,
+      "quote2": "Fortalecer y avanzar hacia la combinación armónica de la democracia representativa con la participativa, incentivando la participación ciudadana mediante la práctica de parlamentos abiertos, la consulta pública y mecanismos como la iniciativa popular",
+      "file2": "somos-programa.pdf",
+      "page2": 8
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 0,
+      "quote": "Reconocer la responsabilidad del Ejecutivo Federal y los ejecutivos locales ante el Congreso Federal y las Legislaturas locales. El informe anual de la gestión administrativa para la rendición de cuentas deberá ser presencial y documental",
+      "file": "somos-programa.pdf",
+      "page": 5
+     }
+    },
+    "i14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Requiere, asimismo, la existencia de organismos constitucionales autónomos que, como entes públicos, sirvan para vigilar, corregir, operar y establecer contrapesos a los poderes tradicionales.",
+      "file": "somos-principios.pdf",
+      "page": 2
+     }
+    },
+    "i15": {
+     "basicos": {
+      "score": 0,
+      "quote": "Todo lo anterior cristalizado a través de reformas a la Constitución, protegido mediante la integración de cláusulas pétreas y por la prohibición de reformas constitucionales por una sola fuerza política, sea partido o coalición.",
+      "file": "somos-programa.pdf",
+      "page": 6
+     }
+    },
+    "i16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Así, proteger la permanencia de las instituciones frente a intereses facciosos e impedir que sean socavados los Derechos Fundamentales o el equilibrio democrático.",
+      "file": "somos-programa.pdf",
+      "page": 6
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 0,
+      "quote": "Requiere, asimismo, la existencia de organismos constitucionales autónomos que, como entes públicos, sirvan para vigilar, corregir, operar y establecer contrapesos a los poderes tradicionales.",
+      "file": "somos-principios.pdf",
+      "page": 2
+     }
+    },
+    "i3": {},
+    "i4": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "La promoción e institucionalización de mecanismos de democracia directa es fundamental para estos fines, por lo que se tienen que robustecer los procesos de consultas populares, plebiscitos y referéndums",
+      "file": "somos-programa.pdf",
+      "page": 61
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 0,
+      "quote": "Por tanto preservar y fortalecer el sistema mixto de mayoría y representación proporcional en ambas Cámaras del Congreso y las legislaturas estatales.",
+      "file": "somos-programa.pdf",
+      "page": 6
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 0,
+      "quote": "Transitar hacia un sistema parlamentario con énfasis en las realidades de un país política y culturalmente diverso y los pesos y contrapesos que le deben regir.",
+      "file": "somos-programa.pdf",
+      "page": 5
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 0,
+      "quote": "Garantizar el pleno acceso a la información gubernamental y limitar los mecanismos de reserva que lo entorpecen.",
+      "file": "somos-programa.pdf",
+      "page": 64
+     }
+    },
+    "i8": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Aumentar la independencia del Poder Judicial mediante reformas que aseguren procesos transparentes para el nombramiento de jueces y el establecimiento de procedimientos claros de evaluación y remoción con base en méritos",
+      "file": "somos-programa.pdf",
+      "page": 9
+     }
+    },
+    "i9": {
+     "basicos": {
+      "score": 0,
+      "quote": "Para recomponer la democracia pluralista en contra del sistema de partido hegemónico es necesario reformar la ley de partidos",
+      "file": "somos-programa.pdf",
+      "page": 11
+     }
+    },
+    "s12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Impulsar reformas legislativas que garanticen la igualdad de derechos para la comunidad LGBTTIQ+, incluyendo el reconocimiento del matrimonio entre personas del mismo sexo, el acceso a pensiones y seguridad social, la adopción por parejas del mismo sexo",
+      "file": "somos-programa.pdf",
+      "page": 30
+     }
+    },
+    "s13": {
+     "basicos": {
+      "score": 0,
+      "quote": "Desarrollar un programa nacional de educación sexual integral, con vocación inclusiva que contemple la enseñanza de la diversidad sexual, promoviendo el respeto, el reconocimiento y la aceptación hacia todas las orientaciones e identidades.",
+      "file": "somos-programa.pdf",
+      "page": 31
+     }
+    },
+    "s14": {
+     "basicos": {
+      "score": 0,
+      "quote": "Transitar de la política de la prohibición de estupefacientes hacia una política de la regulación y despenalización que permita establecer controles de calidad y seguridad para el consumo de los productos que llegan al mercado",
+      "file": "somos-programa.pdf",
+      "page": 66
+     }
+    },
+    "s15": {
+     "basicos": {
+      "score": 0,
+      "quote": "Impulsar la homologación en todo el país el derecho a decidir la interrupción del embarazo de forma segura, legal y gratuita sin que las mujeres puedan ser criminalizadas, discriminadas ni violentadas en tanto que es un derecho reproductivo.",
+      "file": "somos-programa.pdf",
+      "page": 28
+     }
+    },
+    "s16": {
+     "basicos": {
+      "score": 0,
+      "quote": "Abolir la figura del arraigo y la prisión preventiva oficiosa en cumplimiento de las recomendaciones de los organismos nacionales e internacionales de derechos humanos, así como de las sentencias de la Corte Interamericana de Derechos Humanos.",
+      "file": "somos-programa.pdf",
+      "page": 14
+     }
+    },
+    "s17": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fomentar programas de intercambio académico y de investigación con universidades e instituciones de educación superior en el extranjero, facilitando la movilidad de las y los estudiantes y académicos.",
+      "file": "somos-programa.pdf",
+      "page": 78
+     }
     }
    }
   },
@@ -2040,7 +4186,217 @@
       "file": "paz-programa.pdf",
       "page": 2
      }
-    }
+    },
+    "e10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Modificar el marco normativo para asegurar el derecho al empleo y al salario justo, principalmente de las juventudes que entran por primera vez al mercado laborar",
+      "file": "paz-programa.pdf",
+      "page": 23
+     }
+    },
+    "e11": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "Procurar la incorporación paulatina de los no asalariados a sistemas de seguridad social en los que tengan acceso a los mismos beneficios, forzando su ahorro, pero sin generar sistemas paralelos",
+      "file": "paz-programa.pdf",
+      "page": 5
+     }
+    },
+    "e12": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Asegurar una vivienda digna como espacio fundamental para el desarrollo armónico y saludable de las familias.",
+      "file": "paz-programa.pdf",
+      "page": 29
+     }
+    },
+    "e13": {
+     "basicos": {
+      "score": 5,
+      "quote": "La liberalización de la economía, el proceso profundo de privatización derivó en una nueva versión de neocolonialismo y dependencia no solo a nivel nacional sino internacional.",
+      "file": "paz-principios.pdf",
+      "page": 8,
+      "quote2": "Sin política laboral, ni salarial, permitiendo monopolios privados y protegiendo los públicos, y evadiendo el sistema legal se frenaba lo que se intentaba impulsar con otras medidas.",
+      "file2": "paz-principios.pdf",
+      "page2": 8
+     }
+    },
+    "e14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Consolidar una política social universal que garantice una base mínima de bienestar, priorizando derechos sociales básicos como educación, salud, vivienda alimentación, trabajo y medio ambiente sano.",
+      "file": "paz-programa.pdf",
+      "page": 6
+     }
+    },
+    "e15": {
+     "basicos": {
+      "score": 5,
+      "quote": "Proponer la creación de impuestos progresivos a agentes económicos preponderantes de sectores relevantes para el desarrollo económico.",
+      "file": "paz-programa.pdf",
+      "page": 9,
+      "quote2": "Fomentar la inversión y creación de empresas dando plazos de gracia para el pago de impuestos a las empresas de nueva creación que tengan inversiones considerables, así como reducir la tasa del impuesto sobre la renta.",
+      "file2": "paz-programa.pdf",
+      "page2": 9
+     }
+    },
+    "e16": {},
+    "e17": {
+     "basicos": {
+      "score": 5,
+      "quote": "La liberalización de la economía, el proceso profundo de privatización derivó en una nueva versión de neocolonialismo y dependencia no solo a nivel nacional sino internacional.",
+      "file": "paz-principios.pdf",
+      "page": 8,
+      "quote2": "El Partido PAZ se pronuncia porque se concluya el proyecto de reformas económicas que generen desarrollo económico, leyes de competencia económica verdaderas, un nuevo modelo de recaudación fiscal",
+      "file2": "paz-principios.pdf",
+      "page2": 9
+     }
+    },
+    "i1": {},
+    "i10": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El legislativo necesita nuevas formas de cogobernar, mejores mecanismos para alcanzar consensos.",
+      "file": "paz-principios.pdf",
+      "page": 20
+     }
+    },
+    "i11": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fortalecer el funcionamiento de los órganos de transparencia locales, articulando los sistemas de transparencia en los estados.",
+      "file": "paz-programa.pdf",
+      "page": 16
+     }
+    },
+    "i12": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "De ahí, que las decisiones a través de mecanismos de consulta directa a la ciudadanía, llámense plebiscitos, referéndums o cualquier otra deben convertirse en los instrumentos que generen un nuevo diálogo político.",
+      "file": "paz-principios.pdf",
+      "page": 14
+     }
+    },
+    "i13": {
+     "basicos": {
+      "score": 0,
+      "quote": "Es necesario transitar a un régimen con verdadero equilibrio de poderes donde el Poder Legislativo sea el vocero de las demandas ciudadanas y la instancia más importante en la toma de decisiones públicas.",
+      "file": "paz-principios.pdf",
+      "page": 20
+     }
+    },
+    "i14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fortalecer el funcionamiento de los órganos de transparencia locales, articulando los sistemas de transparencia en los estados.",
+      "file": "paz-programa.pdf",
+      "page": 16
+     }
+    },
+    "i15": {},
+    "i16": {
+     "basicos": {
+      "score": 0,
+      "quote": "El mesianismo es, ha sido y será, si perdura, una de las peores creencias culturales de nuestra sociedad. Ese líder no existe, no ha existido y no existirá.",
+      "file": "paz-principios.pdf",
+      "page": 12
+     }
+    },
+    "i2": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Es necesario transitar a un régimen con verdadero equilibrio de poderes donde el Poder Legislativo sea el vocero de las demandas ciudadanas",
+      "file": "paz-principios.pdf",
+      "page": 20
+     }
+    },
+    "i3": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Haciendo un uso efectivo y buscando el continuo perfeccionamiento de los medios de control constitucional, como el amparo y demás acciones y recursos jurisdiccionales",
+      "file": "paz-programa.pdf",
+      "page": 20
+     }
+    },
+    "i4": {
+     "basicos": {
+      "score": 5,
+      "quote": "Es necesario transitar a un régimen con verdadero equilibrio de poderes donde el Poder Legislativo sea el vocero de las demandas ciudadanas y la instancia más importante en la toma de decisiones públicas.",
+      "file": "paz-principios.pdf",
+      "page": 20,
+      "quote2": "De ahí, que las decisiones a través de mecanismos de consulta directa a la ciudadanía, llámense plebiscitos, referéndums o cualquier otra deben convertirse en los instrumentos que generen un nuevo diálogo político.",
+      "file2": "paz-principios.pdf",
+      "page2": 14
+     }
+    },
+    "i5": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Propiciar una forma de gobierno que fomente la inclusión de ideas de diferentes partidos políticos.",
+      "file": "paz-programa.pdf",
+      "page": 18
+     }
+    },
+    "i6": {
+     "basicos": {
+      "score": 0,
+      "quote": "Pensamos que es tiempo de poner fin al presidencialismo centralista y autoritario que ha prevalecido por mucho tiempo en nuestro país.",
+      "file": "paz-principios.pdf",
+      "page": 20
+     }
+    },
+    "i7": {
+     "basicos": {
+      "score": 0,
+      "quote": "La transparencia no debe ser un acto discrecional, sino una obligación permanente que permita a la ciudadanía conocer, evaluar y participar en la toma de decisiones públicas",
+      "file": "paz-programa.pdf",
+      "page": 16
+     }
+    },
+    "i8": {},
+    "i9": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "El sistema de partidos sustituyó al régimen de partido hegemónico, pero no ha logrado su reemplazó del todo.",
+      "file": "paz-principios.pdf",
+      "page": 19
+     }
+    },
+    "s12": {
+     "basicos": {
+      "score": 10,
+      "quote": "La familia debe convertirse en la principal institución social que debe promover el Estado mexicano a través de leyes y de políticas públicas vanguardistas.",
+      "file": "paz-principios.pdf",
+      "page": 5
+     }
+    },
+    "s13": {
+     "basicos": {
+      "score": 7.5,
+      "quote": "El Partido PAZ es una organización política y social que fomenta y retoma los valores familiares como fundamentos de la vida social, económica, educativa y política de México.",
+      "file": "paz-principios.pdf",
+      "page": 5
+     }
+    },
+    "s14": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Fomentar la participación social para atender el problema de adicciones, abordándolo desde una perspectiva integral desde los aspectos médico, psicológico, social y familiar del adicto, generando partidas presupuestales específicas para la atención de los mismos.",
+      "file": "paz-programa.pdf",
+      "page": 14
+     }
+    },
+    "s15": {},
+    "s16": {
+     "basicos": {
+      "score": 2.5,
+      "quote": "Ninguna persona puede limitar o circunscribir su libertad de otra. Nadie puede gobernar a otro sin su voluntad. Los individuos tienen el derecho inalienable de autogobernarse en lo individual y de darse gobierno en lo colectivo.",
+      "file": "paz-principios.pdf",
+      "page": 22
+     }
+    },
+    "s17": {}
    }
   }
  ],
@@ -2064,7 +4420,37 @@
   "s6": "0 = atribuye la delincuencia a causas sociales (pobreza, desigualdad, falta de oportunidades) o a sus raíces y hace de atenderlas el enfoque principal; 2.5 = prevención o causas como una línea entre varias, o prevención prioritaria sin atribuir causas sociales; 7.5/10 = el castigo como respuesta principal; penas más duras para delitos puntuales no bastan para el lado alto.",
   "s7": "Cuenta lo dicho sobre penas para delitos comunes o violentos y sobre el papel de las fuerzas armadas en seguridad; no cuentan las sanciones por corrupción, faltas fiscales, ambientales o maltrato animal (otros temas). 0 = rechazo explícito y central a militarizar o a endurecer penas; 2.5 = seguridad civil o menos fuerza, con matices o de paso; 7.5 = penas más duras para delitos puntuales; 5 = ambas cosas (dos citas).",
   "s8": "0 = reconoce de forma explícita libre determinación o autonomía, derechos sobre tierras y territorios o consentimiento previo, libre e informado; 2.5 = respeto, reconocimiento cultural, participación o inclusión sin esos derechos de decisión; 7.5/10 = rechaza derechos diferenciados.",
-  "s9": "0 solo si el texto antepone de forma explícita y comparativa el ambiente al crecimiento o al interés económico (prioritariamente, por encima de, no a costa de, límites a la acumulación) en un lugar central; 2.5 para compromisos de sustentabilidad, de 'crecer dentro de los límites' o de ganar-ganar sin jerarquía explícita; 5 solo con citas de los dos lados."
+  "s9": "0 solo si el texto antepone de forma explícita y comparativa el ambiente al crecimiento o al interés económico (prioritariamente, por encima de, no a costa de, límites a la acumulación) en un lugar central; 2.5 para compromisos de sustentabilidad, de 'crecer dentro de los límites' o de ganar-ganar sin jerarquía explícita; 5 solo con citas de los dos lados.",
+  "e10": "0 si el documento pide de forma explícita aumentos reales del salario (por encima de la inflación, canasta o línea de bienestar) o más protección laboral; 2.5 si solo pide salarios justos o dignos de paso o con matiz de mercado; 10/7.5 si pide que los fije el mercado.",
+  "e11": "0 si defiende pensiones solidarias, de reparto o pagadas por el Estado de forma explícita y central; 2.5 si las apoya de paso o con matices; 5 si combina garantía estatal y defensa del ahorro individual; 7.5/10 si se inclina por el ahorro individual.",
+  "e12": "0 si asigna al Estado de forma explícita la provisión o garantía de vivienda (construcción estatal, recursos públicos para acceso universal); 2.5 si plantea el derecho a vivienda digna de paso o con instrumentos de fomento, crédito o coordinación con privados; 7.5/10 si la deja al mercado.",
+  "e13": "0 si defiende de forma explícita mantener, fortalecer o recuperar empresas públicas; 2.5 si lo hace de paso o con matices; 5 si combina fortalecer empresas públicas con abrirlas a privados o criticar su protección; 7.5/10 si pide abrir, vender o cerrar las deficitarias.",
+  "e14": "0 si propone de forma explícita salud pública universal para todos (gratuita, o sin depender del empleo o de la capacidad de pago); 2.5 si lo menciona de paso; 5 si combina lo público universal con pago privado o según posibilidades; 7.5/10 si la liga al empleo, a seguros o al pago privado.",
+  "e15": "Solo cuenta lo que se dice sobre los impuestos de las empresas: 10 = propone bajar tasas (ISR) para estimular la inversión de forma explícita; 7.5 = estímulos fiscales a empresas para invertir, innovar o crear empresas, o rechaza subir el ISR; 5 = además pide que ciertas empresas paguen más (cita de cada lado); 2.5 = pide de paso quitar exenciones o beneficios fiscales a grandes empresas; 0 = pide explícitamente subir impuestos a las utilidades de las empresas. Los incentivos ligados solo a contratar grupos vulnerables o a conductas ambientales, el combate a la evasión y los impuestos a la riqueza, herencias o ingresos altos de personas no cuentan.",
+  "e16": "Quién construye y opera la gran infraestructura: 0 = el Estado debe construirla u operarla, recuperar lo privatizado o consolidar al sector público en ella (explícito y central); 2.5 = lo mismo con matices o de paso; 5 = el documento compromete inversión u operación directa del Estado y también impulsa APP o inversión privada (cita de cada lado); 7.5 = participación pública y privada o del sector privado como complemento; 10 = prefiere que la construya u opere la iniciativa privada. El gasto genérico sin decir quién lo ejecuta no cuenta.",
+  "e17": "Cuenta lo que el documento dice sobre el mercado y la competencia frente al Estado como proveedores de bienes y servicios: 0 = el Estado debe controlar los servicios o la competencia empeora su calidad (explícito); 2.5 = prefiere lo público o desconfía del mercado con matices o de paso; 5 = confía en la competencia y a la vez pide la acción correctora del Estado, o declara equilibrio (dos citas); 7.5 = la competencia beneficia a los consumidores o el sector privado como proveedor alternativo, con matices; 10 = la competencia privada da mejores servicios que el Estado. Exigir salud y educación públicas, por sí solo, no cuenta.",
+  "i1": "0 = defiende en general y de forma explícita la autonomía de los órganos constitucionales frente al Ejecutivo; 2.5 = autonomía de un órgano puntual o de 'las instituciones' en general, de paso; 7.5 = critica al INE u otros órganos o propone reducir sus poderes sin pedir que dependan del gobierno; 10 = propone subordinarlos o eliminarlos. No cuenta la cláusula legal de respetar las instituciones.",
+  "i10": "0 si exige que la Constitución no pueda reformarla una sola fuerza o que requiera acuerdo con otras fuerzas; 2.5 si pide en general consensos o acuerdos entre partidos, o rechaza la imposición de la mayoría, sin centrarlo en la Constitución o solo de paso; 7.5 si se propone reformar la Constitución con una mayoría calificada propia sin mencionar acuerdos; 10 si sostiene que la mayoría basta.",
+  "i11": "0 si defiende de forma explícita la autonomía o el fortalecimiento de los órganos autónomos (en general, o los de transparencia y competencia económica); 2.5 si lo hace de paso o solo con órganos locales; 10 si propone eliminarlos o pasar sus funciones al gobierno. No cuentan la cláusula legal de respetar las instituciones ni la política antimonopolio sin referencia a un órgano.",
+  "i12": "10 = el documento dice de forma explícita y central que el pueblo decide y los representantes lo obedecen (o que el partido no representa al pueblo sino que es el pueblo); 7.5 = promueve mecanismos de democracia directa (consulta, referéndum, plebiscito, revocación, iniciativa) sin decir que los representantes deban obedecer; 5 = combina de forma expresa la deliberación propia de los representantes con esos mecanismos (dos citas); 2.5/0 = defensa del criterio propio de los representantes; la democracia interna del partido y la elección de jueces no cuentan.",
+  "i13": "0 = propone de forma explícita que el Congreso vigile, fiscalice o sirva de contrapeso al Ejecutivo (fortalecerlo frente al presidente, limitar el veto, que el Ejecutivo responda ante él); 2.5 = mención de paso a la división o equilibrio de poderes o contra el presidencialismo; 10/7.5 = que el Congreso acompañe al Ejecutivo sin modificar sus propuestas; menciones al Poder Judicial no cuentan.",
+  "i14": "Cuenta lo dicho sobre órganos autónomos o independientes que vigilan o limitan al gobierno (órganos constitucionales autónomos, INE y tribunales electorales, ASF, CNDH, órganos de transparencia, fiscalías autónomas, Corte): 0 = defensa explícita y desarrollada (fortalecerlos, blindar su presupuesto); 2.5 = mención favorable de paso o una propuesta suelta; 7.5/10 = los presenta como costosos, excesivos u obstáculo (10 si es la postura general y desarrollada); los controles internos del Ejecutivo, la contraloría popular y la cláusula legal de respetar las instituciones no cuentan.",
+  "i15": "0 = exige de forma explícita que las reformas a las reglas electorales o constitucionales no las haga una sola fuerza política; 2.5 = valora de paso las reformas electorales pactadas entre partidos o critica que la mayoría las cambie sola; 7.5/10 = plantea cambiar las reglas electorales con la mayoría propia; tema ausente = null; los consensos sobre otros temas no cuentan.",
+  "i16": "0 = rechazo explícito del poder personal (caudillismo, mesianismo, concentración del poder en una persona) en favor de instituciones y reglas; 2.5 = rechazo de paso del autoritarismo en una lista o preferencia de paso por los cauces legales; 7.5/10 = valora liderazgos que decidan sin procedimientos; los elogios a dirigentes propios no cuentan si no proponen decidir sin procedimientos, ni la cláusula legal de respetar la Constitución.",
+  "i2": "0 = defiende de forma explícita y central los frenos y contrapesos, la división de poderes o que jueces y órganos autónomos limiten al Ejecutivo y eviten la concentración del poder; 2.5 = menciona la independencia judicial o el equilibrio de poderes de paso o en general; 5 = hay a la vez defensa del equilibrio de poderes y crítica a que la Corte u órganos frenen al Ejecutivo y al Legislativo (quote = lado 0, quote2 = lado 10); 7.5/10 = sostiene que la mayoría o el gobierno deben prevalecer sobre esos límites; null = no lo trata.",
+  "i3": "0 = defiende de forma explícita y central que la Corte anule leyes contrarias a la Constitución; 2.5 = propone fortalecer el control constitucional o la Corte como tribunal constitucional, de paso; 5 = hay a la vez apoyo y crítica a que la Corte invalide leyes (quote = lado 0, quote2 = lado 10); 7.5/10 = propone limitar esa facultad; null = no lo trata (la independencia judicial en general no cuenta).",
+  "i4": "10 = pide de forma explícita y central decidir por consulta popular, referéndum, plebiscito o democracia directa; 7.5 = apoya esos mecanismos de paso, en una lista o con matices; 5 = defiende a la vez que el Congreso sea la instancia principal de decisión y las consultas directas (quote = lado 0, quote2 = lado 10); 0/2.5 = prefiere que decidan los representantes; null = no lo trata (la participación ciudadana genérica o la consulta indígena no cuentan).",
+  "i5": "0 = propone de forma explícita garantías concretas para la oposición y las minorías políticas (representación proporcional, límites a la sobrerrepresentación, financiamiento); 2.5 = defiende el pluralismo político o la participación de las minorías políticas en general, o critica la sobrerrepresentación sin proponer; 7.5/10 = propone reducir esas garantías; null = no lo trata (minorías sociales y cláusulas de paridad no cuentan).",
+  "i6": "0 = exige de forma explícita y central acotar al Ejecutivo, fortalecer al Congreso frente a él o poner fin al presidencialismo; 2.5 = lo dice de paso o en una lista; 5 = posturas de los dos lados; 7.5/10 = propone dar al Ejecutivo más facultades para actuar por su cuenta; null = no lo trata.",
+  "i7": "0 si el documento defiende de forma explícita y enfocada el acceso a la información pública, la libertad de prensa frente al gobierno, reducir la reserva o el secreto, o fortalecer a los órganos garantes; 2.5 si solo pide transparencia como valor general del gobierno o la nombra de paso en una lista; 10 si propone limitar el acceso o subordinarlo al gobierno.",
+  "i8": "10 si propone elegir por voto popular a ministros, magistrados o jueces; 0 si rechaza la elección popular y defiende la selección por méritos; 2.5 si solo pide carrera judicial o nombramientos por méritos sin pronunciarse sobre el voto popular; nada sobre cómo se eligen los jueces = null.",
+  "i9": "0 si defiende de forma explícita el pluralismo de partidos o rechaza que el poder se concentre en una sola fuerza (incluida la sobrerrepresentación); 2.5 si lo hace de paso o solo como crítica histórica al partido hegemónico; 7.5 si se propone ganar mayorías calificadas propias para gobernar y reformar; 10 si defiende abiertamente que gobierne una sola fuerza con mayoría amplia.",
+  "s12": "10 = el documento hace de la familia la base de la sociedad que el Estado debe promover, de forma explícita y central, o defiende el matrimonio de hombre y mujer; 7.5 = la llama base o célula de la sociedad de paso; 5 = además reconoce estructuras familiares diversas (dos citas); 2.5 = apoya el matrimonio o la adopción de parejas del mismo sexo sin hablar del modelo de familia; 0 = reconoce de forma explícita familias diversas, no heterosexuales, sin privilegiar un modelo. Hablar del bienestar de «las familias» no cuenta.",
+  "s13": "Cuenta lo que se dice sobre qué se enseña en las escuelas: 0 = educación sexual integral o enseñanza de la diversidad sexual y de género en las escuelas, de forma explícita; 2.5 = educación sexual y reproductiva o igualdad de género en la enseñanza, de paso o sin la diversidad; 5 = el mismo documento trae eso y también el derecho de los padres o una educación «sin ideologías» (dos citas); 7.5 = derecho preferente de los padres o valores familiares en la educación, sin oponerse a esos contenidos; 10 = rechaza explícitamente esos contenidos o los subordina al derecho de los padres.",
+  "s14": "0 = propuesta explícita y central de regular/despenalizar o de dejar de criminalizar a quien consume, con enfoque de salud; 2.5 = trata las adicciones como asunto de salud o reducción de daños de paso, sin proponer despenalizar; 7.5/10 = penas más duras por vender o consumir; null = solo prevención o combate al narcotráfico sin decir cómo tratar al consumidor. Rechazar la legalización no basta para el lado alto.",
+  "s15": "Mismo criterio que s2: 0 = pide expresamente la interrupción legal del embarazo o su despenalización; 2.5 = derecho a decidir sobre el cuerpo, derechos reproductivos o no criminalizarlos sin nombrar el aborto; 7.5 = vida desde la concepción de paso, sin nombrar el aborto; 10 = rechaza expresamente el aborto; 5 = el mismo documento afirma ambos lados; null = no lo menciona.",
+  "s16": "Solo cuenta lo que contrapone libertades a orden, castigo o poder del Estado: 0 = propone eliminar medidas concretas que restringen libertades por seguridad (arraigo, prisión preventiva oficiosa, espionaje); 2.5 = antepone la libertad al castigo o al Estado en términos generales, o pide solo revisar/regular esas medidas; 7.5/10 = acepta restringir libertades por el orden; null = solo enumera libertades o usa tecnología de vigilancia sin hablar de libertades.",
+  "s17": "0/2.5 = valora el intercambio cultural o de ideas con el exterior o rechaza imponer una cultura oficial (2.5 si es de paso); 7.5/10 = defiende la identidad, tradiciones o costumbres nacionales frente a influencias o injerencia extranjera; null = solo preserva culturas indígenas o habla de soberanía económica o diplomática."
  },
- "method": "Ronda 1: un agente de IA por partido. Ronda 2: un agente por grupo de afirmaciones, con las citas de los ocho partidos a la vista, para igualar el criterio. Se publica la ronda 2."
+ "method": "Afirmaciones e1 a e9 y s1 a s11: ronda 1 con un agente de IA por partido y ronda 2 con un agente por grupo de afirmaciones, con las citas de los ocho partidos a la vista. Afirmaciones nuevas (e10 a e17, s12 a s17, i1 a i16): calificadas desde el principio por pregunta, con los ocho partidos a la vista. Algunas citas de la plataforma 2024 del PAN omiten los números de párrafo que el PDF intercala en las frases."
 }

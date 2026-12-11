@@ -20,7 +20,10 @@
       "lrecon_dissent": 5.12,
       "galtan_dissent": 6.0,
       "lrecon_blur": 4.82,
-      "galtan_blur": 4.5
+      "galtan_blur": 4.5,
+      "hor_accountability": 7.5,
+      "people_vs_elite": 7.36,
+      "inst": 7.43
     },
     "pan": {
       "ches_abb": "PAN",
@@ -39,7 +42,10 @@
       "lrecon_dissent": 1.88,
       "galtan_dissent": 2.33,
       "lrecon_blur": 3.36,
-      "galtan_blur": 2.8
+      "galtan_blur": 2.8,
+      "hor_accountability": 1.86,
+      "people_vs_elite": 1.5,
+      "inst": 1.68
     },
     "pri": {
       "ches_abb": "PRI",
@@ -58,7 +64,10 @@
       "lrecon_dissent": 3.5,
       "galtan_dissent": 3.33,
       "lrecon_blur": 4.91,
-      "galtan_blur": 5.33
+      "galtan_blur": 5.33,
+      "hor_accountability": 2.29,
+      "people_vs_elite": 2.36,
+      "inst": 2.33
     },
     "pvem": {
       "ches_abb": "PVE",
@@ -77,7 +86,10 @@
       "lrecon_dissent": 2.6,
       "galtan_dissent": 3.5,
       "lrecon_blur": 7.73,
-      "galtan_blur": 6.1
+      "galtan_blur": 6.1,
+      "hor_accountability": 6.08,
+      "people_vs_elite": 3.4,
+      "inst": 4.74
     },
     "mc": {
       "ches_abb": "MC",
@@ -96,7 +108,10 @@
       "lrecon_dissent": 3.14,
       "galtan_dissent": 2.86,
       "lrecon_blur": 5.09,
-      "galtan_blur": 3.5
+      "galtan_blur": 3.5,
+      "hor_accountability": 2.14,
+      "people_vs_elite": 4.42,
+      "inst": 3.28
     },
     "pt": {
       "ches_abb": "PDT",
@@ -115,7 +130,11 @@
       "lrecon_dissent": 3.43,
       "galtan_dissent": 2.86,
       "lrecon_blur": 4.09,
-      "galtan_blur": 5.33
+      "galtan_blur": 5.33,
+      "hor_accountability": 6.69,
+      "people_vs_elite": 7.36,
+      "inst": 7.03
     }
-  }
+  },
+  "inst_note": "El eje institucional de Chapel Hill es el promedio simple, calculado por el sitio, de dos variables del archivo: hor_accountability (0 = favorece la rendición de cuentas ante el Congreso y los tribunales; 10 = el líder decide sin esos límites) y people_vs_elite (0 = deciden los representantes electos; 10 = decide «el pueblo», no los políticos)."
 }

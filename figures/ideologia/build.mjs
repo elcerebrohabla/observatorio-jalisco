@@ -1,5 +1,5 @@
 // Genera site/explica/ideologia/index.html: «¿Dónde te ubicas en política?». Un cuestionario
-// de 20 afirmaciones ubica a la persona en dos ejes (económico y social) y la pone junto a
+// de 25 o 50 afirmaciones ubica a la persona en tres ejes (económico, social e institucional) y la pone junto a
 // los partidos con registro nacional, según tres fuentes que se muestran por separado:
 // Chapel Hill 2020, sus documentos básicos y sus plataformas 2024 (D-062). Los datos salen
 // de config/ideologia/. Las respuestas no salen del navegador.
@@ -28,24 +28,33 @@ const html = page({
   base: "../../",
   active: "ideologia",
   title: "¿Dónde te ubicas en política? · Observatorio electoral",
-  description: "Contesta 20 afirmaciones y mira dónde quedas en dos ejes, el económico y el social, junto a los partidos con registro nacional según tres fuentes: una encuesta a especialistas, sus documentos básicos y sus plataformas 2024. No es una recomendación de voto.",
-  og: { title: "¿Dónde te ubicas en política?", description: "20 afirmaciones, dos ejes y los partidos según tres fuentes distintas. No es una recomendación de voto." },
+  description: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres ejes (económico, social e institucional), junto a los partidos con registro nacional según tres fuentes: una encuesta a especialistas, sus documentos básicos y sus plataformas 2024. No es una recomendación de voto.",
+  og: { title: "¿Dónde te ubicas en política?", description: "25 o 50 afirmaciones, tres ejes y los partidos según tres fuentes distintas. No es una recomendación de voto." },
   css: ["ideologia.css"],
   scripts: ["ideologia.mjs"],
   body: `<main class="page ideologia">
   <h1>¿Dónde te ubicas en política?</h1>
-  <p class="lede">Contesta 20 afirmaciones y mira dónde quedas en dos ejes: qué papel le das al Estado en la economía y qué tanto priorizas las libertades personales o el orden y la tradición. Luego compara con los partidos según tres fuentes distintas.</p>
+  <p class="lede">Contesta afirmaciones y mira dónde quedas en tres ejes: qué papel le das al Estado en la economía, qué tanto priorizas las libertades personales o el orden y la tradición, y si prefieres el poder repartido con contrapesos o concentrado. Luego compara con los partidos según tres fuentes distintas.</p>
 
   <aside class="aviso" aria-label="Antes de empezar">
     <h2>Antes de empezar</h2>
     <ul>
       <li><b>Esto no es una recomendación de voto.</b> El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.</li>
-      <li><b>Dos ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
-      <li><b>Tus respuestas se quedan en tu teléfono:</b> la página no las guarda ni las envía a ningún lado.</li>
+      <li><b>Tres ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
+      <li><b>Tus respuestas se quedan en tu teléfono:</b> la página no las guarda ni las envía a ningún lado. Si compartes, solo sale tu posición redondeada.</li>
     </ul>
   </aside>
 
-  <section class="quiz-wrap" aria-label="Cuestionario" data-quiz>
+  <section class="inicio" aria-labelledby="inicio-h" data-inicio>
+    <h2 id="inicio-h">Elige una versión</h2>
+    <div class="versiones">
+      <button type="button" class="version" data-version="short"><b>Rápida</b><span>25 afirmaciones · unos 4 minutos</span><small>Una aproximación</small></button>
+      <button type="button" class="version" data-version="full"><b>Completa</b><span>50 afirmaciones · unos 8 minutos</span><small>Más precisa en cada eje</small></button>
+    </div>
+    <p class="saltar-todo"><button type="button" class="link-btn" data-solo-partidos>Ver solo a los partidos, sin contestar</button></p>
+  </section>
+
+  <section class="quiz-wrap" aria-label="Cuestionario" data-quiz hidden>
     <div class="quiz-top">
       <p class="quiz-n" data-n aria-live="polite"></p>
       <div class="barra" aria-hidden="true"><span data-barra></span></div>
@@ -60,12 +69,12 @@ const html = page({
       <button type="button" class="nav-btn" data-atras>Anterior</button>
       <button type="button" class="nav-btn" data-saltar>Prefiero no contestar</button>
     </div>
-    <p class="saltar-todo"><button type="button" class="link-btn" data-solo-partidos>Ver solo a los partidos, sin contestar</button></p>
   </section>
 
   <section class="resultado" data-resultado hidden aria-labelledby="res-h">
     <h2 id="res-h" data-res-title>Tu ubicación</h2>
     <p class="res-pos" data-res-pos aria-live="polite"></p>
+    <p class="res-nota" data-res-nota></p>
     <div class="fuentes" role="tablist" aria-label="Fuente para ubicar a los partidos">
       <button type="button" role="tab" data-src="basicos" aria-selected="true">Sus documentos básicos</button>
       <button type="button" role="tab" data-src="plataforma2024" aria-selected="false">Sus plataformas 2024</button>
@@ -73,14 +82,35 @@ const html = page({
     </div>
     <p class="fuente-nota" data-fuente-nota></p>
     <div class="mapa" data-mapa></div>
+    <h3 class="inst-h">Eje institucional</h3>
+    <div class="mapa mapa-inst" data-barra-inst></div>
     <p class="mapa-faltan" data-faltan></p>
+    <section class="compartir" data-compartir hidden aria-labelledby="comp-h">
+      <h3 id="comp-h">Comparte tu resultado</h3>
+      <p>Solo se comparte tu posición redondeada en los tres ejes, nunca tus respuestas, y la imagen no muestra partidos.</p>
+      <div class="comp-btns">
+        <button type="button" class="nav-btn is-main" data-compartir-btn>Compartir</button>
+        <button type="button" class="nav-btn" data-descargar>Descargar imagen</button>
+      </div>
+      <div class="comp-mas" data-compartir-mas hidden>
+        <p class="que-sale" data-que-sale></p>
+        <div class="comp-links">
+          <a class="nav-btn" data-wa href="https://wa.me/" target="_blank" rel="noopener noreferrer">WhatsApp</a>
+          <a class="nav-btn" data-x href="https://x.com/intent/tweet" target="_blank" rel="noopener noreferrer">X</a>
+          <a class="nav-btn" data-tg href="https://t.me/share/url" target="_blank" rel="noopener noreferrer">Telegram</a>
+          <button type="button" class="nav-btn" data-copiar>Copiar enlace</button>
+        </div>
+        <p class="comp-ig">Para Instagram, descarga la imagen y súbela desde la aplicación.</p>
+      </div>
+    </section>
     <div class="res-acciones">
-      <button type="button" class="nav-btn" data-otra-vez>Volver a contestar</button>
+      <button type="button" class="nav-btn is-main" data-propio hidden>Haz tu propio cuestionario</button>
+      <button type="button" class="nav-btn" data-otra-vez>Volver a empezar</button>
     </div>
 
     <section class="porque" aria-labelledby="porque-h">
       <h2 id="porque-h">¿Por qué está ahí cada partido?</h2>
-      <p>Para sus documentos y plataformas, cada punto sale de calificar las mismas 20 afirmaciones con la misma rúbrica, con una cita textual y su página. Elige un partido para ver cada calificación.</p>
+      <p>Para sus documentos y plataformas, cada punto sale de calificar las mismas 50 afirmaciones con la misma rúbrica, con una cita textual y su página. Elige un partido para ver cada calificación.</p>
       <div class="partidos-sel" role="group" aria-label="Partido" data-partidos></div>
       <div class="detalle" data-detalle aria-live="polite"></div>
     </section>
@@ -90,7 +120,7 @@ const html = page({
     <div>
       <h2>Las tres fuentes</h2>
       <ul>
-        <li><b>Especialistas, 2020:</b> ${esc(D.sources["CHES-LA-2020"].name)}. ${esc(D.sources["CHES-LA-2020"].what)} Usa sus propios ejes, tal como los publica: izquierda–derecha económica y posmaterialista–tradicional en lo social. Por eso en esa pestaña no aparece tu posición: está en otra escala. No incluye a SOMOS ni a PAZ, que no existían.</li>
+        <li><b>Especialistas, 2020:</b> ${esc(D.sources["CHES-LA-2020"].name)}. ${esc(D.sources["CHES-LA-2020"].what)} Usa sus propias escalas, tal como las publica: izquierda–derecha económica y posmaterialista–tradicional en lo social. Para el eje institucional, el sitio promedia dos de sus variables: rendición de cuentas horizontal y «el pueblo contra los representantes». Por eso en esa pestaña no aparece tu posición: está en otra escala. No incluye a SOMOS ni a PAZ, que no existían.</li>
         <li><b>Documentos básicos:</b> ${esc(D.sources.basicos.what)}</li>
         <li><b>Plataformas 2024:</b> ${esc(D.sources.plataforma2024.what)} SOMOS y PAZ no tienen, porque no compitieron en 2024.</li>
       </ul>
@@ -99,7 +129,7 @@ const html = page({
     <div>
       <h2>Cómo se calificaron los documentos</h2>
       <ul>${P.rubric.rules.map((r) => `<li>${esc(r)}</li>`).join("")}</ul>
-      <p>Un eje con menos de ${P.rubric.min_items} afirmaciones calificadas no se ubica. Las calificaciones las hizo inteligencia artificial (Claude, de Anthropic) con instrucciones idénticas: primero un agente por partido y después, para igualar el criterio, un agente por grupo de afirmaciones que leyó juntas las citas de los ocho partidos. Cada cita se comprobó por programa contra el texto del documento, y las del programa de acción del PRI, que está escaneado, contra la imagen. Las páginas citadas son las del archivo PDF, que pueden diferir de las impresas. Un 5 lleva dos citas, una de cada lado. En el eje social, ocho afirmaciones empujan hacia lo libertario al estar de acuerdo y tres hacia lo tradicional; quien tiende a contestar «de acuerdo» a todo queda un poco más hacia lo libertario.</p>
+      <p>Un eje con menos de ${P.rubric.min_items} afirmaciones calificadas no se ubica. Las calificaciones las hizo inteligencia artificial (Claude, de Anthropic) con instrucciones idénticas: primero un agente por partido y después, para igualar el criterio, un agente por grupo de afirmaciones que leyó juntas las citas de los ocho partidos. Cada cita se comprobó por programa contra el texto del documento, y las del programa de acción del PRI, que está escaneado, contra la imagen. Las páginas citadas son las del archivo PDF, que pueden diferir de las impresas. Un 5 lleva dos citas, una de cada lado. En cada eje, la mitad de las afirmaciones empuja hacia un extremo al estar de acuerdo y la otra mitad hacia el otro, para que contestar «de acuerdo» a todo no mueva a nadie. La versión rápida es una parte de la completa, con la misma proporción por eje. Las afirmaciones que saltes no cuentan; un eje con menos de 3 respuestas no se ubica.</p>
       <h2>Documentos</h2>
       <ul class="docs">${docs}</ul>
       <p>Consultados el 9 de diciembre de 2026. Cada archivo lleva su huella SHA-256 en <code>config/ideologia/partidos.json</code>. El repositorio de documentos del INE bloquea las descargas automatizadas; por eso los del PAN, el PT y el PVEM vienen de las copias que publican los institutos electorales de Tamaulipas y Guanajuato.</p>
