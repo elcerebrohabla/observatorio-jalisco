@@ -1,0 +1,251 @@
+{
+  "updated": "2026-12-11",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    },
+    "LGMDE": {
+      "name": "Ley General en Materia de Delitos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 20 de mayo de 2021 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDE_200521.pdf",
+      "sha256": "9e8c5600d8747b4b1db2f9591ba40210d444040cb46fd1ad7732b6bd0e0ad56b"
+    }
+  },
+  "intro": [
+    {
+      "text": "Los partidos políticos nacionales reciben dinero público. La Constitución fija la fórmula y manda que el dinero público pese más que el privado.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. II, párr. primero"
+        ]
+      ]
+    },
+    {
+      "text": "El dinero se reparte entre los partidos que conservan su registro. Un partido nacional pierde el registro si no obtiene al menos el 3 % de la votación válida emitida en una elección federal.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. I, y fr. II, párr. segundo"
+        ]
+      ]
+    },
+    {
+      "text": "No pueden comprar tiempo en radio ni en televisión: usan los tiempos del Estado que administra el INE.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. III, apartado A"
+        ]
+      ]
+    }
+  ],
+  "example": {
+    "padron": 100000000,
+    "uma": 100,
+    "note": {
+      "text": "Números de ejemplo: un padrón de 100 millones de personas y una UMA diaria de 100 pesos. La fórmula es la de la Constitución; las cifras reales de cada año las fija el INE en su acuerdo de financiamiento, que esta pieza todavía no cita.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. II, inciso a)"
+        ]
+      ]
+    }
+  },
+  "bolsas": [
+    {
+      "id": "ordinary",
+      "name": "Actividades ordinarias",
+      "short": "Ordinarias",
+      "rule": {
+        "text": "Cada año: el número de personas en el padrón electoral por el 65 % del valor diario de la UMA. El 30 % se reparte en partes iguales y el 70 % según el porcentaje de votos de la elección de diputaciones anterior.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. II, inciso a)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "campaign",
+      "name": "Campañas",
+      "short": "Campañas",
+      "rule": {
+        "text": "Solo en año de elección federal. Cuando se eligen únicamente diputaciones, como en 2027, cada partido recibe el 30 % de lo que le toca por actividades ordinarias; cuando también se eligen Presidencia y Senado, el 50 %.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. II, inciso b)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "specific",
+      "name": "Actividades específicas",
+      "short": "Específicas",
+      "rule": {
+        "text": "Educación, capacitación, investigación y tareas editoriales: el 3 % del total de lo ordinario, repartido también 30 % igual y 70 % según los votos.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. II, inciso c)"
+          ]
+        ]
+      }
+    }
+  ],
+  "scenarios": [
+    {
+      "id": "parejo",
+      "label": "Votos parejos",
+      "title": "Si los votos están parejos, el dinero también",
+      "parties": [
+        {
+          "id": "A",
+          "share": 0.22
+        },
+        {
+          "id": "B",
+          "share": 0.21
+        },
+        {
+          "id": "C",
+          "share": 0.2
+        },
+        {
+          "id": "D",
+          "share": 0.19
+        },
+        {
+          "id": "E",
+          "share": 0.18
+        }
+      ]
+    },
+    {
+      "id": "grande",
+      "label": "Un partido grande",
+      "title": "La parte igual le da a los chicos más dinero que votos",
+      "parties": [
+        {
+          "id": "A",
+          "share": 0.55
+        },
+        {
+          "id": "B",
+          "share": 0.2
+        },
+        {
+          "id": "C",
+          "share": 0.12
+        },
+        {
+          "id": "D",
+          "share": 0.08
+        },
+        {
+          "id": "E",
+          "share": 0.05
+        }
+      ]
+    },
+    {
+      "id": "dos",
+      "label": "Dos grandes",
+      "title": "Con dos partidos grandes, la parte por votos se va a ellos",
+      "parties": [
+        {
+          "id": "A",
+          "share": 0.4
+        },
+        {
+          "id": "B",
+          "share": 0.38
+        },
+        {
+          "id": "C",
+          "share": 0.12
+        },
+        {
+          "id": "D",
+          "share": 0.06
+        },
+        {
+          "id": "E",
+          "share": 0.04
+        }
+      ]
+    }
+  ],
+  "reglas": [
+    {
+      "text": "El dinero público debe pesar más que el privado.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. II, párr. primero"
+        ]
+      ]
+    },
+    {
+      "text": "La ley fija topes a lo que se gasta en las precampañas y las campañas, y un máximo para las aportaciones de militantes y simpatizantes.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. II, párr. tercero"
+        ]
+      ]
+    },
+    {
+      "text": "El INE fiscaliza los ingresos y gastos de los partidos y de las candidaturas, en elecciones federales y locales.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. V, apartado B, inciso a), numeral 6"
+        ]
+      ]
+    },
+    {
+      "text": "Una elección se puede anular por violaciones graves, dolosas y determinantes, entre ellas rebasar el tope de gasto de campaña en un 5 % o más, comprar tiempo en radio o televisión, o usar dinero ilícito o recursos públicos en la campaña. Se presume que son determinantes si entre el primero y el segundo lugar hay menos de 5 % de diferencia.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. VI, párrs. tercero y cuarto"
+        ]
+      ]
+    },
+    {
+      "text": "Dar o recibir dinero para un partido o candidatura cuando la ley lo prohíbe, de origen ilícito o por encima de los montos permitidos es delito: de 5 a 15 años de prisión, y hasta la mitad más si es para una campaña.",
+      "cite": [
+        [
+          "LGMDE",
+          "art. 15"
+        ]
+      ]
+    },
+    {
+      "text": "También es delito darles dinero del extranjero para sus actos de campaña.",
+      "cite": [
+        [
+          "LGMDE",
+          "art. 7, fr. XVIII"
+        ]
+      ]
+    },
+    {
+      "text": "Cuando un partido pierde el registro, la ley fija cómo paga sus deudas y cuándo sus bienes pasan a la Federación.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41, fr. II, párr. cuarto"
+        ]
+      ]
+    }
+  ]
+}

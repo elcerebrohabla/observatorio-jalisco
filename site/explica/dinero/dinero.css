@@ -1,0 +1,64 @@
+/* «¿De dónde sale el dinero de los partidos?» · cada partido de ejemplo es una figurita con
+   una barra: lavanda para la parte igual, menta para la parte según votos. Ningún partido
+   tiene color propio. */
+
+.dinero { max-width: 1040px; padding-top: var(--s-4); }
+.dinero > h1, .dinero > .lede { max-width: 760px; }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+
+.ideas { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: var(--s-3); }
+.ideas li { padding: var(--s-3) var(--s-4); border-radius: 16px; background: color-mix(in srgb, var(--surface) 70%, transparent); font-size: 0.98rem; }
+
+.reparto { margin-top: var(--s-5); padding: clamp(16px, 3vw, 28px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+.controles { display: flex; flex-wrap: wrap; gap: var(--s-3); justify-content: space-between; }
+.escenarios, .anio { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.anio-label { font: 800 0.85rem/1 var(--f-display); color: var(--ink-3); margin-right: 2px; }
+.escenarios button, .anio button {
+  font: 800 0.92rem/1.1 var(--f-display); padding: 9px 14px; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer; transition: border-color 0.2s var(--ease);
+}
+.escenarios button:hover, .anio button:hover { border-color: var(--f-district); }
+.escenarios button[aria-selected="true"], .anio button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.reparto-h { font-size: clamp(1.2rem, 1.05rem + 0.8vw, 1.6rem); margin: var(--s-4) 0 var(--s-3); }
+
+.filas { list-style: none; padding: 0; margin: 0; display: grid; gap: var(--s-3); }
+.fila { display: grid; grid-template-columns: 9.5rem 1fr 11rem; align-items: center; gap: var(--s-3); }
+.quien { display: flex; align-items: center; gap: 8px; font: 800 0.95rem/1.1 var(--f-display); }
+.quien .figurita { width: 22px; }
+.barra { display: flex; height: 26px; border-radius: 8px; background: var(--ground); overflow: hidden; }
+.parte { display: block; height: 100%; width: 0; transition: width 0.5s var(--ease); }
+.parte.igual { background: var(--f-district); }
+.parte.votos { background: var(--f-vote); }
+.cifras { display: grid; font-size: 0.85rem; color: var(--ink-2); }
+.cifras [data-money] { font-weight: 800; color: var(--ink); }
+
+.leyenda { display: flex; flex-wrap: wrap; align-items: center; gap: 6px 10px; margin: var(--s-4) 0 0; font-size: 0.88rem; color: var(--ink-2); }
+.chip { display: inline-block; width: 14px; height: 14px; border-radius: 4px; }
+.chip.igual { background: var(--f-district); }
+.chip.votos { background: var(--f-vote); margin-left: 8px; }
+.hallazgo { margin: var(--s-3) 0 0; font: 800 1rem/1.4 var(--f-display); max-width: 70ch; }
+.nota-ejemplo { margin: var(--s-4) 0 0; padding-top: var(--s-3); border-top: 2px dashed var(--line); font-size: 0.9rem; color: var(--ink-2); max-width: 75ch; }
+
+.bolsas, .reglas { margin-top: var(--s-7); max-width: 960px; }
+.bolsas h2, .reglas h2 { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem); }
+.bolsas-list { list-style: none; padding: 0; margin: var(--s-4) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); gap: var(--s-3); }
+.bolsa { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
+.bolsa h3 { margin: 0; font: 850 1.1rem/1.2 var(--f-display); }
+.bolsa .monto { margin: 4px 0 var(--s-3); font: 850 1.05rem/1.3 var(--f-display); color: var(--ink-2); }
+.bolsa p { margin: 0; }
+.reglas ul { margin: var(--s-3) 0 0; padding-left: 1.1em; max-width: 75ch; }
+.reglas li { margin-bottom: var(--s-3); }
+.reglas li::marker { color: var(--f-pr); }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .parte, .escenarios button, .anio button { transition: none; }
+}
+@media (max-width: 640px) {
+  .fila { grid-template-columns: 1fr; gap: 6px; padding-bottom: var(--s-2); border-bottom: 1px solid var(--line); }
+  .cifras { grid-auto-flow: column; justify-content: space-between; }
+}
