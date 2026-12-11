@@ -61,8 +61,9 @@
 .mujeres h2, .denuncia h2 { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem); }
 .mujeres p { max-width: 70ch; }
 .denuncia-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
-.via { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); border-top: 6px solid var(--f-district); }
-.via[data-verdict="delito"] { border-top-color: var(--f-pr); }
+.via { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
+.via h3::before { content: ""; display: inline-block; width: 12px; height: 12px; margin-right: 8px; border-radius: 50%; background: var(--f-district); vertical-align: 1px; }
+.via[data-verdict="delito"] h3::before { background: var(--f-pr); }
 .via h3 { margin: 0 0 var(--s-2); font: 850 1.15rem/1.2 var(--f-display); }
 .via ul { margin: 0; padding-left: 1.1em; }
 .via li { margin-bottom: var(--s-3); }
