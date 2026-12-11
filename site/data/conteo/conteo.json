@@ -1,0 +1,385 @@
+{
+  "updated": "2026-12-11",
+  "sources": {
+    "LGIPE": {
+      "name": "Ley General de Instituciones y Procedimientos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf",
+      "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80",
+      "note": "En la versión de la Cámara, los pasajes entre corchetes son el texto que recuperó su vigencia «con el texto que tenía al 2 de marzo de 2023» por la sentencia de la SCJN en la acción de inconstitucionalidad 71/2023 y acumuladas (DOF 24-11-2023); por eso se citan como vigentes."
+    },
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    }
+  },
+  "intro": [
+    {
+      "text": "Los votos los cuentan en la casilla las mismas personas que la atendieron: ciudadanas y ciudadanos de la sección, elegidos por sorteo y capacitados por el INE.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41 fr. V, apartado A"
+        ],
+        [
+          "LGIPE",
+          "art. 254, párr. 1, incisos b) y c)"
+        ]
+      ]
+    },
+    {
+      "text": "En 2027 se elige la Cámara de Diputados federal. La jornada es el primer domingo de junio: el 6 de junio de 2027.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 22, párr. 1, inciso a)"
+        ]
+      ]
+    },
+    {
+      "text": "Las elecciones locales del mismo día se cuentan en la misma casilla, al mismo tiempo que la federal.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 289, párr. 2"
+        ]
+      ]
+    }
+  ],
+  "steps": [
+    {
+      "place": "casilla",
+      "when": "6 de junio, 18:00",
+      "title": "Se cierra la casilla",
+      "text": "La votación se cierra a las seis de la tarde. Si todavía hay gente formada, la casilla sigue abierta hasta que vote quien estaba en la fila a esa hora. Puede cerrar antes solo si ya votaron todas las personas de la lista nominal.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 285"
+        ]
+      ]
+    },
+    {
+      "place": "casilla",
+      "when": "Esa misma noche",
+      "title": "Se cuentan los votos ahí mismo",
+      "text": "La secretaría cuenta las boletas que sobraron y las inutiliza con dos rayas. Un escrutador cuenta dos veces cuántas personas votaron según la lista. La presidencia abre la urna y muestra que quedó vacía. El otro escrutador cuenta las boletas, y entre los dos las separan por partido y apartan los votos nulos.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 290, párr. 1"
+        ]
+      ]
+    },
+    {
+      "place": "casilla",
+      "when": "Al terminar el conteo",
+      "title": "Actas firmadas y resultados afuera",
+      "text": "Se llena un acta de escrutinio y cómputo por cada elección. La firman todos los funcionarios y los representantes de los partidos, que pueden firmar bajo protesta. Cada representante recibe una copia, y los resultados se pegan en un cartel afuera de la casilla.",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 293 y 294"
+        ],
+        [
+          "LGIPE",
+          "art. 296, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 297"
+        ]
+      ]
+    },
+    {
+      "place": "llegada",
+      "when": "De inmediato o hasta 24 horas",
+      "title": "El paquete viaja al consejo distrital",
+      "text": "Las actas, los votos y las boletas sobrantes van en sobres dentro de un paquete, y en su envoltura firman los funcionarios y los representantes que quieran. Afuera lleva pegado un sobre con un acta. La presidencia de la casilla lo entrega en el consejo distrital: de inmediato si la casilla está en la cabecera del distrito, hasta 12 horas si es urbana y hasta 24 si es rural. Los representantes pueden acompañarla.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 295"
+        ],
+        [
+          "LGIPE",
+          "art. 296, párr. 2"
+        ],
+        [
+          "LGIPE",
+          "art. 299, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 261, párr. 1, inciso e)"
+        ]
+      ]
+    },
+    {
+      "place": "prep",
+      "when": "La noche del 6 de junio",
+      "title": "El PREP publica lo que dicen las actas",
+      "text": "La primera copia de cada acta va al Programa de Resultados Electorales Preliminares. En centros de acopio se captura, se digitaliza y se publica lo que dice el acta. Son resultados preliminares, no definitivos, y solo sirven para informar.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 296, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "arts. 219 y 305"
+        ]
+      ]
+    },
+    {
+      "place": "bodega",
+      "when": "Hasta el cómputo",
+      "title": "Los paquetes se guardan en una bodega sellada",
+      "text": "El consejo distrital recibe los paquetes en el orden en que llegan y da un recibo con la hora. Los guarda en un lugar seguro y sella las puertas frente a los representantes de los partidos. Si un paquete llega sin cumplir los requisitos, queda asentado en un acta.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 304"
+        ]
+      ]
+    },
+    {
+      "place": "sala",
+      "when": "Miércoles 9 de junio, 8:00",
+      "title": "El cómputo distrital: los resultados oficiales",
+      "text": "El miércoles siguiente a la jornada, el consejo distrital suma acta por acta. Abre cada paquete y compara el acta que viene adentro con la que tiene la presidencia del consejo. Si coinciden, se anota el resultado. Se trabaja sin interrupción hasta terminar.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 309, párr. 1"
+        ],
+        [
+          "LGIPE",
+          "art. 310, párrs. 1 y 2"
+        ],
+        [
+          "LGIPE",
+          "art. 311, párr. 1, inciso a)"
+        ]
+      ]
+    },
+    {
+      "place": "sala",
+      "when": "Durante el cómputo",
+      "title": "Cuándo se vuelven a contar los votos",
+      "text": "Una casilla se vuelve a contar si las actas no coinciden, si hay alteraciones evidentes, si falta el acta, si hay errores que no se pueden aclarar, si los votos nulos son más que la diferencia entre el primero y el segundo lugar, o si todos los votos fueron para un mismo partido. Si en el distrito la diferencia entre los dos primeros es de un punto porcentual o menos y el partido del segundo lugar lo pide, se cuentan todas las casillas.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 311, párr. 1, incisos b) y d)"
+        ],
+        [
+          "LGIPE",
+          "art. 311, párrs. 2 y 3"
+        ]
+      ]
+    },
+    {
+      "place": "sala",
+      "when": "Al terminar el cómputo",
+      "title": "Constancia de mayoría y resultados afuera",
+      "text": "El consejo revisa que quien ganó cumpla los requisitos, declara válida la elección y entrega la constancia de mayoría. Los resultados se pegan afuera del consejo. El domingo 13 de junio se suman los distritos de cada circunscripción, y el INE asigna las diputaciones plurinominales cuando el Tribunal Electoral resuelve las impugnaciones, a más tardar el 23 de julio.",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 311, párr. 1, incisos j) y k), y 312"
+        ],
+        [
+          "LGIPE",
+          "art. 315"
+        ],
+        [
+          "LGIPE",
+          "arts. 323 y 327"
+        ]
+      ]
+    }
+  ],
+  "numeros": {
+    "intro": {
+      "text": "La noche de la elección circulan varios números. Vienen de momentos distintos, y el resultado que vale es el del cómputo distrital.",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 219, 305 y 309"
+        ]
+      ]
+    },
+    "cards": [
+      {
+        "id": "prep",
+        "name": "PREP",
+        "when": "Desde la noche del domingo",
+        "what": {
+          "text": "Publica, acta por acta, lo que se anotó en las casillas, conforme llegan a los centros de acopio.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 219, párr. 1"
+            ]
+          ]
+        },
+        "status": {
+          "text": "Preliminar y no definitivo; solo informa.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 305, párr. 1"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "conteo",
+        "name": "Conteo rápido",
+        "when": "La noche del domingo, si se hace",
+        "what": {
+          "text": "El INE y los institutos de cada estado deciden si se hace, y el INE fija sus reglas. Quien quiera hacer un conteo propio debe presentar su metodología.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. V, apartado B, inciso a), numeral 5"
+            ],
+            [
+              "LGIPE",
+              "art. 220"
+            ]
+          ]
+        },
+        "status": {
+          "text": "El resultado que vale es el del cómputo distrital. Cómo se diseña un conteo rápido lo fija el Reglamento de Elecciones del INE, que esta pieza todavía no cita.",
+          "cite": [
+            [
+              "LGIPE",
+              "arts. 220 y 309"
+            ]
+          ]
+        }
+      },
+      {
+        "id": "computo",
+        "name": "Cómputo distrital",
+        "when": "Desde el miércoles 9 de junio",
+        "what": {
+          "text": "El consejo de cada distrito suma las actas de sus casillas y vuelve a contar las que la ley indica.",
+          "cite": [
+            [
+              "LGIPE",
+              "arts. 309 y 311"
+            ]
+          ]
+        },
+        "status": {
+          "text": "Es el resultado oficial. Los errores de las actas que corrige el consejo ya no pueden alegarse para anular una casilla.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 311, párr. 8"
+            ]
+          ]
+        }
+      }
+    ]
+  },
+  "guardianes": [
+    {
+      "id": "funcionarios",
+      "title": "Funcionarias y funcionarios de casilla",
+      "items": [
+        {
+          "text": "Se eligen por sorteo: el INE insacula al 13 % de la lista nominal de cada sección, nunca menos de 50 personas, y las capacita.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 254, párr. 1, incisos b) y c)"
+            ]
+          ]
+        },
+        {
+          "text": "Son quienes cuentan, llenan las actas y llevan el paquete al consejo.",
+          "cite": [
+            [
+              "LGIPE",
+              "arts. 290, 293 y 299"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "representantes",
+      "title": "Representantes de los partidos",
+      "items": [
+        {
+          "text": "Cada partido y candidatura independiente puede tener una persona propietaria y una suplente en cada casilla.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 259, párr. 1"
+            ]
+          ]
+        },
+        {
+          "text": "Vigilan, firman las actas (pueden hacerlo bajo protesta), presentan escritos de incidentes y de protesta, reciben copia de las actas y pueden acompañar el paquete.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 261"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observadores",
+      "title": "Observadoras y observadores electorales",
+      "items": [
+        {
+          "text": "Ciudadanas y ciudadanos acreditados ante el INE, sin cargos partidistas ni candidaturas en los tres años previos. Se registran hasta el 30 de abril.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217, párr. 1, incisos c) y d)"
+            ]
+          ]
+        },
+        {
+          "text": "Pueden ver el conteo en la casilla, la fijación de resultados, la clausura y la lectura de resultados en el consejo. No pueden declarar el triunfo de nadie, y sus informes no cambian los resultados.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217, párr. 1, incisos e), i) y j)"
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "notes": [
+    {
+      "text": "Si un voto es válido o nulo lo explica, con una boleta de práctica, «¿Cómo voto el 6 de junio?».",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 288 y 291"
+        ]
+      ]
+    },
+    {
+      "text": "Los escrutinios y cómputos de las elecciones locales están a cargo del instituto electoral de cada estado, en los términos de la ley.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 41 fr. V, apartado C, numeral 5"
+        ]
+      ]
+    }
+  ]
+}

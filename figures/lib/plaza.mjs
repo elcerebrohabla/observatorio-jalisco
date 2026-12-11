@@ -14,6 +14,8 @@ export const PIECES = [
     blurb: "Una figurita camina por el camino del proceso electoral hasta el día de hoy: precampañas, campañas, jornada, cómputos y toma de posesión, con las fechas oficiales." },
   { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar", href: "explica/como-votar/", ready: true,
     blurb: "Una figurita recorre la casilla de la fila a la tinta, y una boleta de práctica te dice si tu voto vale o es nulo, con el artículo de la ley." },
+  { id: "conteo", title: "¿Cómo se cuenta y se cuida tu voto?", short: "Cómo se cuenta tu voto", href: "explica/conteo/", ready: true,
+    blurb: "Del cierre de la casilla al cómputo distrital: quién cuenta los votos, el camino del paquete electoral, qué son el PREP y el conteo rápido y cuándo se vuelven a contar los votos." },
   { id: "poderes", title: "¿Cómo se reparte el poder?", short: "Cómo se reparte el poder", href: "explica/poderes/", ready: true,
     blurb: "Primera pieza de «Cómo funciona México»: los tres poderes en la federación, los estados y los municipios. Toca un edificio y mira qué hace, quién lo integra y a quién vigila." },
   { id: "leyes", title: "¿Cómo se hace una ley?", short: "Cómo se hace una ley", href: "explica/leyes/", ready: true,

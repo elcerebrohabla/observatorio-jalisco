@@ -241,6 +241,20 @@ simplificación orgánica (DOF 20-12-2024): INAI, COFECE, IFT y CONEVAL, con qu�
 pasaron sus tareas según el texto vigente y sus transitorios. Se describe lo que cambió, sin
 valorar la reforma. Solo lo que manda la Constitución; las leyes de cada órgano no se resumen.
 
+**D-066 · «¿Cómo se cuenta y se cuida tu voto?»** — 2026-12-11 · Álvaro eligió la pieza
+de la lista de propuestas; Claude, el método
+Una maqueta con la casilla, la calle y el consejo distrital, con el centro de acopio del PREP y
+la bodega sellada. Una figurita lleva el paquete electoral en nueve pasos, del cierre de la
+casilla (art. 285) al cómputo distrital del miércoles siguiente (arts. 309 a 312) y la
+asignación de plurinominales (arts. 323 y 327). Tres tarjetas separan el PREP, el conteo rápido
+y el cómputo distrital, y solo el último se presenta como resultado que vale. Otra sección
+dice quién cuida el voto: funcionarios sorteados, representantes de partidos y observadores.
+Las fechas de 2027 salen del art. 22 (primer domingo de junio). En la versión de la Cámara de
+la LGIPE, el texto entre corchetes es el que recuperó su vigencia por la acción de
+inconstitucionalidad 71/2023 (DOF 24-11-2023); se cita como vigente y la página lo dice. Si
+un voto es válido o nulo ya lo explica «¿Cómo voto el 6 de junio?», y aquí se enlaza. El
+diseño del conteo rápido (Reglamento de Elecciones) queda declarado como hueco.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

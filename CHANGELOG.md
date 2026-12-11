@@ -25,6 +25,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «¿Dónde te ubicas en política?» suma un eje institucional (contrapesos frente a mando concentrado), versiones rápida de 25 y completa de 50 afirmaciones balanceadas por eje, y un botón para compartir que solo envía la posición redondeada y una imagen sin partidos (D-063).
 - «Cómo funciona México», pieza 3: «¿Cómo funciona el Poder Judicial?», maqueta escalonada de los tribunales federales con lo que resuelve cada uno, el camino de un amparo del juzgado a la Suprema Corte y cómo se elige a quienes juzgan, con la siguiente elección judicial en 2028 (D-064).
 - «Cómo funciona México», pieza 4: «¿Qué son los órganos autónomos?», maqueta con los tres Poderes y los cinco órganos autónomos, qué hace cada uno, quién lo integra y quién participa en nombrarlo, y los cuatro que se extinguieron en 2024 con a dónde pasaron sus tareas (D-065).
+- «¿Cómo se cuenta y se cuida tu voto?»: sigue el paquete electoral de la casilla al consejo distrital en nueve pasos, separa el PREP, el conteo rápido y el cómputo distrital, y dice quién cuida el voto, con los artículos de la LGIPE (D-066).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

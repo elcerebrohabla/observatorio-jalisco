@@ -43,3 +43,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Órganos autónomos (`config/autonomos/`)
 `autonomos.json`: los cinco órganos autónomos vigentes y los cuatro extinguidos en 2024, con artículo de la CPEUM (arts. 6o., 26, 28, 41, 93, 102, 105 y 110; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo) y los transitorios de los decretos del 11 de junio y 20 de diciembre de 2013, 7 y 10 de febrero de 2014 y 20 de diciembre de 2024, que vienen en ese mismo texto.
+
+## Cómo se cuenta el voto (`config/conteo/`)
+`conteo.json`: el recorrido del paquete electoral, el PREP, el conteo rápido, el cómputo distrital y quién vigila, con artículo de la LGIPE (texto vigente, última reforma DOF 02-06-2026, SHA-256 en el archivo; el texto entre corchetes de la versión de la Cámara es el que recuperó su vigencia por la acción de inconstitucionalidad 71/2023) y de la CPEUM (art. 41).
