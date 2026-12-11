@@ -1,0 +1,369 @@
+{
+  "updated": "2026-12-11",
+  "sources": {
+    "LGMDE": {
+      "name": "Ley General en Materia de Delitos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 20 de mayo de 2021 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGMDE_200521.pdf",
+      "sha256": "9e8c5600d8747b4b1db2f9591ba40210d444040cb46fd1ad7732b6bd0e0ad56b"
+    },
+    "LGIPE": {
+      "name": "Ley General de Instituciones y Procedimientos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf",
+      "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80",
+      "note": "En la versión de la Cámara, los pasajes entre corchetes son el texto que recuperó su vigencia «con el texto que tenía al 2 de marzo de 2023» por la sentencia de la SCJN en la acción de inconstitucionalidad 71/2023 y acumuladas (DOF 24-11-2023); por eso se citan como vigentes."
+    },
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    }
+  },
+  "verdicts": {
+    "delito": {
+      "label": "Delito",
+      "text": "Se castiga con multa y cárcel. Se denuncia ante la fiscalía."
+    },
+    "falta": {
+      "label": "Falta",
+      "text": "Se sanciona como infracción administrativa. Se presenta una queja ante el INE o el instituto electoral del estado."
+    },
+    "vale": {
+      "label": "Se vale",
+      "text": "La ley lo permite."
+    }
+  },
+  "intro": [
+    {
+      "text": "Hay dos tipos de reglas. Los delitos electorales están en una ley penal y los investiga el Ministerio Público, aunque nadie los denuncie.",
+      "cite": [
+        [
+          "LGMDE",
+          "arts. 1 y 4"
+        ]
+      ]
+    },
+    {
+      "text": "Las faltas administrativas están en la LGIPE: cualquier persona puede presentar una queja, y el INE o el instituto del estado la tramita.",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 449 y 465, párr. 1"
+        ]
+      ]
+    },
+    {
+      "text": "Si quien comete un delito electoral es servidor público, además de la pena puede ser inhabilitado de 2 a 6 años y destituido.",
+      "cite": [
+        [
+          "LGMDE",
+          "art. 5"
+        ]
+      ]
+    }
+  ],
+  "situations": [
+    {
+      "id": "dinero",
+      "verdict": "delito",
+      "prompt": "Te ofrecen dinero, una despensa o una tarjeta con beneficios a cambio de tu voto.",
+      "answer": {
+        "title": "No se vale: es compra de votos",
+        "text": "Pedir el voto a cambio de dinero, de una promesa de dinero o de cualquier otra cosa es delito. Además, ningún partido, candidatura ni persona puede repartir material con propaganda que ofrezca o entregue un beneficio; la ley lo toma como indicio de presión al elector.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, fr. VII"
+          ],
+          [
+            "LGIPE",
+            "art. 209, párr. 5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "programa",
+      "verdict": "delito",
+      "prompt": "Alguien te dice que vas a perder tu apoyo de un programa social si no votas por cierto partido.",
+      "answer": {
+        "title": "No se vale: es coacción con programas sociales",
+        "text": "Amenazar con quitar un programa social para que alguien vote o no vote es delito. Si quien lo hace es servidor público y condiciona un programa social, la pena sube; usar programas sociales para presionar al electorado se castiga con 4 a 9 años de prisión, con prisión preventiva oficiosa.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, fr. VII, párr. tercero"
+          ],
+          [
+            "LGMDE",
+            "arts. 7 Bis, 11, fr. II, y 6, párr. segundo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "foto",
+      "verdict": "delito",
+      "prompt": "Te piden una foto de tu boleta marcada para comprobar por quién votaste.",
+      "answer": {
+        "title": "No se vale: tu voto es secreto",
+        "text": "Pedir u ordenar una prueba del sentido de tu voto, o violar de cualquier forma tu derecho a votar en secreto, es delito.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, fr. VIII"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "credencial",
+      "verdict": "delito",
+      "prompt": "Alguien te pide tu credencial para votar «para guardarla» hasta después de la elección.",
+      "answer": {
+        "title": "No se vale: nadie puede quedarse con tu credencial",
+        "text": "Recoger credenciales para votar sin una causa que prevea la ley es delito en cualquier momento, y retenerlas durante la jornada también.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, frs. V y VI"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "jefe",
+      "verdict": "delito",
+      "prompt": "Tu jefa en una oficina de gobierno te pide ir a un mitin de campaña o votar por alguien.",
+      "answer": {
+        "title": "No se vale: un servidor público no puede presionar a su personal",
+        "text": "Coaccionar o amenazar a subordinados para que vayan a eventos de campaña o voten de cierta forma es delito para un servidor público. Además de la pena, puede ser inhabilitado de 2 a 6 años.",
+        "cite": [
+          [
+            "LGMDE",
+            "arts. 11, fr. I, y 5"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "acarreo",
+      "verdict": "delito",
+      "prompt": "El día de la elección, alguien organiza camionetas para llevar gente a votar y les dice por quién.",
+      "answer": {
+        "title": "No se vale: es acarreo",
+        "text": "Organizar la reunión o el transporte de votantes el día de la jornada para influir en su voto es delito.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, fr. X"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fila",
+      "verdict": "delito",
+      "prompt": "En la fila de la casilla, alguien les dice a los votantes por quién votar.",
+      "answer": {
+        "title": "No se vale: no se hace campaña en la casilla",
+        "text": "Hacer proselitismo o presionar a los electores dentro de la casilla o donde están formados, el día de la jornada, es delito.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 7, fr. III"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "mitin",
+      "verdict": "falta",
+      "prompt": "Un partido organiza un mitin el viernes antes de la elección.",
+      "answer": {
+        "title": "No se vale: hay veda",
+        "text": "Las campañas terminan tres días antes de la jornada. El día de la elección y los tres días anteriores no se permiten reuniones, actos de campaña, propaganda ni proselitismo. Si una candidatura o un funcionario partidista presiona a los electores en esos días, ya es delito.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 251, párrs. 3 y 4"
+          ],
+          [
+            "LGMDE",
+            "art. 9, fr. I"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "encuesta",
+      "verdict": "delito",
+      "prompt": "Un medio publica una encuesta de preferencias dos días antes de la elección.",
+      "answer": {
+        "title": "No se vale: las encuestas también tienen veda",
+        "text": "Desde tres días antes de la elección y hasta que cierran las últimas casillas del país, está prohibido publicar encuestas o sondeos de preferencias electorales. Quien lo haga comete delito.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 251, párr. 6"
+          ],
+          [
+            "LGMDE",
+            "art. 7, fr. XV"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "anuncio",
+      "verdict": "falta",
+      "prompt": "En plena campaña, un gobierno estatal transmite anuncios sobre sus obras.",
+      "answer": {
+        "title": "No se vale: la propaganda gubernamental se suspende",
+        "text": "Durante las campañas y hasta la jornada se suspende la propaganda de todos los gobiernos en los medios. Las únicas excepciones son las campañas de las autoridades electorales, las de educación y salud, y las de protección civil en emergencias.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. III, apartado C"
+          ],
+          [
+            "LGIPE",
+            "art. 449, párr. 1, inciso c)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "vacuna",
+      "verdict": "vale",
+      "prompt": "En plena campaña, el gobierno anuncia una jornada de vacunación.",
+      "answer": {
+        "title": "Se vale: es una excepción",
+        "text": "La propaganda gubernamental de salud es una de las excepciones que permite la Constitución durante las campañas. Aun así, ninguna propaganda del gobierno puede promover a una persona servidora pública con su nombre, imagen o voz.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. III, apartado C"
+          ],
+          [
+            "CPEUM",
+            "art. 134, párr. octavo"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "observador",
+      "verdict": "vale",
+      "prompt": "Te acreditas como observador electoral y miras cómo cuentan los votos en una casilla.",
+      "answer": {
+        "title": "Se vale: cualquier ciudadano puede observar",
+        "text": "Con acreditación del INE, sin cargos partidistas ni candidaturas en los tres años previos, puedes observar la instalación, la votación, el conteo y la clausura. Solo no puedes hacer campaña ni declarar quién ganó.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 217, párr. 1, incisos d), e) e i)"
+          ]
+        ]
+      }
+    }
+  ],
+  "mujeres": {
+    "title": "Violencia política contra las mujeres en razón de género",
+    "text": {
+      "text": "Es delito, por ejemplo, amenazar a una mujer para que renuncie a su candidatura o a su cargo, impedirle votar en libertad y en secreto, o difundir propaganda que la denigre con estereotipos de género. La pena sube si lo hace una persona servidora pública, funcionaria electoral o candidata, y si la víctima pertenece a un pueblo indígena.",
+      "cite": [
+        [
+          "LGMDE",
+          "art. 20 Bis"
+        ]
+      ]
+    },
+    "also": {
+      "text": "Además es una infracción administrativa, y el INE puede investigarla en cualquier momento, aunque no haya proceso electoral.",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 449, párr. 1, inciso b), y 470, párr. 2"
+        ]
+      ]
+    }
+  },
+  "denuncia": {
+    "delitos": [
+      {
+        "text": "El Ministerio Público investiga los delitos electorales de oficio: basta con que se entere.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 4"
+          ]
+        ]
+      },
+      {
+        "text": "Si el delito ocurre durante un proceso electoral federal, como el de 2027, le toca a la Federación: a la Fiscalía General de la República, por medio de su Fiscalía Especializada en materia de Delitos Electorales.",
+        "cite": [
+          [
+            "LGMDE",
+            "arts. 21, fr. I, y 24"
+          ]
+        ]
+      },
+      {
+        "text": "Cuando no le toca a la Federación, le toca a la fiscalía de cada estado.",
+        "cite": [
+          [
+            "LGMDE",
+            "art. 22"
+          ]
+        ]
+      }
+    ],
+    "faltas": [
+      {
+        "text": "Cualquier persona puede presentar una queja ante el INE o ante el instituto electoral de su estado.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 465, párr. 1"
+          ]
+        ]
+      },
+      {
+        "text": "Puede ser por escrito, en persona o por medios electrónicos, con nombre y firma o huella, un domicilio, la narración de los hechos y las pruebas que tengas. Si la presentas de palabra o en línea, cuando te citen debes ratificarla en un plazo de tres días.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 465, párrs. 2 y 4"
+          ]
+        ]
+      },
+      {
+        "text": "Las quejas sobre propaganda se resuelven por una vía rápida: el INE investiga y el Tribunal Electoral resuelve.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41, fr. III, apartado D"
+          ],
+          [
+            "LGIPE",
+            "art. 470, párr. 1"
+          ]
+        ]
+      }
+    ]
+  },
+  "notes": [
+    {
+      "text": "Si un voto es válido o nulo, y cómo se cuenta y se vigila, lo explican «¿Cómo voto el 6 de junio?» y «¿Cómo se cuenta y se cuida tu voto?».",
+      "cite": [
+        [
+          "LGIPE",
+          "arts. 288 y 291"
+        ]
+      ]
+    }
+  ]
+}

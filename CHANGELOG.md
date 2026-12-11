@@ -26,6 +26,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «Cómo funciona México», pieza 3: «¿Cómo funciona el Poder Judicial?», maqueta escalonada de los tribunales federales con lo que resuelve cada uno, el camino de un amparo del juzgado a la Suprema Corte y cómo se elige a quienes juzgan, con la siguiente elección judicial en 2028 (D-064).
 - «Cómo funciona México», pieza 4: «¿Qué son los órganos autónomos?», maqueta con los tres Poderes y los cinco órganos autónomos, qué hace cada uno, quién lo integra y quién participa en nombrarlo, y los cuatro que se extinguieron en 2024 con a dónde pasaron sus tareas (D-065).
 - «¿Cómo se cuenta y se cuida tu voto?»: sigue el paquete electoral de la casilla al consejo distrital en nueve pasos, separa el PREP, el conteo rápido y el cómputo distrital, y dice quién cuida el voto, con los artículos de la LGIPE (D-066).
+- «¿Qué no se vale en una elección?»: doce situaciones, de la compra de votos a la propaganda de gobierno, para saber si son delito, falta o están permitidas, con la violencia política contra las mujeres y dónde se denuncia cada cosa (D-067).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

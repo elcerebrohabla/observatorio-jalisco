@@ -255,6 +255,20 @@ inconstitucionalidad 71/2023 (DOF 24-11-2023); se cita como vigente y la página
 un voto es válido o nulo ya lo explica «¿Cómo voto el 6 de junio?», y aquí se enlaza. El
 diseño del conteo rápido (Reglamento de Elecciones) queda declarado como hueco.
 
+**D-067 · «¿Qué no se vale en una elección?»** — 2026-12-11 · Álvaro eligió la pieza de la
+lista de propuestas y autorizó descargar la Ley General en Materia de Delitos Electorales;
+Claude, el método
+Doce situaciones de una en una: la persona dice si se vale o no, y la tarjeta muestra si es
+delito (Ley General en Materia de Delitos Electorales, última reforma DOF 20-05-2021), falta
+administrativa (LGIPE) o algo permitido, con su artículo. Hay casos de los tres tipos, porque
+saber qué sí se vale también protege (la propaganda de salud en campaña, la observación
+electoral). Los ejemplos usan «un partido» o «alguien» y nunca un partido real. Un apartado
+explica la violencia política contra las mujeres en razón de género (art. 20 Bis) y otro dónde
+se denuncia: el Ministerio Público investiga de oficio, en 2027 le toca a la Fiscalía
+Especializada en materia de Delitos Electorales de la FGR (arts. 4, 21 y 24), y cualquier
+persona puede presentar una queja ante el INE o el instituto del estado (LGIPE art. 465). Los
+teléfonos y portales para denunciar no se copian, para no dejar uno desactualizado.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

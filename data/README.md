@@ -46,3 +46,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Cómo se cuenta el voto (`config/conteo/`)
 `conteo.json`: el recorrido del paquete electoral, el PREP, el conteo rápido, el cómputo distrital y quién vigila, con artículo de la LGIPE (texto vigente, última reforma DOF 02-06-2026, SHA-256 en el archivo; el texto entre corchetes de la versión de la Cámara es el que recuperó su vigencia por la acción de inconstitucionalidad 71/2023) y de la CPEUM (art. 41).
+
+## Qué no se vale (`config/no-se-vale/`)
+`no-se-vale.json`: doce situaciones con su veredicto (delito, falta o se vale) y dónde se denuncia, con artículo de la Ley General en Materia de Delitos Electorales (texto vigente, última reforma DOF 20-05-2021; versión de la Cámara de Diputados descargada el 11 de diciembre de 2026, SHA-256 9e8c5600d8747b4b1db2f9591ba40210d444040cb46fd1ad7732b6bd0e0ad56b), de la LGIPE y de la CPEUM (arts. 41 y 134).

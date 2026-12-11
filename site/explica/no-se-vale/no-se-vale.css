@@ -1,0 +1,85 @@
+/* «¿Qué no se vale en una elección?» · tarjetas de situaciones en el mundo «Explicación con
+   figuritas». Los veredictos usan los tres colores de la identidad: menta para lo que se vale,
+   rosa para el delito y lavanda para la falta administrativa. */
+
+.no-se-vale { max-width: 1040px; padding-top: var(--s-4); }
+.no-se-vale > h1, .no-se-vale > .lede { max-width: 760px; }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+
+.ideas { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr)); gap: var(--s-3); }
+.ideas li { padding: var(--s-3) var(--s-4); border-radius: 16px; background: color-mix(in srgb, var(--surface) 70%, transparent); font-size: 0.98rem; }
+
+.mazo { margin-top: var(--s-5); padding: clamp(16px, 3vw, 28px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); max-width: 820px; }
+.mazo-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
+.puntos { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+.puntos button {
+  display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink-2); font: 800 0.82rem/1 var(--f-display); cursor: pointer;
+}
+.puntos button:hover { border-color: var(--f-district); }
+.puntos button[aria-current="step"] { border-color: var(--ink); color: var(--ink); }
+.puntos button.is-ok { background: color-mix(in srgb, var(--f-vote) 40%, var(--surface)); }
+.puntos button.is-miss { background: color-mix(in srgb, var(--f-pr) 30%, var(--surface)); }
+.marcador { margin: 0; font: 800 0.9rem/1.2 var(--f-display); color: var(--ink-2); min-height: 1.2em; }
+
+.caso { margin-top: var(--s-4); }
+.caso-n { margin: 0; font: 800 0.85rem/1.2 var(--f-display); color: var(--ink-3); }
+.caso-escena { display: flex; gap: 4px; margin: var(--s-3) 0 var(--s-2); }
+.caso-escena .figurita { width: 30px; }
+.caso-escena .role-vote { color: var(--f-vote); }
+.caso-prompt { font-size: clamp(1.25rem, 1.05rem + 1vw, 1.75rem); line-height: 1.25; margin: 0 0 var(--s-4); max-width: 34ch; }
+.caso-botones { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-2); max-width: 460px; }
+.opcion {
+  font: 850 1.05rem/1.1 var(--f-display); padding: 14px 16px; border-radius: 16px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer; transition: border-color 0.2s var(--ease), transform 0.3s var(--bounce);
+}
+.opcion:hover:not(:disabled) { border-color: var(--f-district); transform: translateY(-2px); }
+.opcion:disabled { cursor: default; opacity: 0.55; }
+.opcion.is-picked { opacity: 1; background: var(--ink); border-color: var(--ink); color: var(--ground); }
+
+.caso-respuesta { margin-top: var(--s-4); padding: var(--s-4); border-radius: 16px; background: var(--ground); }
+.caso-respuesta h3 { margin: var(--s-2) 0 var(--s-2); font: 850 1.15rem/1.25 var(--f-display); }
+.caso-respuesta p { margin: 0 0 var(--s-1); }
+.sello { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 10px; margin: 0; }
+.sello b { display: inline-block; padding: 4px 12px; border-radius: 999px; font: 850 0.9rem/1.2 var(--f-display); color: #16142a; }
+.sello span { font-size: 0.9rem; color: var(--ink-2); }
+[data-verdict="delito"] .sello b, .sello[data-verdict="delito"] b { background: var(--f-pr); }
+[data-verdict="falta"] .sello b, .sello[data-verdict="falta"] b { background: var(--f-district); }
+[data-verdict="vale"] .sello b, .sello[data-verdict="vale"] b { background: var(--f-vote); color: #10261f; }
+.acierto { margin: var(--s-2) 0 0; font: 800 0.92rem/1.2 var(--f-display); color: var(--ink-2); }
+
+.mazo-nav { display: flex; gap: var(--s-2); justify-content: flex-end; margin-top: var(--s-4); }
+.nav-btn {
+  font: 800 0.95rem/1.1 var(--f-display); padding: 10px 18px; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer; transition: border-color 0.2s var(--ease), transform 0.3s var(--bounce);
+}
+.nav-btn:hover:not(:disabled) { border-color: var(--f-district); transform: translateY(-2px); }
+.nav-btn:disabled { opacity: 0.45; cursor: default; }
+.nav-btn.is-main { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+
+.mujeres, .denuncia { margin-top: var(--s-7); max-width: 900px; }
+.mujeres h2, .denuncia h2 { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem); }
+.mujeres p { max-width: 70ch; }
+.denuncia-grid { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
+.via { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); border-top: 6px solid var(--f-district); }
+.via[data-verdict="delito"] { border-top-color: var(--f-pr); }
+.via h3 { margin: 0 0 var(--s-2); font: 850 1.15rem/1.2 var(--f-display); }
+.via ul { margin: 0; padding-left: 1.1em; }
+.via li { margin-bottom: var(--s-3); }
+
+.notas { margin-top: var(--s-6); padding: var(--s-4) var(--s-5); border-radius: var(--radius); border: 2px dashed var(--line); max-width: 900px; }
+.notas p { margin: 0; }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .opcion, .nav-btn { transition: none; }
+}
+@media (max-width: 520px) {
+  .mazo { padding: var(--s-3); }
+  .puntos button { width: 28px; height: 28px; }
+  .mazo-nav { display: grid; grid-template-columns: 1fr 1fr; }
+}
