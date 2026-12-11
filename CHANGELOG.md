@@ -24,6 +24,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «¿Dónde te ubicas en política?»: 20 afirmaciones ubican a la persona en un eje económico y uno social, junto a los ocho partidos con registro nacional según tres fuentes separadas: Chapel Hill América Latina 2020, sus documentos básicos y sus plataformas 2024, calificados con una rúbrica pública y una cita textual por calificación (D-062).
 - «¿Dónde te ubicas en política?» suma un eje institucional (contrapesos frente a mando concentrado), versiones rápida de 25 y completa de 50 afirmaciones balanceadas por eje, y un botón para compartir que solo envía la posición redondeada y una imagen sin partidos (D-063).
 - «Cómo funciona México», pieza 3: «¿Cómo funciona el Poder Judicial?», maqueta escalonada de los tribunales federales con lo que resuelve cada uno, el camino de un amparo del juzgado a la Suprema Corte y cómo se elige a quienes juzgan, con la siguiente elección judicial en 2028 (D-064).
+- «Cómo funciona México», pieza 4: «¿Qué son los órganos autónomos?», maqueta con los tres Poderes y los cinco órganos autónomos, qué hace cada uno, quién lo integra y quién participa en nombrarlo, y los cuatro que se extinguieron en 2024 con a dónde pasaron sus tareas (D-065).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

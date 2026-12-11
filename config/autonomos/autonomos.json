@@ -1,0 +1,521 @@
+{
+  "updated": "2026-12-11",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    },
+    "DOF-2024-12": {
+      "name": "Decreto de reforma constitucional en materia de simplificación orgánica",
+      "version": "DOF del 20 de diciembre de 2024; su artículo único y sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    },
+    "DOF-2014-02-07": {
+      "name": "Decreto de reforma constitucional en materia de transparencia (transitorios)",
+      "version": "DOF del 7 de febrero de 2014; sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    },
+    "DOF-2014-02-10": {
+      "name": "Decreto de reforma constitucional en materia política-electoral (transitorios)",
+      "version": "DOF del 10 de febrero de 2014; sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    },
+    "DOF-2013-06": {
+      "name": "Decreto de reforma constitucional en materia de telecomunicaciones (transitorios)",
+      "version": "DOF del 11 de junio de 2013; sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    },
+    "DOF-2013-12": {
+      "name": "Decreto de reforma constitucional en materia de energía (transitorios)",
+      "version": "DOF del 20 de diciembre de 2013; sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    }
+  },
+  "intro": [
+    {
+      "text": "Un órgano autónomo no forma parte de ninguno de los tres Poderes. La Constitución le encarga una tarea y le da personalidad jurídica y patrimonio propios.",
+      "cite": [
+        [
+          "CPEUM",
+          "arts. 26 apartado B, 41 fr. V y 102"
+        ]
+      ]
+    },
+    {
+      "text": "Los Poderes participan en nombrar a sus integrantes. Si un órgano autónomo federal tiene un conflicto con el Ejecutivo o con el Congreso, lo resuelve la Suprema Corte.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 105 fr. I, inciso l)"
+        ]
+      ]
+    },
+    {
+      "text": "Rinden cuentas: las Cámaras pueden llamar a sus titulares a informar, y sus integrantes pueden ser sujetos de juicio político.",
+      "cite": [
+        [
+          "CPEUM",
+          "arts. 93 y 110"
+        ]
+      ]
+    }
+  ],
+  "organs": [
+    {
+      "id": "ine",
+      "short": "INE",
+      "name": "Instituto Nacional Electoral",
+      "art": "Artículo 41",
+      "by": [
+        "legislativo"
+      ],
+      "does": [
+        {
+          "text": "Organiza las elecciones: las federales y, junto con los institutos electorales de cada estado, las locales. El 6 de junio de 2027 organiza la elección federal.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. V"
+            ]
+          ]
+        },
+        {
+          "text": "Administra el tiempo de radio y televisión que le toca al Estado y lo reparte entre los partidos durante precampañas y campañas.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. III, apartado A"
+            ]
+          ]
+        },
+        {
+          "text": "Las casillas las atienden ciudadanas y ciudadanos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. V, apartado A"
+            ]
+          ]
+        }
+      ],
+      "who": [
+        {
+          "text": "Un Consejo General de once integrantes con voto: la presidencia y diez consejerías electorales. Los partidos y el Poder Legislativo participan con voz, sin voto.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. V, apartado A"
+            ]
+          ]
+        },
+        {
+          "text": "Duran nueve años y no pueden reelegirse.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 41 fr. V, apartado A"
+            ]
+          ]
+        }
+      ],
+      "appoint": {
+        "text": "Los elige la Cámara de Diputados con dos terceras partes de los presentes. Antes, un comité de cinco personas (tres nombradas por la Cámara y dos por la CNDH) evalúa a quienes se registran y propone a cinco por cada lugar.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 41 fr. V, apartado A, incisos a) y b)"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "banxico",
+      "short": "Banco de México",
+      "name": "Banco de México",
+      "art": "Artículo 28",
+      "by": [
+        "ejecutivo",
+        "legislativo"
+      ],
+      "does": [
+        {
+          "text": "Su objetivo prioritario es procurar la estabilidad del poder adquisitivo de la moneda nacional.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 28"
+            ]
+          ]
+        },
+        {
+          "text": "Ninguna autoridad puede ordenarle que dé financiamiento.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 28"
+            ]
+          ]
+        },
+        {
+          "text": "Acuña monedas, emite billetes y regula los cambios y los servicios financieros, en los términos de la ley.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 28"
+            ]
+          ]
+        }
+      ],
+      "who": [
+        {
+          "text": "Lo conducen personas con periodos de duración escalonada, pensados para que ejerzan sus funciones con autonomía. Solo pueden ser removidas por causa grave y no pueden tener otro empleo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 28"
+            ]
+          ]
+        }
+      ],
+      "appoint": {
+        "text": "Las designa la Presidencia de la República con la aprobación del Senado o, en sus recesos, de la Comisión Permanente.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 28"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "inegi",
+      "short": "INEGI",
+      "name": "Instituto Nacional de Estadística y Geografía",
+      "art": "Artículo 26",
+      "by": [
+        "ejecutivo",
+        "legislativo"
+      ],
+      "does": [
+        {
+          "text": "Norma y coordina el Sistema Nacional de Información Estadística y Geográfica. Sus datos son oficiales y de uso obligatorio para los gobiernos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 26 apartado B"
+            ]
+          ]
+        },
+        {
+          "text": "Desde la reforma de 2024 también mide la pobreza y evalúa los programas de desarrollo social.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 26 apartado B"
+            ],
+            [
+              "DOF-2024-12",
+              "artículo único"
+            ]
+          ]
+        },
+        {
+          "text": "Calcula la Unidad de Medida y Actualización (UMA), con la que se fijan multas y pagos en las leyes.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 26 apartado B"
+            ]
+          ]
+        }
+      ],
+      "who": [
+        {
+          "text": "Una Junta de Gobierno de cinco integrantes; uno la preside. Solo pueden ser removidos por causa grave.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 26 apartado B"
+            ]
+          ]
+        }
+      ],
+      "appoint": {
+        "text": "Los designa la Presidencia de la República con la aprobación del Senado o, en sus recesos, de la Comisión Permanente.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 26 apartado B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "cndh",
+      "short": "CNDH",
+      "name": "Comisión Nacional de los Derechos Humanos",
+      "art": "Artículo 102 B",
+      "by": [
+        "legislativo"
+      ],
+      "does": [
+        {
+          "text": "Recibe quejas contra actos u omisiones de cualquier autoridad que violen derechos humanos, salvo las del Poder Judicial de la Federación.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado B"
+            ]
+          ]
+        },
+        {
+          "text": "Emite recomendaciones públicas que no son obligatorias. Si una autoridad no las acepta, debe explicar por qué en público, y el Senado puede llamarla a comparecer.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado B"
+            ]
+          ]
+        },
+        {
+          "text": "No interviene en asuntos electorales ni en juicios. Puede investigar violaciones graves de derechos humanos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado B"
+            ]
+          ]
+        }
+      ],
+      "who": [
+        {
+          "text": "Una presidencia que dura cinco años y puede reelegirse una vez, y un Consejo Consultivo de diez integrantes.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado B"
+            ]
+          ]
+        }
+      ],
+      "appoint": {
+        "text": "Los elige el Senado con dos terceras partes de los presentes, después de una consulta pública.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 102 apartado B"
+          ]
+        ]
+      }
+    },
+    {
+      "id": "fgr",
+      "short": "Fiscalía General",
+      "name": "Fiscalía General de la República",
+      "art": "Artículo 102 A",
+      "by": [
+        "legislativo",
+        "ejecutivo"
+      ],
+      "does": [
+        {
+          "text": "Persigue ante los tribunales los delitos federales: busca y presenta las pruebas y pide las medidas cautelares.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado A"
+            ]
+          ]
+        }
+      ],
+      "who": [
+        {
+          "text": "La o el Fiscal General dura nueve años. Necesita al menos 35 años de edad y título de licenciatura en derecho con diez años de antigüedad.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 102 apartado A"
+            ]
+          ]
+        }
+      ],
+      "appoint": {
+        "text": "El Senado arma una lista de al menos diez personas; la Presidencia escoge una terna y el Senado designa con dos terceras partes. La Presidencia puede removerlo por causa grave, y el Senado puede objetar la remoción.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 102 apartado A, fr. I a IV"
+          ]
+        ]
+      }
+    }
+  ],
+  "gone": {
+    "intro": {
+      "text": "La reforma de simplificación orgánica de diciembre de 2024 extinguió cuatro órganos autónomos. Sus tareas pasaron sobre todo al Ejecutivo Federal y, en un caso, al INEGI.",
+      "cite": [
+        [
+          "DOF-2024-12",
+          "artículo único y transitorios quinto y décimo primero"
+        ]
+      ]
+    },
+    "organs": [
+      {
+        "id": "inai", "created": "Creado en 2014",
+        "short": "INAI",
+        "name": "Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales",
+        "was": {
+          "text": "Organismo autónomo de transparencia y protección de datos personales, creado con la reforma de 2014 al artículo 6o.",
+          "cite": [
+            [
+              "DOF-2014-02-07",
+              "transitorio tercero"
+            ]
+          ]
+        },
+        "now": [
+          {
+            "text": "Las revisiones contra lo que deciden las autoridades sobre acceso a la información las conocen sus órganos de control interno y vigilancia u homólogos.",
+            "cite": [
+              [
+                "CPEUM",
+                "art. 6o. apartado A, fr. VIII"
+              ]
+            ]
+          },
+          {
+            "text": "Sus registros, plataformas y sistemas pasaron a dependencias del Ejecutivo Federal o al INEGI, según corresponda. También se extinguieron los organismos de transparencia de los estados.",
+            "cite": [
+              [
+                "DOF-2024-12",
+                "transitorio quinto"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "cofece", "created": "Creado en 2013",
+        "short": "COFECE",
+        "name": "Comisión Federal de Competencia Económica",
+        "was": {
+          "text": "Órgano constitucional para vigilar la competencia económica, creado con la reforma de 2013.",
+          "cite": [
+            [
+              "DOF-2013-06",
+              "transitorios sexto y séptimo"
+            ]
+          ]
+        },
+        "now": [
+          {
+            "text": "El Ejecutivo Federal, a través de una autoridad de competencia, previene y combate los monopolios y las prácticas monopólicas.",
+            "cite": [
+              [
+                "CPEUM",
+                "art. 28"
+              ]
+            ]
+          },
+          {
+            "text": "Esa autoridad tiene personalidad jurídica y patrimonio propios e independencia técnica y operativa, y separa a quien investiga de quien resuelve.",
+            "cite": [
+              [
+                "DOF-2024-12",
+                "transitorio décimo"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "ift", "created": "Creado en 2013",
+        "short": "IFT",
+        "name": "Instituto Federal de Telecomunicaciones",
+        "was": {
+          "text": "Órgano constitucional para regular la radio, la televisión y las telecomunicaciones, creado con la reforma de 2013.",
+          "cite": [
+            [
+              "DOF-2013-06",
+              "transitorios sexto y séptimo"
+            ]
+          ]
+        },
+        "now": [
+          {
+            "text": "El Ejecutivo Federal, a través de la dependencia del ramo, regula el espectro, las redes y los servicios de radio, televisión y telecomunicaciones.",
+            "cite": [
+              [
+                "CPEUM",
+                "art. 28"
+              ]
+            ]
+          },
+          {
+            "text": "Las concesiones que otorgó el IFT siguen vigentes en sus términos.",
+            "cite": [
+              [
+                "DOF-2024-12",
+                "transitorio noveno"
+              ]
+            ]
+          }
+        ]
+      },
+      {
+        "id": "coneval", "created": "Creado en 2014",
+        "short": "CONEVAL",
+        "name": "Consejo Nacional de Evaluación de la Política de Desarrollo Social",
+        "was": {
+          "text": "Órgano autónomo para evaluar la política de desarrollo social, creado con la reforma de 2014.",
+          "cite": [
+            [
+              "DOF-2014-02-10",
+              "transitorio vigésimo"
+            ]
+          ]
+        },
+        "now": [
+          {
+            "text": "La reforma de 2024 derogó el apartado C del artículo 26, que lo regulaba.",
+            "cite": [
+              [
+                "DOF-2024-12",
+                "artículo único"
+              ]
+            ]
+          },
+          {
+            "text": "Medir la pobreza y evaluar los programas sociales ahora le toca al INEGI.",
+            "cite": [
+              [
+                "CPEUM",
+                "art. 26 apartado B"
+              ]
+            ]
+          }
+        ]
+      }
+    ],
+    "note": {
+      "text": "El mismo decreto extinguió la Comisión Reguladora de Energía y la Comisión Nacional de Hidrocarburos, que no eran autónomas sino reguladores coordinados con el Ejecutivo. Hoy esa regulación la lleva la dependencia de energía.",
+      "cite": [
+        [
+          "DOF-2013-12",
+          "transitorio décimo segundo"
+        ],
+        [
+          "DOF-2024-12",
+          "transitorio quinto"
+        ],
+        [
+          "CPEUM",
+          "art. 28"
+        ]
+      ]
+    }
+  }
+}

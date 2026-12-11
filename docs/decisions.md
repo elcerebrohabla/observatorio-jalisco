@@ -230,6 +230,17 @@ amparo del juzgado a la Corte (art. 107). Un apartado explica la elección judic
 96) y que la siguiente es en 2028, no en 2027 (transitorios del decreto del 2 de junio de
 2026). Solo lo que manda la Constitución; la Ley de Amparo y la ley orgánica no se resumen.
 
+**D-065 · «Cómo funciona México» 4: «¿Qué son los órganos autónomos?»** — 2026-12-11 ·
+Álvaro pidió seguir con la serie; Claude, el método
+Una maqueta con los tres Poderes al fondo y los cinco órganos autónomos que hoy reconoce la
+Constitución, cada uno en su terreno: INE (art. 41), Banco de México (art. 28), INEGI (art. 26
+apartado B), CNDH (art. 102 apartado B) y Fiscalía General (art. 102 apartado A). Al elegir uno
+se tiñen de rosa los Poderes que participan en nombrar a sus integrantes. Un segundo modo
+muestra los terrenos vacíos de los cuatro órganos autónomos que extinguió el decreto de
+simplificación orgánica (DOF 20-12-2024): INAI, COFECE, IFT y CONEVAL, con qué eran y a dónde
+pasaron sus tareas según el texto vigente y sus transitorios. Se describe lo que cambió, sin
+valorar la reforma. Solo lo que manda la Constitución; las leyes de cada órgano no se resumen.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

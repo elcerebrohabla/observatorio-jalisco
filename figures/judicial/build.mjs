@@ -99,7 +99,7 @@ const html = page({
     <ul>
       <li><a href="../poderes/"><b>¿Cómo se reparte el poder?</b></a>, los tres poderes en los tres niveles</li>
       <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
-      <li><b>Los órganos autónomos</b>, que no dependen de ningún poder <small>pronto</small></li>
+      <li><a href="../autonomos/"><b>¿Qué son los órganos autónomos?</b></a>, los que no dependen de ningún Poder</li>
     </ul>
   </aside>
 

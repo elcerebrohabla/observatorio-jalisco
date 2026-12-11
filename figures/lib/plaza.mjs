@@ -20,6 +20,8 @@ export const PIECES = [
     blurb: "Segunda pieza de «Cómo funciona México»: sigue a la figurita que lleva un proyecto por las dos cámaras y el Ejecutivo hasta el Diario Oficial, con cambios, veto o reforma constitucional." },
   { id: "judicial", title: "¿Cómo funciona el Poder Judicial?", short: "Poder Judicial", href: "explica/judicial/", ready: true,
     blurb: "Tercera pieza de «Cómo funciona México»: de los juzgados de distrito a la Suprema Corte, qué resuelve cada tribunal, cómo avanza un amparo y por qué la siguiente elección judicial es en 2028." },
+  { id: "autonomos", title: "¿Qué son los órganos autónomos?", short: "Órganos autónomos", href: "explica/autonomos/", ready: true,
+    blurb: "Cuarta pieza de «Cómo funciona México»: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General, qué hace cada uno y quién los nombra, y qué pasó con los que se extinguieron en 2024." },
   { id: "ideologia", title: "¿Dónde te ubicas en política?", short: "Dónde te ubicas", href: "explica/ideologia/", ready: true,
     blurb: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres ejes (económico, social e institucional), junto a los partidos según tres fuentes: especialistas, sus documentos básicos y sus plataformas. No es una recomendación de voto." },
 ];

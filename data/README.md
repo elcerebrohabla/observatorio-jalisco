@@ -40,3 +40,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Poder Judicial (`config/judicial/`)
 `judicial.json`: los órganos del Poder Judicial de la Federación, el camino de un amparo y la elección judicial, con artículo de la CPEUM (arts. 94 a 107; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo) y los transitorios del decreto del 2 de junio de 2026.
+
+## Órganos autónomos (`config/autonomos/`)
+`autonomos.json`: los cinco órganos autónomos vigentes y los cuatro extinguidos en 2024, con artículo de la CPEUM (arts. 6o., 26, 28, 41, 93, 102, 105 y 110; texto vigente con reformas al DOF del 7 de octubre de 2026, SHA-256 en el archivo) y los transitorios de los decretos del 11 de junio y 20 de diciembre de 2013, 7 y 10 de febrero de 2014 y 20 de diciembre de 2024, que vienen en ese mismo texto.

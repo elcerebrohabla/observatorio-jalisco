@@ -91,7 +91,7 @@ const html = page({
     <ul>
       <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
       <li><a href="../judicial/"><b>¿Cómo funciona el Poder Judicial?</b></a>, quién lo elige y qué resuelve</li>
-      <li><b>Los órganos autónomos</b>, que no dependen de ningún poder <small>pronto</small></li>
+      <li><a href="../autonomos/"><b>¿Qué son los órganos autónomos?</b></a>, los que no dependen de ningún Poder</li>
     </ul>
   </aside>
 

@@ -10,7 +10,7 @@
     "vendor": "node scripts/vendor.mjs",
     "lint": "eslint site scripts test figures",
     "test": "node --test",
-    "build:figures": "node figures/pages/build.mjs && node figures/plurinominales/build.mjs && node figures/cargos/build.mjs && node figures/calendario/build.mjs && node figures/como-votar/build.mjs && node figures/donde-vivo/build.mjs && node figures/poderes/build.mjs && node figures/leyes/build.mjs && node figures/judicial/build.mjs && node figures/ideologia/build.mjs"
+    "build:figures": "node figures/pages/build.mjs && node figures/plurinominales/build.mjs && node figures/cargos/build.mjs && node figures/calendario/build.mjs && node figures/como-votar/build.mjs && node figures/donde-vivo/build.mjs && node figures/poderes/build.mjs && node figures/leyes/build.mjs && node figures/judicial/build.mjs && node figures/autonomos/build.mjs && node figures/ideologia/build.mjs"
   },
   "keywords": [],
   "author": "",
