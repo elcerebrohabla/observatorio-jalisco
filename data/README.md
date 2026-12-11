@@ -49,3 +49,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Qué no se vale (`config/no-se-vale/`)
 `no-se-vale.json`: doce situaciones con su veredicto (delito, falta o se vale) y dónde se denuncia, con artículo de la Ley General en Materia de Delitos Electorales (texto vigente, última reforma DOF 20-05-2021; versión de la Cámara de Diputados descargada el 11 de diciembre de 2026, SHA-256 9e8c5600d8747b4b1db2f9591ba40210d444040cb46fd1ad7732b6bd0e0ad56b), de la LGIPE y de la CPEUM (arts. 41 y 134).
+
+## Dinero de los partidos (`config/dinero/`)
+`dinero.json`: la fórmula del financiamiento público (CPEUM art. 41, fr. II) con escenarios de partidos ficticios y números de ejemplo (padrón de 100 millones, UMA de 100 pesos), que no son cifras reales; y las reglas del dinero con artículo de la CPEUM y de la Ley General en Materia de Delitos Electorales. La cuenta está en `site/explica/dinero/reparto.mjs` y se prueba en `test/dinero.test.mjs`.

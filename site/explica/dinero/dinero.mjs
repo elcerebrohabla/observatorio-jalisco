@@ -7,7 +7,7 @@ const $ = (s, el = document) => el.querySelector(s);
 const $$ = (s, el = document) => [...el.querySelectorAll(s)];
 
 const D = await fetch(new URL("../../data/dinero/dinero.json", import.meta.url)).then((r) => r.json());
-const pct = (x) => `${(x * 100).toLocaleString("es-MX", { maximumFractionDigits: 1 })} %`;
+const pct = (x) => `${(x * 100).toLocaleString("es-MX", { maximumFractionDigits: 1 })}\u00a0%`;
 const mdp = (x) => `${Math.round(x / 1e6).toLocaleString("es-MX")} millones de pesos`;
 
 let scenario = D.scenarios[0].id, kind = "intermedia";

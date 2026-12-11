@@ -269,6 +269,19 @@ Especializada en materia de Delitos Electorales de la FGR (arts. 4, 21 y 24), y 
 persona puede presentar una queja ante el INE o el instituto del estado (LGIPE art. 465). Los
 teléfonos y portales para denunciar no se copian, para no dejar uno desactualizado.
 
+**D-068 · «¿De dónde sale el dinero de los partidos?»** — 2026-12-11 · Álvaro eligió la
+pieza de la lista de propuestas; Claude, el método
+La fórmula del art. 41, fr. II de la Constitución en lógica pura probada (reparto.mjs): bolsa
+ordinaria igual al padrón por el 65 % de la UMA diaria, 30 % en partes iguales y 70 % según
+los votos; campañas al 30 % de lo ordinario en año de solo diputaciones (2027) y al 50 % con
+Presidencia; actividades específicas al 3 %. Se muestra con los partidos ficticios A a E de
+D-050, sin colores propios, y con números de ejemplo declarados como tales (padrón de 100
+millones, UMA de 100 pesos): no se muestran cifras de partidos reales, porque D-052 solo
+abre esa puerta para la composición de la Cámara. Las reglas del dinero privado van al nivel
+de la Constitución y la ley de delitos electorales; lo que fija la Ley General de Partidos
+Políticos (quién no puede aportar, partidos nuevos, topes exactos) y las cifras reales de 2027
+quedan declarados como huecos.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
