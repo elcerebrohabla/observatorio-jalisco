@@ -67,6 +67,15 @@
 .rot { font: 800 10px/1 var(--f-display); fill: var(--ink-2); letter-spacing: 0.04em; text-transform: uppercase; }
 .rot-in { fill: var(--ink-3); }
 .partido circle { fill: var(--surface); stroke: var(--ink); stroke-width: 2; }
+/* Un punto que sale de menos de la mitad de las afirmaciones de su eje se dibuja tenue,
+   con el mismo criterio para todos los partidos. */
+.partido.is-tenue circle { stroke-dasharray: 2.5 2; opacity: 0.55; }
+.partido.is-tenue .etq { opacity: 0.7; }
+.conteos { margin-top: var(--s-3); font-size: 0.85rem; color: var(--ink-2); }
+.conteos[hidden] { display: none; }
+.conteos-h { margin: 0 0 6px; }
+.conteos ul { list-style: none; margin: 0; padding: 0; display: grid; gap: 2px 16px; grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+.conteos b { color: var(--ink); }
 .etq { font: 800 9.5px/1 var(--f-display); fill: var(--ink); paint-order: stroke; stroke: var(--ground); stroke-width: 3px; stroke-linejoin: round; }
 .etq-yo { fill: var(--ink); }
 .mapa-faltan { margin: var(--s-2) 0 0; text-align: center; font-size: 0.88rem; color: var(--ink-3); }

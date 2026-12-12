@@ -83,22 +83,33 @@ desfasadas, y simplificaciones que podían confundir.
   mitad» de las afirmaciones por lado, con sus números; se dice que en la versión rápida los
   partidos se ubican con las 50.
 
-## Pendiente de decisión de Álvaro
+## Decisiones de Álvaro sobre neutralidad (11 de diciembre, D-075)
 
-No son errores de dato; tocan el trato parejo (D-062) o un texto que solo él aprueba.
+Estos hallazgos no eran errores de dato; tocaban el trato parejo de «¿Dónde te ubicas en
+política?» (D-062). Álvaro decidió y se aplicó:
 
-1. **Calificación de la afirmación i4** (mecanismos de democracia directa): Morena y PT tienen
-   10; SOMOS, PRI, MC y PAN, 7.5 con textos equivalentes. La rúbrica de i12 reproduce una frase
-   de un solo documento.
-2. **Puntos con pocas citas**: el eje institucional de Morena sale de 4 o 5 calificaciones de
-   16 y el del PVEM de 4 o 5; el mapa no muestra cuántas hay detrás de cada punto.
-3. **Redacción del cuestionario**: cuatro afirmaciones con lenguaje cargado (i14, i16, e13,
-   s13) y seis con dos ideas o con nombre propio (s1, s7, s14, e1, i1, e16).
-4. **Frase comparativa escrita a mano** en «Cómo leer las tres fuentes» («quedan más a la
-   izquierda y más hacia lo libertario…»): es cierta hoy, pero no se recalcula.
-5. **PRI, i8**: la cita no trae su referente y la calificación 0 no cumple la rúbrica.
-6. **«Sobre»** (borrador): dos reglas ya no describen el sitio tal como quedó con D-062
-   («no publica encuestas», «partidos reales solo con cifras oficiales»).
+1. **Una sola vara en i4 e i12.** Los ocho documentos apoyan los mecanismos de democracia
+   directa en una lista, así que todos quedan en 7.5 en i4 (Morena y PT bajaron de 10; PAZ sigue
+   en 5 porque defiende además al Congreso). En i12 se quitó de la rúbrica una frase tomada del
+   documento de un solo partido y el PT bajó de 10 a 7.5 en documentos básicos.
+2. **Cuántas afirmaciones hay detrás de cada punto.** La página lista, por partido y por eje,
+   «n de 17» o «n de 16», y dibuja tenue el punto que sale de menos de la mitad de las
+   afirmaciones de su eje (hoy: PVEM y Morena en el institucional; PVEM en el social de sus
+   documentos básicos).
+3. **Diez afirmaciones reescritas** con una sola idea y lenguaje neutro (i14, i16, e13, s13,
+   s1, s7, s14, e1, i1, e16). La de drogas (s14) cambió de sentido: estar de acuerdo mueve
+   ahora hacia el extremo 0. La de crimen (s7) ya solo trata del castigo: PAN plataforma pasó
+   de 5 a 7.5, MC plataforma de 0 a 2.5 con otra cita, y quedaron sin calificar los textos que
+   hablaban solo de policía civil o de fuerzas armadas (PRI en sus dos fuentes, PT plataforma y
+   SOMOS). La de matrimonio (s1) ya no cuenta otros derechos como petición de matrimonio: MC
+   pasó de 0 a 2.5 en sus dos fuentes y PAN documentos básicos de 5 a 2.5.
+4. **Se quitó la frase comparativa** escrita a mano entre fuentes.
+5. **PRI, i8.** La cita trae ya la frase que le da sentido, y la regla del 0 ya no exige además
+   defender la selección por méritos (aplicaba igual a las dos fuentes del PRI).
+
+Queda pendiente el texto de **«Sobre»**, que solo aprueba Álvaro: dos de sus reglas ya no
+describen el sitio tal como quedó con D-062 («no publica encuestas», «partidos reales solo con
+cifras oficiales»). Se propone redacción en la fase 2.
 
 ## Huecos que siguen declarados
 

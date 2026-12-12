@@ -1,5 +1,5 @@
 {
-  "updated": "2026-12-10",
+  "updated": "2026-12-11",
   "scale": {
     "answers": [
       {
@@ -76,7 +76,7 @@
       "axis": "econ",
       "ches": "redistribution",
       "agree_to": 0,
-      "text": "El gobierno debe reducir la diferencia entre ricos y pobres, aunque eso signifique cobrar más impuestos a quienes más ganan.",
+      "text": "Quienes más ganan deben pagar más impuestos para reducir la desigualdad.",
       "low": "Favorece claramente redistribuir el ingreso, por ejemplo con impuestos progresivos o transferencias a quienes menos tienen.",
       "high": "Rechaza la redistribución o defiende que la desigualdad se resuelve solo con crecimiento y mercado.",
       "short": true
@@ -196,7 +196,7 @@
       "axis": "econ",
       "ches": "lrecon",
       "agree_to": 10,
-      "text": "Las empresas del Estado que pierden dinero deben venderse o cerrarse.",
+      "text": "Si una empresa del Estado no es rentable, debe venderse o cerrarse.",
       "low": "Defiende mantener y fortalecer las empresas públicas aunque no sean rentables.",
       "high": "Propone vender, cerrar o abrir a privados las empresas públicas deficitarias.",
       "short": false
@@ -226,7 +226,7 @@
       "axis": "econ",
       "ches": "lrecon",
       "agree_to": 0,
-      "text": "El gobierno debe construir y operar directamente grandes obras, como refinerías o trenes.",
+      "text": "El gobierno debe construir y operar directamente las grandes obras de infraestructura.",
       "low": "Defiende que el Estado construya y opere directamente la infraestructura estratégica.",
       "high": "Prefiere que la infraestructura la construya u opere la iniciativa privada.",
       "short": false
@@ -246,9 +246,9 @@
       "axis": "social",
       "ches": "sociallifestyle",
       "agree_to": 0,
-      "text": "Las parejas del mismo sexo deben tener los mismos derechos que cualquier pareja, incluidos el matrimonio y la adopción.",
-      "low": "Reconoce el matrimonio igualitario y los derechos de las personas LGBT+.",
-      "high": "Defiende el matrimonio solo entre hombre y mujer o rechaza esos derechos.",
+      "text": "Las parejas del mismo sexo deben poder casarse, igual que cualquier pareja.",
+      "low": "Reconoce el matrimonio entre personas del mismo sexo.",
+      "high": "Defiende el matrimonio solo entre hombre y mujer.",
       "short": true
     },
     {
@@ -306,9 +306,9 @@
       "axis": "social",
       "ches": "crime",
       "agree_to": 10,
-      "text": "Se necesitan penas más duras y más presencia de las fuerzas armadas para combatir el crimen.",
-      "low": "Rechaza endurecer penas o militarizar la seguridad.",
-      "high": "Propone penas más duras o mayor participación de las fuerzas armadas.",
+      "text": "Para reducir el crimen hay que castigarlo con más dureza.",
+      "low": "Rechaza endurecer las penas o prefiere atender las causas del delito.",
+      "high": "Propone castigar el delito con penas más duras.",
       "short": true
     },
     {
@@ -366,7 +366,7 @@
       "axis": "social",
       "ches": "sociallifestyle",
       "agree_to": 10,
-      "text": "Las escuelas deben enseñar valores tradicionales antes que temas de diversidad sexual.",
+      "text": "La educación sobre sexualidad y diversidad les corresponde a las familias, no a las escuelas.",
       "low": "Promueve la educación sexual integral y la diversidad en la escuela.",
       "high": "Prioriza los valores tradicionales o el derecho de los padres frente a esos contenidos.",
       "short": false
@@ -375,8 +375,8 @@
       "id": "s14",
       "axis": "social",
       "ches": "crime",
-      "agree_to": 10,
-      "text": "Las penas por vender o consumir drogas deben endurecerse.",
+      "agree_to": 0,
+      "text": "El consumo de drogas debe tratarse como un problema de salud, no como un delito.",
       "low": "Propone tratar las drogas como asunto de salud o reducir castigos al consumo.",
       "high": "Propone castigar con más dureza la venta o el consumo de drogas.",
       "short": false
@@ -416,7 +416,7 @@
       "axis": "inst",
       "ches": "hor_accountability",
       "agree_to": 0,
-      "text": "Los órganos autónomos, como el INE, deben ser independientes del gobierno en turno.",
+      "text": "Los órganos autónomos deben ser independientes del gobierno en turno.",
       "low": "Defiende órganos autónomos independientes del gobierno.",
       "high": "Propone que esos órganos dependan del gobierno o se eliminen.",
       "short": true
@@ -546,7 +546,7 @@
       "axis": "inst",
       "ches": "hor_accountability",
       "agree_to": 10,
-      "text": "Los órganos que vigilan al gobierno suelen estorbar más de lo que ayudan.",
+      "text": "Los órganos que vigilan al gobierno tienen demasiado poder.",
       "low": "Valora a los órganos de vigilancia y control del gobierno.",
       "high": "Considera que esos órganos son costosos, inútiles o un obstáculo.",
       "short": false
@@ -566,7 +566,7 @@
       "axis": "inst",
       "ches": "hor_accountability",
       "agree_to": 10,
-      "text": "Un líder fuerte que tome decisiones sin tanto trámite le haría bien al país.",
+      "text": "Al país le conviene un liderazgo fuerte que pueda decidir sin pasar por tantos procedimientos.",
       "low": "Defiende instituciones y procedimientos por encima de liderazgos personales.",
       "high": "Valora liderazgos fuertes que decidan sin tantos procedimientos.",
       "short": true

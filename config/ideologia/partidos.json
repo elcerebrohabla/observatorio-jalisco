@@ -1,5 +1,5 @@
 {
- "updated": "2026-12-10",
+ "updated": "2026-12-11",
  "order_note": "Los partidos van en el orden de su registro ante el INE, como en la página de documentos básicos del INE.",
  "sources": {
   "CHES-LA-2020": {
@@ -270,13 +270,10 @@
     },
     "s1": {
      "basicos": {
-      "score": 5,
+      "score": 2.5,
       "quote": "Rechazamos la discriminación o desigualdad de oportunidades por razón de sexo, edad, raza, capacidad física, orientación sexual, religión, pensamiento, posición social, económica o cualquier característica o condición individual o colectiva.",
       "file": "pan-programa.pdf",
-      "page": 9,
-      "quote2": "La adopción no es un derecho de las personas a tener una hija o un hijo, sino un derecho de la niñez a tener una familia.",
-      "file2": "pan-programa.pdf",
-      "page2": 9
+      "page": 9
      },
      "plataforma2024": {
       "score": 2.5,
@@ -386,13 +383,10 @@
       "page": 8
      },
      "plataforma2024": {
-      "score": 5,
-      "quote": "Transición a un “Modelo Policial Civil”. La Guardia Nacional será una corporación con mando civil garantizado.",
+      "score": 7.5,
+      "quote": "Esto incluye sanciones más severas para delitos como violación, trata o reclutamiento forzado, y cualquier acto que atente contra su dignidad.",
       "file": "pan-plataforma2024.pdf",
-      "page": 59,
-      "quote2": "Esto incluye sanciones más severas para delitos como violación, trata o reclutamiento forzado, y cualquier acto que atente contra su dignidad.",
-      "file2": "pan-plataforma2024.pdf",
-      "page2": 13
+      "page": 13
      }
     },
     "s8": {
@@ -1047,21 +1041,6 @@
       "page": 41
      }
     },
-    "s7": {
-     "basicos": {
-      "score": 2.5,
-      "quote": "Convertir a la Guardia Nacional en una institución civil encargada de preservar la paz y la tranquilidad en los territorios en donde no operan el resto de las corporaciones.",
-      "file": "pri-programa.pdf",
-      "page": 47,
-      "ocr": true
-     },
-     "plataforma2024": {
-      "score": 0,
-      "quote": "Transformar la Guardia Nacional en Guardia Civil. Regresar a la seguridad civil con capacitación, recursos, evaluación y respeto a derechos humanos, fortaleciendo las corporaciones de seguridad locales",
-      "file": "pri-plataforma2024.pdf",
-      "page": 40
-     }
-    },
     "s8": {
      "basicos": {
       "score": 0,
@@ -1416,7 +1395,7 @@
     "i8": {
      "basicos": {
       "score": 0,
-      "quote": "Esa propuesta se correlaciona claramente con otras acciones e iniciativas como las de instaurar una sobrerrepresentación política, y de reformar el sistema electoral para disminuir la representación de las minorías, que claramente apuntan a perfilar un sistema autoritario, hiperpresidencialista y populista.",
+      "quote": "La propuesta de elección popular de ministros, magistrados y jueces no tiene referentes a nivel mundial. Solo de manera marginal se pueden encontrar algunas prácticas que se realizan en ese sentido en Bolivia y en 30 Estados de la Unión Americana. Claramente, ningún país realiza elecciones generales para designar a toda su judicatura. Esa propuesta se correlaciona claramente con otras acciones e iniciativas como las de instaurar una sobrerrepresentación política, y de reformar el sistema electoral para disminuir la representación de las minorías, que claramente apuntan a perfilar un sistema autoritario, hiperpresidencialista y populista.",
       "file": "pri-programa.pdf",
       "page": 7,
       "ocr": true
@@ -1715,12 +1694,6 @@
       "quote": "Los gobiernos deben dar atención a las niñas y niños en condición de calle y castigar severamente la explotación laboral y sexual, la trata de menores y la pederastia.",
       "file": "pt-programa.pdf",
       "page": 7
-     },
-     "plataforma2024": {
-      "score": 2.5,
-      "quote": "Una nueva concepción de la seguridad pública, democrática, efectiva, civilista y transformadora, fundada en una participación activa de la comunidad y de la sociedad en su conjunto.",
-      "file": "pt-plataforma2024.pdf",
-      "page": 24
      }
     },
     "s8": {
@@ -1882,7 +1855,7 @@
     "i11": {},
     "i12": {
      "basicos": {
-      "score": 10,
+      "score": 7.5,
       "quote": "La democracia directa y centralizada es el sustento del poder del pueblo. Este poder se ha de desarrollar política, económica y culturalmente, como condición de un México independiente, próspero, justo y democrático.",
       "file": "pt-principios.pdf",
       "page": 7
@@ -1962,7 +1935,7 @@
     },
     "i4": {
      "basicos": {
-      "score": 10,
+      "score": 7.5,
       "quote": "Procuraremos la instrumentación del referéndum en todas sus modalidades, el plebiscito, la iniciativa popular, la revocación de mandato, la afirmativa ficta y el derecho a la voz ciudadana. Estos son procedimientos efectivos de la democracia directa y participativa",
       "file": "pt-programa.pdf",
       "page": 3
@@ -2600,13 +2573,13 @@
     },
     "s1": {
      "basicos": {
-      "score": 0,
+      "score": 2.5,
       "quote": "Nuestras acciones están enfocadas en garantizar que la identidad de género de las personas sea reconocida legalmente; erradicar las terapias de conversión, así como intervenciones quirúrgicas y tratamientos médicos innecesarios y no consentidos",
       "file": "mc-programa.pdf",
       "page": 8
      },
      "plataforma2024": {
-      "score": 0,
+      "score": 2.5,
       "quote": "Impulsar en todo el país el reconocimiento del derecho de las personas transgénero a la autodeterminación de su género, incluyendo la posibilidad de cambiar su nombre y género legalmente.",
       "file": "mc-plataforma2024.pdf",
       "page": 107
@@ -2718,10 +2691,10 @@
       "page": 12
      },
      "plataforma2024": {
-      "score": 0,
-      "quote": "Impulsaremos un plan gradual de retiro militar de las tareas de seguridad pública y el fortalecimiento de las policías locales, incluyendo la implementación de modelos de policía de proximidad.",
+      "score": 2.5,
+      "quote": "Abandonaremos el enfoque punitivo asociado a la impartición de justicia para delitos no graves, para promover un sistema basado en la resolución alternativa de conflictos, que disminuya la violencia y abone a la construcción de paz.",
       "file": "mc-plataforma2024.pdf",
-      "page": 52
+      "page": 58
      }
     },
     "s8": {
@@ -3343,9 +3316,9 @@
      },
      "plataforma2024": {
       "score": 2.5,
-      "quote": "En todos los casos se privilegiará el uso de la inteligencia policial sobre la fuerza.",
+      "quote": "Es fundamental persistir en la erradicación de las causas sociales y económicas que alimentan los fenómenos delictivos; los instrumentos principales de la pacificación son el combate a la corrupción, los programas de desarrollo económico regional y el conjunto de políticas sociales dirigidas a la erradicación de la pobreza, la marginación, el desempleo",
       "file": "morena-plataforma2024.pdf",
-      "page": 25
+      "page": 24
      }
     },
     "s8": {
@@ -3521,7 +3494,7 @@
     "i3": {},
     "i4": {
      "basicos": {
-      "score": 10,
+      "score": 7.5,
       "quote": "Para morena es impostergable construir en México una auténtica democracia participativa con instituciones jurídico-sociales como la consulta ciudadana, la iniciativa popular, el referéndum, el plebiscito, la revocación de mandato, los presupuestos participativos",
       "file": "morena-programa.pdf",
       "page": 2
@@ -3749,14 +3722,6 @@
      "basicos": {
       "score": 0,
       "quote": "Reconocer y reducir la desigualdad como factor de criminalidad con el acceso de la población en situación de vulnerabilidad a seguridad social, oportunidades laborales dignas y así, incrementar el índice de movilidad social será el enfoque principal para atender la inseguridad",
-      "file": "somos-programa.pdf",
-      "page": 65
-     }
-    },
-    "s7": {
-     "basicos": {
-      "score": 0,
-      "quote": "Regresar gradualmente, con planeación y tiempos específicos, a la totalidad de las fuerzas armadas a sus funciones y cuarteles para la pacificación del país.",
       "file": "somos-programa.pdf",
       "page": 65
      }
@@ -4410,7 +4375,7 @@
   "e7": "0/10 si el documento defiende de forma explícita y central el control estatal de la energía y los sectores estratégicos (recuperarlos, consolidar al sector público) o su apertura a la inversión privada (promoverla, reactivar contratos); 2.5/7.5 si lo hace de paso o con matices (rectoría, dominio de la Nación, participación complementaria); 5 si combina ambos; «soberanía energética» sola no cuenta.",
   "e8": "Se califica la participación privada en infraestructura y servicios como agua, energía, transporte o carreteras: 0/10 si el documento rechaza o promueve privatizaciones, concesiones o APP como principio general o de forma reiterada; 2.5/7.5 si lo hace de paso, en un solo sector o con matices; 5 si trae ambos lados; null si no lo trata.",
   "e9": "0/10 si el documento asigna de forma explícita y central al Estado un papel rector (recuperar la rectoría) o uno mínimo; 2.5/7.5 si se inclina con matices (rectoría con libertad económica, política industrial / subsidiariedad, competencia en lugar de control); 5 si combina ambos lados de forma equilibrada; una declaración de equilibrio seguida de contenido de un solo lado vale 2.5 o 7.5.",
-  "s1": "0 = el documento pide expresamente el matrimonio igualitario, la adopción por parejas del mismo sexo o el reconocimiento legal concreto de derechos LGBT+ (p. ej., identidad de género); 2.5 = apoya los derechos o la no discriminación de las personas LGBT+ en términos generales o de paso, aunque tenga un apartado propio; 5 = hay a la vez apoyo a la no discriminación por orientación sexual y una postura restrictiva sobre matrimonio o adopción (\"quote\" = lado 0, \"quote2\" = lado 10); null = no lo menciona (la no discriminación sin mencionar orientación sexual no cuenta).",
+  "s1": "0 = el documento pide expresamente el matrimonio entre personas del mismo sexo; 2.5 = apoya los derechos o la no discriminación de las personas LGBT+ en general, o reconoce otros derechos concretos (identidad de género, adopción) sin mencionar el matrimonio; 5 = hay a la vez apoyo a la no discriminación por orientación sexual y una postura restrictiva sobre el matrimonio (\"quote\" = lado 0, \"quote2\" = lado 10); 10 = defiende el matrimonio solo entre hombre y mujer; null = no lo menciona (la no discriminación sin mencionar orientación sexual no cuenta).",
   "s10": "Solo cuenta lo que se dice sobre la migración que entra o cruza México (no la protección de mexicanos en el exterior). 0 = política abierta explícita y central (libre tránsito, rechazo de la contención, 'no existe migración ilegal', regularización); 2.5 = defensa de derechos o trato humanitario, incluso con la fórmula 'ordenada, segura y regular'; 5 = el mismo documento propone además control (combatir la migración irregular, reforzar la seguridad en fronteras, mitigar flujos), con cita de cada lado.",
   "s11": "0 = propuesta explícita y en apartado propio de regular o legalizar el uso adulto (o de transitar de la prohibición a la regulación); 2.5 = abrir el debate o reducción de daños sin proponer legalizar; 7.5 = rechazo de la legalización con matiz (acepta uso médico); null si solo hay prevención o combate al tráfico.",
   "s2": "0 = pide expresamente la interrupción legal del embarazo o su despenalización; 2.5 = habla del derecho a decidir sobre el cuerpo, de derechos reproductivos o de no criminalizarlos sin nombrar el aborto; 7.5 = defiende la vida desde la concepción de paso, sin nombrar el aborto; 10 = rechaza expresamente el aborto; 5 = el mismo documento afirma ambos lados (\"quote\" = lado 0, \"quote2\" = lado 10); null = no lo menciona.",
@@ -4418,7 +4383,7 @@
   "s4": "No cuenta la cláusula legal de no recibir apoyo de ministros de culto ni la sola libertad religiosa; 0 = defiende de forma explícita y desarrollada el Estado laico o la separación Iglesia-Estado; 2.5 = menciona la laicidad de paso (educación laica, \"república laica\" en una lista); 5 = el documento afirma ambos lados (\"quote\" = lado 0, \"quote2\" = lado 10); 10 = propone que principios religiosos guíen la política; null = no lo trata.",
   "s5": "0 = defensa explícita y desarrollada del Estado laico o de la separación iglesias-gobierno (punto o apartado propio); 2.5 = mención de paso de la república/Estado laico; 5 = laicidad junto con una valoración del papel público de la fe (dos citas); la libertad religiosa sola, la educación laica (art. 3o) y la cláusula legal de no recibir apoyo de ministros de culto no cuentan (null).",
   "s6": "0 = atribuye la delincuencia a causas sociales (pobreza, desigualdad, falta de oportunidades) o a sus raíces y hace de atenderlas el enfoque principal; 2.5 = prevención o causas como una línea entre varias, o prevención prioritaria sin atribuir causas sociales; 7.5/10 = el castigo como respuesta principal; penas más duras para delitos puntuales no bastan para el lado alto.",
-  "s7": "Cuenta lo dicho sobre penas para delitos comunes o violentos y sobre el papel de las fuerzas armadas en seguridad; no cuentan las sanciones por corrupción, faltas fiscales, ambientales o maltrato animal (otros temas). 0 = rechazo explícito y central a militarizar o a endurecer penas; 2.5 = seguridad civil o menos fuerza, con matices o de paso; 7.5 = penas más duras para delitos puntuales; 5 = ambas cosas (dos citas).",
+  "s7": "Cuenta lo dicho sobre penas y castigo para delitos comunes o violentos; no cuentan las sanciones por corrupción, faltas fiscales, ambientales o maltrato animal, ni el papel de las fuerzas armadas o de la policía (otros temas). 0 = rechazo explícito y central a endurecer penas o al castigo como respuesta; 2.5 = prefiere prevención, causas o medidas alternativas al castigo, con matices o de paso; 7.5 = penas más duras para delitos puntuales; 10 = endurecer las penas en general como postura central; 5 = ambas cosas (dos citas); null = solo habla de policía o fuerzas armadas.",
   "s8": "0 = reconoce de forma explícita libre determinación o autonomía, derechos sobre tierras y territorios o consentimiento previo, libre e informado; 2.5 = respeto, reconocimiento cultural, participación o inclusión sin esos derechos de decisión; 7.5/10 = rechaza derechos diferenciados.",
   "s9": "0 solo si el texto antepone de forma explícita y comparativa el ambiente al crecimiento o al interés económico (prioritariamente, por encima de, no a costa de, límites a la acumulación) en un lugar central; 2.5 para compromisos de sustentabilidad, de 'crecer dentro de los límites' o de ganar-ganar sin jerarquía explícita; 5 solo con citas de los dos lados.",
   "e10": "0 si el documento pide de forma explícita aumentos reales del salario (por encima de la inflación, canasta o línea de bienestar) o más protección laboral; 2.5 si solo pide salarios justos o dignos de paso o con matiz de mercado; 10/7.5 si pide que los fije el mercado.",
@@ -4432,7 +4397,7 @@
   "i1": "0 = defiende en general y de forma explícita la autonomía de los órganos constitucionales frente al Ejecutivo; 2.5 = autonomía de un órgano puntual o de 'las instituciones' en general, de paso; 7.5 = critica al INE u otros órganos o propone reducir sus poderes sin pedir que dependan del gobierno; 10 = propone subordinarlos o eliminarlos. No cuenta la cláusula legal de respetar las instituciones.",
   "i10": "0 si exige que la Constitución no pueda reformarla una sola fuerza o que requiera acuerdo con otras fuerzas; 2.5 si pide en general consensos o acuerdos entre partidos, o rechaza la imposición de la mayoría, sin centrarlo en la Constitución o solo de paso; 7.5 si se propone reformar la Constitución con una mayoría calificada propia sin mencionar acuerdos; 10 si sostiene que la mayoría basta.",
   "i11": "0 si defiende de forma explícita la autonomía o el fortalecimiento de los órganos autónomos (en general, o los de transparencia y competencia económica); 2.5 si lo hace de paso o solo con órganos locales; 10 si propone eliminarlos o pasar sus funciones al gobierno. No cuentan la cláusula legal de respetar las instituciones ni la política antimonopolio sin referencia a un órgano.",
-  "i12": "10 = el documento dice de forma explícita y central que el pueblo decide y los representantes lo obedecen (o que el partido no representa al pueblo sino que es el pueblo); 7.5 = promueve mecanismos de democracia directa (consulta, referéndum, plebiscito, revocación, iniciativa) sin decir que los representantes deban obedecer; 5 = combina de forma expresa la deliberación propia de los representantes con esos mecanismos (dos citas); 2.5/0 = defensa del criterio propio de los representantes; la democracia interna del partido y la elección de jueces no cuentan.",
+  "i12": "10 = el documento dice de forma explícita y central que el pueblo decide y los representantes lo obedecen; 7.5 = promueve mecanismos de democracia directa (consulta, referéndum, plebiscito, revocación, iniciativa) sin decir que los representantes deban obedecer; 5 = combina de forma expresa la deliberación propia de los representantes con esos mecanismos (dos citas); 2.5/0 = defensa del criterio propio de los representantes; la democracia interna del partido y la elección de jueces no cuentan.",
   "i13": "0 = propone de forma explícita que el Congreso vigile, fiscalice o sirva de contrapeso al Ejecutivo (fortalecerlo frente al presidente, limitar el veto, que el Ejecutivo responda ante él); 2.5 = mención de paso a la división o equilibrio de poderes o contra el presidencialismo; 10/7.5 = que el Congreso acompañe al Ejecutivo sin modificar sus propuestas; menciones al Poder Judicial no cuentan.",
   "i14": "Cuenta lo dicho sobre órganos autónomos o independientes que vigilan o limitan al gobierno (órganos constitucionales autónomos, INE y tribunales electorales, ASF, CNDH, órganos de transparencia, fiscalías autónomas, Corte): 0 = defensa explícita y desarrollada (fortalecerlos, blindar su presupuesto); 2.5 = mención favorable de paso o una propuesta suelta; 7.5/10 = los presenta como costosos, excesivos u obstáculo (10 si es la postura general y desarrollada); los controles internos del Ejecutivo, la contraloría popular y la cláusula legal de respetar las instituciones no cuentan.",
   "i15": "0 = exige de forma explícita que las reformas a las reglas electorales o constitucionales no las haga una sola fuerza política; 2.5 = valora de paso las reformas electorales pactadas entre partidos o critica que la mayoría las cambie sola; 7.5/10 = plantea cambiar las reglas electorales con la mayoría propia; tema ausente = null; los consensos sobre otros temas no cuentan.",
@@ -4443,7 +4408,7 @@
   "i5": "0 = propone de forma explícita garantías concretas para la oposición y las minorías políticas (representación proporcional, límites a la sobrerrepresentación, financiamiento); 2.5 = defiende el pluralismo político o la participación de las minorías políticas en general, o critica la sobrerrepresentación sin proponer; 7.5/10 = propone reducir esas garantías; null = no lo trata (minorías sociales y cláusulas de paridad no cuentan).",
   "i6": "0 = exige de forma explícita y central acotar al Ejecutivo, fortalecer al Congreso frente a él o poner fin al presidencialismo; 2.5 = lo dice de paso o en una lista; 5 = posturas de los dos lados; 7.5/10 = propone dar al Ejecutivo más facultades para actuar por su cuenta; null = no lo trata.",
   "i7": "0 si el documento defiende de forma explícita y enfocada el acceso a la información pública, la libertad de prensa frente al gobierno, reducir la reserva o el secreto, o fortalecer a los órganos garantes; 2.5 si solo pide transparencia como valor general del gobierno o la nombra de paso en una lista; 10 si propone limitar el acceso o subordinarlo al gobierno.",
-  "i8": "10 si propone elegir por voto popular a ministros, magistrados o jueces; 0 si rechaza la elección popular y defiende la selección por méritos; 2.5 si solo pide carrera judicial o nombramientos por méritos sin pronunciarse sobre el voto popular; nada sobre cómo se eligen los jueces = null.",
+  "i8": "10 si propone elegir por voto popular a ministros, magistrados o jueces; 0 si rechaza de forma explícita la elección popular; 2.5 si solo pide carrera judicial o nombramientos por méritos sin pronunciarse sobre el voto popular; nada sobre cómo se eligen los jueces = null.",
   "i9": "0 si defiende de forma explícita el pluralismo de partidos o rechaza que el poder se concentre en una sola fuerza (incluida la sobrerrepresentación); 2.5 si lo hace de paso o solo como crítica histórica al partido hegemónico; 7.5 si se propone ganar mayorías calificadas propias para gobernar y reformar; 10 si defiende abiertamente que gobierne una sola fuerza con mayoría amplia.",
   "s12": "10 = el documento hace de la familia la base de la sociedad que el Estado debe promover, de forma explícita y central, o defiende el matrimonio de hombre y mujer; 7.5 = la llama base o célula de la sociedad de paso; 5 = además reconoce estructuras familiares diversas (dos citas); 2.5 = apoya el matrimonio o la adopción de parejas del mismo sexo sin hablar del modelo de familia; 0 = reconoce de forma explícita familias diversas, no heterosexuales, sin privilegiar un modelo. Hablar del bienestar de «las familias» no cuenta.",
   "s13": "Cuenta lo que se dice sobre qué se enseña en las escuelas: 0 = educación sexual integral o enseñanza de la diversidad sexual y de género en las escuelas, de forma explícita; 2.5 = educación sexual y reproductiva o igualdad de género en la enseñanza, de paso o sin la diversidad; 5 = el mismo documento trae eso y también el derecho de los padres o una educación «sin ideologías» (dos citas); 7.5 = derecho preferente de los padres o valores familiares en la educación, sin oponerse a esos contenidos; 10 = rechaza explícitamente esos contenidos o los subordina al derecho de los padres.",
@@ -4452,5 +4417,5 @@
   "s16": "Solo cuenta lo que contrapone libertades a orden, castigo o poder del Estado: 0 = propone eliminar medidas concretas que restringen libertades por seguridad (arraigo, prisión preventiva oficiosa, espionaje); 2.5 = antepone la libertad al castigo o al Estado en términos generales, o pide solo revisar/regular esas medidas; 7.5/10 = acepta restringir libertades por el orden; null = solo enumera libertades o usa tecnología de vigilancia sin hablar de libertades.",
   "s17": "0/2.5 = valora el intercambio cultural o de ideas con el exterior o rechaza imponer una cultura oficial (2.5 si es de paso); 7.5/10 = defiende la identidad, tradiciones o costumbres nacionales frente a influencias o injerencia extranjera; null = solo preserva culturas indígenas o habla de soberanía económica o diplomática."
  },
- "method": "Afirmaciones e1 a e9 y s1 a s11: ronda 1 con un agente de IA por partido y ronda 2 con un agente por grupo de afirmaciones, con las citas de los ocho partidos a la vista. Afirmaciones nuevas (e10 a e17, s12 a s17, i1 a i16): calificadas desde el principio por pregunta, con los ocho partidos a la vista. Algunas citas de la plataforma 2024 del PAN omiten los números de párrafo que el PDF intercala en las frases."
+ "method": "Afirmaciones e1 a e9 y s1 a s11: ronda 1 con un agente de IA por partido y ronda 2 con un agente por grupo de afirmaciones, con las citas de los ocho partidos a la vista. Afirmaciones nuevas (e10 a e17, s12 a s17, i1 a i16): calificadas desde el principio por pregunta, con los ocho partidos a la vista. Algunas citas de la plataforma 2024 del PAN omiten los números de párrafo que el PDF intercala en las frases. El 11 de diciembre de 2026, tras la verificación del sitio, se igualó el criterio de i4 e i12 entre partidos, se reescribieron diez afirmaciones para dejar una sola idea y un lenguaje neutro, y se recalificaron s7 y s1 con sus nuevas reglas; lo que hablaba solo de policía o de fuerzas armadas quedó sin calificar en s7."
 }

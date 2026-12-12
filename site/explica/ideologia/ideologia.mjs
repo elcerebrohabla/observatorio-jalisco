@@ -113,6 +113,10 @@ function labeler(boxes, W) {
   };
 }
 
+// Cuántas afirmaciones tiene cada eje, y si un punto sale de menos de la mitad (se dibuja tenue).
+const TOTAL = Object.fromEntries(AXES.map((a) => [a, P.questions.filter((q) => q.axis === a).length]));
+const thin = (pos, axes) => src !== "ches" && axes.some((a) => pos.n[a] < TOTAL[a] / 2);
+
 function draw() {
   $$("[data-src]").forEach((b) => b.setAttribute("aria-selected", String(b.dataset.src === src)));
   $("[data-fuente-nota]").textContent = NOTES[src];
@@ -135,7 +139,7 @@ function draw() {
   for (const { p, pos } of two) {
     const cx = X(pos.econ), cy = Y(pos.social);
     const l = place(cx, cy, p.short, (x, y, d) => [[x + 8 + d, y + 3.5, "start"], [x - 8 - d, y + 3.5, "end"], [x, y - 9 - d, "middle"], [x, y + 16 + d, "middle"]]);
-    const g = svgEl("g", { class: "partido" });
+    const g = svgEl("g", { class: thin(pos, ["econ", "social"]) ? "partido is-tenue" : "partido" });
     g.append(svgEl("circle", { cx, cy, r: 5.5 }), svgEl("text", { x: l.x, y: l.y, class: "etq", "text-anchor": l.a }, p.short));
     svg.append(g);
   }
@@ -158,7 +162,7 @@ function draw() {
   for (const { p, pos } of one) {
     const cx = BX(pos.inst);
     const l = bplace(cx, by, p.short, (x, y, d) => [[x, y + 20 + d * 1.4, "middle"], [x, y - 12 - d * 1.4, "middle"]]);
-    const g = svgEl("g", { class: "partido" });
+    const g = svgEl("g", { class: thin(pos, ["inst"]) ? "partido is-tenue" : "partido" });
     g.append(svgEl("circle", { cx, cy: by, r: 5 }), svgEl("text", { x: l.x, y: l.y, class: "etq", "text-anchor": l.a }, p.short));
     bar.append(g);
   }
@@ -171,6 +175,19 @@ function draw() {
 
   const missing = list.filter((x) => !x.pos || AXES.some((a) => x.pos[a] == null)).map((x) => x.p.short);
   $("[data-faltan]").textContent = missing.length ? `Sin posición completa en esta fuente: ${missing.join(", ")}.` : "";
+
+  // Cuántas afirmaciones calificadas hay detrás de cada punto (solo en las fuentes de documentos).
+  const box = $("[data-conteos-box]"), ul = $("[data-conteos]");
+  box.hidden = src === "ches";
+  ul.replaceChildren();
+  if (src !== "ches") {
+    for (const { p, pos } of list) {
+      if (!pos || !p[src === "basicos" ? "id" : "plataforma2024"]) continue;
+      const li = el("li");
+      li.append(el("b", null, p.short), document.createTextNode(` ${AXES.map((a) => `${P.axes[a].name.toLowerCase()} ${pos.n[a]} de ${TOTAL[a]}`).join(" · ")}`));
+      ul.append(li);
+    }
+  }
 }
 $$("[data-src]").forEach((b) => b.addEventListener("click", () => { src = b.dataset.src; draw(); renderDetail(); }));
 
@@ -202,7 +219,8 @@ function renderDetail() {
   if (src === "plataforma2024" && !p.plataforma2024) { box.append(el("p", null, "Este partido no tiene plataforma 2024 entre las fuentes del sitio.")); return; }
   box.append(el("p", "c-src", `${SRC_NAME[src]}. En cada afirmación, 0 es el extremo izquierdo, libertario o de contrapesos de su eje, y 10 el otro extremo.`));
   for (const axis of AXES) {
-    box.append(el("h4", "c-eje", P.axes[axis].name));
+    const done = P.questions.filter((x) => x.axis === axis && p.items[x.id]?.[src]).length;
+    box.append(el("h4", "c-eje", `${P.axes[axis].name} · ${done} de ${TOTAL[axis]} afirmaciones calificadas`));
     const ul = el("ul", "califs");
     for (const q of P.questions.filter((x) => x.axis === axis)) {
       const it = p.items[q.id]?.[src];

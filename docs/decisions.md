@@ -363,6 +363,18 @@ artículo que cita; lo que se deduce, se dice que se deduce. El detalle está en
 `docs/audits/2026-12-verificacion.md`, con lo que queda a decisión de Álvaro (neutralidad de
 «¿Dónde te ubicas en política?» y texto de «Sobre»).
 
+**D-075 · «¿Dónde te ubicas en política?»: ajustes de trato parejo** — 2026-12-11 · los
+encontró la verificación (D-074); Álvaro decidió cada uno
+Una sola vara en i4 e i12 (los mecanismos de democracia directa en una lista valen 7.5 para
+todos; se quita de la rúbrica una frase de un solo documento). La página muestra cuántas
+afirmaciones calificadas hay detrás de cada punto y dibuja tenue el que sale de menos de la
+mitad de su eje. Diez afirmaciones del cuestionario se reescriben con una sola idea y sin
+lenguaje cargado ni nombres propios; s7 (castigo) y s1 (matrimonio) se recalifican con su
+regla nueva, y lo que hablaba solo de policía o fuerzas armadas queda sin calificar. Se quita
+la comparación propia entre fuentes. Regla que queda: una afirmación del cuestionario tiene
+una sola idea, y su rúbrica no reproduce el texto de un partido. El antes y el después están
+en `docs/audits/2026-12-verificacion.md`.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
