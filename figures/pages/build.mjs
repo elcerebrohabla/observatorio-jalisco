@@ -67,14 +67,14 @@ write("sobre.html", page({
   body: `<main class="page prose">
   <h1>Quién hace esto</h1>
   <p class="lede">El Observatorio electoral es un proyecto de Álvaro López Sánchez, que publica como elcerebrohabla (<a href="https://x.com/elcerebrohabla">@elcerebrohabla</a>). Es analista e ingeniero de datos y tiene una maestría en Ciencia Política por el CIDE.</p>
-  <p>Su propósito es ayudar a la gente a llegar informada a la elección del 6 de junio de 2027: qué se elige, qué hace cada cargo, cómo cuenta su voto y qué reglas aplican. Explica lo nacional y, con más detalle, Jalisco.</p>
+  <p>Su propósito es ayudar a la gente a llegar informada a la elección del 6 de junio de 2027: qué se elige, qué hace cada cargo, cómo cuenta su voto y qué reglas aplican. Explica lo que vale para todo el país; para el detalle de cada estado remite a su instituto electoral.</p>
 
   <h2>Reglas que sigue el Observatorio</h2>
   <ul>
     <li>Mismo trato y mismos criterios para todos los partidos. Nunca recomienda un voto.</li>
-    <li>No publica encuestas ni pronósticos.</li>
+    <li>No publica encuestas de intención de voto ni pronósticos.</li>
     <li>Las reglas se explican con el texto vigente de la ley, citando su artículo.</li>
-    <li>Los ejemplos para probar las reglas usan partidos ficticios. Cuando aparecen partidos reales, es con cifras oficiales y su fuente.</li>
+    <li>Los ejemplos para probar las reglas usan partidos ficticios. Los partidos reales aparecen solo en dos lugares: con las cifras oficiales del INE sobre la Cámara de Diputados, y en «¿Dónde te ubicas en política?», ubicados con una encuesta a especialistas y con sus propios documentos, citados y con el mismo criterio para todos.</li>
     <li>Los colores del sitio marcan funciones (votos, distritos, plurinominales), nunca partidos.</li>
     <li>Cada cifra lleva su fuente y su fecha de consulta. Lo que la fuente no dice, se dice; no se rellena.</li>
     <li>El código es abierto y las correcciones son públicas.</li>

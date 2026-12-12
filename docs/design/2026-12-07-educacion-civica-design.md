@@ -12,7 +12,7 @@ Ayudar a la gente de Jalisco a **votar el 6 de junio de 2027 sabiendo qué elige
 
 **Éxito:** que alguien que no sabe qué es un diputado plurinominal lo entienda en dos minutos; que una persona encuentre sus boletas con el número de su credencial; que maestros, medios o asociaciones civiles compartan las piezas. Las vistas importan menos que las citas y los enlaces de organizaciones de cualquier línea.
 
-## 1 bis. Alcance territorial: dos capas *(decisión de Álvaro, 7 de diciembre)*
+## 1 bis. Alcance territorial: dos capas *(decisión de Álvaro, 7 de diciembre; reemplazada el 11 de diciembre por D-076: el sitio es nacional y no tiene capa de Jalisco)*
 
 - **Capa nacional:** todo lo federal (qué hace una diputación federal, plurinominales de la Cámara, cómo votar, línea de tiempo del INE) y «¿Qué voto donde vivo?» para todo el país: boletas y distritos de cualquier sección, con las elecciones locales concurrentes de cada estado según el acuerdo del INE.
 - **Capa de Jalisco:** el detalle local (Congreso de Jalisco y sus plurinominales, ayuntamientos), con enlaces al instituto electoral de cada estado para quien viva fuera.

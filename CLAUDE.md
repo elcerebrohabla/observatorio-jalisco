@@ -1,6 +1,6 @@
 # Observatorio electoral 2027
 
-Sitio estático de educación cívica rumbo a la elección del **6 de junio de 2027**: qué se elige, qué hace cada cargo, cómo cuenta el voto y qué reglas aplican. Lo publica Álvaro López Sánchez (elcerebrohabla). Dos capas: lo federal y «¿Qué voto donde vivo?» para todo el país; el detalle local, solo Jalisco. El diseño está en `docs/design/2026-12-07-educacion-civica-design.md`, pendiente de la aprobación formal de Álvaro (el de 2026-12-05 se conserva como historial): léelo antes de proponer cambios de alcance.
+Sitio estático de educación cívica rumbo a la elección del **6 de junio de 2027**: qué se elige, qué hace cada cargo, cómo cuenta el voto y qué reglas aplican. Lo publica Álvaro López Sánchez (elcerebrohabla). El sitio es nacional (D-076): explica lo que vale para todo el país y, para el detalle de cada estado, remite a su instituto electoral con enlaces tomados del INE; no describe leyes estatales. El diseño está en `docs/design/2026-12-07-educacion-civica-design.md`, pendiente de la aprobación formal de Álvaro (el de 2026-12-05 se conserva como historial): léelo antes de proponer cambios de alcance.
 
 **Decisiones:** `docs/decisions.md` registra cada decisión que cambia lo que el sitio muestra o cómo se construye, con fecha y quién la tomó. Toda decisión nueva se agrega ahí; una revertida se marca como reemplazada, no se borra.
 

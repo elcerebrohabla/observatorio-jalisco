@@ -15,7 +15,7 @@ const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const G = JSON.parse(readFileSync(join(root, "config", "glosario", "glosario.json"), "utf8"));
 const K = JSON.parse(readFileSync(join(root, "config", "kit", "kit.json"), "utf8"));
 const ids = new Set(PIECES.filter((p) => p.ready).map((p) => p.id));
-const LAW = new Set(["CPEUM", "LGIPE", "LGMDE", "CPEJ", "CEJ", "LGAPM"]);
+const LAW = new Set(["CPEUM", "LGIPE", "LGMDE"]);
 
 test("cada término del glosario es único, cita un artículo y apunta a piezas publicadas", () => {
   const seen = new Set();

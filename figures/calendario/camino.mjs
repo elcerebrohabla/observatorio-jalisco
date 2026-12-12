@@ -3,7 +3,7 @@
 // distancia sobre el camino es tiempo: cada día ocupa lo mismo. En cada etapa hay una
 // estación (un arco al inicio, postes con letrero, un templete de campaña, una urna en la
 // jornada, una mesa de cómputo y un edificio para la toma de posesión). Hay dos juegos
-// de estaciones, federal y Jalisco, y la página muestra uno a la vez.
+// de estaciones, el de la elección federal.
 //
 // Mundo: x a lo largo de la plaza, y hacia el frente, z arriba; unidades de ~1 px.
 
@@ -236,14 +236,14 @@ const STATIONS = { arco, poste: post, templete, urna, mesa, edificio };
 export function scene(data) {
   const { range } = data;
   const items = [];
-  for (const layer of ["federal", "jalisco"]) {
+  for (const layer of ["federal"]) {
     for (const st of data.stages) {
       const t = fraction(st[layer].start, range);
       const spot = besideRoad(t, st.station === "poste" ? 14 : 21);
       items.push({ x: spot[0], y: spot[1], svg: `<g class="station layer-${layer}" data-stage="${st.id}" role="button" tabindex="-1" aria-label="${st.name}">${STATIONS[st.station](spot)}</g>` });
     }
   }
-  const bands = ["federal", "jalisco"].map((layer) => `<g class="bands layer-${layer}">${data.stages.map((st) => {
+  const bands = ["federal"].map((layer) => `<g class="bands layer-${layer}">${data.stages.map((st) => {
     const t0 = fraction(st[layer].start, range), t1 = Math.max(t0 + 0.006, fraction(st[layer].end, range));
     return `<path class="band" data-stage="${st.id}" d="${stageBand(t0, t1)}"/>`;
   }).join("")}</g>`).join("");

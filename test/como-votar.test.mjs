@@ -56,8 +56,7 @@ test("los partidos de la boleta son ficticios (D-050)", () => {
 });
 
 test("cada afirmación cita una fuente declarada con artículo", () => {
-  const all = [...data.steps, ...(data.steps.map((s) => s.jalisco).filter(Boolean)), data.mesa, ...Object.values(b.outcomes),
-    ...data.topics.flatMap((t) => [...t.items, ...(t.jalisco ?? [])]), ...data.notes];
+  const all = [...data.steps, data.mesa, ...Object.values(b.outcomes), ...data.topics.flatMap((t) => t.items), ...data.notes];
   for (const x of all) {
     assert.ok(x.cite?.length, `sin cita: ${x.text ?? x.title}`);
     for (const [src, art] of x.cite) {

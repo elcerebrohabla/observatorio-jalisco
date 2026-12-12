@@ -12,14 +12,14 @@ Calcula unos 30 minutos. Ningún paso pide pagar.
 1. El repositorio vive en la cuenta personal `elcerebrohabla` (D-044).
 2. Activa la verificación en dos pasos con app o llave física (*Settings → Password and
    authentication*).
-3. Crea el repositorio público `observatorio-jalisco` (vacío, sin README). Claude puede
+3. Crea el repositorio público (hoy se llama `observatorio-jalisco`; el sitio ya es nacional, D-076, y conviene renombrarlo a `observatorio-electoral-2027` en *Settings → General*: GitHub redirige el nombre anterior) (vacío, sin README). Claude puede
    crearlo y subir el código si inicias sesión con esa cuenta en `gh` (`gh auth login`).
 
 ### 2. Cuenta de Cloudflare
 1. Crea la cuenta en cloudflare.com (plan gratuito) y activa la verificación en dos pasos
    (*My Profile → Authentication*).
 2. Crea el proyecto: *Workers & Pages → Create → Pages → Upload assets (Direct Upload)*,
-   con el nombre **`observatorio-jalisco`**. Sube cualquier archivo de prueba; la CI lo
+   con el nombre **`observatorio-jalisco`** (si eliges otro nombre, cámbialo también en `--project-name` de `.github/workflows/ci.yml`). Sube cualquier archivo de prueba; la CI lo
    reemplazará. **No uses «Connect to Git»**: publicaría aunque la CI falle.
 3. Copia el **Account ID** (aparece en la página de *Workers & Pages*, columna derecha).
 4. Crea un token: *My Profile → API Tokens → Create Token → Custom token*, con un solo

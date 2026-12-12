@@ -10,6 +10,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import * as k from "../../site/vendor/anatomy/iso-kit.mjs";
+import { institutos } from "../lib/institutos.mjs";
 import { page } from "../lib/plaza.mjs";
 import { HEIGHT, scene, WIDTH } from "./casilla.mjs";
 
@@ -21,7 +22,7 @@ mkdirSync(join(ROOT, "site", "data", "como-votar"), { recursive: true });
 copyFileSync(join(ROOT, "config", "como-votar", "como-votar.json"), join(ROOT, "site", "data", "como-votar", "como-votar.json"));
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const SHORT = { LGIPE: "LGIPE", CEJ: "Código Electoral de Jalisco", CPEUM: "Constitución", "INE-2027": "INE" };
+const SHORT = { LGIPE: "LGIPE", CPEUM: "Constitución", "INE-2027": "INE" };
 const cite = (list) => `<span class="cite">${list.map(([src, art]) => `${esc(SHORT[src] ?? src)}, ${esc(art)}`).join(" · ")}</span>`;
 const item = (x) => `<li${x.gap ? ' class="is-gap"' : ""}>${esc(x.text)}${cite(x.cite)}</li>`;
 
@@ -39,7 +40,6 @@ const fichas = data.steps.map((st, i) => `<article class="paso" data-step="${st.
       <p class="paso-n">Paso ${i + 1} de ${data.steps.length}</p>
       <h2>${esc(st.name)}</h2>
       <p>${esc(st.text)}</p>${cite(st.cite)}
-      ${st.jalisco ? `<p class="paso-jal"><b>Jalisco.</b> ${esc(st.jalisco.text)}${cite(st.jalisco.cite)}</p>` : ""}
     </article>`).join("\n    ");
 
 const markSvg = `<svg class="mark" viewBox="0 0 40 40" aria-hidden="true" focusable="false"><path d="M9 9 31 31"/><path d="M31 9 9 31"/></svg>`;
@@ -55,7 +55,6 @@ const coal = data.boleta.coalitions.map((c) => esc(c.members.map(nameOf).join(" 
 const topics = data.topics.map((t) => `<section class="tema" id="${t.id}">
     <h3>${esc(t.title)}</h3>
     <ul>${t.items.map(item).join("")}</ul>
-    ${t.jalisco ? `<h4>Jalisco</h4><ul>${t.jalisco.map(item).join("")}</ul>` : ""}
   </section>`).join("\n  ");
 
 const srcList = Object.values(data.sources).map((s) => `<li>${esc(s.name)}, ${esc(s.version)}.</li>`).join("");
@@ -124,6 +123,8 @@ const html = page({
     ${data.notes.map((n) => `<p class="nota">${esc(n.text)}${cite(n.cite)}</p>`).join("")}
   </section>
 
+  ${institutos(ROOT, { texto: "Las reglas para votar son las mismas en todo el país. Lo que cambia es qué boletas locales recibes y si tu estado permite votar desde el extranjero: eso lo informa tu instituto electoral." })}
+
   <aside class="colophon" aria-label="Fuentes">
     <div>
       <h2>Fuentes</h2>
@@ -132,7 +133,7 @@ const html = page({
     </div>
     <div>
       <h2>Lo que falta</h2>
-      <p>Tres cosas que este sitio todavía no tiene con documento: los criterios del INE para calificar votos dudosos, qué boletas locales se dan en una casilla especial y si los acuerdos del INE o del IEPC fijan para 2027 plazos de registro desde el extranjero distintos a los de la ley. En los temas van en cursiva; en la boleta, se dicen en el veredicto.</p>
+      <p>Tres cosas que este sitio todavía no tiene con documento: los criterios del INE para calificar votos dudosos, qué boletas locales se dan en una casilla especial y si los acuerdos del INE o de cada instituto local fijan para 2027 plazos de registro desde el extranjero distintos a los de la ley. En los temas van en cursiva; en la boleta, se dicen en el veredicto.</p>
     </div>
   </aside>
 </main>`,

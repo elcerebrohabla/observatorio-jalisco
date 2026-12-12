@@ -13,7 +13,7 @@ const day = (iso) => Date.parse(iso + "T12:00:00Z");
 
 test("cada etapa tiene fechas válidas dentro del rango y una fuente declarada", () => {
   for (const st of data.stages) {
-    for (const layer of ["federal", "jalisco"]) {
+    for (const layer of ["federal"]) {
       const x = st[layer];
       assert.ok(!Number.isNaN(day(x.start)) && !Number.isNaN(day(x.end)), `${st.id} ${layer}: fecha inválida`);
       assert.ok(day(x.start) <= day(x.end), `${st.id} ${layer}: empieza después de terminar`);
@@ -25,7 +25,7 @@ test("cada etapa tiene fechas válidas dentro del rango y una fuente declarada",
 });
 
 test("las etapas van en orden en cada calendario", () => {
-  for (const layer of ["federal", "jalisco"]) {
+  for (const layer of ["federal"]) {
     const starts = data.stages.map((s) => day(s[layer].start));
     for (let i = 1; i < starts.length; i++) assert.ok(starts[i] >= starts[i - 1], `${layer}: ${data.stages[i].id} antes que ${data.stages[i - 1].id}`);
   }
@@ -33,7 +33,7 @@ test("las etapas van en orden en cada calendario", () => {
 
 test("la jornada es el domingo 6 de junio de 2027 en ambos calendarios", () => {
   const j = data.stages.find((s) => s.id === "jornada");
-  for (const layer of ["federal", "jalisco"]) {
+  for (const layer of ["federal"]) {
     assert.equal(j[layer].start, "2027-06-06");
     assert.equal(new Date(day("2027-06-06")).getUTCDay(), 0);
   }

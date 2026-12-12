@@ -132,7 +132,7 @@ const b = data.boleta;
 const writeIn = $("[data-writein]");
 const out = { chip: $("[data-v-chip]"), title: $("[data-v-title]"), text: $("[data-v-text]"), cite: $("[data-v-cite]"), box: $("[data-veredicto]") };
 const mini = $("[data-v-mini]");
-const SHORT = { LGIPE: "LGIPE", CEJ: "Código Electoral de Jalisco", CPEUM: "Constitución", "INE-2027": "INE" };
+const SHORT = { LGIPE: "LGIPE", CPEUM: "Constitución", "INE-2027": "INE" };
 
 function marks() { return $$(".cuadro[aria-pressed='true']").map((x) => x.dataset.party); }
 

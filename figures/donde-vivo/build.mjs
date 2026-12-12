@@ -9,6 +9,7 @@ import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { institutos } from "../lib/institutos.mjs";
 import { figurita, page } from "../lib/plaza.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -57,6 +58,8 @@ const html = page({
     <ol class="boletas" data-boletas></ol>
     <section class="excepciones" data-excepciones hidden></section>
   </section>
+
+  ${institutos(ROOT, { texto: "El INE publica qué cargos se eligen en cada estado. Tu instituto electoral tiene el detalle: tu distrito local, tu municipio y las fechas de la elección local." })}
 
   <aside class="colophon" aria-label="Fuentes">
     <div>

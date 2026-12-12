@@ -375,6 +375,20 @@ la comparación propia entre fuentes. Regla que queda: una afirmación del cuest
 una sola idea, y su rúbrica no reproduce el texto de un partido. El antes y el después están
 en `docs/audits/2026-12-verificacion.md`.
 
+**D-076 · El sitio es nacional** — 2026-12-11 · decisión de Álvaro
+Se retira la capa de Jalisco: el calendario local del IEPC, las fichas del Congreso y los
+ayuntamientos de Jalisco, y las notas de Jalisco en «¿Cómo voto el 6 de junio?», con sus
+fuentes (Constitución y Código Electoral de Jalisco, ley municipal, calendario del IEPC).
+Reemplaza la «capa de Jalisco» del diseño v2. En su lugar, las piezas con parte local
+(calendario, cargos, cómo votar y ¿Qué voto donde vivo?) llevan el bloque «¿Y en tu estado?»,
+con el sitio del instituto electoral de cada una de las 32 entidades y la página del INE sobre
+su elección local; los enlaces se copian de las páginas del INE y el sitio no escribe el
+nombre oficial de cada instituto. El sitio no describe leyes estatales: dice lo que fija la
+Constitución federal para todos los estados y remite a cada instituto para el detalle. El
+proyecto se llama «Observatorio electoral 2027» en la licencia, la cita sugerida, el paquete
+y los documentos. Queda a cargo de Álvaro renombrar el repositorio de GitHub y, cuando exista,
+el proyecto de Cloudflare.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

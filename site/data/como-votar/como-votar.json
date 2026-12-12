@@ -7,12 +7,6 @@
       "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf",
       "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80"
     },
-    "CEJ": {
-      "name": "Código Electoral del Estado de Jalisco",
-      "version": "versión del Congreso del Estado con fecha 30-09-26",
-      "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm",
-      "sha256": "d5995386576d698d1d69bfbc519dadb3bb3da28642616709f35c762f8cebbbee"
-    },
     "CPEUM": {
       "name": "Constitución Política de los Estados Unidos Mexicanos",
       "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
@@ -73,20 +67,7 @@
           "LGIPE",
           "art. 273, párr. 3"
         ]
-      ],
-      "jalisco": {
-        "text": "En Jalisco, en 2027, se vota en tres elecciones: diputación federal, diputación local y ayuntamiento, cada una con su boleta y su urna.",
-        "cite": [
-          [
-            "INE-2027",
-            "cargos por entidad: Jalisco"
-          ],
-          [
-            "LGIPE",
-            "art. 279, párrs. 1 y 3"
-          ]
-        ]
-      }
+      ]
     },
     {
       "id": "mampara",
@@ -221,10 +202,6 @@
           [
             "LGIPE",
             "art. 436, párr. 1"
-          ],
-          [
-            "CEJ",
-            "art. 744"
           ]
         ]
       },
@@ -240,10 +217,6 @@
           [
             "LGIPE",
             "art. 290, párr. 2"
-          ],
-          [
-            "CEJ",
-            "art. 305"
           ]
         ]
       },
@@ -454,15 +427,11 @@
       "title": "Si vives en el extranjero",
       "items": [
         {
-          "text": "La LGIPE prevé el voto desde el extranjero para presidencia, senadurías y, si la constitución del estado lo determina, gubernatura. Las diputaciones federales no están en esa lista, y en 2027 no se elige presidencia ni Senado: en la elección federal no hay voto desde el extranjero. Algunas leyes estatales lo amplían a otros cargos; Jalisco, por ejemplo, a diputaciones de representación proporcional.",
+          "text": "La LGIPE prevé el voto desde el extranjero para presidencia, senadurías y, si la constitución del estado lo determina, gubernatura. Las diputaciones federales no están en esa lista, y en 2027 no se elige presidencia ni Senado: en la elección federal no hay voto desde el extranjero. Para las elecciones locales, la ley de cada estado dice si se puede votar desde el extranjero y por qué cargos.",
           "cite": [
             [
               "LGIPE",
               "art. 329, párr. 1"
-            ],
-            [
-              "CEJ",
-              "art. 7, párrs. 3 y 4"
             ]
           ]
         },
@@ -489,7 +458,7 @@
           ]
         },
         {
-          "text": "Para votar desde el extranjero hay que pedir el registro en la lista de electores residentes en el extranjero. La LGIPE fija del 1 de septiembre al 15 de diciembre del año anterior a la elección para enviar la solicitud; lo enviado después no se tramita. Si los acuerdos del INE o del IEPC para 2027 fijan otros plazos, este sitio todavía no los tiene con documento.",
+          "text": "Para votar desde el extranjero hay que pedir el registro en la lista de electores residentes en el extranjero. La LGIPE fija del 1 de septiembre al 15 de diciembre del año anterior a la elección para enviar la solicitud; lo enviado después no se tramita. Si los acuerdos del INE o del instituto de tu estado para 2027 fijan otros plazos, este sitio todavía no los tiene con documento.",
           "cite": [
             [
               "LGIPE",
@@ -501,26 +470,6 @@
             ]
           ],
           "gap": true
-        }
-      ],
-      "jalisco": [
-        {
-          "text": "Si eres de Jalisco y vives fuera del país, en 2027 puedes votar por las diputaciones locales de representación proporcional. Necesitas una credencial para votar registrada en Jalisco.",
-          "cite": [
-            [
-              "CEJ",
-              "art. 7, párrs. 3 y 4"
-            ]
-          ]
-        },
-        {
-          "text": "Cómo se recibe ese voto lo decide el Consejo General del IEPC, que puede convenir con el INE.",
-          "cite": [
-            [
-              "CEJ",
-              "art. 7, párr. 4"
-            ]
-          ]
         }
       ]
     },

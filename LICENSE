@@ -1,13 +1,14 @@
 Este repositorio usa dos licencias.
 
 1. DATOS Y TEXTOS
-   Los archivos de data/clean/, site/data/ y los textos del sitio se publican bajo
+   Los archivos de site/data/ y los textos del sitio se publican bajo
    Creative Commons Atribución 4.0 Internacional (CC BY 4.0):
    https://creativecommons.org/licenses/by/4.0/deed.es
-   Cita sugerida: «Observatorio electoral de Jalisco, por Álvaro López Sánchez
-   (elcerebrohabla), con datos del INE».
-   Los datos originales son del Instituto Nacional Electoral y del Instituto
-   Electoral y de Participación Ciudadana de Jalisco; consulte sus condiciones de uso.
+   Cita sugerida: «Observatorio electoral 2027, por Álvaro López Sánchez
+   (elcerebrohabla)».
+   Las leyes, los acuerdos y las cifras oficiales que el sitio cita son de sus
+   instituciones (Cámara de Diputados, INE, Tribunal Electoral, institutos electorales
+   de los estados); consulte sus condiciones de uso.
 
 2. CÓDIGO
    El código de pipeline/ y site/ se publica bajo la licencia MIT:

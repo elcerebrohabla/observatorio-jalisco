@@ -1,7 +1,7 @@
 {
   "consulted": "2026-12-11",
   "note": "Cada punto de una ficha es un texto exacto de su pieza: una referencia «archivo#ruta» dentro de config/, o un texto que aparece tal cual en la página generada de la pieza. test/kit.test.mjs lo comprueba. Las fichas no agregan reglas.",
-  "citation": "Observatorio electoral de Jalisco, por Álvaro López Sánchez (elcerebrohabla), con datos del INE.",
+  "citation": "Observatorio electoral 2027, por Álvaro López Sánchez (elcerebrohabla).",
   "sources": {
     "CPEUM": {
       "name": "Constitución Política de los Estados Unidos Mexicanos",
@@ -33,7 +33,7 @@
     },
     {
       "id": "cargos",
-      "try": "Toca cada edificio y compara qué decide, cuánto dura y cuánto gana cada cargo, en el país y en Jalisco.",
+      "try": "Toca cada edificio y compara qué decide, cuánto dura y, donde hay cifra oficial, cuánto gana cada cargo.",
       "points": [
         { "ref": "cargos/cargos.json#cargos[0].national.decide[1]" },
         { "ref": "cargos/cargos.json#cargos[3].national.decide[0]" },
@@ -42,7 +42,7 @@
     },
     {
       "id": "calendario",
-      "try": "Sigue a la figurita por el camino del proceso y mira en qué etapa estamos hoy, en lo federal y en Jalisco.",
+      "try": "Sigue a la figurita por el camino del proceso y mira en qué etapa de la elección federal estamos hoy.",
       "points": [
         { "ref": "calendario/calendario.json#stages[1].federal" },
         { "ref": "calendario/calendario.json#stages[3].federal" },

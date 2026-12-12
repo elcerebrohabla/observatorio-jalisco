@@ -9,6 +9,7 @@ import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
 import * as k from "../../site/vendor/anatomy/iso-kit.mjs";
+import { institutos } from "../lib/institutos.mjs";
 import { page } from "../lib/plaza.mjs";
 import { HEIGHT, scene, WIDTH } from "./maqueta.mjs";
 
@@ -21,7 +22,7 @@ copyFileSync(join(ROOT, "config", "cargos", "cargos.json"), join(ROOT, "site", "
 copyFileSync(join(ROOT, "config", "cargos", "ine-2027.json"), join(ROOT, "site", "data", "cargos", "ine-2027.json"));
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const SHORT = { CPEUM: "CPEUM", "DOF-2014": "Reforma DOF 10-02-2014", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026": "Reforma DOF 23-04-2026", CPEJ: "Constitución de Jalisco", LGAPM: "Ley municipal de Jalisco", CEJ: "Código Electoral de Jalisco", "PEF-2026": "PEF 2026", "INE-2027": "INE" };
+const SHORT = { CPEUM: "CPEUM", "DOF-2014": "Reforma DOF 10-02-2014", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026": "Reforma DOF 23-04-2026", "PEF-2026": "PEF 2026", "INE-2027": "INE" };
 const cite = (list) => `<span class="cite">${list.map(([src, art]) => `${esc(SHORT[src] ?? src)} ${esc(art)}`).join("; ")}</span>`;
 const items = (list) => list.map((it) => `<li${it.gap ? ' class="is-gap"' : ""}>${esc(it.text)} ${cite(it.cite)}</li>`).join("");
 
@@ -49,7 +50,6 @@ const fichas = data.cargos.map((c, i) => `<article class="ficha" id="ficha-${c.i
       <p class="ficha-where">${esc(c.building)}. ${esc(c.where)}${c.whereCite ? " " + cite(c.whereCite) : ""}</p>
     </header>
     ${block(c.national, "En todo el país")}
-    ${block(c.jalisco, "En Jalisco")}
   </article>`).join("\n  ");
 
 // Pestañas: el orden de la maqueta, de izquierda a derecha.
@@ -88,6 +88,8 @@ const html = page({
 
   ${fichas}
 
+  ${institutos(ROOT, { texto: "Cuántas diputaciones tiene tu congreso, cuántas regidurías tu ayuntamiento y qué más decide cada cargo lo fijan la constitución y las leyes de tu estado. Tu instituto electoral publica qué se elige ahí en 2027." })}
+
   <aside class="colophon" aria-label="Fuentes">
     <div>
       <h2>Fuentes</h2>
@@ -96,7 +98,7 @@ const html = page({
     </div>
     <div>
       <h2>Cómo leer las fichas</h2>
-      <p>«En todo el país» resume lo que fija la Constitución federal para cualquier estado. «En Jalisco» agrega lo que dicen la Constitución y las leyes del estado. Lo que una fuente no dice, se dice: no se rellena.</p>
+      <p>Las fichas resumen lo que fija la Constitución federal para cualquier estado. Cuántas diputaciones locales o regidurías hay, cuánto ganan y qué más decide cada cargo en tu estado lo fijan su constitución y sus leyes. Lo que una fuente no dice, se dice: no se rellena.</p>
     </div>
   </aside>
 </main>`,

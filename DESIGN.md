@@ -1,5 +1,5 @@
 ---
-name: Observatorio electoral de Jalisco
+name: Observatorio electoral 2027
 description: Las reglas de la elección de 2027 explicadas con figuritas que se acomodan cuando tocas algo.
 colors:
   ground: "#f4f2fc"
@@ -121,7 +121,7 @@ components:
     height: "56px"
 ---
 
-# Design System: Observatorio electoral de Jalisco
+# Design System: Observatorio electoral 2027
 
 ## Overview
 

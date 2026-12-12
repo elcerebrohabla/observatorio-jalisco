@@ -1,7 +1,7 @@
 {
-  "name": "observatorio-jalisco",
+  "name": "observatorio-electoral-2027",
   "version": "1.0.0",
-  "description": "Sitio estático del Observatorio electoral de Jalisco",
+  "description": "Sitio estático del Observatorio electoral 2027: educación cívica rumbo a la elección del 6 de junio de 2027",
   "directories": {
     "doc": "docs"
   },

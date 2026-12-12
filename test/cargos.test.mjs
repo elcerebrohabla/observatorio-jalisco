@@ -16,7 +16,8 @@ const facts = (scope) => Object.values(scope ?? {}).flat().filter((x) => x && ty
 
 test("cada afirmación cita al menos una fuente declarada", () => {
   for (const c of data.cargos) {
-    for (const scope of [c.national, c.jalisco]) {
+    assert.deepEqual(Object.keys(c).filter((k) => /jalisco/i.test(k)), [], `${c.id}: el sitio es nacional (D-076)`);
+    for (const scope of [c.national]) {
       for (const f of facts(scope)) {
         assert.ok(f.text && f.text.length > 10, `${c.id}: texto vacío`);
         assert.ok(Array.isArray(f.cite) && f.cite.length > 0, `${c.id}: sin cita: ${f.text}`);
@@ -36,13 +37,10 @@ test("las cifras de «dónde se vota» coinciden con la tabla del INE", () => {
   assert.equal(gub.length, 17);
   const text = data.cargos.find((c) => c.id === "gubernatura").where;
   for (const s of gub) assert.ok(text.includes(s), `falta ${s}`);
-  assert.ok(!gub.includes("Jalisco"));
   assert.equal(where("Diputaciones MR").length, 31);
   assert.ok(data.cargos.find((c) => c.id === "congreso").where.includes("31 estados"));
   assert.equal(where("Presidencias M").length, 29);
   assert.ok(data.cargos.find((c) => c.id === "ayuntamiento").where.includes("29 estados"));
-  assert.equal(ine.Jalisco["Regidurías"], 1231);
-  assert.ok(JSON.stringify(data.cargos.find((c) => c.id === "ayuntamiento").jalisco).includes("1,231 regidurías"));
 });
 
 test("las fuentes descargadas llevan huella SHA-256", () => {

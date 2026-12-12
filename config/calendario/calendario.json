@@ -1,68 +1,57 @@
 {
-  "description": "Etapas del proceso electoral 2026-2027 con su fecha oficial y su fundamento. Dos capas: federal (diputaciones federales, todo el país) y Jalisco (diputaciones locales y ayuntamientos). Cada estado tiene su propio calendario local; las fechas de Jalisco no valen para otros estados. Las fechas se copian de los calendarios oficiales; solo el periodo de reflexión se cuenta con la ley (LGIPE art. 251): los tres días anteriores a la jornada.",
+  "description": "Etapas del proceso electoral 2026-2027 con su fecha oficial y su fundamento. Son las fechas de la elección federal (diputaciones federales, todo el país). Cada estado tiene además su propio calendario local, que publica su instituto electoral. Las fechas se copian de los calendarios oficiales; solo el periodo de reflexión se cuenta con la ley (LGIPE art. 251): los tres días anteriores a la jornada.",
   "consulted": "2026-12-07",
-  "range": { "start": "2026-09-01", "end": "2027-11-15" },
+  "range": { "start": "2026-09-01", "end": "2027-09-15" },
   "sources": {
     "TEPJF": { "name": "Tribunal Electoral del Poder Judicial de la Federación, Calendario Electoral Federal 2026-2027", "version": "PDF con fecha de creación 3 de septiembre de 2026", "url": "https://www.te.gob.mx/RepoJED/Calendarios/Calendario_Electoral_Federal.pdf", "sha256": "94e32dfc998bab1e01fc4d0899f87fec0382944e6af9aca2c57d3105e26dc7b8" },
     "INE-2027": { "name": "INE, Proceso Electoral Concurrente 2026-2027, actividades clave de la elección federal", "version": "página consultada el 7 de diciembre de 2026", "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/" },
-    "INE-CG478": { "name": "INE, resolución INE/CG478/2026 sobre fechas homologadas de conclusión de precampañas", "version": "PDF del portal del INE, agosto de 2026", "url": "https://portal.ine.mx/wp-content/uploads/2026/08/ACUERDO-INE-CG478-2026.pdf", "sha256": "1113eafc8750db1a6177a024b659d67aacd2055b831521675d2babd59878dc89" },
-    "IEPC": { "name": "IEPC Jalisco, Calendario Integral del Proceso Electoral Local Concurrente 2026-2027", "version": "aprobado el 9 de septiembre de 2026", "url": "https://www.iepcjalisco.org.mx/sites/default/files/proceso_2027/Calendario_Integral_PEL_2026-2027.pdf", "sha256": "64656d3343a6a7a0dc6e1a4a8d834cba8134152c13aa4a46fd667fc43d36a55e" },
-    "CPEJ": { "name": "Constitución Política del Estado de Jalisco", "version": "versión del Congreso del Estado con fecha 04-12-26", "url": "https://congresoweb.congresojal.gob.mx/BibliotecaVirtual/busquedasleyes/Listado'2.cfm", "sha256": "18188357bbd66be3c2bcc49a23ae61a8b0a8baf75ffd8825e1183211c70466ed" }
+    "INE-CG478": { "name": "INE, resolución INE/CG478/2026 sobre fechas homologadas de conclusión de precampañas", "version": "PDF del portal del INE, agosto de 2026", "url": "https://portal.ine.mx/wp-content/uploads/2026/08/ACUERDO-INE-CG478-2026.pdf", "sha256": "1113eafc8750db1a6177a024b659d67aacd2055b831521675d2babd59878dc89" }
   },
   "stages": [
     {
       "id": "inicio", "name": "Arranca el proceso", "station": "arco",
       "what": "La autoridad electoral declara el inicio formal: empiezan a contar los plazos de todo lo que sigue.",
-      "federal": { "start": "2026-09-10", "end": "2026-09-10", "label": "10 de septiembre de 2026", "text": "El INE declara el inicio del Proceso Electoral Federal.", "cite": [["TEPJF", "LGIPE art. 225 num. 1; INE/CG479/2026"], ["INE-2027", "inicio del proceso"]] },
-      "jalisco": { "start": "2026-10-01", "end": "2026-10-15", "label": "Entre el 1 y el 15 de octubre de 2026", "text": "El IEPC aprueba y publica la convocatoria con la que inicia el proceso local.", "cite": [["IEPC", "actividades 3 y 4"]] }
+      "federal": { "start": "2026-09-10", "end": "2026-09-10", "label": "10 de septiembre de 2026", "text": "El INE declara el inicio del Proceso Electoral Federal.", "cite": [["TEPJF", "LGIPE art. 225 num. 1; INE/CG479/2026"], ["INE-2027", "inicio del proceso"]] }
     },
     {
       "id": "precampanas", "name": "Precampañas", "station": "poste",
       "what": "Cada partido elige internamente a quién va a postular. Quienes aspiran buscan apoyo para ser postulados; todavía no es la campaña.",
-      "federal": { "start": "2027-01-04", "end": "2027-02-12", "label": "Del 4 de enero al 12 de febrero de 2027", "text": "Precampañas de los partidos para diputaciones federales; no pueden durar más de 40 días.", "cite": [["TEPJF", "LGIPE art. 226 num. 2 inc. b); INE/CG478/2026 e INE/CG479/2026"], ["INE-CG478", "periodo de precampaña"]] },
-      "jalisco": { "start": "2026-12-13", "end": "2027-01-21", "label": "Del 13 de diciembre de 2026 al 21 de enero de 2027", "text": "Precampañas para diputaciones locales y ayuntamientos.", "cite": [["IEPC", "actividades 35 y 45; CEEJ art. 229 párr. 2 fr. II"]] }
+      "federal": { "start": "2027-01-04", "end": "2027-02-12", "label": "Del 4 de enero al 12 de febrero de 2027", "text": "Precampañas de los partidos para diputaciones federales; no pueden durar más de 40 días.", "cite": [["TEPJF", "LGIPE art. 226 num. 2 inc. b); INE/CG478/2026 e INE/CG479/2026"], ["INE-CG478", "periodo de precampaña"]] }
     },
     {
       "id": "registro", "name": "Registro de candidaturas", "station": "poste",
       "what": "Los partidos y las candidaturas independientes piden su registro; la autoridad revisa que cumplan los requisitos.",
-      "federal": { "start": "2027-03-22", "end": "2027-04-03", "label": "Del 22 de marzo al 3 de abril de 2027", "text": "Solicitudes de registro de candidaturas a diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 237 num. 1 inc. b); INE/CG479/2026"]] },
-      "jalisco": { "start": "2027-03-01", "end": "2027-04-03", "label": "Del 1 de marzo al 3 de abril de 2027", "text": "Diputaciones: del 1 al 14 de marzo. Ayuntamientos: del 1 al 21 de marzo. El IEPC resuelve a más tardar el 3 de abril.", "cite": [["IEPC", "actividades 53, 55 y 64; CEEJ arts. 240 y 246"]] }
+      "federal": { "start": "2027-03-22", "end": "2027-04-03", "label": "Del 22 de marzo al 3 de abril de 2027", "text": "Solicitudes de registro de candidaturas a diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 237 num. 1 inc. b); INE/CG479/2026"]] }
     },
     {
       "id": "campanas", "name": "Campañas", "station": "templete",
       "what": "Las candidaturas registradas piden el voto: mítines, propaganda y debates.",
-      "federal": { "start": "2027-04-04", "end": "2027-06-02", "label": "Del 4 de abril al 2 de junio de 2027", "text": "Campañas para diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 251 num. 2, 3 y 4; INE/CG479/2026"]] },
-      "jalisco": { "start": "2027-04-04", "end": "2027-06-02", "label": "Del 4 de abril al 2 de junio de 2027", "text": "Campañas para diputaciones locales y ayuntamientos; en ese periodo puede haber debates.", "cite": [["IEPC", "actividades 65, 66 y 79; CEEJ arts. 86 y 264 párrs. 2 y 3"]] }
+      "federal": { "start": "2027-04-04", "end": "2027-06-02", "label": "Del 4 de abril al 2 de junio de 2027", "text": "Campañas para diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 251 num. 2, 3 y 4; INE/CG479/2026"]] }
     },
     {
       "id": "reflexion", "name": "Periodo de reflexión", "station": "poste",
       "what": "Los tres días antes de la elección no hay actos de campaña ni propaganda: es para pensar el voto.",
-      "federal": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "Las campañas terminan el 2 de junio. En los tres días anteriores a la jornada (3, 4 y 5 de junio) no se permiten actos de campaña ni propaganda.", "cite": [["TEPJF", "campañas: del 4 de abril al 2 de junio de 2027; LGIPE art. 251 num. 3 y 4"]] },
-      "jalisco": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "No se permiten reuniones, actos públicos de campaña, propaganda ni proselitismo.", "cite": [["IEPC", "actividad 82; CEEJ art. 264 párr. 4"]] }
+      "federal": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "Las campañas terminan el 2 de junio. En los tres días anteriores a la jornada (3, 4 y 5 de junio) no se permiten actos de campaña ni propaganda.", "cite": [["TEPJF", "campañas: del 4 de abril al 2 de junio de 2027; LGIPE art. 251 num. 3 y 4"]] }
     },
     {
       "id": "jornada", "name": "Jornada electoral", "station": "urna",
       "what": "Se vota en las casillas. Esa noche empiezan los resultados preliminares.",
-      "federal": { "start": "2027-06-06", "end": "2027-06-06", "label": "Domingo 6 de junio de 2027", "text": "Se eligen las 500 diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 22 num. 1; INE/CG479/2026"], ["INE-2027", "jornada electoral"]] },
-      "jalisco": { "start": "2027-06-06", "end": "2027-06-06", "label": "Domingo 6 de junio de 2027", "text": "Se eligen las diputaciones locales y los 125 ayuntamientos.", "cite": [["IEPC", "actividad 84; CEEJ art. 30"]] }
+      "federal": { "start": "2027-06-06", "end": "2027-06-06", "label": "Domingo 6 de junio de 2027", "text": "Se eligen las 500 diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 22 num. 1; INE/CG479/2026"], ["INE-2027", "jornada electoral"]] }
     },
     {
       "id": "computos", "name": "Cómputos", "station": "mesa",
       "what": "Los consejos suman las actas de las casillas, recuentan donde toca y entregan las constancias. Esos son los resultados oficiales.",
-      "federal": { "start": "2027-06-09", "end": "2027-06-13", "label": "Del 9 al 13 de junio de 2027", "text": "Cómputos distritales desde el 9 de junio; cómputo de la representación proporcional el 13 de junio.", "cite": [["INE-2027", "cómputos distritales y cómputo plurinominal"]] },
-      "jalisco": { "start": "2027-06-09", "end": "2027-06-13", "label": "Del 9 al 13 de junio de 2027", "text": "Cómputos distritales y municipales el 9 de junio; cómputo estatal y asignación de plurinominales el 13 de junio.", "cite": [["IEPC", "actividades 90, 91 y 93; CEEJ arts. 370, 376, 378 y 379"]] }
+      "federal": { "start": "2027-06-09", "end": "2027-06-13", "label": "Del 9 al 13 de junio de 2027", "text": "Cómputos distritales desde el 9 de junio; cómputo de la representación proporcional el 13 de junio.", "cite": [["INE-2027", "cómputos distritales y cómputo plurinominal"]] }
     },
     {
       "id": "tribunal", "name": "Impugnaciones", "station": "poste",
       "what": "Quien no esté de acuerdo con un resultado puede impugnarlo; los tribunales electorales resuelven.",
-      "federal": { "start": "2027-06-14", "end": "2027-08-19", "label": "Hasta el 19 de agosto de 2027", "text": "Los juicios de inconformidad se resuelven a más tardar el 3 de agosto; los recursos de reconsideración, el 19 de agosto.", "cite": [["TEPJF", "LGSMIME arts. 58 y 69 num. 1"]] },
-      "jalisco": { "start": "2027-06-14", "end": "2027-07-09", "label": "Sin fecha fija de cierre", "text": "El proceso local termina cuando se resuelve el último medio de impugnación y el IEPC lo declara; los consejos se desinstalan a más tardar el 24 de junio (municipales) y el 9 de julio (distritales).", "cite": [["IEPC", "actividades 94, 95 y 96; CEEJ arts. 183, 184 y 215"]] }
+      "federal": { "start": "2027-06-14", "end": "2027-08-19", "label": "Hasta el 19 de agosto de 2027", "text": "Los juicios de inconformidad se resuelven a más tardar el 3 de agosto; los recursos de reconsideración, el 19 de agosto.", "cite": [["TEPJF", "LGSMIME arts. 58 y 69 num. 1"]] }
     },
     {
       "id": "toma", "name": "Toma de posesión", "station": "edificio",
       "what": "Las personas electas empiezan a ejercer su cargo.",
-      "federal": { "start": "2027-08-29", "end": "2027-09-01", "label": "29 de agosto y 1 de septiembre de 2027", "text": "La Cámara de Diputados celebra su sesión constitutiva el 29 de agosto e inicia funciones el 1 de septiembre.", "cite": [["TEPJF", "instalación de la Cámara de Diputados"]] },
-      "jalisco": { "start": "2027-10-01", "end": "2027-11-01", "label": "1 de octubre y 1 de noviembre de 2027", "text": "Los ayuntamientos inician el 1 de octubre; el Congreso del Estado se instala el 1 de noviembre.", "cite": [["CPEJ", "arts. 24 y 73 fr. III"]] }
+      "federal": { "start": "2027-08-29", "end": "2027-09-01", "label": "29 de agosto y 1 de septiembre de 2027", "text": "La Cámara de Diputados celebra su sesión constitutiva el 29 de agosto e inicia funciones el 1 de septiembre.", "cite": [["TEPJF", "instalación de la Cámara de Diputados"]] }
     }
   ]
 }
