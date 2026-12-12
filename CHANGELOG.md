@@ -36,6 +36,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - Verificación completa: se cotejó cada afirmación del sitio contra su fuente vigente y se corrigieron siete errores de hecho en textos y unas sesenta citas y precisiones; el detalle está en `docs/audits/2026-12-verificacion.md` (D-074).
 - «¿Dónde te ubicas en política?»: misma vara para todos en dos afirmaciones, diez afirmaciones reescritas con lenguaje neutro, conteo de afirmaciones detrás de cada punto y puntos tenues cuando hay pocas (D-075).
 - El sitio es nacional: se retira el detalle de Jalisco y las piezas con parte local remiten al instituto electoral de cada uno de los 32 estados, con enlaces tomados del INE. El proyecto se llama «Observatorio electoral 2027» (D-076).
+- Mejoras didácticas en las 14 piezas: la figura primero, «En 30 segundos», «Lo básico», «Comprueba lo que aprendiste», «Sigue con» y fuentes plegadas; términos enlazados al glosario (59 términos); «lugares (curules)» y «veda»; «Tus fechas» en el calendario; enlaces para denunciar en «¿Qué no se vale?»; un ejemplo de amparo; actividades de clase en el kit; frases más cortas y jerga explicada; contraste, áreas táctiles de 44 px y etiquetas accesibles en los enlaces de institutos (D-077).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

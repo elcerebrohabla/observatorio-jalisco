@@ -389,6 +389,22 @@ proyecto se llama «Observatorio electoral 2027» en la licencia, la cita sugeri
 y los documentos. Queda a cargo de Álvaro renombrar el repositorio de GitHub y, cuando exista,
 el proyecto de Cloudflare.
 
+**D-077 · Mejoras didácticas: la figura primero y un cierre común** — 2026-12-11 · Álvaro
+eligió el orden, el vocabulario, el alcance y el contenido nuevo; Claude, la estructura
+Cada pieza abre con su figura. Siguen «En 30 segundos» (tres frases, cada una con su
+artículo) y, después de la figura, «Lo básico». Termina con «Comprueba lo que aprendiste»
+(dos o tres preguntas con su artículo; la página no guarda las respuestas), «Sigue con»
+hacia la siguiente pieza del orden de los grupos, y las fuentes plegadas en «Fuentes y cómo
+se verificó». No se quitó texto: lo secundario va en temas plegables. La primera aparición
+de cada término del glosario enlaza a su definición; el enlace se pone al generar la página.
+Vocabulario: «lugares (curules)» y «veda». Las etapas del calendario se nombran en llano,
+con el término legal entre paréntesis. Contenido nuevo: «Tus fechas» en el calendario,
+enlaces a la Fiscalía Especializada en materia de Delitos Electorales y al INE en «¿Qué no
+se vale?» (tomados de la página del INE; sin teléfonos copiados), un ejemplo inventado de
+amparo, pendiente de la revisión de Álvaro, y actividades de clase en el kit para las cinco
+piezas de «Tu voto el 6 de junio». Se quita el antetítulo de serie sobre el título: el grupo
+lo dice el cierre.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
