@@ -7,7 +7,12 @@ import { shareUrl } from "./share-urls.mjs";
 for (const box of document.querySelectorAll("[data-compartir]")) {
   const text = box.dataset.text;
   const url = location.origin + location.pathname;
-  for (const a of box.querySelectorAll("[data-red]")) a.href = shareUrl(a.dataset.red, url, text);
+  let current = text;
+  const arma = (t) => {
+    current = t;
+    for (const a of box.querySelectorAll("[data-red]")) a.href = shareUrl(a.dataset.red, url, t);
+  };
+  arma(text);
 
   const aviso = box.querySelector("[data-aviso]");
   const say = (msg) => { aviso.textContent = msg; };
@@ -15,7 +20,7 @@ for (const box of document.querySelectorAll("[data-compartir]")) {
   const nativo = box.querySelector("[data-nativo]");
   if (navigator.share) {
     nativo.hidden = false;
-    nativo.addEventListener("click", () => navigator.share({ title: text, url }).catch(() => {}));
+    nativo.addEventListener("click", () => navigator.share({ title: text, text: current, url }).catch(() => {}));
   }
 
   box.querySelector("[data-copiar]").addEventListener("click", async () => {
@@ -25,6 +30,14 @@ for (const box of document.querySelectorAll("[data-compartir]")) {
     } catch {
       say(`Copia este enlace: ${url}`);
     }
+  });
+
+  // Compartir un resultado: repaso.mjs y las piezas con preguntas avisan con «resultado»;
+  // el texto lleva solo el puntaje, nunca las respuestas.
+  document.addEventListener("resultado", (ev) => {
+    const t = `${ev.detail.text} en «${text}». ¿Cuántas aciertas tú?`;
+    arma(t);
+    say(`Si compartes, va tu resultado: ${t}`);
   });
 
   box.hidden = false;

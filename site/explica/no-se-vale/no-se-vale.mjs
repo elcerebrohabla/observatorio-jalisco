@@ -13,6 +13,7 @@ function score() {
   const done = answers.size;
   const hits = [...answers.values()].filter(Boolean).length;
   $("[data-marcador]").textContent = done ? `Acertaste ${hits} de ${done}` : "";
+  if (done === cards.length) document.dispatchEvent(new CustomEvent("resultado", { detail: { text: `Acerté ${hits} de ${done} situaciones` } }));
 }
 
 function go(i) {

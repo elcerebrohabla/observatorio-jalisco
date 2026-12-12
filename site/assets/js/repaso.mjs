@@ -31,7 +31,10 @@ if (box) {
         p.classList.add("is-done");
         hechas += 1;
         if (ok) bien += 1;
-        if (hechas === preguntas.length) cuenta.textContent = `Acertaste ${bien} de ${preguntas.length}.`;
+        if (hechas === preguntas.length) {
+          cuenta.textContent = `Acertaste ${bien} de ${preguntas.length}.`;
+          document.dispatchEvent(new CustomEvent("resultado", { detail: { text: `Acerté ${bien} de ${preguntas.length} preguntas` } }));
+        }
       }, { once: true });
     }
   }
