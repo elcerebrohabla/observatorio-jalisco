@@ -3,10 +3,19 @@
   "consulted": "2026-12-07",
   "range": { "start": "2026-09-01", "end": "2027-09-15" },
   "sources": {
+    "LGIPE": { "name": "Ley General de Instituciones y Procedimientos Electorales", "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados)", "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf", "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80" },
     "TEPJF": { "name": "Tribunal Electoral del Poder Judicial de la Federación, Calendario Electoral Federal 2026-2027", "version": "PDF con fecha de creación 3 de septiembre de 2026", "url": "https://www.te.gob.mx/RepoJED/Calendarios/Calendario_Electoral_Federal.pdf", "sha256": "94e32dfc998bab1e01fc4d0899f87fec0382944e6af9aca2c57d3105e26dc7b8" },
     "INE-2027": { "name": "INE, Proceso Electoral Concurrente 2026-2027, actividades clave de la elección federal", "version": "página consultada el 7 de diciembre de 2026", "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/" },
     "INE-CG478": { "name": "INE, resolución INE/CG478/2026 sobre fechas homologadas de conclusión de precampañas", "version": "PDF del portal del INE, agosto de 2026", "url": "https://portal.ine.mx/wp-content/uploads/2026/08/ACUERDO-INE-CG478-2026.pdf", "sha256": "1113eafc8750db1a6177a024b659d67aacd2055b831521675d2babd59878dc89" }
   },
+  "tusfechas": [
+    { "when": "9 de febrero al 31 de marzo", "text": "Si saliste en el sorteo para atender una casilla, ese es el plazo del curso de capacitación.", "cite": [["LGIPE", "art. 254 párr. 1 inciso c)"]] },
+    { "when": "A más tardar el 15 de abril", "text": "Se publica dónde quedan las casillas. Si hay ajustes, se publica otra vez entre el 15 y el 25 de mayo.", "cite": [["LGIPE", "art. 256 párr. 1 incisos e) y f)"]] },
+    { "when": "Hasta el 30 de abril", "text": "Último día para pedir tu acreditación como observadora u observador electoral.", "cite": [["LGIPE", "art. 217 párr. 1 inciso c)"]] },
+    { "when": "3 al 5 de junio", "text": "Veda: no hay actos de campaña ni propaganda.", "cite": [["LGIPE", "art. 251 párrs. 3 y 4"]] },
+    { "when": "Domingo 6 de junio, de 8:00 a 18:00", "text": "Vas a tu casilla a votar, con tu credencial.", "cite": [["LGIPE", "art. 22 párr. 1 inciso a); art. 273 párr. 6; art. 285"]] }
+  ],
+  "tusfechas_gap": "La fecha límite para tramitar o renovar tu credencial para votar la fija el INE; este sitio todavía no la tiene con documento.",
   "stages": [
     {
       "id": "inicio", "name": "Arranca el proceso", "station": "arco",
@@ -29,22 +38,22 @@
       "federal": { "start": "2027-04-04", "end": "2027-06-02", "label": "Del 4 de abril al 2 de junio de 2027", "text": "Campañas para diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 251 num. 2, 3 y 4; INE/CG479/2026"]] }
     },
     {
-      "id": "reflexion", "name": "Periodo de reflexión", "station": "poste",
+      "id": "reflexion", "name": "Veda: tres días sin campaña", "station": "poste",
       "what": "Los tres días antes de la elección no hay actos de campaña ni propaganda: es para pensar el voto.",
       "federal": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "Las campañas terminan el 2 de junio. En los tres días anteriores a la jornada (3, 4 y 5 de junio) no se permiten actos de campaña ni propaganda.", "cite": [["TEPJF", "campañas: del 4 de abril al 2 de junio de 2027; LGIPE art. 251 num. 3 y 4"]] }
     },
     {
-      "id": "jornada", "name": "Jornada electoral", "station": "urna",
+      "id": "jornada", "name": "Día de votar", "station": "urna",
       "what": "Se vota en las casillas. Esa noche empiezan los resultados preliminares.",
       "federal": { "start": "2027-06-06", "end": "2027-06-06", "label": "Domingo 6 de junio de 2027", "text": "Se eligen las 500 diputaciones federales.", "cite": [["TEPJF", "LGIPE art. 22 num. 1; INE/CG479/2026"], ["INE-2027", "jornada electoral"]] }
     },
     {
-      "id": "computos", "name": "Cómputos", "station": "mesa",
+      "id": "computos", "name": "Conteo oficial (cómputos)", "station": "mesa",
       "what": "Los consejos suman las actas de las casillas, recuentan donde toca y entregan las constancias. Esos son los resultados oficiales.",
       "federal": { "start": "2027-06-09", "end": "2027-06-13", "label": "Del 9 al 13 de junio de 2027", "text": "Cómputos distritales desde el 9 de junio; cómputo de la representación proporcional el 13 de junio.", "cite": [["INE-2027", "cómputos distritales y cómputo plurinominal"]] }
     },
     {
-      "id": "tribunal", "name": "Impugnaciones", "station": "poste",
+      "id": "tribunal", "name": "Reclamos ante los tribunales", "station": "poste",
       "what": "Quien no esté de acuerdo con un resultado puede impugnarlo; los tribunales electorales resuelven.",
       "federal": { "start": "2027-06-14", "end": "2027-08-19", "label": "Hasta el 19 de agosto de 2027", "text": "Los juicios de inconformidad se resuelven a más tardar el 3 de agosto; los recursos de reconsideración, el 19 de agosto.", "cite": [["TEPJF", "LGSMIME arts. 58 y 69 num. 1"]] }
     },

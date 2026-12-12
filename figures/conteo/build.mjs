@@ -36,7 +36,7 @@ const pasos = C.steps.map((s, i) => `<li><button type="button" data-step="${i}" 
 const fichas = C.steps.map((s, i) => `<article class="paso" data-step="${i}" hidden>
         <p class="paso-n">Paso ${i + 1} de ${C.steps.length} · ${esc(s.when)}</p>
         <h2>${esc(s.title)}</h2>
-        <p>${esc(s.text)}</p>${cite(s.cite)}
+        <p>${esc(s.text)}</p>${s.items ? `<ul class="paso-lista">${s.items.map((x) => `<li>${esc(x)}</li>`).join("")}</ul>` : ""}${s.after ? `<p>${esc(s.after)}</p>` : ""}${cite(s.cite)}
       </article>`).join("");
 const cards = C.numeros.cards.map((c) => `<li class="numero" data-card="${c.id}">
       <h3>${esc(c.name)}</h3>

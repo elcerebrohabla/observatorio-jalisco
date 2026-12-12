@@ -1,19 +1,90 @@
 {
   "updated": "2026-12-08",
   "sources": {
-    "INE-2027": { "name": "INE, Proceso Electoral Concurrente 2026-2027: cargos por entidad", "version": "página consultada el 7 de diciembre de 2026", "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/" },
-    "CPEUM": { "name": "Constitución Política de los Estados Unidos Mexicanos", "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc", "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa" }
+    "INE-2027": {
+      "name": "INE, Proceso Electoral Concurrente 2026-2027: cargos por entidad",
+      "version": "página consultada el 7 de diciembre de 2026",
+      "url": "https://www.ine.mx/voto-y-elecciones/elecciones-2027/"
+    },
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    }
   },
   "ballots": {
-    "camara": { "name": "Diputación federal", "text": "La Cámara de Diputados tiene 300 diputaciones de distrito y 200 plurinominales. En tu boleta votas por la de tu distrito federal.", "cite": [["CPEUM", "art. 52"]], "link": "camara" },
-    "gubernatura": { "name": "Gubernatura", "text": "Quien encabezará el gobierno de tu estado.", "cite": [["INE-2027", "cargos por entidad"], ["CPEUM", "art. 116"]], "link": "gubernatura" },
-    "congreso": { "name": "Diputación local", "text": "El congreso local: {Diputaciones MR} diputaciones de distrito y {Diputaciones RP} plurinominales. En tu boleta votas por la de tu distrito local.", "cite": [["INE-2027", "cargos por entidad"]], "link": "congreso" },
-    "ayuntamiento": { "name": "Ayuntamiento", "text": "La presidencia municipal, la sindicatura y las regidurías de tu municipio. En tu estado se eligen {Presidencias M} ayuntamientos.", "cite": [["INE-2027", "cargos por entidad"]], "link": "ayuntamiento" },
-    "alcaldia": { "name": "Alcaldía", "text": "La alcaldía y las concejalías de tu demarcación: {Alcaldías} alcaldías y {Consejales} concejalías en toda la ciudad.", "cite": [["INE-2027", "cargos por entidad (el INE escribe «Consejales»)"]] },
-    "cuarto": { "name": "Cuarto orden de gobierno", "text": "Así llama el INE a {Cuarto Orden de Gobierno} cargos que se eligen en tu estado por debajo del municipio. Pregunta en el instituto electoral de tu estado si te toca esa boleta.", "cite": [["INE-2027", "cargos por entidad"]] }
+    "camara": {
+      "name": "Diputación federal",
+      "text": "La Cámara de Diputados tiene 300 diputaciones de distrito y 200 plurinominales. En tu boleta votas por la de tu distrito federal.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 52"
+        ]
+      ],
+      "link": "camara"
+    },
+    "gubernatura": {
+      "name": "Gubernatura",
+      "text": "Quien encabezará el gobierno de tu estado.",
+      "cite": [
+        [
+          "INE-2027",
+          "cargos por entidad"
+        ],
+        [
+          "CPEUM",
+          "art. 116"
+        ]
+      ],
+      "link": "gubernatura"
+    },
+    "congreso": {
+      "name": "Diputación local",
+      "text": "El congreso local: {Diputaciones MR} diputaciones de distrito y {Diputaciones RP} plurinominales. En tu boleta votas por la de tu distrito local.",
+      "cite": [
+        [
+          "INE-2027",
+          "cargos por entidad"
+        ]
+      ],
+      "link": "congreso"
+    },
+    "ayuntamiento": {
+      "name": "Ayuntamiento",
+      "text": "La presidencia municipal, la sindicatura y las regidurías de tu municipio. En tu estado se eligen {Presidencias M} ayuntamientos.",
+      "cite": [
+        [
+          "INE-2027",
+          "cargos por entidad"
+        ]
+      ],
+      "link": "ayuntamiento"
+    },
+    "alcaldia": {
+      "name": "Alcaldía",
+      "text": "La alcaldía y las concejalías de tu demarcación: {Alcaldías} alcaldías y {Consejales} concejalías en toda la ciudad.",
+      "cite": [
+        [
+          "INE-2027",
+          "cargos por entidad (el INE escribe «Consejales»)"
+        ]
+      ]
+    },
+    "cuarto": {
+      "name": "Cuarto orden de gobierno",
+      "text": "Así llama el INE a {Cuarto Orden de Gobierno} cargos que se eligen en tu estado por debajo del municipio. Pregunta en el instituto electoral de tu estado si te toca esa boleta.",
+      "cite": [
+        [
+          "INE-2027",
+          "cargos por entidad"
+        ]
+      ]
+    }
   },
   "seccion": {
-    "text": "Pronto podrás escribir la sección de tu credencial para ver tu municipio, tu distrito federal y tu distrito local. Para eso hace falta el catálogo de secciones 2027 del INE, y su servidor de cartografía no respondía al 8 de diciembre de 2026.",
+    "text": "Pronto podrás escribir la sección de tu credencial para ver tu municipio y tus distritos. Este sitio todavía no tiene el catálogo de secciones 2027 del INE (consultado el 8 de diciembre de 2026).",
     "gap": true
   }
 }

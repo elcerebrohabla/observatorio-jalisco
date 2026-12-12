@@ -167,4 +167,10 @@ $("[data-clear]").addEventListener("click", () => {
   $$(".cuadro").forEach((c) => c.setAttribute("aria-pressed", "false"));
   verdict();
 });
-verdict();
+// Estado inicial neutro: el veredicto aparece al tocar la boleta, no antes.
+out.chip.textContent = "";
+out.title.textContent = "Marca un cuadro para ver si tu voto vale.";
+out.text.textContent = "";
+out.cite.textContent = "";
+out.box.dataset.verdict = "idle";
+mini.textContent = "";

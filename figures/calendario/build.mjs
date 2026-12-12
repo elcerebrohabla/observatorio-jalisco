@@ -21,7 +21,7 @@ mkdirSync(join(ROOT, "site", "data", "calendario"), { recursive: true });
 copyFileSync(join(ROOT, "config", "calendario", "calendario.json"), join(ROOT, "site", "data", "calendario", "calendario.json"));
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
-const SHORT = { TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "INE-CG478": "INE/CG478/2026" };
+const SHORT = { LGIPE: "LGIPE", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "INE-CG478": "INE/CG478/2026" };
 const cite = (list) => `<span class="cite">${list.map(([src, art]) => `${esc(SHORT[src] ?? src)}: ${esc(art)}`).join(" · ")}</span>`;
 
 const { svg, samples } = scene(data);
@@ -65,6 +65,13 @@ const html = page({
     <p class="camino-note">Son las fechas de la elección federal, iguales en todo el país. Las elecciones locales del mismo día tienen su propio calendario en cada estado.</p>
   </section>
 
+  <section class="tus-fechas" aria-labelledby="tus-h">
+    <h2 id="tus-h">Tus fechas</h2>
+    <p>Lo que te toca hacer a ti, y cuándo.</p>
+    <ol>${data.tusfechas.map((x) => `<li><b>${esc(x.when)}</b><span>${esc(x.text)}${cite(x.cite)}</span></li>`).join("")}</ol>
+    <p class="tus-gap">${esc(data.tusfechas_gap)}</p>
+  </section>
+
   ${fichas}
 
   ${institutos(ROOT, { texto: "Las precampañas, los registros y las campañas de gubernaturas, congresos locales y ayuntamientos tienen fechas distintas en cada estado. Las publica su instituto electoral." })}
@@ -77,7 +84,7 @@ const html = page({
     </div>
     <div>
       <h2>Cómo leer el camino</h2>
-      <p>El camino va del 1 de septiembre de 2026 al 15 de septiembre de 2027 y cada día ocupa la misma distancia, por eso la jornada, el periodo de reflexión y los cómputos quedan juntos. Las marcas cortas sobre el camino son el día 1 de cada mes.</p>
+      <p>El camino va del 1 de septiembre de 2026 al 15 de septiembre de 2027 y cada día ocupa la misma distancia, por eso el día de votar, la veda y los cómputos quedan juntos. Las marcas cortas sobre el camino son el día 1 de cada mes.</p>
     </div>
   </aside>
 </main>`,

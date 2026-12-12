@@ -64,7 +64,7 @@
       "points": [
         { "ref": "conteo/conteo.json#numeros.intro" },
         { "ref": "conteo/conteo.json#steps[4]" },
-        { "ref": "conteo/conteo.json#steps[7]" }
+        { "ref": "conteo/conteo.json#steps[6]" }
       ]
     },
     {

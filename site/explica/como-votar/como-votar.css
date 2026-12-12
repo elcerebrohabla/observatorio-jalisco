@@ -128,7 +128,12 @@
 .temas { margin-top: var(--s-7); }
 .temas-grid { display: grid; grid-template-columns: repeat(2, minmax(0, 1fr)); gap: var(--s-3); margin-top: var(--s-4); }
 .tema { background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); padding: var(--s-4) var(--s-5); }
-.tema h3 { margin: 0 0 var(--s-2); font: 850 1.15rem/1.2 var(--f-display); }
+.tema h3 { display: inline; margin: 0; font: 850 1.15rem/1.2 var(--f-display); }
+.tema > summary { cursor: pointer; list-style: none; display: flex; justify-content: space-between; align-items: center; gap: var(--s-3); min-height: 44px; }
+.tema > summary::-webkit-details-marker { display: none; }
+.tema > summary::after { content: ""; flex: none; width: 8px; height: 8px; border-right: 2px solid currentColor; border-bottom: 2px solid currentColor; transform: rotate(45deg); }
+.tema[open] > summary::after { transform: rotate(-135deg); }
+.tema[open] > summary { margin-bottom: var(--s-2); }
 .tema h4 { margin: var(--s-3) 0 var(--s-2); display: inline-block; font: 800 0.85rem/1 var(--f-display); padding: 6px 11px; border-radius: 999px; background: var(--ground); color: var(--ink-2); }
 .tema ul { margin: 0; padding-left: 1.1em; }
 .tema li { margin-bottom: var(--s-2); }

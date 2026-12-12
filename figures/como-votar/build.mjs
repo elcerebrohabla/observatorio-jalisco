@@ -52,10 +52,10 @@ const parties = data.boleta.parties.map((p) => `<li><button type="button" class=
 const nameOf = (id) => data.boleta.parties.find((p) => p.id === id).name;
 const coal = data.boleta.coalitions.map((c) => esc(c.members.map(nameOf).join(" y ")) + " van en coalición").join("; ");
 
-const topics = data.topics.map((t) => `<section class="tema" id="${t.id}">
-    <h3>${esc(t.title)}</h3>
+const topics = data.topics.map((t, i) => `<details class="tema" id="${t.id}"${i < 2 ? " open" : ""}>
+    <summary><h3>${esc(t.title)}</h3></summary>
     <ul>${t.items.map(item).join("")}</ul>
-  </section>`).join("\n  ");
+  </details>`).join("\n  ");
 
 const srcList = Object.values(data.sources).map((s) => `<li>${esc(s.name)}, ${esc(s.version)}.</li>`).join("");
 

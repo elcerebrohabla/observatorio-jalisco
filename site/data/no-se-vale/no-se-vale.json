@@ -357,7 +357,18 @@
           ]
         ]
       }
-    ]
+    ],
+    "enlaces": {
+      "note": "Enlaces tomados de la página del INE el 11 de diciembre de 2026.",
+      "delitos": {
+        "text": "Fiscalía Especializada en materia de Delitos Electorales (FGR)",
+        "href": "https://www.fgr.org.mx/swb/fisel"
+      },
+      "faltas": {
+        "text": "Instituto Nacional Electoral",
+        "href": "https://www.ine.mx/"
+      }
+    }
   },
   "notes": [
     {

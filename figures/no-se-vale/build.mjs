@@ -9,6 +9,7 @@ import { copyFileSync, mkdirSync, readFileSync, writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
+import { institutos, safeLink } from "../lib/institutos.mjs";
 import { figurita, page } from "../lib/plaza.mjs";
 
 const ROOT = join(dirname(fileURLToPath(import.meta.url)), "..", "..");
@@ -79,14 +80,16 @@ const html = page({
   <section class="denuncia" aria-labelledby="denuncia-h">
     <h2 id="denuncia-h">¿Dónde se denuncia?</h2>
     <div class="denuncia-grid">
-      <div class="via" data-verdict="delito"><h3>Si es delito</h3><ul>${N.denuncia.delitos.map(item).join("")}</ul></div>
-      <div class="via" data-verdict="falta"><h3>Si es falta</h3><ul>${N.denuncia.faltas.map(item).join("")}</ul></div>
+      <div class="via" data-verdict="delito"><h3>Si es delito</h3><ul>${N.denuncia.delitos.map(item).join("")}</ul><p class="via-link"><a href="${esc(safeLink(N.denuncia.enlaces.delitos.href, "www.fgr.org.mx"))}" rel="noopener noreferrer">${esc(N.denuncia.enlaces.delitos.text)}</a></p></div>
+      <div class="via" data-verdict="falta"><h3>Si es falta</h3><ul>${N.denuncia.faltas.map(item).join("")}</ul><p class="via-link"><a href="${esc(safeLink(N.denuncia.enlaces.faltas.href, "www.ine.mx"))}" rel="noopener noreferrer">${esc(N.denuncia.enlaces.faltas.text)}</a> o el instituto electoral de tu estado (abajo)</p></div>
     </div>
   </section>
 
   <aside class="notas" aria-label="Para seguir">
     <p>Si un voto es válido o nulo lo explica <a href="../como-votar/">«¿Cómo voto el 6 de junio?»</a>, y cómo se cuenta y se vigila, <a href="../conteo/">«¿Cómo se cuenta y se cuida tu voto?»</a>.${cite(N.notes[0].cite)}</p>
   </aside>
+
+  ${institutos(ROOT, { texto: "Las quejas por faltas en las elecciones locales se presentan ante el instituto electoral de tu estado." })}
 
   <aside class="colophon" aria-label="Fuentes">
     <div>

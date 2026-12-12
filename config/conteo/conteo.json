@@ -77,7 +77,7 @@
       "place": "casilla",
       "when": "Al terminar el conteo",
       "title": "Actas firmadas y resultados afuera",
-      "text": "Se llena un acta de escrutinio y cómputo por cada elección. La firman todos los funcionarios y los representantes de los partidos, que pueden firmar bajo protesta. Cada representante recibe una copia, y los resultados se pegan en un cartel afuera de la casilla.",
+      "text": "Se llena un acta de escrutinio y cómputo por cada elección. La firman todos los funcionarios y los representantes de los partidos, que pueden firmar bajo protesta (dejando escrito que no están de acuerdo). Cada representante recibe una copia, y los resultados se pegan en un cartel afuera de la casilla.",
       "cite": [
         [
           "LGIPE",
@@ -121,7 +121,7 @@
       "place": "prep",
       "when": "La noche del 6 de junio",
       "title": "El PREP publica lo que dicen las actas",
-      "text": "La primera copia de cada acta va al Programa de Resultados Electorales Preliminares. En centros de acopio se captura, se digitaliza y se publica lo que dice el acta. Son resultados preliminares, no definitivos, y solo sirven para informar.",
+      "text": "La primera copia de cada acta va al Programa de Resultados Electorales Preliminares. En centros de acopio, donde se reúnen las actas, se captura, se digitaliza y se publica lo que dice el acta. Son resultados preliminares, no definitivos, y solo sirven para informar.",
       "cite": [
         [
           "LGIPE",
@@ -169,7 +169,7 @@
       "place": "sala",
       "when": "Durante el cómputo",
       "title": "Cuándo se vuelven a contar los votos",
-      "text": "Una casilla se vuelve a contar si las actas no coinciden, si hay alteraciones evidentes, si falta el acta, si hay errores que no se pueden aclarar, si los votos nulos son más que la diferencia entre el primero y el segundo lugar, o si todos los votos fueron para un mismo partido. Si en el distrito la diferencia entre los dos primeros es de un punto porcentual o menos y el partido del segundo lugar lo pide, se cuentan todas las casillas.",
+      "text": "Una casilla se vuelve a contar si:",
       "cite": [
         [
           "LGIPE",
@@ -179,7 +179,16 @@
           "LGIPE",
           "art. 311, párrs. 2 y 3"
         ]
-      ]
+      ],
+      "items": [
+        "las actas no coinciden;",
+        "hay alteraciones evidentes;",
+        "falta el acta;",
+        "hay errores que no se pueden aclarar;",
+        "los votos nulos son más que la diferencia entre el primero y el segundo lugar, o",
+        "todos los votos fueron para un mismo partido."
+      ],
+      "after": "Si en el distrito la diferencia entre los dos primeros lugares es de un punto porcentual o menos y el partido del segundo lugar lo pide, se cuentan todas las casillas."
     },
     {
       "place": "sala",
@@ -254,7 +263,7 @@
           ]
         },
         "status": {
-          "text": "El resultado que vale es el del cómputo distrital. Cómo se diseña un conteo rápido lo fija el Reglamento de Elecciones del INE, que esta pieza todavía no cita.",
+          "text": "El resultado que vale es el del cómputo distrital.",
           "cite": [
             [
               "LGIPE",
@@ -294,7 +303,7 @@
       "title": "Funcionarias y funcionarios de casilla",
       "items": [
         {
-          "text": "Se eligen por sorteo: el INE insacula al 13 % de la lista nominal de cada sección, nunca menos de 50 personas, y las capacita.",
+          "text": "Se eligen por sorteo: el INE sortea (insacula) al 13 % de la lista nominal de cada sección, nunca menos de 50 personas, y las capacita.",
           "cite": [
             [
               "LGIPE",

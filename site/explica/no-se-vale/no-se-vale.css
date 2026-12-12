@@ -11,9 +11,9 @@
 
 .mazo { margin-top: var(--s-5); padding: clamp(16px, 3vw, 28px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); max-width: 820px; }
 .mazo-top { display: flex; flex-wrap: wrap; align-items: center; justify-content: space-between; gap: var(--s-2); }
-.puntos { list-style: none; display: flex; flex-wrap: wrap; gap: 6px; padding: 0; margin: 0; }
+.puntos { list-style: none; display: flex; flex-wrap: wrap; gap: 8px; padding: 0; margin: 0; }
 .puntos button {
-  display: grid; place-items: center; width: 32px; height: 32px; border-radius: 50%; border: 2px solid var(--line);
+  display: grid; place-items: center; width: 44px; height: 44px; border-radius: 50%; border: 2px solid var(--line);
   background: var(--surface); color: var(--ink-2); font: 800 0.82rem/1 var(--f-display); cursor: pointer;
 }
 .puntos button:hover { border-color: var(--f-district); }
@@ -81,6 +81,9 @@
 }
 @media (max-width: 520px) {
   .mazo { padding: var(--s-3); }
-  .puntos button { width: 28px; height: 28px; }
+  .puntos button { width: 40px; height: 40px; }
   .mazo-nav { display: grid; grid-template-columns: 1fr 1fr; }
 }
+
+.via-link { margin: var(--s-3) 0 0; font-weight: 800; }
+.via-link a { color: var(--pr-ink); }
