@@ -73,3 +73,27 @@ test("cada pieza trae el bloque «Compártelo» y su script", () => {
     assert.match(html, /assets\/js\/compartir\.mjs/, x.id);
   }
 });
+
+const pngSize = (file) => { const b = readFileSync(file); assert.equal(b.toString("hex", 0, 8), "89504e470d0a1a0a", file); return [b.readUInt32BE(16), b.readUInt32BE(20), b.length]; };
+
+test("cada página tiene su imagen de vista previa de 1200×630 y menos de 300 KB", () => {
+  for (const id of ["inicio", ...[...PIECES, ...EXTRAS].filter((y) => y.ready).map((y) => y.id)]) {
+    const [w, h, bytes] = pngSize(join(root, "site", "assets", "og", `${id}.png`));
+    assert.deepEqual([w, h], [1200, 630], id);
+    assert.ok(bytes < 300 * 1024, `${id}: ${bytes} bytes`);
+  }
+});
+
+test("cada pieza con «En 30 segundos» tiene sus dos tarjetas y el kit las enlaza", () => {
+  const kit = readFileSync(join(root, "site", "explica", "kit", "index.html"), "utf8");
+  for (const x of PIECES.filter((y) => y.ready)) {
+    const hasResumen = readFileSync(join(root, "site", x.href, "index.html"), "utf8").includes('class="resumen"');
+    for (const [kind, size] of [["cuadrada", [1080, 1080]], ["vertical", [1080, 1920]]]) {
+      if (!hasResumen) continue;
+      const [w, h, bytes] = pngSize(join(root, "site", "assets", "tarjetas", `${x.id}-${kind}.png`));
+      assert.deepEqual([w, h], size, `${x.id}-${kind}`);
+      assert.ok(bytes < 400 * 1024, `${x.id}-${kind}: ${bytes} bytes`);
+      assert.ok(kit.includes(`assets/tarjetas/${x.id}-${kind}.png`), `kit enlaza ${x.id}-${kind}`);
+    }
+  }
+});

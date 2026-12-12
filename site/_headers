@@ -28,3 +28,13 @@
 
 /vendor/*
   Cache-Control: public, max-age=604800
+
+# Imágenes para compartir: cambian solo cuando cambia una pieza.
+/assets/og/*
+  Cache-Control: public, max-age=86400
+
+/assets/tarjetas/*
+  Cache-Control: public, max-age=86400
+
+/assets/icons/*
+  Cache-Control: public, max-age=604800

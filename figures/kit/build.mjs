@@ -25,6 +25,10 @@ const piece = Object.fromEntries(PIECES.map((p) => [p.id, p]));
 // volvieron a cotejar el 11 de diciembre (docs/audits/2026-12-verificacion.md).
 const fecha = "11 de diciembre de 2026";
 
+// Tarjetas que genera figures/og/build.mjs: una por pieza con «En 30 segundos».
+const APR = JSON.parse(readFileSync(join(ROOT, "config", "aprende", "aprende.json"), "utf8"));
+const tarjetas = new Set(Object.keys(APR.pieces).filter((id) => APR.pieces[id].resumen));
+
 const fichas = K.fichas.map((f) => {
   const p = piece[f.id];
   const pts = f.points.map((x) => resolvePoint(ROOT, x, K.sources));
@@ -50,6 +54,7 @@ const fichas = K.fichas.map((f) => {
       <ol class="puntos">${li}</ol>
       <h3>Para probar en la página</h3>
       <p>${esc(f.try)} <a class="liga" href="../${p.href.replace(/^explica\//, "")}">explica/${esc(f.id)}/</a></p>
+      ${tarjetas.has(f.id) ? `<h3>Tarjetas para redes</h3><p class="tarjetas">Con las frases de «En 30 segundos» y su artículo: <a href="../../assets/tarjetas/${f.id}-cuadrada.png" download>cuadrada (1080×1080)</a> · <a href="../../assets/tarjetas/${f.id}-vertical.png" download>vertical (1080×1920)</a></p>` : ""}
       ${f.clase ? `<h3>En clase, ${f.clase.minutos} minutos</h3><ol class="clase">${f.clase.pasos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
       ${fuentes ? `<h3>Fuentes</h3><ul class="fuentes">${fuentes}</ul>` : ""}
       <footer class="ficha-foot">

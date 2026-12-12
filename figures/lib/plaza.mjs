@@ -9,7 +9,7 @@ import { REDES } from "../../site/assets/js/share-urls.mjs";
 import { glosar } from "./glosar.mjs";
 
 const GLOSARIO = JSON.parse(readFileSync(new URL("../../config/glosario/glosario.json", import.meta.url), "utf8"));
-const APRENDE = JSON.parse(readFileSync(new URL("../../config/aprende/aprende.json", import.meta.url), "utf8"));
+export const APRENDE = JSON.parse(readFileSync(new URL("../../config/aprende/aprende.json", import.meta.url), "utf8"));
 export const SITE = JSON.parse(readFileSync(new URL("../../config/site.json", import.meta.url), "utf8"));
 
 /**
@@ -44,7 +44,7 @@ function pathOf(active, path) {
   if (!p) throw new Error(`page(): falta «path» para ${active}`);
   return p.href;
 }
-const SRC_SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delitos Electorales", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026-06": "Reforma DOF 02-06-2026", "DOF-2024-12": "Reforma DOF 20-12-2024" };
+export const SRC_SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delitos Electorales", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026-06": "Reforma DOF 02-06-2026", "DOF-2024-12": "Reforma DOF 20-12-2024" };
 const citeOf = (list) => `<span class="cite">${list.map(([s, a]) => `${SRC_SHORT[s] ?? s}, ${a}`).map((x) => x.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])).join(" · ")}</span>`;
 
 export const PIECES = [
@@ -272,6 +272,8 @@ export function page({ base, title, description, active = null, path, css = [], 
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
 ${shareMeta(SITE, { path: here, og, image })}<link rel="icon" href="${base}assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="apple-touch-icon" href="${base}assets/icons/icono-180.png">
+<link rel="manifest" href="${base}site.webmanifest">
 <link rel="stylesheet" href="${base}assets/site.css">
 ${css.map((c) => `<link rel="stylesheet" href="${c}">`).join("\n")}
 </head>

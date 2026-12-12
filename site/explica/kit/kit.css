@@ -62,3 +62,6 @@
 
 .ficha .clase { margin: 0; padding-left: 1.3em; max-width: 72ch; }
 .ficha .clase li { margin-bottom: var(--s-2); }
+
+.ficha .tarjetas { margin: 0; max-width: 72ch; }
+@media print { .ficha .tarjetas, .ficha h3:has(+ .tarjetas) { display: none; } }
