@@ -33,7 +33,9 @@ function render(state) {
   ex.hidden = true;
   if (!state) { title.textContent = "Elige tu estado para ver tus boletas."; return; }
   const bs = ballots(ine.entidades[state]);
-  title.textContent = `En ${state} te tocan ${num[bs.length - 1]?.toLowerCase() ?? bs.length} boletas.`;
+  // El INE publica cargos por entidad, no boletas: cuántas boletas imprime cada estado lo
+  // decide su instituto electoral, así que aquí se cuentan elecciones.
+  title.textContent = `En ${state} hay ${num[bs.length - 1]?.toLowerCase() ?? bs.length} elecciones el 6 de junio.`;
   bs.forEach((b, i) => {
     const info = data.ballots[b.id];
     fan.append(el("span", `carta carta-${i + 1} de-${bs.length}`, info.name));
@@ -74,8 +76,9 @@ function renderExceptions(state, hasAyto) {
       const v = input.value.trim();
       if (norm(v).length < 3) { out.textContent = ""; out.removeAttribute("data-kind"); return; }
       const c = municipalCase(state, v, mun.states);
-      if (c.ballot) { out.textContent = `${v} elige ayuntamiento por partidos: el 6 de junio tendrás boleta de ayuntamiento.`; out.dataset.kind = "si"; }
-      else { out.textContent = "No aparece entre los 152 municipios que eligen por partidos según el IEEPCO: ahí el ayuntamiento se elige en asamblea, con su propio calendario, y el 6 de junio no hay esa boleta. Si crees que es un error de nombre, elige tu municipio de la lista."; out.dataset.kind = "no"; }
+      if (c.reason === "homonimo") { out.textContent = c.text; out.dataset.kind = "no"; }
+      else if (c.ballot) { out.textContent = `${v} elige ayuntamiento por partidos: el 6 de junio tendrás boleta de ayuntamiento.`; out.dataset.kind = "si"; }
+      else { out.textContent = `No encontramos ese nombre entre los ${r.partidos.length} municipios que eligen por partidos según el IEEPCO. Si tu municipio no está en la lista, elige a su ayuntamiento por sistemas normativos y el 6 de junio no hay esa boleta. Si crees que es un error de nombre, elige tu municipio de la lista.`; out.dataset.kind = "no"; }
     });
     ex.append(lab, input, dl, out);
     return;
@@ -86,7 +89,7 @@ function renderExceptions(state, hasAyto) {
     li.append(el("b", null, x.nombre), document.createTextNode(`. ${x.text}`), el("span", "cite", citeText(x.cite)));
     ul.append(li);
   }
-  ex.append(el("p", null, "En estos municipios no hay boleta de ayuntamiento el 6 de junio; sí hay de las demás elecciones."), ul);
+  ex.append(el("p", null, "En estos municipios no hay boleta de ayuntamiento el 6 de junio."), ul);
 }
 
 select.addEventListener("change", () => {

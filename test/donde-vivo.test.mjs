@@ -41,8 +41,22 @@ test("Oaxaca: 152 municipios por partidos, igual que las presidencias del INE", 
   assert.equal(pp.length, 152);
   assert.equal(new Set(pp.map((p) => norm(p.nombre))).size, 152);
   assert.equal(ine.Oaxaca["Presidencias M"], 152);
-  assert.deepEqual(municipalCase("Oaxaca", pp[0].nombre, mun.states), { ballot: true });
+  assert.equal(municipalCase("Oaxaca", pp[0].nombre, mun.states).ballot, true);
   assert.equal(municipalCase("Oaxaca", "Municipio que no está en la lista", mun.states).ballot, false);
+});
+
+test("Oaxaca: un nombre que llevan dos municipios de distinto régimen no se decide por nombre", () => {
+  // El visor del IEEPCO lista San Pedro Mixtepec dos veces: 316 (partidos) y 317 (sistemas normativos).
+  const c = municipalCase("Oaxaca", "san pedro mixtepec", mun.states);
+  assert.equal(c.ballot, null);
+  assert.equal(c.reason, "homonimo");
+  assert.match(c.text, /316/);
+  assert.match(c.text, /317/);
+  for (const [src] of c.cite) assert.ok(mun.sources[src], `fuente desconocida ${src}`);
+  const twins = new Set(mun.states.Oaxaca.homonimos.map((x) => norm(x.nombre)));
+  for (const p of mun.states.Oaxaca.partidos.filter((x) => !twins.has(norm(x.nombre)))) {
+    assert.equal(municipalCase("Oaxaca", p.nombre, mun.states).ballot, true, p.nombre);
+  }
 });
 
 test("las excepciones fuera de Oaxaca no tienen boleta de ayuntamiento y citan fuente", () => {

@@ -78,7 +78,7 @@ const html = page({
     <div>
       <h2>Fuentes</h2>
       <ul>${Object.values(D.sources).map((s) => `<li>${esc(s.name)}, ${esc(s.version)}.</li>`).join("")}</ul>
-      <p>Sus huellas SHA-256 están en <code>config/dinero/dinero.json</code>. La fórmula se prueba en <code>test/dinero.test.mjs</code>.</p>
+      <p>Consultadas el 11 de diciembre de 2026. Sus huellas SHA-256 están en <code>config/dinero/dinero.json</code>. La fórmula se prueba en <code>test/dinero.test.mjs</code>.</p>
     </div>
     <div>
       <h2>Qué no cubre</h2>

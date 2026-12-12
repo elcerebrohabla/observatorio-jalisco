@@ -49,6 +49,9 @@ export function municipalCase(state, municipio, rules) {
   if (!r) return null;
   const m = norm(municipio);
   if (r.partidos) {
+    // Un nombre que llevan dos municipios, uno de cada régimen: no se puede decidir por nombre.
+    const twin = (r.homonimos ?? []).find((x) => norm(x.nombre) === m);
+    if (twin) return { ballot: null, reason: "homonimo", text: twin.text, cite: twin.cite };
     const hit = r.partidos.some((p) => norm(p.nombre) === m);
     return hit ? { ballot: true } : { ballot: false, reason: "sni" };
   }

@@ -40,6 +40,13 @@ test("200 plurinominales y a lo más 300 distritos por elección", () => {
   }
 });
 
+test("los distritos desglosados suman lo que desglosa cada acuerdo", () => {
+  // 2015 y 2018: la tabla del acuerdo no desglosa todos los distritos (292 y 242). 2021: 300.
+  // 2024: 298, más uno del PRD (sin registro) y uno independiente, que la página agrupa en «Otros».
+  const expected = { 2015: 292, 2018: 242, 2021: 300, 2024: 298 };
+  for (const e of elections) assert.equal(sum(withPr(e).map((p) => p.majority)), expected[e.year], e.year);
+});
+
 test("los partidos topados quedan justo en su tope", () => {
   for (const e of elections) {
     for (const p of withPr(e).filter((x) => x.capped)) {

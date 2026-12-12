@@ -21,6 +21,8 @@ const K = JSON.parse(readFileSync(join(ROOT, "config", "kit", "kit.json"), "utf8
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
 const SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delitos Electorales", CPEJ: "Constitución de Jalisco", CEJ: "Código Electoral de Jalisco", LGAPM: "Ley municipal de Jalisco", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE, elecciones 2027", IEPC: "Calendario del IEPC" };
 const piece = Object.fromEntries(PIECES.map((p) => [p.id, p]));
+// Las fuentes de las piezas se consultaron entre el 7 y el 11 de diciembre de 2026 y se
+// volvieron a cotejar el 11 de diciembre (docs/audits/2026-12-verificacion.md).
 const fecha = "11 de diciembre de 2026";
 
 const fichas = K.fichas.map((f) => {
@@ -50,7 +52,7 @@ const fichas = K.fichas.map((f) => {
       <p>${esc(f.try)} <a class="liga" href="../${p.href.replace(/^explica\//, "")}">explica/${esc(f.id)}/</a></p>
       ${fuentes ? `<h3>Fuentes</h3><ul class="fuentes">${fuentes}</ul>` : ""}
       <footer class="ficha-foot">
-        <span>Textos tomados tal cual de la pieza; consultados el ${fecha}. CC BY 4.0.</span>
+        <span>Textos tomados tal cual de la pieza; fuentes cotejadas el ${fecha}. CC BY 4.0.</span>
         <button type="button" class="imprimir-una" data-imprimir="${f.id}">Imprimir esta ficha</button>
       </footer>
     </article>`;

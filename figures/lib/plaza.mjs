@@ -9,7 +9,7 @@ export const PIECES = [
   { id: "donde-vivo", title: "¿Qué voto donde vivo?", short: "Qué voto donde vivo", href: "explica/donde-vivo/", ready: true,
     blurb: "Elige tu estado y mira qué boletas te tocan el 6 de junio, con los municipios que eligen a sus autoridades por sistemas normativos propios. Pronto, por sección." },
   { id: "cargos", title: "¿Qué hace cada cargo?", short: "Qué hace cada cargo", href: "explica/cargos/", ready: true,
-    blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y cuánto ganan, con la ley en la mano." },
+    blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y, donde hay cifra oficial, cuánto ganan, con la ley en la mano." },
   { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario", href: "explica/calendario/", ready: true,
     blurb: "Una figurita camina por el camino del proceso electoral hasta el día de hoy: precampañas, campañas, jornada, cómputos y toma de posesión, con las fechas oficiales." },
   { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar", href: "explica/como-votar/", ready: true,
@@ -29,7 +29,7 @@ export const PIECES = [
   { id: "judicial", title: "¿Cómo funciona el Poder Judicial?", short: "Poder Judicial", href: "explica/judicial/", ready: true,
     blurb: "Tercera pieza de «Cómo funciona México»: de los juzgados de distrito a la Suprema Corte, qué resuelve cada tribunal, cómo avanza un amparo y por qué la siguiente elección judicial es en 2028." },
   { id: "autonomos", title: "¿Qué son los órganos autónomos?", short: "Órganos autónomos", href: "explica/autonomos/", ready: true,
-    blurb: "Cuarta pieza de «Cómo funciona México»: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General, qué hace cada uno y quién los nombra, y qué pasó con los que se extinguieron en 2024." },
+    blurb: "Cuarta pieza de «Cómo funciona México»: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General, qué hace cada uno y quién los nombra, y qué pasó con los que extinguió la reforma de diciembre de 2024." },
   { id: "ideologia", title: "¿Dónde te ubicas en política?", short: "Dónde te ubicas", href: "explica/ideologia/", ready: true,
     blurb: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres ejes (económico, social e institucional), junto a los partidos según tres fuentes: especialistas, sus documentos básicos y sus plataformas. No es una recomendación de voto." },
 ];

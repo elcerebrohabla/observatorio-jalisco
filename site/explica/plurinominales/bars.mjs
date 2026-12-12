@@ -29,6 +29,8 @@ export function fromElection(e) {
   const parties = withPr.map((p) => ({
     id: p.id, name: p.name, votes: p.votes, majority: p.majority, pr: p.pr, total: p.majority + p.pr,
     qualifies: true, capped: Boolean(p.capped), cap: p.cap ?? null, share: p.votes / e.national_votes,
+    // Distritos que el INE contó para revisar el tope, cuando difieren de las constancias.
+    forCaps: p.majority_for_caps != null && p.majority_for_caps !== p.majority ? p.majority_for_caps : null,
   }));
   const votes = parties.reduce((a, p) => a + p.votes, 0);
   const majority = parties.reduce((a, p) => a + p.majority, 0);
@@ -82,6 +84,9 @@ export function summary(res, mode) {
       text += p.cap === 300
         ? ` ${p.id} recibió menos plurinominales por el tope de 300 curules (CPEUM art. 54 fr. IV).`
         : ` ${p.id} recibió menos plurinominales por el tope de 8 puntos: ${(p.share * 100).toFixed(1)}% de la votación nacional emitida más 8 puntos (CPEUM art. 54 fr. V).`;
+      // Si el INE revisó el tope con otro conteo de distritos, se dice: explica por qué la
+      // barra queda por debajo del tope.
+      if (p.forCaps != null) text += ` Para revisar el tope, el INE contó ${p.forCaps} distritos según la afiliación de cada candidatura; la Cámara muestra ${p.majority} por constancias.`;
     }
     text += ` La distancia más grande entre votos y Cámara pasa de ${pt(d.gap)} a ${pt(f.gap)} puntos.`;
     return text;
@@ -91,7 +96,7 @@ export function summary(res, mode) {
   }
   let text = `Con las plurinominales, ${rf.id} pasa del ${pt(rd.chamber)}% al ${pt(rf.chamber)}% de la Cámara.`;
   if (rf.capped && rf.cap === 300) text += " Se detiene en el tope de 300 curules (CPEUM art. 54 fr. IV).";
-  else if (rf.capped) text += ` Se detiene en el tope: ${pt(rf.votes)}% de votos más 8 puntos (CPEUM art. 54 fr. V).`;
+  else if (rf.capped) text += ` Se detiene en el tope: ${(res.parties[i].share * 100).toFixed(1)}% de la votación nacional emitida más 8 puntos (CPEUM art. 54 fr. V).`;
   const out = f.rows.find((r) => !r.qualifies);
   if (out) text += ` ${out.id} no llega al 3% y no recibe plurinominales (CPEUM art. 54 fr. II).`;
   text += ` La distancia más grande entre votos y Cámara baja de ${pt(d.gap)} a ${pt(f.gap)} puntos.`;

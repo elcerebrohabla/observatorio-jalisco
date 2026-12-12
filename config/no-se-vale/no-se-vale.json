@@ -50,12 +50,12 @@
       "cite": [
         [
           "LGIPE",
-          "arts. 449 y 465, párr. 1"
+          "arts. 442 a 449 y 465, párr. 1"
         ]
       ]
     },
     {
-      "text": "Si quien comete un delito electoral es servidor público, además de la pena puede ser inhabilitado de 2 a 6 años y destituido.",
+      "text": "Si quien comete un delito electoral es servidor público, además de la pena se le inhabilita de 2 a 6 años y, en su caso, se le destituye.",
       "cite": [
         [
           "LGMDE",
@@ -139,7 +139,7 @@
       "prompt": "Tu jefa en una oficina de gobierno te pide ir a un mitin de campaña o votar por alguien.",
       "answer": {
         "title": "No se vale: un servidor público no puede presionar a su personal",
-        "text": "Coaccionar o amenazar a subordinados para que vayan a eventos de campaña o voten de cierta forma es delito para un servidor público. Además de la pena, puede ser inhabilitado de 2 a 6 años.",
+        "text": "Coaccionar o amenazar a subordinados para que vayan a eventos de campaña o voten de cierta forma es delito para un servidor público. Además de la pena, se le inhabilita de 2 a 6 años.",
         "cite": [
           [
             "LGMDE",
@@ -189,6 +189,10 @@
           [
             "LGIPE",
             "art. 251, párrs. 3 y 4"
+          ],
+          [
+            "LGIPE",
+            "art. 443, párr. 1, inciso h)"
           ],
           [
             "LGMDE",
@@ -249,7 +253,7 @@
           ],
           [
             "CPEUM",
-            "art. 134, párr. octavo"
+            "art. 134, párr. décimo"
           ]
         ]
       }
@@ -260,7 +264,7 @@
       "prompt": "Te acreditas como observador electoral y miras cómo cuentan los votos en una casilla.",
       "answer": {
         "title": "Se vale: cualquier ciudadano puede observar",
-        "text": "Con acreditación del INE, sin cargos partidistas ni candidaturas en los tres años previos, puedes observar la instalación, la votación, el conteo y la clausura. Solo no puedes hacer campaña ni declarar quién ganó.",
+        "text": "Con acreditación del INE, sin cargos partidistas ni candidaturas en los tres años previos, puedes observar la instalación, la votación, el conteo y la clausura. No puedes estorbar a las autoridades, hacer campaña, ofender o calumniar, ni declarar quién ganó.",
         "cite": [
           [
             "LGIPE",
@@ -286,7 +290,7 @@
       "cite": [
         [
           "LGIPE",
-          "arts. 449, párr. 1, inciso b), y 470, párr. 2"
+          "arts. 442 Bis, párr. 1, y 470, párr. 2"
         ]
       ]
     }

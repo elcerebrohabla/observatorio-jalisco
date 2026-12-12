@@ -123,7 +123,7 @@
     },
     {
       "id": "autonomos",
-      "try": "Toca cada edificio para ver qué hace cada órgano y quién lo nombra, y qué pasó con los que se extinguieron en 2024.",
+      "try": "Toca cada edificio para ver qué hace cada órgano y quién lo nombra, y qué pasó con los que extinguió la reforma de diciembre de 2024.",
       "points": [
         { "ref": "autonomos/autonomos.json#intro[0]" },
         { "ref": "autonomos/autonomos.json#organs[0].does[0]" },

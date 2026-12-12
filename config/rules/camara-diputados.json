@@ -30,14 +30,15 @@
   "national_vote": {
     "definition": "votación total emitida − votos de partidos sin el 3% − votos por candidaturas independientes − votos nulos",
     "cite": "LGIPE art. 15.2",
-    "note": "En la figura no hay candidaturas independientes ni votos por candidaturas no registradas, así que la votación nacional emitida es la suma de los votos de los partidos que pasan el umbral."
+    "note": "En la figura no hay candidaturas independientes ni votos por candidaturas no registradas, así que la votación nacional emitida es la suma de los votos de los partidos que pasan el umbral. En las elecciones reales, el INE también deduce los votos de candidaturas no registradas (acuerdo INE/CG2129/2024); así lo calcula rp.mjs y por eso reproduce las cifras oficiales."
   },
   "natural_quotient": { "definition": "votación nacional emitida ÷ 200", "cite": "LGIPE art. 16.2" },
   "largest_remainder": { "cite": "LGIPE art. 16.3 y 17.1 b)" },
   "max_seats_per_party": { "value": 300, "cite": "CPEUM art. 54 fr. IV" },
   "overrepresentation_points": {
     "value": 0.08,
-    "cite": "CPEUM art. 54 fr. V: ningún partido puede tener un porcentaje de la Cámara que exceda en ocho puntos su porcentaje de votación nacional emitida, salvo que lo supere solo con sus triunfos de mayoría"
+    "cite": "CPEUM art. 54 fr. V: ningún partido puede tener un porcentaje de la Cámara que exceda en ocho puntos su porcentaje de votación nacional emitida, salvo que lo supere solo con sus triunfos de mayoría",
+    "note": "La figura aplica la fracción V tal cual: a quien rebasa los ocho puntos solo con sus distritos se le siguen asignando plurinominales hasta el tope de 300. Ese caso no se presentó en las elecciones de 2015 a 2024."
   },
   "reassignment": {
     "cite": "CPEUM art. 54 fr. VI; LGIPE art. 17.2 y 18.1: las diputaciones que se descuentan se reparten entre los demás partidos con la votación nacional efectiva, nuevo cociente natural y resto mayor"

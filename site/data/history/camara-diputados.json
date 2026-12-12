@@ -1,5 +1,5 @@
 {
-  "description": "Asignación oficial de la Cámara de Diputados por elección. Cifras copiadas de cada acuerdo del Consejo General del INE publicado en el DOF; no se calculan. Votos: cómputo total de la elección de RP. Distritos: constancias de mayoría relativa después de los medios de impugnación (integración de la Cámara). Plurinominales: punto SEGUNDO del acuerdo.",
+  "description": "Asignación oficial de la Cámara de Diputados por elección. Cifras copiadas de cada acuerdo del Consejo General del INE publicado en el DOF; no se calculan. Votos: cómputo total de la elección de RP. Distritos: constancias de mayoría relativa después de los medios de impugnación (2021 y 2024) o la tabla de verificación de topes del acuerdo, que reparte los triunfos de coalición según su convenio (2015 y 2018). Plurinominales: punto SEGUNDO del acuerdo.",
   "consulted": "2026-12-07",
   "elections": [
     {
@@ -30,7 +30,7 @@
       "notes": [
         "El PRI pasaba en 17 curules el tope de 8 puntos (220 contra 203) y se le descontaron de sus plurinominales.",
         "De los 155 distritos del PRI, 132 los ganó la coalición PRI-PVEM y le corresponden por el convenio de coalición.",
-        "El acuerdo desglosa 292 distritos; los otros 8 no aparecen por partido en su tabla. El mismo acuerdo menciona que la elección de un distrito se anuló."
+        "El acuerdo desglosa 292 distritos; los otros 8 no aparecen por partido en su tabla. El mismo acuerdo menciona que la elección de un distrito se anuló: el 01 de Aguascalientes, que está entre esos 8. Una de las 48 plurinominales del PRI quedó sujeta al resultado de la elección extraordinaria de ese distrito (punto CUARTO del acuerdo)."
       ]
     },
     {

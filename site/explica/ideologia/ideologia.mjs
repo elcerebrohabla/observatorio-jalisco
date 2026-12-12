@@ -88,7 +88,7 @@ function showResult(pos, v, kind) {
 }
 
 const NOTES = {
-  basicos: "Según su declaración de principios y su programa de acción registrados ante el INE.",
+  basicos: "Según su declaración de principios y su programa de acción.",
   plataforma2024: "Según la plataforma electoral que cada partido registró ante el INE para 2024.",
   ches: "Según la Chapel Hill Expert Survey de 2020: lo que opinaron personas expertas, en sus propias escalas. Tu posición no aparece aquí porque está en otra escala.",
 };
@@ -196,10 +196,10 @@ function renderDetail() {
     const c = C.parties[p.id];
     box.append(el("p", null, c
       ? `Chapel Hill 2020, en sus escalas de 0 a 10: económico ${c.lrecon}, social ${c.galtan} e institucional ${c.inst}. El institucional es el promedio de rendición de cuentas horizontal (${c.hor_accountability}) y de «el pueblo contra los representantes» (${c.people_vs_elite}). Son promedios de lo que contestaron las personas expertas; no traen citas.`
-      : "Chapel Hill 2020 no incluye a este partido, que no existía en ese año."));
+      : "Chapel Hill 2020 no incluye a este partido."));
     return;
   }
-  if (src === "plataforma2024" && !p.plataforma2024) { box.append(el("p", null, "Este partido no tiene plataforma 2024: no compitió en esa elección.")); return; }
+  if (src === "plataforma2024" && !p.plataforma2024) { box.append(el("p", null, "Este partido no tiene plataforma 2024 entre las fuentes del sitio.")); return; }
   box.append(el("p", "c-src", `${SRC_NAME[src]}. En cada afirmación, 0 es el extremo izquierdo, libertario o de contrapesos de su eje, y 10 el otro extremo.`));
   for (const axis of AXES) {
     box.append(el("h4", "c-eje", P.axes[axis].name));

@@ -34,7 +34,7 @@ function syncUrl() {
 
 function current() {
   const e = ELECTIONS.find((x) => String(x.year) === state.source);
-  if (e) return { res: fromElection(e), election: e, title: `Cámara ${e.period}: así quedó` };
+  if (e) return { res: fromElection(e), election: e, title: `Cámara ${e.period}, según el acuerdo de asignación del INE` };
   const s = SCENARIOS.find((x) => x.id === state.source);
   return { res: compute(s, rules, state.shareA), election: null, title: s.title };
 }

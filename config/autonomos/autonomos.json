@@ -35,11 +35,11 @@
   },
   "intro": [
     {
-      "text": "Un órgano autónomo no forma parte de ninguno de los tres Poderes. La Constitución le encarga una tarea y le da personalidad jurídica y patrimonio propios.",
+      "text": "A un órgano autónomo la Constitución le encarga una tarea y le da autonomía para cumplirla. A casi todos les da, además, personalidad jurídica y patrimonio propios.",
       "cite": [
         [
           "CPEUM",
-          "arts. 26 apartado B, 41 fr. V y 102"
+          "arts. 26 apartado B, 28, 41 fr. V y 102"
         ]
       ]
     },
@@ -48,7 +48,7 @@
       "cite": [
         [
           "CPEUM",
-          "art. 105 fr. I, inciso l)"
+          "arts. 26 apartado B, 28, 41 fr. V apartado A y 102; art. 105 fr. I, inciso l)"
         ]
       ]
     },
@@ -73,7 +73,7 @@
       ],
       "does": [
         {
-          "text": "Organiza las elecciones: las federales y, junto con los institutos electorales de cada estado, las locales. El 6 de junio de 2027 organiza la elección federal.",
+          "text": "Organiza las elecciones: las federales y, junto con los institutos electorales de cada estado, las locales.",
           "cite": [
             [
               "CPEUM",
@@ -262,7 +262,7 @@
       ],
       "does": [
         {
-          "text": "Recibe quejas contra actos u omisiones de cualquier autoridad que violen derechos humanos, salvo las del Poder Judicial de la Federación.",
+          "text": "Recibe quejas contra actos u omisiones administrativos de cualquier autoridad que violen derechos humanos, salvo los del Poder Judicial de la Federación.",
           "cite": [
             [
               "CPEUM",
@@ -466,11 +466,11 @@
         ]
       },
       {
-        "id": "coneval", "created": "Creado en 2014",
+        "id": "coneval", "created": "Autónomo desde 2014",
         "short": "CONEVAL",
         "name": "Consejo Nacional de Evaluación de la Política de Desarrollo Social",
         "was": {
-          "text": "Órgano autónomo para evaluar la política de desarrollo social, creado con la reforma de 2014.",
+          "text": "Existía desde 2005 como organismo descentralizado; la reforma de 2014 lo previó como órgano autónomo para evaluar la política de desarrollo social.",
           "cite": [
             [
               "DOF-2014-02-10",

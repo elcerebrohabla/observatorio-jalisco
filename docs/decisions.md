@@ -350,6 +350,19 @@ interruptor «Solo distritos». El vaivén gira cada figurita sobre sus pies (or
 coordenadas del viewBox), lo que corrige las filas chuecas de la versión anterior. Sin
 JavaScript se ve la Cámara completa.
 
+**D-074 · Verificación completa de la información** — 2026-12-11 · Álvaro pidió
+corroborar todo lo que muestra el sitio; Claude, el método
+Se volvieron a descargar las cinco fuentes principales y sus huellas coinciden; las páginas
+de reformas de la Cámara confirman que no hay versiones más nuevas. Seis auditores de solo
+lectura cotejaron unas 1,600 afirmaciones contra el texto de su fuente, sin muestreo. No hubo
+números, plazos ni penas equivocados; se corrigieron siete errores de hecho en textos (entre
+ellos la regla de precampañas, el origen del sistema normativo de Ñuu Savi, un municipio de
+Oaxaca con nombre repetido y los acentos de 32 citas de la plataforma de Morena) y unas
+sesenta citas o simplificaciones. Regla que queda: una afirmación solo dice lo que sostiene el
+artículo que cita; lo que se deduce, se dice que se deduce. El detalle está en
+`docs/audits/2026-12-verificacion.md`, con lo que queda a decisión de Álvaro (neutralidad de
+«¿Dónde te ubicas en política?» y texto de «Sobre»).
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

@@ -53,7 +53,7 @@ const html = page({
   body: `<main class="page leyes">
   <p class="serie">Cómo funciona México · 2</p>
   <h1>¿Cómo se hace una ley?</h1>
-  <p class="lede">Una ley federal pasa por las dos cámaras del Congreso y por el Ejecutivo antes de publicarse. Elige un camino y sigue a la figurita que lleva el proyecto.</p>
+  <p class="lede">Casi toda ley federal pasa por las dos cámaras del Congreso y por el Ejecutivo antes de publicarse. Elige un camino y sigue a la figurita que lleva el proyecto.</p>
 
   <section class="maqueta-wrap iso" aria-label="Recorrido de un proyecto de ley">
     <div class="rutas" role="tablist" aria-label="Caminos de un proyecto">${tabs}</div>

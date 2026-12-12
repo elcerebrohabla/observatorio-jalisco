@@ -68,7 +68,7 @@ const html = page({
   base: "../../",
   active: "cargos",
   title: "¿Qué hace cada cargo? · Observatorio electoral",
-  description: "Qué decide cada cargo que se vota el 6 de junio de 2027 (diputación federal, diputación local, gubernatura y ayuntamiento), cuántos son, cuánto duran, si se reeligen y cuánto ganan, con la ley a la vista.",
+  description: "Qué decide cada cargo que se vota el 6 de junio de 2027 (diputación federal, diputación local, gubernatura y ayuntamiento), cuántos son, cuánto duran, si se reeligen y, donde hay cifra oficial, cuánto ganan, con la ley a la vista.",
   og: { title: "¿Qué hace cada cargo?", description: "Toca un edificio y mira qué decide cada cargo que se vota en 2027, con la ley a la vista." },
   css: ["../../vendor/anatomy/iso.css", "cargos.css"],
   scripts: ["cargos.mjs"],

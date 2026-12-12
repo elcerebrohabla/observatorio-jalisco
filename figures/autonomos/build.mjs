@@ -36,7 +36,7 @@ const PODER = { legislativo: "Legislativo", ejecutivo: "Ejecutivo", judicial: "J
 const figure = k.figureSvg({
   width: WIDTH,
   height: HEIGHT,
-  label: "Maqueta: al fondo, sobre una franja más alta, los tres Poderes. Al centro, cinco edificios, cada uno en su propio terreno: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General. Al frente, cuatro terrenos vacíos con letrero: el INAI, la COFECE, el IFT y el CONEVAL, que se extinguieron en 2024.",
+  label: "Maqueta: al fondo, sobre una franja más alta, los tres Poderes. Al centro, cinco edificios, cada uno en su propio terreno: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General. Al frente, cuatro terrenos vacíos con letrero: el INAI, la COFECE, el IFT y el CONEVAL, que extinguió la reforma de diciembre de 2024.",
   body: [scene(A)],
 });
 
@@ -61,8 +61,8 @@ const html = page({
   base: "../../",
   active: "autonomos",
   title: "¿Qué son los órganos autónomos? · Observatorio electoral",
-  description: "El INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General: qué hace cada órgano autónomo, quién lo integra y quién lo nombra, y qué pasó con los que se extinguieron en 2024. Con la Constitución en la mano.",
-  og: { title: "¿Qué son los órganos autónomos?", description: "Los cinco que no dependen de ningún Poder, quién los nombra y qué pasó con los que se extinguieron en 2024." },
+  description: "El INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General: qué hace cada órgano autónomo, quién lo integra y quién lo nombra, y qué pasó con los que extinguió la reforma de diciembre de 2024. Con la Constitución en la mano.",
+  og: { title: "¿Qué son los órganos autónomos?", description: "Los cinco que no dependen de ningún Poder, quién los nombra y qué pasó con los que extinguió la reforma de diciembre de 2024." },
   css: ["../../vendor/anatomy/iso.css", "autonomos.css"],
   scripts: ["autonomos.mjs"],
   body: `<main class="page autonomos">
@@ -109,7 +109,7 @@ const html = page({
     </div>
     <div>
       <h2>Qué no cubre</h2>
-      <p>Cuántas personas integran cada órgano, cuánto duran y cómo funcionan por dentro lo fijan sus leyes; aquí va lo que manda la Constitución. Los estados tienen además sus propios órganos autónomos, como sus institutos electorales y sus comisiones de derechos humanos.</p>
+      <p>Aquí va lo que manda la Constitución. Lo que ella no fija, como cuántas personas conducen el Banco de México o cómo funciona cada órgano por dentro, lo fijan sus leyes. Los estados tienen además sus propios órganos autónomos, como sus institutos electorales y sus comisiones de derechos humanos.</p>
     </div>
   </aside>
 </main>`,

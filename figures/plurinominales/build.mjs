@@ -105,7 +105,7 @@ const html = page({
       <li><strong>Lo que se le descuenta a un partido topado se reparte entre los demás</strong> con un nuevo cociente, calculado sin los votos del partido topado. <span class="cite">CPEUM art. 54 fr. VI; LGIPE art. 17.2 y 18.1</span></li>
       <li><strong>Al final, las curules de cada partido se reparten entre las cinco circunscripciones</strong> (40 en cada una) y se asignan en el orden de sus listas. La figura no muestra este último paso: no cambia cuántas recibe cada partido. <span class="cite">LGIPE art. 18.2, 19 y 20</span></li>
     </ol>
-    <p class="note">En la realidad, los triunfos de distrito de una coalición se cuentan para el partido que registró a cada candidatura según su convenio. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
+    <p class="note">En la realidad, los triunfos de distrito de una coalición se cuentan para el partido que registró a cada candidatura según su convenio; en 2021 y 2024, para revisar los topes, el INE los contó según la afiliación de cada candidatura. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
   </section>
 
   <aside class="colophon" aria-label="Fuente y método">

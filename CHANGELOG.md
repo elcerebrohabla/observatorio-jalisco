@@ -33,6 +33,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - El menú se abre con un botón en todas las pantallas y muestra las piezas en cuatro grupos; la portada usa los mismos grupos (D-071).
 - Portada: las figuritas del hemiciclo parpadean, miran hacia el cursor y explican su tipo al tocarlas; un interruptor saca y regresa caminando a las plurinominales (D-072).
 - Portada: «Del voto a la Cámara», en cuatro pasos: una fila vota en la casilla, se cuentan los votos y llegan a la Cámara las figuritas de distrito y las plurinominales; reemplaza el interruptor «Solo distritos» (D-073).
+- Verificación completa: se cotejó cada afirmación del sitio contra su fuente vigente y se corrigieron siete errores de hecho en textos y unas sesenta citas y precisiones; el detalle está en `docs/audits/2026-12-verificacion.md` (D-074).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

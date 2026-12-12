@@ -73,7 +73,7 @@ function drawParticipacion() {
   const ok = cuenta(p);
   const v = $('[data-veredicto="participacion"]');
   v.textContent = ok
-    ? "Cuenta: la consulta obliga a los poderes federales y la revocación es válida."
+    ? "Cuenta: la consulta obliga al Ejecutivo y al Legislativo federales, y la revocación es válida."
     : `No cuenta: hace falta que vote al menos el ${pct(RULES.participation)} de la lista.`;
   v.classList.toggle("is-ok", ok);
 }

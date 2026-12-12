@@ -52,7 +52,7 @@
     },
     "IMPEPAC-COA": {
       "name": "IMPEPAC, informe de la elección de autoridades municipales de Coatetelco, periodo 2025-2027",
-      "version": "diciembre de 2024",
+      "version": "informe del 30 de mayo de 2024 (publicado en el portal en diciembre de 2024)",
       "url": "https://impepac.mx/wp-content/uploads/2024/12/02%20INFORME%20COATETELCO%20ELECCI%C3%93N%20DE%20AUTORIDADES%20FINAL.pdf",
       "sha256": "439a06e7e7d8229dc90858637ec1f6599f1703cabf359bbad797fe15bface430"
     }
@@ -683,6 +683,22 @@
           "clave_ieepco": "570",
           "nombre": "ZIMATLAN DE ALVAREZ"
         }
+      ],
+      "homonimos": [
+        {
+          "nombre": "SAN PEDRO MIXTEPEC",
+          "text": "En Oaxaca hay dos municipios que se llaman San Pedro Mixtepec. El del distrito de Puerto Escondido (clave 316) elige ayuntamiento por partidos y tendrá esa boleta; el otro (clave 317) lo elige por sistemas normativos y no la tendrá. Pregunta al IEEPCO cuál es el tuyo.",
+          "cite": [
+            [
+              "IEEPCO-PP",
+              "municipio 316, distrito 23 Puerto Escondido"
+            ],
+            [
+              "IEEPCO-SNI",
+              "municipio 317"
+            ]
+          ]
+        }
       ]
     },
     "Chiapas": {
@@ -717,7 +733,7 @@
           "cite": [
             [
               "IEM-CG-13-2026",
-              "nota 1"
+              "nota 1, que se refiere al proceso 2023-2024"
             ]
           ]
         }
@@ -737,11 +753,11 @@
         },
         {
           "nombre": "Ñuu Savi",
-          "text": "Elige a su ayuntamiento por su sistema normativo propio desde el acuerdo 108/SE/04-11-2023 del IEPC Guerrero.",
+          "text": "Elige a su ayuntamiento por su sistema normativo propio desde 2024, por la sentencia SCM-JDC-348/2023 de la Sala Regional Ciudad de México del Tribunal Electoral, que revocó el acuerdo 108/SE/04-11-2023 del IEPC Guerrero.",
           "cite": [
             [
               "IEPC-GRO",
-              "capítulo sobre Ñuu Savi"
+              "capítulo III, apartado 3.2"
             ]
           ]
         }

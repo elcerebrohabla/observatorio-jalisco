@@ -39,6 +39,9 @@ test("partidos que no van juntos anulan el voto (art. 288, párr. 2, b)", () => 
 test("candidatura no registrada se cuenta aparte; con marca, la ley no lo detalla", () => {
   assert.deepEqual(judge([], b, true), { outcome: "writein" });
   assert.deepEqual(judge(["A"], b, true), { outcome: "mixed" });
+  assert.deepEqual(judge(["B", "C"], b, true), { outcome: "mixed" });
+  // Dos partidos que no van juntos anulan el voto aunque además se escriba un nombre.
+  assert.deepEqual(judge(["A", "D"], b, true), { outcome: "multi" });
 });
 
 test("cada desenlace posible tiene texto y cita", () => {

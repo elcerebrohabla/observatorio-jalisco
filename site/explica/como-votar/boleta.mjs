@@ -11,6 +11,11 @@
 export function judge(marks, boleta, writeIn = false) {
   const known = new Set(boleta.parties.map((p) => p.id));
   const set = [...new Set(marks)].filter((m) => known.has(m));
+  // Dos o más cuadros de partidos que no van juntos anulan el voto, se escriba o no un
+  // nombre (art. 288, párr. 2, inciso b)). «mixed» queda para lo que la ley no menciona:
+  // una marca válida más un nombre escrito.
+  const coalition = boleta.coalitions.find((co) => set.every((m) => co.members.includes(m)));
+  if (set.length > 1 && !coalition) return { outcome: "multi" };
   if (writeIn) return set.length ? { outcome: "mixed" } : { outcome: "writein" };
   if (set.length === 0) return { outcome: "empty" };
   if (set.length === 1) {

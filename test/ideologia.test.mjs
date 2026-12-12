@@ -67,7 +67,9 @@ test("el resultado compartido solo lleva la posición redondeada y se lee de vue
 test("Chapel Hill trae los tres ejes para los seis partidos que midió", () => {
   for (const [id, c] of Object.entries(C.parties)) {
     for (const v of ["lrecon", "galtan", "inst"]) assert.ok(typeof c[v] === "number" && c[v] >= 0 && c[v] <= 10, `${id} ${v}`);
-    assert.equal(c.inst, Math.round(((c.hor_accountability + c.people_vs_elite) / 2) * 100) / 100);
+    // El promedio se calcula desde el archivo de Chapel Hill, sin redondear antes; por eso
+    // puede diferir en una centésima del promedio de los dos valores ya redondeados (PRI: 2.32).
+    assert.ok(Math.abs(c.inst - (c.hor_accountability + c.people_vs_elite) / 2) <= 0.0101, `${id} inst`);
   }
 });
 

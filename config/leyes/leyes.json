@@ -97,6 +97,10 @@
           "cite": [
             [
               "CPEUM",
+              "art. 71, párrafo segundo"
+            ],
+            [
+              "CPEUM",
               "art. 72, apartado I"
             ],
             [
@@ -130,7 +134,7 @@
         {
           "stop": "dof",
           "title": "Se publica en el Diario Oficial",
-          "text": "Al publicarse en el Diario Oficial de la Federación, la ley ya puede aplicarse. Si el Ejecutivo no la publica a tiempo, la manda publicar la presidencia de la cámara de origen.",
+          "text": "La ley se publica en el Diario Oficial de la Federación. Si el Ejecutivo no la publica a tiempo, la manda publicar la presidencia de la cámara de origen.",
           "cite": [
             [
               "CPEUM",
@@ -307,11 +311,11 @@
         {
           "stop": "dof",
           "title": "Se publica en el Diario Oficial",
-          "text": "Si el Ejecutivo no la publica en el plazo, la manda publicar la presidencia de la cámara de origen.",
+          "text": "La ley confirmada vuelve al Ejecutivo para su promulgación y se publica en el Diario Oficial de la Federación.",
           "cite": [
             [
               "CPEUM",
-              "art. 72, apartado B"
+              "art. 72, apartado C"
             ]
           ]
         }
@@ -406,6 +410,15 @@
         [
           "CPEUM",
           "art. 72, apartado G"
+        ]
+      ]
+    },
+    {
+      "text": "Hay una ley que no pasa por el Ejecutivo: la que regula al propio Congreso no puede ser vetada ni necesita su promulgación.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 70"
         ]
       ]
     }

@@ -21,7 +21,7 @@
       "national": {
         "cuantos": [{ "text": "500 en todo el país: 300 de distrito y 200 plurinominales.", "cite": [["CPEUM", "art. 52"]] }],
         "dura": [{ "text": "3 años. La Cámara se renueva completa.", "cite": [["CPEUM", "art. 51"]] }],
-        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, hasta cuatro periodos seguidos y postulada por el mismo partido o coalición, salvo renuncia antes de la mitad del periodo. Desde las elecciones de 2030 ya no habrá reelección inmediata.", "cite": [["DOF-2014", "art. 59"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 59"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, hasta cuatro periodos seguidos y postulada por el mismo partido o coalición, salvo que haya renunciado a su militancia o la haya perdido antes de la mitad del periodo. Desde las elecciones de 2030 ya no habrá reelección inmediata.", "cite": [["DOF-2014", "art. 59"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 59"]] }],
         "decide": [
           { "text": "Con el Senado, hace y cambia las leyes federales, como las de los impuestos federales.", "cite": [["CPEUM", "arts. 50, 72 y 73 fr. VII"]] },
           { "text": "Aprueba cada año el Presupuesto de Egresos de la Federación: en qué se gasta el dinero federal. Esto lo decide sola, sin el Senado.", "cite": [["CPEUM", "art. 74 fr. IV"]] },
@@ -48,9 +48,9 @@
       "whereCite": [["INE-2027", "cargos por entidad"]],
       "national": {
         "cuantos": [{ "text": "Cada estado tiene su propio congreso. El número depende de la población: no menos de 7, 9 u 11 según cuántos habitantes tenga el estado. Se eligen por distrito y por representación proporcional.", "cite": [["CPEUM", "art. 116 fr. II"]] }],
-        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, hasta cuatro periodos seguidos. Desde las elecciones de 2030 se prohíbe la reelección inmediata.", "cite": [["DOF-2014", "art. 116 fr. II"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 116 fr. II"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir: la Constitución federal permitía hasta cuatro periodos seguidos, por el mismo partido o coalición, y cada estado fija su límite dentro de ese tope. Desde las elecciones de 2030 se prohíbe la reelección inmediata.", "cite": [["DOF-2014", "art. 116 fr. II"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 116 fr. II"]] }],
         "decide": [
-          { "text": "Hace las leyes de su estado y aprueba cada año el presupuesto estatal.", "cite": [["CPEUM", "art. 116 fr. II"]] },
+          { "text": "Hace las leyes de su estado y aprueba cada año el presupuesto estatal.", "cite": [["CPEUM", "arts. 116 párr. primero y fr. II, y 124"]] },
           { "text": "Aprueba las leyes de ingresos de los municipios y revisa y fiscaliza sus cuentas.", "cite": [["CPEUM", "art. 115 fr. IV"]] },
           { "text": "Revisa la cuenta pública del estado con su entidad de fiscalización.", "cite": [["CPEUM", "art. 116 fr. II"]] }
         ],
@@ -97,8 +97,8 @@
       "where": "Se vota en 29 estados. En la Ciudad de México se eligen alcaldías y concejales; en Durango y Veracruz no toca elegir ayuntamientos en 2027.",
       "whereCite": [["INE-2027", "cargos por entidad"], ["CPEUM", "art. 122"]],
       "national": {
-        "cuantos": [{ "text": "Cada municipio lo gobierna un ayuntamiento: una presidencia municipal, una sindicatura y hasta quince regidurías. El tope de quince aplica desde el periodo que sigue a la reforma de abril de 2026; los que tenían menos se quedan igual.", "cite": [["CPEUM", "art. 115 fr. I"], ["DOF-2026", "transitorio sexto"]] }],
-        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir, por un periodo más. Desde las elecciones de 2030 se prohíbe la reelección consecutiva.", "cite": [["DOF-2014", "art. 115 fr. I"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 115 fr. I"]] }],
+        "cuantos": [{ "text": "Cada municipio lo gobierna un ayuntamiento: una presidencia municipal, una sindicatura y hasta quince regidurías. El tope de quince aplica desde el periodo que sigue a la reforma de abril de 2026; los que tenían menos se quedan igual. Para 2027, el INE reporta más de una sindicatura por municipio en Campeche, Coahuila, Querétaro y San Luis Potosí.", "cite": [["CPEUM", "art. 115 fr. I"], ["DOF-2026", "transitorio sexto"], ["INE-2027", "cargos por entidad"]] }],
+        "reeleccion": [{ "text": "En 2027 todavía se puede reelegir para el mismo cargo, por un periodo más, si el periodo del ayuntamiento no pasa de tres años y por el mismo partido o coalición. Desde las elecciones de 2030 se prohíbe la reelección consecutiva.", "cite": [["DOF-2014", "art. 115 fr. I"], ["DOF-2025", "transitorio tercero"], ["CPEUM", "art. 115 fr. I"]] }],
         "decide": [
           { "text": "Da los servicios públicos: agua potable y drenaje, alumbrado, basura, mercados, panteones, rastro, calles, parques y jardines, y seguridad pública con policía preventiva y tránsito.", "cite": [["CPEUM", "art. 115 fr. III"]] },
           { "text": "Aprueba el bando de policía y gobierno y los reglamentos del municipio.", "cite": [["CPEUM", "art. 115 fr. II"]] },

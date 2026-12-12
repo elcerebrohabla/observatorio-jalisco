@@ -1,5 +1,5 @@
 {
-  "description": "Etapas del proceso electoral 2026-2027 con su fecha oficial y su fundamento. Dos capas: federal (diputaciones federales, todo el país) y Jalisco (diputaciones locales y ayuntamientos). Cada estado tiene su propio calendario local; las fechas de Jalisco no valen para otros estados. Las fechas se copian de los calendarios oficiales; ninguna se calcula.",
+  "description": "Etapas del proceso electoral 2026-2027 con su fecha oficial y su fundamento. Dos capas: federal (diputaciones federales, todo el país) y Jalisco (diputaciones locales y ayuntamientos). Cada estado tiene su propio calendario local; las fechas de Jalisco no valen para otros estados. Las fechas se copian de los calendarios oficiales; solo el periodo de reflexión se cuenta con la ley (LGIPE art. 251): los tres días anteriores a la jornada.",
   "consulted": "2026-12-07",
   "range": { "start": "2026-09-01", "end": "2027-11-15" },
   "sources": {
@@ -18,7 +18,7 @@
     },
     {
       "id": "precampanas", "name": "Precampañas", "station": "poste",
-      "what": "Cada partido elige internamente a quién va a postular. Solo pueden dirigirse a su militancia, no pedir el voto a toda la ciudadanía.",
+      "what": "Cada partido elige internamente a quién va a postular. Quienes aspiran buscan apoyo para ser postulados; todavía no es la campaña.",
       "federal": { "start": "2027-01-04", "end": "2027-02-12", "label": "Del 4 de enero al 12 de febrero de 2027", "text": "Precampañas de los partidos para diputaciones federales; no pueden durar más de 40 días.", "cite": [["TEPJF", "LGIPE art. 226 num. 2 inc. b); INE/CG478/2026 e INE/CG479/2026"], ["INE-CG478", "periodo de precampaña"]] },
       "jalisco": { "start": "2026-12-13", "end": "2027-01-21", "label": "Del 13 de diciembre de 2026 al 21 de enero de 2027", "text": "Precampañas para diputaciones locales y ayuntamientos.", "cite": [["IEPC", "actividades 35 y 45; CEEJ art. 229 párr. 2 fr. II"]] }
     },
@@ -37,7 +37,7 @@
     {
       "id": "reflexion", "name": "Periodo de reflexión", "station": "poste",
       "what": "Los tres días antes de la elección no hay actos de campaña ni propaganda: es para pensar el voto.",
-      "federal": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "Las campañas terminan el 2 de junio, tres días antes de la jornada.", "cite": [["TEPJF", "LGIPE art. 251 num. 3 y 4"]] },
+      "federal": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "Las campañas terminan el 2 de junio. En los tres días anteriores a la jornada (3, 4 y 5 de junio) no se permiten actos de campaña ni propaganda.", "cite": [["TEPJF", "campañas: del 4 de abril al 2 de junio de 2027; LGIPE art. 251 num. 3 y 4"]] },
       "jalisco": { "start": "2027-06-03", "end": "2027-06-05", "label": "Del 3 al 5 de junio de 2027", "text": "No se permiten reuniones, actos públicos de campaña, propaganda ni proselitismo.", "cite": [["IEPC", "actividad 82; CEEJ art. 264 párr. 4"]] }
     },
     {
