@@ -266,6 +266,43 @@ p { margin: 0 0 var(--s-4); }
 .piece .when { display: inline-block; margin-top: var(--s-3); font-size: 0.9rem; color: var(--ink-3); }
 @keyframes brinco { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
 
+/* Glosario enlazado (D-077): la primera aparición de cada término lleva a su definición. */
+a.glosa { color: inherit; text-decoration: underline dotted; text-decoration-thickness: 1.5px; text-underline-offset: 3px; text-decoration-color: var(--pr-ink); }
+a.glosa:hover { text-decoration-style: solid; }
+
+/* «En 30 segundos» y «Comprueba lo que aprendiste» (D-077). */
+.resumen { margin-top: var(--s-4); max-width: 760px; padding: var(--s-4) var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--f-vote) 14%, var(--surface)); }
+.resumen h2 { margin: 0 0 var(--s-2); font: 850 1rem/1.2 var(--f-display); color: var(--ink-2); }
+.resumen ul { margin: 0; padding-left: 1.1em; display: grid; gap: var(--s-2); }
+.resumen li { font-size: 1.02rem; }
+.resumen li::marker { color: var(--f-pr); }
+
+.repaso { margin-top: var(--s-7); max-width: 760px; }
+.repaso h2 { font-size: clamp(1.3rem, 1.1rem + 1vw, 1.8rem); margin: 0 0 var(--s-3); }
+.repaso ol { list-style: none; margin: 0; padding: 0; display: grid; gap: var(--s-4); counter-reset: q; }
+.pregunta { padding: var(--s-4) var(--s-5); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); counter-increment: q; }
+.pregunta .q { margin: 0 0 var(--s-3); font: 800 1.05rem/1.35 var(--f-display); }
+.pregunta .q::before { content: counter(q) ". "; color: var(--pr-ink); }
+.opciones { display: grid; gap: 8px; }
+.opciones button {
+  text-align: left; min-height: 44px; padding: 10px 14px; border-radius: 14px; cursor: pointer;
+  font: 700 0.98rem/1.3 var(--f-text); color: var(--ink); background: var(--ground); border: 2px solid transparent;
+}
+.opciones button:hover:not(:disabled) { border-color: var(--f-district); }
+.opciones button:disabled { cursor: default; }
+.opciones button.is-ok { border-color: var(--f-vote); background: color-mix(in srgb, var(--f-vote) 22%, var(--surface)); }
+.opciones button.is-no { border-color: var(--f-pr); background: color-mix(in srgb, var(--f-pr) 18%, var(--surface)); }
+.porque { margin-top: var(--s-3); }
+.porque > summary { cursor: pointer; font: 800 0.9rem/1.2 var(--f-display); color: var(--ink-2); }
+.porque p { margin: var(--s-2) 0 0; }
+.repaso.is-js .porque > summary { display: none; }
+.repaso.is-js .porque:not([open]) { display: none; }
+.veredicto { margin: 0 !important; font: 850 1rem/1.2 var(--f-display); }
+.veredicto.is-ok { color: var(--ink); }
+.veredicto.is-no { color: var(--pr-ink); }
+.repaso-cuenta { margin: var(--s-3) 0 0; font: 850 1.05rem/1.3 var(--f-display); }
+.repaso-cuenta:empty { display: none; }
+
 /* Estructura común de cada pieza (D-077): «Lo básico» después de la figura; el cierre con
    «Sigue con»; las fuentes plegadas al final. */
 .basico { margin-top: var(--s-7); max-width: 960px; }

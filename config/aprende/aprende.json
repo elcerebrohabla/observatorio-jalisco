@@ -1,0 +1,160 @@
+{
+  "consulted": "2026-12-11",
+  "note": "«En 30 segundos» y «Comprueba lo que aprendiste» de cada pieza (D-077). Cada frase y cada respuesta resume un texto ya verificado de su pieza, con el artículo de su fuente; no se agregan reglas que las piezas no tengan.",
+  "sources": {
+    "CPEUM": { "name": "Constitución Política de los Estados Unidos Mexicanos", "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026" },
+    "LGIPE": { "name": "Ley General de Instituciones y Procedimientos Electorales", "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026" },
+    "LGMDE": { "name": "Ley General en Materia de Delitos Electorales", "version": "texto vigente, última reforma publicada en el DOF el 20 de mayo de 2021" },
+    "TEPJF": { "name": "Tribunal Electoral del Poder Judicial de la Federación, Calendario Electoral Federal 2026-2027", "version": "PDF con fecha de creación 3 de septiembre de 2026" },
+    "INE-2027": { "name": "INE, Proceso Electoral Concurrente 2026-2027: cargos por entidad", "version": "página consultada el 11 de diciembre de 2026" },
+    "DOF-2025": { "name": "Decreto de reforma constitucional en materia de no reelección y nepotismo electoral", "version": "DOF del 1 de abril de 2025 (sus transitorios están en el texto de la CPEUM)" },
+    "DOF-2026-06": { "name": "Decreto de reforma constitucional en materia del Poder Judicial", "version": "DOF del 2 de junio de 2026 (sus transitorios están en el texto de la CPEUM)" },
+    "DOF-2024-12": { "name": "Decreto de reforma constitucional en materia de simplificación orgánica", "version": "DOF del 20 de diciembre de 2024 (su artículo único y sus transitorios están en el texto de la CPEUM)" }
+  },
+  "pieces": {
+    "donde-vivo": {
+      "resumen": [
+        { "text": "El 6 de junio de 2027 todas las personas votan por una diputación federal.", "cite": [["CPEUM", "arts. 51 y 52"], ["LGIPE", "art. 22 párr. 1 inciso a)"]] },
+        { "text": "Según tu estado, también eliges congreso local, ayuntamiento o alcaldía, y en 17 estados la gubernatura.", "cite": [["INE-2027", "cargos por entidad"]] },
+        { "text": "En algunos municipios el ayuntamiento se elige con las reglas propias de sus comunidades (sistemas normativos propios).", "cite": [["CPEUM", "art. 2, apartado A, fr. III"]] }
+      ],
+      "repaso": [
+        { "q": "¿Todas las personas votan por una diputación federal el 6 de junio de 2027?", "options": ["Sí, en todo el país", "Solo en algunos estados", "No, en 2027 solo hay elecciones locales"], "answer": 0, "why": "Se renueva completa la Cámara de Diputados: 300 lugares de distrito y 200 plurinominales.", "cite": [["CPEUM", "arts. 51 y 52"]] },
+        { "q": "¿En cuántos estados se elige gubernatura en 2027?", "options": ["En los 32", "En 17", "En ninguno"], "answer": 1, "why": "Según el INE, 17 estados eligen gubernatura en 2027; las 32 entidades tienen alguna elección local.", "cite": [["INE-2027", "cargos por entidad"]] }
+      ]
+    },
+    "calendario": {
+      "resumen": [
+        { "text": "Las campañas para diputaciones federales van del 4 de abril al 2 de junio de 2027.", "cite": [["TEPJF", "campañas; LGIPE art. 251 num. 2, 3 y 4"]] },
+        { "text": "Del 3 al 5 de junio es la veda: tres días sin actos de campaña ni propaganda.", "cite": [["LGIPE", "art. 251 párrs. 3 y 4"]] },
+        { "text": "Se vota el domingo 6 de junio, y el conteo oficial en cada distrito empieza el miércoles 9.", "cite": [["LGIPE", "art. 22 párr. 1 inciso a); art. 309 párr. 1"]] }
+      ],
+      "repaso": [
+        { "q": "¿Qué pasa del 3 al 5 de junio de 2027?", "options": ["Se vota por adelantado", "Es la veda: no hay campaña ni propaganda", "Se cuentan los votos"], "answer": 1, "why": "El día de la elección y los tres días anteriores no se permiten reuniones, actos de campaña ni propaganda.", "cite": [["LGIPE", "art. 251 párrs. 3 y 4"]] },
+        { "q": "¿Cuándo empieza el conteo oficial en cada distrito?", "options": ["La misma noche del domingo", "El miércoles siguiente, 9 de junio", "El 1 de septiembre"], "answer": 1, "why": "El cómputo distrital empieza el miércoles siguiente a la jornada. Lo que se publica la noche del domingo es preliminar.", "cite": [["LGIPE", "arts. 305 párr. 1 y 309 párr. 1"]] }
+      ]
+    },
+    "como-votar": {
+      "resumen": [
+        { "text": "Llevas tu credencial para votar. La casilla recibe votos de las 8:00 a las 18:00.", "cite": [["LGIPE", "art. 9 párr. 1; art. 273 párr. 6; art. 285"]] },
+        { "text": "Si a las 18:00 ya estás en la fila, votas.", "cite": [["LGIPE", "art. 285"]] },
+        { "text": "Tu voto vale si marcas un solo partido, o varios que van juntos en coalición. Marcar partidos que no van juntos lo anula.", "cite": [["LGIPE", "art. 288 párrs. 2 y 3; art. 291"]] }
+      ],
+      "repaso": [
+        { "q": "Marcas dos partidos que van en la misma coalición. ¿Qué pasa con tu voto?", "options": ["Es nulo", "Vale para la candidatura de la coalición", "Vale solo para el primero que marcaste"], "answer": 1, "why": "Cuenta para la candidatura común de la coalición, y en el acta se anota por separado.", "cite": [["LGIPE", "art. 288 párr. 3; art. 290 párr. 2"]] },
+        { "q": "Llegas a las 18:05 y ya no hay nadie formado. ¿Puedes votar?", "options": ["Sí, la casilla abre hasta las 20:00", "No: después de las 18:00 solo votan quienes ya estaban formados", "Sí, si muestras tu credencial"], "answer": 1, "why": "La votación cierra a las 18:00 y sigue abierta solo para quienes estaban formados a esa hora.", "cite": [["LGIPE", "art. 285"]] },
+        { "q": "¿Quién atiende la casilla?", "options": ["Personal del gobierno", "Ciudadanas y ciudadanos de la sección, elegidos por sorteo", "Representantes de los partidos"], "answer": 1, "why": "La mesa directiva la forman personas de la sección, sorteadas y capacitadas. Los partidos solo vigilan.", "cite": [["LGIPE", "art. 81 párr. 1; art. 254 párr. 1"]] }
+      ]
+    },
+    "conteo": {
+      "resumen": [
+        { "text": "Al cerrar la casilla, las mismas personas que la atendieron cuentan los votos ahí mismo y llenan un acta por elección.", "cite": [["LGIPE", "arts. 288 párr. 1, 290 párr. 1 y 293"]] },
+        { "text": "Esa noche, el PREP publica lo que dicen las actas: es preliminar y solo informa.", "cite": [["LGIPE", "arts. 219 párr. 1 y 305 párr. 1"]] },
+        { "text": "El resultado que vale es el cómputo distrital, que empieza el miércoles siguiente.", "cite": [["LGIPE", "art. 309 párr. 1"]] }
+      ],
+      "repaso": [
+        { "q": "¿Cuál es el resultado que vale en un distrito?", "options": ["El PREP", "El conteo rápido", "El cómputo distrital"], "answer": 2, "why": "El PREP es preliminar y solo informa; el cómputo distrital suma las actas y vuelve a contar donde la ley lo pide.", "cite": [["LGIPE", "arts. 305 párr. 1 y 309 párr. 1"]] },
+        { "q": "¿Quién cuenta los votos en la casilla?", "options": ["Personal del INE en sus oficinas", "La mesa directiva de casilla, ahí mismo", "Los partidos"], "answer": 1, "why": "Al cerrar, la misma mesa cuenta los votos en la casilla, frente a los representantes de los partidos.", "cite": [["LGIPE", "art. 288 párr. 1; art. 290 párr. 1"]] }
+      ]
+    },
+    "no-se-vale": {
+      "resumen": [
+        { "text": "Comprar o condicionar tu voto, pedir una foto de tu boleta o recoger credenciales son delitos.", "cite": [["LGMDE", "art. 7 frs. V, VI, VII y VIII"]] },
+        { "text": "Otras reglas, como la de no hacer propaganda de gobierno en campaña, son faltas: se presenta una queja ante el INE o el instituto electoral de tu estado.", "cite": [["LGIPE", "arts. 449 párr. 1 inciso c) y 465 párr. 1"]] },
+        { "text": "El Ministerio Público investiga los delitos electorales aunque nadie los denuncie.", "cite": [["LGMDE", "art. 4"]] }
+      ],
+      "repaso": [
+        { "q": "Alguien te pide una foto de tu boleta marcada. ¿Qué es?", "options": ["Se vale, si tú quieres", "Un delito", "Una falta administrativa"], "answer": 1, "why": "Pedir una prueba de por quién votaste viola el secreto del voto y es delito.", "cite": [["LGMDE", "art. 7 fr. VIII"]] },
+        { "q": "En plena campaña, un gobierno estatal transmite anuncios de sus obras. ¿Qué es?", "options": ["Se vale", "Una falta: la propaganda de gobierno se suspende en campaña", "Un delito"], "answer": 1, "why": "Durante las campañas se suspende la propaganda de los gobiernos, salvo la de autoridades electorales, educación, salud y protección civil.", "cite": [["CPEUM", "art. 41 fr. III, apartado C"], ["LGIPE", "art. 449 párr. 1 inciso c)"]] }
+      ]
+    },
+    "plurinominales": {
+      "resumen": [
+        { "text": "La Cámara de Diputados tiene 500 lugares (curules): 300 se ganan en distritos y 200 se reparten según los votos de cada partido.", "cite": [["CPEUM", "art. 52"]] },
+        { "text": "Para entrar al reparto de esos 200, un partido necesita al menos el 3 % de la votación válida emitida.", "cite": [["CPEUM", "art. 54 fr. II"]] },
+        { "text": "Nadie puede tener más de 300 lugares, ni un porcentaje de la Cámara 8 puntos mayor que su porcentaje de votos, salvo que lo logre solo con distritos.", "cite": [["CPEUM", "art. 54 frs. IV y V"]] }
+      ],
+      "repaso": [
+        { "q": "¿Cuántos lugares de la Cámara se reparten según los votos de cada partido?", "options": ["100", "200", "300"], "answer": 1, "why": "300 se ganan en distritos y 200 se reparten por listas, según los votos.", "cite": [["CPEUM", "art. 52"]] },
+        { "q": "Un partido tiene el 40 % de la votación nacional emitida. ¿Hasta qué porcentaje de la Cámara puede llegar con plurinominales?", "options": ["40 %", "48 %", "60 %"], "answer": 1, "why": "Hasta 8 puntos más que su porcentaje de votos. Solo puede pasar de ahí con distritos ganados.", "cite": [["CPEUM", "art. 54 fr. V"]] }
+      ]
+    },
+    "cargos": {
+      "resumen": [
+        { "text": "Una diputación federal hace leyes con el Senado y, sin él, aprueba cada año el presupuesto federal.", "cite": [["CPEUM", "arts. 50, 72 y 74 fr. IV"]] },
+        { "text": "El ayuntamiento da los servicios de tu municipio: agua, alumbrado, basura, calles y policía preventiva.", "cite": [["CPEUM", "art. 115 fr. III"]] },
+        { "text": "En 2027 todavía hay reelección; desde las elecciones de 2030 ya no habrá reelección inmediata.", "cite": [["CPEUM", "art. 59"], ["DOF-2025", "transitorio tercero"]] }
+      ],
+      "repaso": [
+        { "q": "¿Quién se encarga del alumbrado de tu calle?", "options": ["La diputación federal", "El ayuntamiento", "El congreso del estado"], "answer": 1, "why": "Agua, alumbrado, basura, calles y policía preventiva son servicios del municipio.", "cite": [["CPEUM", "art. 115 fr. III"]] },
+        { "q": "¿Quién aprueba el Presupuesto de Egresos de la Federación?", "options": ["La Cámara de Diputados", "El Senado", "La Presidencia"], "answer": 0, "why": "La Presidencia lo propone y la Cámara de Diputados lo aprueba sola, cada año.", "cite": [["CPEUM", "art. 74 fr. IV"]] }
+      ]
+    },
+    "dinero": {
+      "resumen": [
+        { "text": "Los partidos nacionales reciben dinero público con una fórmula de la Constitución, y el dinero público debe pesar más que el privado.", "cite": [["CPEUM", "art. 41 fr. II, párr. primero"]] },
+        { "text": "Cada año, el 30 % se reparte en partes iguales y el 70 % según los votos de la elección de diputaciones anterior.", "cite": [["CPEUM", "art. 41 fr. II, inciso a)"]] },
+        { "text": "En un año como 2027, para campañas cada partido recibe el 30 % de lo que le toca por actividades ordinarias.", "cite": [["CPEUM", "art. 41 fr. II, inciso b)"]] }
+      ],
+      "repaso": [
+        { "q": "¿Cómo se reparte el dinero público ordinario entre los partidos?", "options": ["Todo según sus votos", "30 % igual para todos y 70 % según sus votos", "Todo en partes iguales"], "answer": 1, "why": "La parte igual hace que un partido chico reciba más dinero, en proporción, que los votos que tuvo.", "cite": [["CPEUM", "art. 41 fr. II, inciso a)"]] },
+        { "q": "¿Qué puede pasar si una campaña rebasa su tope de gastos en 5 % o más?", "options": ["Nada, solo una multa", "La elección se puede anular, si la violación es grave, dolosa y determinante", "Se repite la campaña"], "answer": 1, "why": "Es una de las causas de nulidad que fija la Constitución, junto con comprar tiempo en radio o televisión o usar dinero ilícito.", "cite": [["CPEUM", "art. 41 fr. VI, párrs. tercero y cuarto"]] }
+      ]
+    },
+    "participar": {
+      "resumen": [
+        { "text": "Si sales sorteado, ser funcionaria o funcionario de casilla es una obligación: recibes y cuentas los votos de tu sección.", "cite": [["CPEUM", "art. 36 fr. V"], ["LGIPE", "art. 8 párr. 1; art. 81 párr. 1"]] },
+        { "text": "Si cumples los requisitos, puedes pedir tu acreditación como observadora u observador electoral hasta el 30 de abril del año de la elección.", "cite": [["LGIPE", "art. 217 párr. 1 incisos c) y d)"]] },
+        { "text": "La ciudadanía puede proponer una ley con las firmas del 0.13 % de la lista nominal, y pedir una consulta popular con el 2 %.", "cite": [["CPEUM", "art. 71 fr. IV; art. 35 fr. VIII"]] }
+      ],
+      "repaso": [
+        { "q": "¿Cómo llega alguien a ser funcionario de casilla?", "options": ["Se inscribe en el INE", "Sale en un sorteo y toma un curso", "Lo nombra un partido"], "answer": 1, "why": "Nadie se inscribe: hay un primer sorteo, un curso y un segundo sorteo.", "cite": [["LGIPE", "art. 254 párr. 1"]] },
+        { "q": "¿Qué porcentaje de la lista nominal tiene que votar para que una consulta popular obligue al Ejecutivo y al Legislativo federales?", "options": ["10 %", "40 %", "50 %"], "answer": 1, "why": "Con al menos el 40 % de participación, el resultado es obligatorio para ellos y para las autoridades competentes.", "cite": [["CPEUM", "art. 35 fr. VIII, apartado 2o."]] }
+      ]
+    },
+    "poderes": {
+      "resumen": [
+        { "text": "El poder se divide en tres: uno hace las leyes, otro las ejecuta y otro resuelve los conflictos.", "cite": [["CPEUM", "art. 49"]] },
+        { "text": "Y se divide otra vez en niveles: la federación, los estados y los municipios.", "cite": [["CPEUM", "arts. 40, 115 y 116"]] },
+        { "text": "Lo que la Constitución no da a la federación les toca a los estados y a la Ciudad de México.", "cite": [["CPEUM", "art. 124"]] }
+      ],
+      "repaso": [
+        { "q": "¿Quién resuelve un conflicto entre la federación y un estado?", "options": ["El Congreso", "La Suprema Corte", "La Presidencia"], "answer": 1, "why": "Los conflictos entre la federación, los estados y los municipios, y entre poderes, los resuelve la Suprema Corte.", "cite": [["CPEUM", "art. 105 fr. I"]] },
+        { "q": "¿El municipio tiene sus propios tres poderes?", "options": ["Sí, igual que los estados", "No: lo gobierna el ayuntamiento completo", "Solo tiene un poder judicial"], "answer": 1, "why": "El ayuntamiento, con presidencia, sindicatura y regidurías, gobierna el municipio; no hay tribunales municipales.", "cite": [["CPEUM", "art. 115 frs. I y II"]] }
+      ]
+    },
+    "leyes": {
+      "resumen": [
+        { "text": "Pueden proponer leyes la Presidencia, las diputaciones y senadurías, los congresos de los estados y la ciudadanía, con las firmas del 0.13 % de la lista nominal.", "cite": [["CPEUM", "art. 71"]] },
+        { "text": "Un proyecto pasa por las dos cámaras y por el Ejecutivo antes de publicarse en el Diario Oficial.", "cite": [["CPEUM", "art. 72"]] },
+        { "text": "Cambiar la Constitución pide dos terceras partes en el Congreso y la aprobación de la mayoría de los congresos de los estados.", "cite": [["CPEUM", "art. 135"]] }
+      ],
+      "repaso": [
+        { "q": "El Ejecutivo regresa una ley con observaciones. ¿Qué necesitan las cámaras para que siga adelante?", "options": ["Más de la mitad de los votos", "Dos terceras partes en cada cámara", "Una consulta popular"], "answer": 1, "why": "Si cada cámara la confirma con dos terceras partes, el proyecto es ley y vuelve al Ejecutivo para promulgarse.", "cite": [["CPEUM", "art. 72, apartado C"]] },
+        { "q": "¿Cuántos congresos locales deben aprobar una reforma a la Constitución?", "options": ["Todos", "La mayoría: al menos 17 de 32", "Ninguno"], "answer": 1, "why": "Además de dos terceras partes en el Congreso de la Unión, la deben aprobar la mayoría de los congresos de los estados y de la Ciudad de México.", "cite": [["CPEUM", "art. 135"]] }
+      ]
+    },
+    "judicial": {
+      "resumen": [
+        { "text": "El Poder Judicial resuelve conflictos: cuando una autoridad viola derechos, entre poderes y en las elecciones.", "cite": [["CPEUM", "arts. 99, 103 y 105"]] },
+        { "text": "Sus ministras, ministros, magistraturas, juezas y jueces se eligen por voto popular.", "cite": [["CPEUM", "art. 96"]] },
+        { "text": "En 2027 no hay boletas judiciales: los cargos pendientes se eligen en 2028.", "cite": [["DOF-2026-06", "transitorio segundo"]] }
+      ],
+      "repaso": [
+        { "q": "¿Hay elección de juezas y jueces el 6 de junio de 2027?", "options": ["Sí", "No: se eligen en 2028", "Solo de la Suprema Corte"], "answer": 1, "why": "Los cargos que no se renovaron en 2025 y las vacantes se eligen, sin excepción, en 2028.", "cite": [["DOF-2026-06", "transitorio segundo"]] },
+        { "q": "¿A quién protege una sentencia de amparo?", "options": ["A todas las personas", "A quien lo pidió", "Solo a las autoridades"], "answer": 1, "why": "Un amparo protege a quien lo pidió. Solo en ciertos casos la Corte puede declarar una ley inconstitucional para todos.", "cite": [["CPEUM", "art. 107 frs. I y II"]] }
+      ]
+    },
+    "autonomos": {
+      "resumen": [
+        { "text": "La Constitución crea órganos con autonomía para tareas como organizar elecciones (INE), cuidar el valor del peso (Banco de México) o hacer las estadísticas oficiales (INEGI).", "cite": [["CPEUM", "arts. 26 apartado B, 28 y 41 fr. V"]] },
+        { "text": "Los Poderes participan en nombrar a sus integrantes, y sus titulares rinden cuentas ante las Cámaras.", "cite": [["CPEUM", "arts. 26 apartado B, 28, 41 fr. V apartado A, 93 y 102"]] },
+        { "text": "La reforma de diciembre de 2024 extinguió a cuatro: el INAI, la COFECE, el IFT y el CONEVAL.", "cite": [["DOF-2024-12", "artículo único y transitorios quinto, décimo y décimo primero"]] }
+      ],
+      "repaso": [
+        { "q": "¿Quién organiza las elecciones federales?", "options": ["La Secretaría de Gobernación", "El INE", "El Tribunal Electoral"], "answer": 1, "why": "La organización de las elecciones se hace a través del INE y de los institutos electorales de cada estado.", "cite": [["CPEUM", "art. 41 fr. V"]] },
+        { "q": "¿Quién elige a las consejeras y consejeros del INE?", "options": ["La Presidencia", "La Cámara de Diputados, con dos terceras partes de los presentes", "La Suprema Corte"], "answer": 1, "why": "Los elige la Cámara de Diputados, después de que un comité evalúa a quienes se registran.", "cite": [["CPEUM", "art. 41 fr. V, apartado A"]] }
+      ]
+    }
+  }
+}

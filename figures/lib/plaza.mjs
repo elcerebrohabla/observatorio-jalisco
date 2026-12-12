@@ -3,6 +3,15 @@
 // <symbol> y repetidas con <use>. Este módulo arma el armazón común de cada página.
 // Todo es HTML y SVG escritos en el build; el color lo pone la hoja de estilos.
 
+import { readFileSync } from "node:fs";
+
+import { glosar } from "./glosar.mjs";
+
+const GLOSARIO = JSON.parse(readFileSync(new URL("../../config/glosario/glosario.json", import.meta.url), "utf8"));
+const APRENDE = JSON.parse(readFileSync(new URL("../../config/aprende/aprende.json", import.meta.url), "utf8"));
+const SRC_SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delitos Electorales", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026-06": "Reforma DOF 02-06-2026", "DOF-2024-12": "Reforma DOF 20-12-2024" };
+const citeOf = (list) => `<span class="cite">${list.map(([s, a]) => `${SRC_SHORT[s] ?? s}, ${a}`).map((x) => x.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])).join(" · ")}</span>`;
+
 export const PIECES = [
   { id: "plurinominales", title: "¿Cómo se reparten los diputados plurinominales?", short: "Plurinominales", href: "explica/plurinominales/", ready: true,
     blurb: "Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente. Con ejemplos y con las elecciones de 2015 a 2024." },
@@ -132,6 +141,35 @@ function nav({ base, active }) {
   return `<nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><div class="menu-grupos">${groups}</div></nav>`;
 }
 
+/** «En 30 segundos» (D-077): tres frases con su artículo, bajo la entrada de cada pieza. */
+export function resumen(active) {
+  const items = APRENDE.pieces[active]?.resumen;
+  if (!items) return "";
+  return `<section class="resumen" aria-labelledby="resumen-h">
+    <h2 id="resumen-h">En 30 segundos</h2>
+    <ul>${items.map((x) => `<li>${esc(x.text)}${citeOf(x.cite)}</li>`).join("")}</ul>
+  </section>`;
+}
+
+/** «Comprueba lo que aprendiste» (D-077): preguntas de opción con respuesta inmediata
+ *  (site/assets/js/repaso.mjs). Sin JavaScript, la respuesta queda en un desplegable. */
+export function repaso(active) {
+  const qs = APRENDE.pieces[active]?.repaso;
+  if (!qs) return "";
+  const li = qs.map((q, i) => `<li class="pregunta" data-answer="${q.answer}">
+        <p class="q" id="q-${i}">${esc(q.q)}</p>
+        <div class="opciones" role="group" aria-labelledby="q-${i}">${q.options.map((o, k) => `<button type="button" data-opt="${k}">${esc(o)}</button>`).join("")}</div>
+        <details class="porque"><summary>Ver la respuesta</summary><p><b>${esc(q.options[q.answer])}.</b> ${esc(q.why)}${citeOf(q.cite)}</p></details>
+      </li>`).join("");
+  return `<section class="repaso" aria-labelledby="repaso-h" data-repaso>
+    <h2 id="repaso-h">Comprueba lo que aprendiste</h2>
+    <ol>${li}</ol>
+    <p class="repaso-cuenta" data-repaso-cuenta aria-live="polite"></p>
+  </section>
+
+  `;
+}
+
 /** Cierre común de cada pieza (D-077): «Sigue con» la siguiente del grupo (o la primera
  *  del grupo siguiente) y a qué grupo pertenece. Va antes de las fuentes. */
 export function cierre(active, base) {
@@ -141,7 +179,7 @@ export function cierre(active, base) {
   const me = all[i], next = all[(i + 1) % all.length];
   const g = GROUPS.find((x) => x.id === me.group);
   const mine = inGroup(g.id).filter((p) => p.ready);
-  return `<nav class="cierre" aria-labelledby="cierre-h">
+  return `${repaso(active)}<nav class="cierre" aria-labelledby="cierre-h">
     <h2 id="cierre-h">Sigue con</h2>
     <a class="sigue" href="${base}${next.href}">${figurita("role-pr")}<span><b>${esc(next.title)}</b><span>${esc(next.blurb)}</span></span></a>
     <p class="cierre-grupo">Esta explicación es parte de <a href="${base}#g-${g.id}">«${esc(g.title)}»</a>, ${mine.indexOf(me) + 1} de ${mine.length}.</p>
@@ -151,6 +189,11 @@ export function cierre(active, base) {
 /** Ajustes comunes al cuerpo de cada página (D-077): el cierre antes de las fuentes, y las
  *  fuentes plegadas en «Fuentes y cómo se verificó» para que no pesen como el contenido. */
 function finish(body, active, base) {
+  // «En 30 segundos», justo después de la entrada (el primer párrafo .lede); después, el
+  // glosario enlaza la primera aparición de cada término, también dentro del resumen.
+  const res = resumen(active);
+  if (res) body = body.replace(/(<p class="lede">[\s\S]*?<\/p>)/, `$1\n\n  ${res}`);
+  if (PIECES.some((p) => p.id === active)) body = glosar(body, GLOSARIO.terms, `${base}explica/glosario/`).html;
   const m = body.match(/\n?(\s*)<aside class="colophon"[^>]*>[\s\S]*?<\/aside>(\s*<\/main>)\s*$/);
   if (!m) return body;
   const aside = m[0].slice(0, m[0].length - m[2].length).trim();
@@ -192,7 +235,7 @@ ${body}
   <p><a href="${base}explica/glosario/">Glosario</a> · <a href="${base}explica/kit/">Kit para maestros y periodistas</a></p>
   <p><a href="${base}sobre.html">Quién hace esto</a> · <a href="${base}correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
 </footer>
-${[`${base}assets/js/menu.mjs`, ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
+${[`${base}assets/js/menu.mjs`, ...(APRENDE.pieces[active]?.repaso ? [`${base}assets/js/repaso.mjs`] : []), ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
 </body>
 </html>
 `;
