@@ -126,18 +126,30 @@ p { margin: 0 0 var(--s-4); }
 .brand-fig { width: 26px; color: var(--f-pr); transition: transform 0.4s var(--bounce); }
 .brand:hover .brand-fig { transform: translateY(-3px) rotate(-6deg); }
 
-.pieces-nav { flex: 1 1 auto; }
-.pieces-nav ul { list-style: none; display: flex; flex-wrap: wrap; gap: var(--s-2); margin: 0; padding: 2px; justify-content: flex-end; }
-.pieces-nav li { flex: none; }
-.pieces-nav a, .pieces-nav span { display: inline-block; padding: 7px 14px; border-radius: 999px; font: 700 0.92rem/1.2 var(--f-display); text-decoration: none; white-space: nowrap; }
-.pieces-nav a { background: var(--surface); color: var(--ink); box-shadow: var(--shadow); }
-.pieces-nav a[aria-current="page"] { background: var(--ink); color: var(--ground); box-shadow: none; }
-.pieces-nav a:hover:not([aria-current]) { color: var(--pr-ink); }
+/* Menú (D-071): un botón en todas las anchuras abre un panel con las piezas por grupo;
+   en pantalla ancha los grupos van en columnas. Sin JavaScript, el panel se ve abierto. */
+.pieces-nav { flex: 1 1 100%; }
+.site-head[data-menu="closed"] .pieces-nav { display: none; }
+.site-head[data-menu="open"] .pieces-nav { animation: menu-baja 0.28s var(--ease); }
+.menu-grupos {
+  display: grid; gap: var(--s-3) var(--s-4); grid-template-columns: repeat(auto-fit, minmax(min(240px, 100%), 1fr));
+  padding: var(--s-3); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow);
+}
+.menu-h { margin: 0 0 4px; padding: 6px 12px 0; font: 800 0.82rem/1.2 var(--f-display); color: var(--pr-ink); }
+.pieces-nav ul { list-style: none; display: grid; gap: 2px; margin: 0; padding: 0; }
+.pieces-nav a, .pieces-nav span {
+  display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); min-height: 44px; padding: 10px 12px;
+  border-radius: 12px; font: 700 1rem/1.2 var(--f-display); text-decoration: none; color: var(--ink);
+}
+.pieces-nav a:hover:not([aria-current]) { background: var(--ground); }
+.pieces-nav a[aria-current="page"] { background: var(--ink); color: var(--ground); }
+.pieces-nav a[aria-current="page"]::after { content: "aquí estás"; font: 400 0.8rem/1 var(--f-text); opacity: 0.8; }
 .pieces-nav .is-soon { color: var(--ink-3); }
 .pieces-nav small { font: 400 0.75rem/1 var(--f-text); }
 
-/* Botón de menú: solo en pantallas angostas (ver abajo). */
+/* Botón de menú: aparece cuando el JavaScript lo activa. */
 .menu-btn { display: none; }
+.menu-btn:not([hidden]) { display: inline-flex; }
 .menu-btn {
   align-items: center; gap: 10px; margin-left: auto; padding: 9px 16px 9px 13px; min-height: 44px;
   border: 2px solid var(--line); border-radius: 999px; background: var(--surface); color: var(--ink);
@@ -172,29 +184,33 @@ p { margin: 0 0 var(--s-4); }
 .replay { margin-left: var(--s-2); font: 700 0.88rem/1 var(--f-display); padding: 7px 12px; border-radius: 999px; border: 2px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
 .replay:hover { border-color: var(--f-pr); }
 
-.pieces { list-style: none; padding: 0; margin: var(--s-6) 0 0; display: grid; gap: var(--s-3); max-width: 760px; }
+/* Portada por grupos (D-071): título del grupo y, en pantalla ancha, piezas en dos columnas. */
+.grupo { margin-top: var(--s-7); }
+.grupo-head { max-width: 760px; }
+.grupo-head h2 { font-size: clamp(1.5rem, 1.2rem + 1.4vw, 2.2rem); }
+.grupo-head p { margin: var(--s-2) 0 0; color: var(--ink-2); }
+.pieces { list-style: none; padding: 0; margin: var(--s-4) 0 0; display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fill, minmax(min(420px, 100%), 1fr)); }
+.piece > a { height: 100%; }
+/* El botón de cada tarjeta queda abajo, alineado con el de su vecina. */
+.piece > a > div { display: flex; flex-direction: column; align-items: flex-start; height: 100%; }
+.piece > a > div > p { margin-bottom: var(--s-4); }
+.piece > a .go { margin-top: auto; }
 .piece > a, .piece.is-soon { display: grid; grid-template-columns: 40px 1fr; gap: var(--s-4); align-items: start; padding: var(--s-5); border-radius: var(--radius); text-decoration: none; }
 .piece > a { background: var(--surface); box-shadow: var(--shadow); transition: transform 0.3s var(--ease); }
 .piece > a:hover { transform: translateY(-2px); }
 .piece > a:hover .figurita { animation: brinco 0.6s var(--bounce); }
 .piece .figurita { width: 34px; margin-top: 4px; }
-.piece h2 { font-size: clamp(1.25rem, 1.1rem + 0.8vw, 1.6rem); }
+.piece h3 { margin: 0; font-size: clamp(1.2rem, 1.1rem + 0.6vw, 1.45rem); }
 .piece p { margin: var(--s-2) 0 0; color: var(--ink-2); max-width: 56ch; }
 .piece .go { display: inline-block; margin-top: var(--s-4); font: 800 0.98rem/1 var(--f-display); padding: 12px 18px; border-radius: 999px; background: var(--ink); color: var(--ground); }
 /* Pendientes: renglones compactos, para que mande la pieza que ya existe. */
 .piece.is-soon { padding: var(--s-3) var(--s-5); gap: var(--s-3); grid-template-columns: 26px 1fr; }
 .piece.is-soon .figurita { width: 22px; margin-top: 2px; }
-.piece.is-soon h2 { color: var(--ink-2); font-size: 1.1rem; display: inline; }
+.piece.is-soon h3 { color: var(--ink-2); font-size: 1.1rem; display: inline; }
 .piece.is-soon p { display: inline; font-size: 0.95rem; margin: 0 0 0 var(--s-2); }
 .piece.is-soon .when { display: inline; margin: 0 0 0 var(--s-2); font-size: 0.82rem; }
 .piece .when { display: inline-block; margin-top: var(--s-3); font-size: 0.9rem; color: var(--ink-3); }
 @keyframes brinco { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
-/* Portada: glosario y kit, después de las piezas, en dos recuadros discretos. */
-.extras { margin-top: var(--s-6); display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); max-width: 760px; }
-.extras a { display: grid; gap: 4px; padding: var(--s-4) var(--s-5); border-radius: var(--radius); border: 2px dashed var(--line); color: var(--ink); text-decoration: none; }
-.extras a:hover { border-color: var(--f-district); }
-.extras b { font: 850 1.1rem/1.2 var(--f-display); }
-.extras span { color: var(--ink-2); font-size: 0.95rem; }
 
 /* ---------------------------------------------------------------- pie */
 .site-foot { padding: var(--s-6) clamp(16px, 4vw, 40px) var(--s-7); color: var(--ink-3); font-size: 0.9rem; border-top: 1px solid var(--line); }
@@ -208,20 +224,6 @@ p { margin: 0 0 var(--s-4); }
 
 @media (max-width: 820px) {
   .hero { grid-template-columns: 1fr; gap: var(--s-5); }
-}
-/* Menú de hamburguesa mientras las piezas no quepan en una fila. */
-@media (max-width: 1180px) {
-  /* Menú de hamburguesa: la lista de piezas baja como una hoja a todo lo ancho. */
-  .site-head { flex-wrap: wrap; row-gap: var(--s-3); }
-  .menu-btn:not([hidden]) { display: inline-flex; }
-  .pieces-nav { flex: 1 1 100%; overflow: visible; }
-  .site-head[data-menu="closed"] .pieces-nav { display: none; }
-  .site-head[data-menu="open"] .pieces-nav { animation: menu-baja 0.28s var(--ease); }
-  .pieces-nav ul { flex-direction: column; gap: 6px; padding: var(--s-2); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); }
-  .pieces-nav a, .pieces-nav span { display: flex; align-items: center; justify-content: space-between; gap: var(--s-2); min-height: 48px; padding: 12px 16px; border-radius: 14px; font-size: 1.05rem; white-space: normal; box-shadow: none; }
-  .pieces-nav a { background: transparent; }
-  .pieces-nav a:hover:not([aria-current]) { background: var(--ground); }
-  .pieces-nav a[aria-current="page"]::after { content: "aquí estás"; font: 400 0.8rem/1 var(--f-text); opacity: 0.8; }
 }
 @keyframes menu-baja { from { opacity: 0; transform: translateY(-6px); } to { opacity: 1; transform: none; } }
 @media (max-width: 520px) {

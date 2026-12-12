@@ -34,6 +34,32 @@ export const PIECES = [
     blurb: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres ejes (económico, social e institucional), junto a los partidos según tres fuentes: especialistas, sus documentos básicos y sus plataformas. No es una recomendación de voto." },
 ];
 
+/** Grupos del menú y de la portada (D-071). Dentro de cada grupo, el orden de PIECES. */
+export const GROUPS = [
+  { id: "eleccion", title: "Tu voto el 6 de junio", lede: "Qué boletas te tocan, cuándo pasa cada cosa, cómo se vota, cómo se cuenta y qué no se vale." },
+  { id: "reglas", title: "Cómo funciona la elección", lede: "Qué hace cada cargo, cómo se reparten las plurinominales, de dónde sale el dinero y cómo participar." },
+  { id: "mexico", title: "Cómo funciona México", lede: "Los tres poderes, cómo se hace una ley, los tribunales y los órganos autónomos." },
+  { id: "herramientas", title: "Herramientas", lede: "Para ubicarte en política y para quien enseña o escribe sobre la elección." },
+];
+const GROUP_OF = {
+  "donde-vivo": "eleccion", calendario: "eleccion", "como-votar": "eleccion", conteo: "eleccion", "no-se-vale": "eleccion",
+  plurinominales: "reglas", cargos: "reglas", dinero: "reglas", participar: "reglas",
+  poderes: "mexico", leyes: "mexico", judicial: "mexico", autonomos: "mexico",
+  ideologia: "herramientas",
+};
+for (const p of PIECES) p.group = GROUP_OF[p.id];
+
+/** Páginas de consulta que no son piezas, pero van en el menú y en la portada. */
+export const EXTRAS = [
+  { id: "glosario", title: "Glosario electoral", short: "Glosario", href: "explica/glosario/", ready: true, group: "herramientas",
+    blurb: "Las palabras de la elección en lenguaje sencillo, cada una con el artículo de la ley y su propio enlace." },
+  { id: "kit", title: "Kit para maestros y periodistas", short: "Kit para maestros y periodistas", href: "explica/kit/", ready: true, group: "herramientas",
+    blurb: "Una ficha imprimible por pieza: qué dice la ley, con su artículo, y qué probar en la página." },
+];
+
+/** Piezas y páginas de un grupo, en orden. */
+export const inGroup = (id) => [...PIECES, ...EXTRAS].filter((p) => p.group === id);
+
 export const CSP = "default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'";
 
 const esc = (s) => String(s).replace(/[&<>"']/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;", "'": "&#39;" })[c]);
@@ -76,11 +102,12 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 -->`;
 
 function nav({ base, active }) {
-  const items = PIECES.map((p) => {
+  const item = (p) => {
     if (p.ready) return `<li><a href="${base}${p.href}"${p.id === active ? ' aria-current="page"' : ""}>${esc(p.short)}</a></li>`;
     return `<li><span class="is-soon">${esc(p.short)} <small>pronto</small></span></li>`;
-  }).join("");
-  return `<nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><ul>${items}</ul></nav>`;
+  };
+  const groups = GROUPS.map((g) => `<section class="menu-grupo" aria-labelledby="menu-${g.id}"><p class="menu-h" id="menu-${g.id}">${esc(g.title)}</p><ul>${inGroup(g.id).map(item).join("")}</ul></section>`).join("");
+  return `<nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><div class="menu-grupos">${groups}</div></nav>`;
 }
 
 /** Armazón común: cabecera con marca y piezas, contenido y pie con la firma. */

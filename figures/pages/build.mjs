@@ -6,18 +6,25 @@ import { writeFileSync } from "node:fs";
 import { dirname, join } from "node:path";
 import { fileURLToPath } from "node:url";
 
-import { figurita, hemicycle, page, PIECES } from "../lib/plaza.mjs";
+import { figurita, GROUPS, hemicycle, inGroup, page } from "../lib/plaza.mjs";
 
 const SITE = join(dirname(fileURLToPath(import.meta.url)), "..", "..", "site");
 const write = (name, html) => { writeFileSync(join(SITE, name), html, "utf8"); console.log(`wrote site/${name}`); };
 
 // ------------------------------------------------------------------ portada
-const pieces = PIECES.map((p) => {
+const card = (p) => {
   if (p.ready) {
-    return `<li class="piece"><a href="${p.href}">${figurita("role-pr")}<div><h2>${p.title}</h2><p>${p.blurb}</p><span class="go">Abrir la explicación</span></div></a></li>`;
+    const go = p.id === "glosario" || p.id === "kit" ? "Abrir" : "Abrir la explicación";
+    return `<li class="piece"><a href="${p.href}">${figurita("role-pr")}<div><h3>${p.title}</h3><p>${p.blurb}</p><span class="go">${go}</span></div></a></li>`;
   }
-  return `<li class="piece is-soon">${figurita("role-soon")}<div><h2>${p.title}</h2><p>${p.blurb}</p><span class="when">Próximamente</span></div></li>`;
-}).join("\n    ");
+  return `<li class="piece is-soon">${figurita("role-soon")}<div><h3>${p.title}</h3><p>${p.blurb}</p><span class="when">Próximamente</span></div></li>`;
+};
+const pieces = GROUPS.map((g) => `<section class="grupo" aria-labelledby="g-${g.id}">
+    <div class="grupo-head"><h2 id="g-${g.id}">${g.title}</h2><p>${g.lede}</p></div>
+    <ul class="pieces">
+      ${inGroup(g.id).map(card).join("\n      ")}
+    </ul>
+  </section>`).join("\n  ");
 
 write("index.html", page({
   base: "",
@@ -36,13 +43,7 @@ write("index.html", page({
       <figcaption>La Cámara de Diputados: cada figurita son 10 diputaciones. <span class="k k-district">30 de distrito</span> (afuera) y <span class="k k-pr">20 plurinominales</span> (adentro). <button type="button" class="replay" data-replay>Acomodar otra vez</button></figcaption>
     </figure>
   </section>
-  <ul class="pieces">
-    ${pieces}
-  </ul>
-  <section class="extras" aria-label="Para maestros y periodistas">
-    <a href="explica/glosario/"><b>Glosario electoral</b><span>Las palabras de la elección en lenguaje sencillo, con el artículo de la ley.</span></a>
-    <a href="explica/kit/"><b>Kit para maestros y periodistas</b><span>Una ficha imprimible por pieza, con qué dice la ley y qué probar en la página.</span></a>
-  </section>
+  ${pieces}
 </main>`,
 }));
 

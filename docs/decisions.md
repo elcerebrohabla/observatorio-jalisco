@@ -311,6 +311,17 @@ se incluyen actividades ni planes de clase. Glosario y kit se enlazan desde el p
 las páginas y desde la portada; enlazar términos dentro del texto de cada pieza queda para
 después. La cita sugerida es la del archivo LICENSE.
 
+**D-071 · Menú y portada por grupos** — 2026-12-11 · Álvaro pidió agrupar las secciones
+porque el menú ya no cabía en una fila; Claude propuso los grupos
+Con 14 piezas y dos páginas de consulta, la fila de píldoras de la cabecera se partía en
+dos renglones en pantallas anchas. El menú pasa a ser, en todas las anchuras, un botón que
+abre un panel con cuatro grupos (en columnas cuando hay espacio): «Tu voto el 6 de junio»
+(qué voto donde vivo, calendario, cómo votar, cómo se cuenta, qué no se vale), «Cómo funciona
+la elección» (plurinominales, cargos, dinero, participar), «Cómo funciona México» (poderes,
+leyes, Poder Judicial, órganos autónomos) y «Herramientas» (dónde te ubicas, glosario y kit).
+La portada usa los mismos grupos, con un título y una frase cada uno. Los grupos están en
+`GROUPS` de `figures/lib/plaza.mjs`; cambiarlos de nombre o de orden no toca las piezas.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro
