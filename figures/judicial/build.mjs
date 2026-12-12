@@ -46,6 +46,7 @@ const pasoFichas = J.amparo.steps.map((s, i) => `<article class="paso" data-step
         <p class="paso-n">Paso ${i + 1} de ${J.amparo.steps.length}</p>
         <h2>${esc(s.title)}</h2>
         <p>${esc(s.text)}</p>${cite(s.cite)}
+        ${s.ejemplo ? `<p class="ejemplo"><b>En el ejemplo:</b> ${esc(s.ejemplo.text)}${cite(s.ejemplo.cite)}</p>` : ""}
       </article>`).join("");
 
 const html = page({
@@ -57,7 +58,6 @@ const html = page({
   css: ["../../vendor/anatomy/iso.css", "judicial.css"],
   scripts: ["judicial.mjs"],
   body: `<main class="page judicial">
-  <p class="serie">Cómo funciona México · 3</p>
   <h1>¿Cómo funciona el Poder Judicial?</h1>
   <p class="lede">Los tribunales federales, de los juzgados de distrito a la Suprema Corte. Toca un edificio para ver qué resuelve, o sigue a la figurita que lleva un amparo escalón por escalón.</p>
 
@@ -74,7 +74,7 @@ const html = page({
     </div>
 
     <div class="modo" data-modo-panel="amparo" hidden>
-      <p class="amparo-intro">${esc(J.amparo.intro.text)}${cite(J.amparo.intro.cite)}</p>
+      <p class="amparo-intro">${esc(J.amparo.intro.text)}${cite(J.amparo.intro.cite)} ${esc(J.amparo.ejemplo_intro)}</p>
       <ol class="pasos">${pasos}</ol>
       <div class="paso-bar">
         <button type="button" class="nav-btn" data-prev>Anterior</button>

@@ -4,7 +4,6 @@
 
 .poderes { max-width: 1040px; padding-top: var(--s-4); }
 .poderes > h1, .poderes > .lede { max-width: 760px; }
-.serie { margin: 0 0 var(--s-2); display: inline-block; padding: 6px 12px; border-radius: 999px; background: var(--surface); box-shadow: var(--shadow); font: 800 0.85rem/1 var(--f-display); color: var(--ink-2); }
 .sr-only { position: absolute; width: 1px; height: 1px; padding: 0; margin: -1px; overflow: hidden; clip-path: inset(50%); white-space: nowrap; border: 0; }
 
 .ideas { list-style: none; margin: var(--s-5) 0 0; padding: 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(220px, 100%), 1fr)); gap: var(--s-3); }
@@ -88,11 +87,6 @@
 .cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
 
 .nota { margin-top: var(--s-5); color: var(--ink-2); max-width: 70ch; font-size: 0.95rem; }
-.serie-next { margin-top: var(--s-6); padding: var(--s-4) var(--s-5); border-radius: var(--radius); border: 2px dashed var(--line); max-width: 900px; }
-.serie-next h2 { font-size: 1.1rem; margin-bottom: var(--s-2); }
-.serie-next ul { margin: 0; padding-left: 1.1em; }
-.serie-next li { margin-bottom: var(--s-1); }
-.serie-next small { color: var(--ink-3); margin-left: 4px; }
 
 .colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
 .colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }

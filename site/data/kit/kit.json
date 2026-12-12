@@ -17,125 +17,271 @@
       "id": "plurinominales",
       "try": "Mueve los votos del Partido A y compara la Cámara solo con distritos y con las plurinominales. Luego elige una elección real, de 2015 a 2024, con las cifras del INE.",
       "points": [
-        { "page": "La Cámara de Diputados tiene 500 lugares (curules): 300 se ganan en distritos y 200 se reparten según los votos de cada partido.", "cite": [["CPEUM", "art. 52"]] },
-        { "page": "Para entrar al reparto de las otras 200 hay que tener al menos el 3% de la votación válida (los votos totales menos los nulos y los de candidaturas no registradas), y haber postulado candidaturas en al menos 200 distritos.", "cite": [["CPEUM", "art. 54 frs. I y II"], ["LGIPE", "art. 15 párr. 1"]] },
-        { "page": "Nadie puede tener más de 300 lugares en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados.", "cite": [["CPEUM", "art. 54 frs. IV y V"]] }
+        {
+          "page": "La Cámara de Diputados tiene 500 lugares (curules): 300 se ganan en distritos y 200 se reparten según los votos de cada partido.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 52"
+            ]
+          ]
+        },
+        {
+          "page": "Para entrar al reparto de las otras 200 hay que tener al menos el 3% de la votación válida (los votos totales menos los nulos y los de candidaturas no registradas), y haber postulado candidaturas en al menos 200 distritos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 54 frs. I y II"
+            ],
+            [
+              "LGIPE",
+              "art. 15 párr. 1"
+            ]
+          ]
+        },
+        {
+          "page": "Nadie puede tener más de 300 lugares en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 54 frs. IV y V"
+            ]
+          ]
+        }
       ]
     },
     {
       "id": "donde-vivo",
       "try": "Elige tu estado y mira qué boletas te tocan el 6 de junio de 2027.",
       "points": [
-        { "ref": "donde-vivo/donde-vivo.json#ballots.camara" },
-        { "ref": "como-votar/como-votar.json#topics[3].items[1]" },
-        { "ref": "como-votar/como-votar.json#topics[1].items[0]" }
-      ]
+        {
+          "ref": "donde-vivo/donde-vivo.json#ballots.camara"
+        },
+        {
+          "ref": "como-votar/como-votar.json#topics[3].items[1]"
+        },
+        {
+          "ref": "como-votar/como-votar.json#topics[1].items[0]"
+        }
+      ],
+      "clase": {
+        "minutos": 15,
+        "pasos": [
+          "Cada quien elige su estado en la página y anota cuántas boletas recibirá el 6 de junio y para qué cargos.",
+          "En parejas, comparen sus listas con las de alguien de otro estado (pueden elegirlo en la página). ¿Qué cargos cambian y cuáles se repiten en todo el país?",
+          "Cierre: ¿por qué la diputación federal aparece en todos los estados?"
+        ]
+      }
     },
     {
       "id": "cargos",
       "try": "Toca cada edificio y compara qué decide, cuánto dura y, donde hay cifra oficial, cuánto gana cada cargo.",
       "points": [
-        { "ref": "cargos/cargos.json#cargos[0].national.decide[1]" },
-        { "ref": "cargos/cargos.json#cargos[3].national.decide[0]" },
-        { "ref": "cargos/cargos.json#cargos[0].national.reeleccion[0]" }
+        {
+          "ref": "cargos/cargos.json#cargos[0].national.decide[1]"
+        },
+        {
+          "ref": "cargos/cargos.json#cargos[3].national.decide[0]"
+        },
+        {
+          "ref": "cargos/cargos.json#cargos[0].national.reeleccion[0]"
+        }
       ]
     },
     {
       "id": "calendario",
       "try": "Sigue a la figurita por el camino del proceso y mira en qué etapa de la elección federal estamos hoy.",
       "points": [
-        { "ref": "calendario/calendario.json#stages[1].federal" },
-        { "ref": "calendario/calendario.json#stages[3].federal" },
-        { "ref": "calendario/calendario.json#stages[6].federal" }
-      ]
+        {
+          "ref": "calendario/calendario.json#stages[1].federal"
+        },
+        {
+          "ref": "calendario/calendario.json#stages[3].federal"
+        },
+        {
+          "ref": "calendario/calendario.json#stages[6].federal"
+        }
+      ],
+      "clase": {
+        "minutos": 15,
+        "pasos": [
+          "Abran «Tus fechas» y cópienlas en una hoja.",
+          "En equipos, ordenen sin mirar estas etapas: campañas, veda, día de votar, conteo oficial. Luego compárenlas con el camino de la página.",
+          "Cierre: ¿qué se puede hacer y qué no durante los tres días de veda?"
+        ]
+      }
     },
     {
       "id": "como-votar",
       "try": "Marca la boleta de práctica de distintas formas y mira si tu voto vale o es nulo, con el artículo de la ley.",
       "points": [
-        { "ref": "como-votar/como-votar.json#steps[0]" },
-        { "ref": "como-votar/como-votar.json#boleta.outcomes.coalition" },
-        { "ref": "como-votar/como-votar.json#boleta.outcomes.multi" }
-      ]
+        {
+          "ref": "como-votar/como-votar.json#steps[0]"
+        },
+        {
+          "ref": "como-votar/como-votar.json#boleta.outcomes.coalition"
+        },
+        {
+          "ref": "como-votar/como-votar.json#boleta.outcomes.multi"
+        }
+      ],
+      "clase": {
+        "minutos": 20,
+        "pasos": [
+          "Proyecten la boleta de práctica. Antes de tocarla, el grupo vota a mano alzada: con dos cuadros marcados de partidos de la misma coalición, ¿el voto vale o es nulo?",
+          "Marquen la boleta y lean el veredicto con su artículo. Repitan con los ejemplos de la página.",
+          "Cierre: cada quien escribe en una línea qué lleva el día de votar y qué pasa si no aparece en la lista nominal."
+        ]
+      }
     },
     {
       "id": "conteo",
       "try": "Sigue el paquete electoral de la casilla al consejo distrital y compara el PREP, el conteo rápido y el cómputo.",
       "points": [
-        { "ref": "conteo/conteo.json#numeros.intro" },
-        { "ref": "conteo/conteo.json#steps[4]" },
-        { "ref": "conteo/conteo.json#steps[6]" }
-      ]
+        {
+          "ref": "conteo/conteo.json#numeros.intro"
+        },
+        {
+          "ref": "conteo/conteo.json#steps[4]"
+        },
+        {
+          "ref": "conteo/conteo.json#steps[6]"
+        }
+      ],
+      "clase": {
+        "minutos": 20,
+        "pasos": [
+          "Repartan los papeles: una persona preside la casilla, otra es secretaria, dos escrutan y dos representan a partidos ficticios.",
+          "Con 20 papeletas hechas en clase, cuenten los votos siguiendo los pasos de la página y llenen un acta en el pizarrón.",
+          "Cierre: ¿por qué el PREP no es el resultado oficial? ¿Qué día empieza el conteo oficial?"
+        ]
+      }
     },
     {
       "id": "no-se-vale",
       "try": "Contesta las doce situaciones: ¿se vale, es falta o es delito? Al final mira dónde se denuncia cada cosa.",
       "points": [
-        { "ref": "no-se-vale/no-se-vale.json#situations[0].answer" },
-        { "ref": "no-se-vale/no-se-vale.json#situations[2].answer" },
-        { "ref": "no-se-vale/no-se-vale.json#denuncia.delitos[1]" }
-      ]
+        {
+          "ref": "no-se-vale/no-se-vale.json#situations[0].answer"
+        },
+        {
+          "ref": "no-se-vale/no-se-vale.json#situations[2].answer"
+        },
+        {
+          "ref": "no-se-vale/no-se-vale.json#denuncia.delitos[1]"
+        }
+      ],
+      "clase": {
+        "minutos": 15,
+        "pasos": [
+          "Lean en voz alta cada situación de la página; antes de ver la respuesta, el grupo decide: ¿se vale, es falta o es delito?",
+          "Anoten cuántas acertaron y en cuáles dudaron.",
+          "Cierre: para una situación que sea delito y otra que sea falta, ¿ante quién se denuncia cada una?"
+        ]
+      }
     },
     {
       "id": "dinero",
       "try": "Cambia de escenario y mira cómo la parte igual y la parte por votos reparten el dinero entre cinco partidos de ejemplo.",
       "points": [
-        { "ref": "dinero/dinero.json#bolsas[0].rule" },
-        { "ref": "dinero/dinero.json#intro[1]" },
-        { "ref": "dinero/dinero.json#reglas[3]" }
+        {
+          "ref": "dinero/dinero.json#bolsas[0].rule"
+        },
+        {
+          "ref": "dinero/dinero.json#intro[1]"
+        },
+        {
+          "ref": "dinero/dinero.json#reglas[3]"
+        }
       ]
     },
     {
       "id": "participar",
       "try": "Recorre las cinco formas de participar y prueba cuándo alcanza una solicitud de revocación y cuándo cuenta un resultado.",
       "points": [
-        { "ref": "participar/participar.json#formas[0].lede" },
-        { "ref": "participar/participar.json#formas[1].facts[0]" },
-        { "ref": "participar/participar.json#participacion.rule" }
+        {
+          "ref": "participar/participar.json#formas[0].lede"
+        },
+        {
+          "ref": "participar/participar.json#formas[1].facts[0]"
+        },
+        {
+          "ref": "participar/participar.json#participacion.rule"
+        }
       ]
     },
     {
       "id": "poderes",
       "try": "Toca cada edificio de la federación, el estado y el municipio y mira qué hace, quién lo integra y a quién vigila.",
       "points": [
-        { "ref": "poderes/poderes.json#intro[2]" },
-        { "ref": "poderes/poderes.json#intro[3]" },
-        { "ref": "poderes/poderes.json#cells.municipal-legislativo.does[0]" }
+        {
+          "ref": "poderes/poderes.json#intro[2]"
+        },
+        {
+          "ref": "poderes/poderes.json#intro[3]"
+        },
+        {
+          "ref": "poderes/poderes.json#cells.municipal-legislativo.does[0]"
+        }
       ]
     },
     {
       "id": "leyes",
       "try": "Elige un camino y sigue a la figurita que lleva el proyecto por las dos cámaras y el Ejecutivo.",
       "points": [
-        { "ref": "leyes/leyes.json#who[3]" },
-        { "ref": "leyes/leyes.json#routes[2].steps[3]" },
-        { "ref": "leyes/leyes.json#routes[3].steps[3]" }
+        {
+          "ref": "leyes/leyes.json#who[3]"
+        },
+        {
+          "ref": "leyes/leyes.json#routes[2].steps[3]"
+        },
+        {
+          "ref": "leyes/leyes.json#routes[3].steps[3]"
+        }
       ]
     },
     {
       "id": "judicial",
       "try": "Sigue un amparo de un juzgado de distrito a la Suprema Corte y mira qué resuelve cada tribunal.",
       "points": [
-        { "ref": "judicial/judicial.json#intro[2]" },
-        { "ref": "judicial/judicial.json#amparo.intro" },
-        { "ref": "judicial/judicial.json#eleccion.when[0]" }
+        {
+          "ref": "judicial/judicial.json#intro[2]"
+        },
+        {
+          "ref": "judicial/judicial.json#amparo.intro"
+        },
+        {
+          "ref": "judicial/judicial.json#eleccion.when[0]"
+        }
       ]
     },
     {
       "id": "autonomos",
       "try": "Toca cada edificio para ver qué hace cada órgano y quién lo nombra, y qué pasó con los que extinguió la reforma de diciembre de 2024.",
       "points": [
-        { "ref": "autonomos/autonomos.json#intro[0]" },
-        { "ref": "autonomos/autonomos.json#organs[0].does[0]" },
-        { "ref": "autonomos/autonomos.json#gone.intro" }
+        {
+          "ref": "autonomos/autonomos.json#intro[0]"
+        },
+        {
+          "ref": "autonomos/autonomos.json#organs[0].does[0]"
+        },
+        {
+          "ref": "autonomos/autonomos.json#gone.intro"
+        }
       ]
     },
     {
       "id": "ideologia",
       "try": "Contesta las afirmaciones en la versión rápida o la completa y mira dónde quedas en los tres ejes.",
       "points": [
-        { "page": "Esto no es una recomendación de voto. El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.", "nocite": "Regla del sitio (D-062)." },
-        { "page": "Las posiciones de una fuente no se comparan en número con las de otra: miden cosas distintas con instrumentos distintos.", "nocite": "Método del sitio (D-062)." }
+        {
+          "page": "Esto no es una recomendación de voto. El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.",
+          "nocite": "Regla del sitio (D-062)."
+        },
+        {
+          "page": "Las posiciones de una fuente no se comparan en número con las de otra: miden cosas distintas con instrumentos distintos.",
+          "nocite": "Método del sitio (D-062)."
+        }
       ]
     }
   ]

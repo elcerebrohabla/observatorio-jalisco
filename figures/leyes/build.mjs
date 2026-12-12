@@ -51,7 +51,6 @@ const html = page({
   css: ["../../vendor/anatomy/iso.css", "leyes.css"],
   scripts: ["leyes.mjs"],
   body: `<main class="page leyes">
-  <p class="serie">Cómo funciona México · 2</p>
   <h1>¿Cómo se hace una ley?</h1>
   <p class="lede">Casi toda ley federal pasa por las dos cámaras del Congreso y por el Ejecutivo antes de publicarse. Elige un camino y sigue a la figurita que lleva el proyecto.</p>
 

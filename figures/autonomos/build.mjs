@@ -66,7 +66,6 @@ const html = page({
   css: ["../../vendor/anatomy/iso.css", "autonomos.css"],
   scripts: ["autonomos.mjs"],
   body: `<main class="page autonomos">
-  <p class="serie">Cómo funciona México · 4</p>
   <h1>¿Qué son los órganos autónomos?</h1>
   <p class="lede">Además de los tres Poderes, la Constitución crea órganos que no dependen de ninguno. Toca un edificio para ver qué hace y quién participa en nombrar a quienes lo dirigen.</p>
 

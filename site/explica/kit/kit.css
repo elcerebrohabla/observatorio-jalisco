@@ -59,3 +59,6 @@
   .ficha .cite, .fuentes, .ficha-foot { color: #333; }
   .puntos li { break-inside: avoid; }
 }
+
+.ficha .clase { margin: 0; padding-left: 1.3em; max-width: 72ch; }
+.ficha .clase li { margin-bottom: var(--s-2); }

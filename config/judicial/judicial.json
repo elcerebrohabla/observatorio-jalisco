@@ -339,7 +339,20 @@
             "CPEUM",
             "art. 107 fr. I"
           ]
-        ]
+        ],
+        "ejemplo": {
+          "text": "El ayuntamiento clausura la tienda de Rosa con un aviso que no dice qué norma incumplió. Rosa considera que eso viola su derecho a que toda molestia de una autoridad conste por escrito y diga en qué ley se basa y por qué, y pide el amparo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 16"
+            ],
+            [
+              "CPEUM",
+              "art. 107 fr. I"
+            ]
+          ]
+        }
       },
       {
         "stop": "juzgados",
@@ -350,7 +363,16 @@
             "CPEUM",
             "art. 107 fr. VII"
           ]
-        ]
+        ],
+        "ejemplo": {
+          "text": "Rosa presenta su demanda ante el Juzgado de Distrito del lugar donde está su tienda. La jueza pide su informe al ayuntamiento, recibe las pruebas de las dos partes y dicta sentencia en la audiencia.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VII"
+            ]
+          ]
+        }
       },
       {
         "stop": "colegiados",
@@ -361,7 +383,16 @@
             "CPEUM",
             "art. 107 fr. VIII"
           ]
-        ]
+        ],
+        "ejemplo": {
+          "text": "Quien pierda, Rosa o el ayuntamiento, puede pedir que se revise la sentencia. La revisa un Tribunal Colegiado de Circuito.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VIII"
+            ]
+          ]
+        }
       },
       {
         "stop": "scjn",
@@ -372,7 +403,16 @@
             "CPEUM",
             "art. 107 fr. VIII"
           ]
-        ]
+        ],
+        "ejemplo": {
+          "text": "Aquí no se discute si una ley es constitucional, sino lo que hizo el ayuntamiento. El caso llegaría a la Corte solo si ella decidiera atraerlo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VIII"
+            ]
+          ]
+        }
       },
       {
         "stop": "scjn",
@@ -383,9 +423,19 @@
             "CPEUM",
             "art. 107 fr. II"
           ]
-        ]
+        ],
+        "ejemplo": {
+          "text": "Si Rosa gana, la sentencia la protege a ella. Otra tienda que recibió el mismo aviso tendría que pedir su propio amparo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. II"
+            ]
+          ]
+        }
       }
-    ]
+    ],
+    "ejemplo_intro": "Abajo, cada paso con un ejemplo inventado: Rosa y la clausura de su tienda."
   },
   "eleccion": {
     "steps": [

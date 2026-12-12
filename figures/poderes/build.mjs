@@ -66,7 +66,6 @@ const html = page({
   css: ["../../vendor/anatomy/iso.css", "poderes.css"],
   scripts: ["poderes.mjs"],
   body: `<main class="page poderes">
-  <p class="serie">Cómo funciona México · 1</p>
   <h1>¿Cómo se reparte el poder?</h1>
   <p class="lede">En México el poder se divide dos veces: en tres poderes y en tres niveles de gobierno. Toca un edificio para ver qué hace, quién lo integra y a quién vigila.</p>
 

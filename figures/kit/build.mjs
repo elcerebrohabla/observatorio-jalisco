@@ -50,6 +50,7 @@ const fichas = K.fichas.map((f) => {
       <ol class="puntos">${li}</ol>
       <h3>Para probar en la página</h3>
       <p>${esc(f.try)} <a class="liga" href="../${p.href.replace(/^explica\//, "")}">explica/${esc(f.id)}/</a></p>
+      ${f.clase ? `<h3>En clase, ${f.clase.minutos} minutos</h3><ol class="clase">${f.clase.pasos.map((x) => `<li>${esc(x)}</li>`).join("")}</ol>` : ""}
       ${fuentes ? `<h3>Fuentes</h3><ul class="fuentes">${fuentes}</ul>` : ""}
       <footer class="ficha-foot">
         <span>Textos tomados tal cual de la pieza; fuentes cotejadas el ${fecha}. CC BY 4.0.</span>
