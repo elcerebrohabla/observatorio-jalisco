@@ -9,6 +9,40 @@ import { glosar } from "./glosar.mjs";
 
 const GLOSARIO = JSON.parse(readFileSync(new URL("../../config/glosario/glosario.json", import.meta.url), "utf8"));
 const APRENDE = JSON.parse(readFileSync(new URL("../../config/aprende/aprende.json", import.meta.url), "utf8"));
+export const SITE = JSON.parse(readFileSync(new URL("../../config/site.json", import.meta.url), "utf8"));
+
+/**
+ * Etiquetas para compartir (D-078). Sin dirección pública solo van las que no la necesitan;
+ * con ella, canonical, og:url y la imagen de vista previa (assets/og/<imagen>.png).
+ */
+export function shareMeta(site, { path, og, image }) {
+  if (!og) return "";
+  const url = site.url ? new URL(path, site.url).href : null;
+  const img = url && image ? new URL(`assets/og/${image}.png`, site.url).href : null;
+  const tags = [
+    url && `<link rel="canonical" href="${esc(url)}">`,
+    `<meta property="og:type" content="website">`,
+    `<meta property="og:site_name" content="${esc(site.name)}">`,
+    `<meta property="og:locale" content="${esc(site.locale)}">`,
+    `<meta property="og:title" content="${esc(og.title)}">`,
+    `<meta property="og:description" content="${esc(og.description)}">`,
+    url && `<meta property="og:url" content="${esc(url)}">`,
+    img && `<meta property="og:image" content="${esc(img)}">`,
+    img && `<meta property="og:image:width" content="1200">`,
+    img && `<meta property="og:image:height" content="630">`,
+    img && `<meta property="og:image:alt" content="${esc(og.title)}">`,
+    `<meta name="twitter:card" content="${img ? "summary_large_image" : "summary"}">`,
+  ];
+  return tags.filter(Boolean).join("\n") + "\n";
+}
+
+/** Ruta de una página dentro del sitio: la de su pieza, o la que se pasa. */
+function pathOf(active, path) {
+  if (path !== undefined) return path;
+  const p = [...PIECES, ...EXTRAS].find((x) => x.id === active);
+  if (!p) throw new Error(`page(): falta «path» para ${active}`);
+  return p.href;
+}
 const SRC_SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delitos Electorales", TEPJF: "Calendario del Tribunal Electoral", "INE-2027": "INE", "DOF-2025": "Reforma DOF 01-04-2025", "DOF-2026-06": "Reforma DOF 02-06-2026", "DOF-2024-12": "Reforma DOF 20-12-2024" };
 const citeOf = (list) => `<span class="cite">${list.map(([s, a]) => `${SRC_SHORT[s] ?? s}, ${a}`).map((x) => x.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])).join(" · ")}</span>`;
 
@@ -205,8 +239,10 @@ function finish(body, active, base) {
 }
 
 /** Armazón común: cabecera con marca y piezas, contenido y pie con la firma. */
-export function page({ base, title, description, active = null, css = [], scripts = [], body, draft = null, og = null }) {
+export function page({ base, title, description, active = null, path, css = [], scripts = [], body, draft = null, og = null }) {
   body = finish(body, active, base);
+  const here = pathOf(active, path);
+  const image = active && [...PIECES, ...EXTRAS].some((x) => x.id === active) ? active : "inicio";
   return `<!DOCTYPE html>
 <html lang="es-MX">
 <head>
@@ -218,7 +254,8 @@ export function page({ base, title, description, active = null, css = [], script
 <title>${esc(title)}</title>
 <meta name="description" content="${esc(description)}">
 <meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
-${og ? `<meta property="og:title" content="${esc(og.title)}">\n<meta property="og:description" content="${esc(og.description)}">\n<meta name="twitter:card" content="summary">\n` : ""}<link rel="stylesheet" href="${base}assets/site.css">
+${shareMeta(SITE, { path: here, og, image })}<link rel="icon" href="${base}assets/icons/favicon.svg" type="image/svg+xml">
+<link rel="stylesheet" href="${base}assets/site.css">
 ${css.map((c) => `<link rel="stylesheet" href="${c}">`).join("\n")}
 </head>
 <body>

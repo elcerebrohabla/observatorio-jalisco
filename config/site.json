@@ -1,0 +1,6 @@
+{
+  "note": "Datos del sitio en un solo lugar (D-078). Mientras «url» sea null, las páginas no llevan canonical, og:url ni og:image: las redes necesitan direcciones absolutas. Cuando haya dirección, va aquí con https:// y la diagonal final.",
+  "url": null,
+  "name": "Observatorio electoral 2027",
+  "locale": "es_MX"
+}

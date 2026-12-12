@@ -28,6 +28,7 @@ const pieces = GROUPS.map((g) => `<section class="grupo" aria-labelledby="g-${g.
 
 write("index.html", page({
   base: "",
+  path: "",
   title: "Observatorio electoral 2027",
   description: "Para entender la elección del 6 de junio de 2027: qué se elige, cómo cuenta tu voto y qué dice la ley, con ejemplos que puedes mover y fuentes oficiales a la vista. Por Álvaro López Sánchez (elcerebrohabla).",
   og: { title: "Observatorio electoral 2027", description: "La elección del 6 de junio de 2027, explicada con ejemplos que puedes mover." },
@@ -61,6 +62,7 @@ write("index.html", page({
 // ------------------------------------------------------------------ sobre
 write("sobre.html", page({
   base: "",
+  path: "sobre.html",
   title: "Quién hace esto · Observatorio electoral",
   description: "Quién hace el Observatorio electoral y qué reglas sigue.",
   draft: "este texto lo redacta o aprueba Álvaro antes de publicar.",
@@ -85,6 +87,7 @@ write("sobre.html", page({
 // ------------------------------------------------------------------ correcciones
 write("correcciones.html", page({
   base: "",
+  path: "correcciones.html",
   title: "Correcciones · Observatorio electoral",
   description: "Registro público de correcciones del Observatorio electoral.",
   body: `<main class="page prose">

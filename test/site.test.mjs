@@ -32,7 +32,7 @@ test("el directorio tiene los 32 estados del INE, con enlaces válidos", () => {
 
 test("ningún config trae una capa de Jalisco ni fuentes solo de Jalisco", () => {
   const dir = join(root, "config");
-  for (const piece of readdirSync(dir)) {
+  for (const piece of readdirSync(dir, { withFileTypes: true }).filter((e) => e.isDirectory()).map((e) => e.name)) {
     for (const f of readdirSync(join(dir, piece)).filter((x) => x.endsWith(".json"))) {
       const d = json("config", piece, f);
       // La capa se llamaba «jalisco», en minúsculas; «Jalisco» como estado en una tabla de los 32 sí vale.
