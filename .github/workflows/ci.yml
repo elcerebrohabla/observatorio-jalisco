@@ -44,7 +44,7 @@ jobs:
       - name: Explicadores generados desde su fuente
         run: |
           npm run build:figures
-          git diff --exit-code -- site/index.html site/sobre.html site/correcciones.html site/explica site/data/rules site/data/history site/data/cargos site/data/calendario site/data/como-votar site/data/conteo site/data/no-se-vale site/data/dinero site/data/donde-vivo site/data/poderes site/data/leyes site/data/ideologia site/data/judicial site/data/autonomos
+          git diff --exit-code -- site/index.html site/sobre.html site/correcciones.html site/explica site/data/rules site/data/history site/data/cargos site/data/calendario site/data/como-votar site/data/conteo site/data/no-se-vale site/data/dinero site/data/participar site/data/donde-vivo site/data/poderes site/data/leyes site/data/ideologia site/data/judicial site/data/autonomos
       - name: Fuentes del sitio idénticas a las de package-lock
         run: |
           npm run vendor

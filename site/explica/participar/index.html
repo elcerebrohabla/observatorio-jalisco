@@ -1,0 +1,189 @@
+<!DOCTYPE html>
+<html lang="es-MX">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
+<meta name="referrer" content="strict-origin-when-cross-origin">
+<meta name="color-scheme" content="light dark">
+<title>¿Cómo participar más allá del voto? · Observatorio electoral</title>
+<meta name="description" content="Ser funcionaria o funcionario de casilla, observar la elección, proponer una ley, pedir una consulta popular o la revocación de mandato: quién puede, cuántas firmas hacen falta y cuándo cuenta el resultado, con la Constitución y la LGIPE.">
+<meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
+<meta property="og:title" content="¿Cómo participar más allá del voto?">
+<meta property="og:description" content="Cinco formas de participar, con las firmas que pide cada una y las fechas de la ley.">
+<meta name="twitter:card" content="summary">
+<link rel="stylesheet" href="../../assets/site.css">
+<link rel="stylesheet" href="participar.css">
+</head>
+<body>
+<!--
+THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
+STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
+FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
+FORM: explicación con figuritas (elección de Impeccable en la segunda tirada); seed: none (unavailable).
+FINISH: unreviewed and undocumented is unfinished; this build ends with the finish review, the verdict, DESIGN.md, and every shipping raster carrying its provenance
+-->
+<svg width="0" height="0" class="sprite" aria-hidden="true" focusable="false"><defs>
+  <symbol id="figurita" viewBox="0 0 20 26">
+    <path class="fig-body" d="M10 1.5c4.8 0 8 3.6 8 8.3v8.6c0 4.2-3.3 6.6-8 6.6s-8-2.4-8-6.6V9.8c0-4.7 3.2-8.3 8-8.3Z"/>
+    <circle class="fig-eye" cx="7" cy="10" r="1.45"/><circle class="fig-eye" cx="13" cy="10" r="1.45"/>
+    <path class="fig-smile" d="M7.6 14.2q2.4 2 4.8 0"/>
+  </symbol>
+</defs></svg>
+<header class="site-head" data-menu>
+  <a class="brand" href="../../"><svg class="figurita brand-fig" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Observatorio <b>electoral</b></span></a>
+  <button type="button" class="menu-btn" aria-expanded="false" aria-controls="menu" hidden><span class="menu-icon" aria-hidden="true"><i></i><i></i><i></i></span><span class="menu-label">Menú</span></button>
+  <nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><ul><li><a href="../../explica/plurinominales/">Plurinominales</a></li><li><a href="../../explica/donde-vivo/">Qué voto donde vivo</a></li><li><a href="../../explica/cargos/">Qué hace cada cargo</a></li><li><a href="../../explica/calendario/">Calendario</a></li><li><a href="../../explica/como-votar/">Cómo votar</a></li><li><a href="../../explica/conteo/">Cómo se cuenta tu voto</a></li><li><a href="../../explica/no-se-vale/">Qué no se vale</a></li><li><a href="../../explica/dinero/">Dinero de los partidos</a></li><li><a href="../../explica/participar/" aria-current="page">Participar más allá del voto</a></li><li><a href="../../explica/poderes/">Cómo se reparte el poder</a></li><li><a href="../../explica/leyes/">Cómo se hace una ley</a></li><li><a href="../../explica/judicial/">Poder Judicial</a></li><li><a href="../../explica/autonomos/">Órganos autónomos</a></li><li><a href="../../explica/ideologia/">Dónde te ubicas</a></li></ul></nav>
+</header>
+<main class="page participar">
+  <h1>¿Cómo participar más allá del voto?</h1>
+  <p class="lede">Votar es una forma de participar, pero no la única. Elige una y mira quién puede, qué se necesita y cuándo cuenta, con la ley en la mano.</p>
+
+  <div class="formas">
+    <div class="formas-tabs" role="tablist" aria-label="Formas de participar"><button type="button" role="tab" id="tab-casilla" aria-controls="panel-casilla" aria-selected="true" tabindex="0" data-forma="casilla"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Funcionario de casilla</span></button><button type="button" role="tab" id="tab-observacion" aria-controls="panel-observacion" aria-selected="false" tabindex="-1" data-forma="observacion"><svg class="figurita role-district" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Observador electoral</span></button><button type="button" role="tab" id="tab-iniciativa" aria-controls="panel-iniciativa" aria-selected="false" tabindex="-1" data-forma="iniciativa"><svg class="figurita role-district" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Proponer una ley</span></button><button type="button" role="tab" id="tab-consulta" aria-controls="panel-consulta" aria-selected="false" tabindex="-1" data-forma="consulta"><svg class="figurita role-district" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Consulta popular</span></button><button type="button" role="tab" id="tab-revocacion" aria-controls="panel-revocacion" aria-selected="false" tabindex="-1" data-forma="revocacion"><svg class="figurita role-district" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span>Revocación de mandato</span></button></div>
+    <section class="forma" role="tabpanel" id="panel-casilla" aria-labelledby="tab-casilla" tabindex="0">
+      <p class="tipo">Obligación, si te toca por sorteo</p>
+      <h2>Ser funcionaria o funcionario de casilla</h2>
+      <p class="forma-lede">Cada casilla la forman ciudadanas y ciudadanos de la propia sección: reciben los votos, los cuentan y cierran la casilla. Si sales sorteado, es una obligación.<span class="cite">Constitución, art. 36 fr. V · LGIPE, art. 8 párr. 1; art. 81 párr. 1</span></p>
+      <dl><div><dt>Cómo llegas</dt><dd>Nadie se inscribe: sales en un sorteo (insaculación) de la lista nominal de tu sección, tomas un curso y, si cumples los requisitos, entras en un segundo sorteo.<span class="cite">LGIPE, art. 254 párr. 1</span></dd></div><div><dt>Requisitos</dt><dd>Ser mexicano por nacimiento sin otra nacionalidad y vivir en la sección; estar en el padrón y tener credencial; estar en ejercicio de tus derechos políticos y tener un modo honesto de vivir; haber tomado el curso; saber leer y escribir y no tener más de 70 años el día de la elección. No puede serlo quien sea servidor público de confianza con mando superior ni quien tenga un cargo de dirección en un partido.<span class="cite">LGIPE, art. 83 párr. 1</span></dd></div><div><dt>Qué haces</dt><dd>Instalas la casilla, recibes la votación, cuentas los votos y la clausuras. La presidencia mantiene el orden y puede suspender la votación si algo impide votar en libertad o en secreto.<span class="cite">LGIPE, art. 84 párr. 1; art. 85 párr. 1 incisos d) y e)</span></dd></div><div><dt>Cuántas personas</dt><dd>Presidencia, secretaría, dos escrutadores y tres suplentes. Si el mismo día hay elección federal y local, la casilla es única y suma una secretaría y un escrutador más para la elección local.<span class="cite">LGIPE, art. 82 párrs. 1 y 2; art. 253 párr. 1</span></dd></div></dl>
+    </section>
+    <section class="forma" role="tabpanel" id="panel-observacion" aria-labelledby="tab-observacion" tabindex="0">
+      <p class="tipo">Derecho, con acreditación</p>
+      <h2>Observar la elección</h2>
+      <p class="forma-lede">Cualquier ciudadana o ciudadano puede mirar de cerca cómo se instala la casilla, cómo se vota y cómo se cuentan los votos, sin ser parte de ningún partido.<span class="cite">LGIPE, art. 8 párr. 2</span></p>
+      <dl><div><dt>Cómo llegas</dt><dd>Pides tu acreditación, por tu cuenta o con una organización, ante el consejo local o distrital del INE de tu domicilio, desde que empieza el proceso electoral y hasta el 30 de abril del año de la elección. Anexas copia de tu credencial y te comprometes a actuar con imparcialidad y sin vínculo con partido u organización política.<span class="cite">LGIPE, art. 217 párr. 1 incisos a), b) y c)</span></dd></div><div><dt>Requisitos</dt><dd>Estar en pleno goce de tus derechos; no haber sido dirigente de un partido u organización política ni candidata o candidato en los tres años anteriores a la elección; tomar el curso de capacitación.<span class="cite">LGIPE, art. 217 párr. 1 inciso d)</span></dd></div><div><dt>Qué puedes ver</dt><dd>La instalación, la votación, el conteo, los resultados que se pegan afuera, el cierre, la lectura de resultados en el consejo distrital y la entrega de escritos de protesta. En cualquier parte del país, en una o varias casillas.<span class="cite">LGIPE, art. 217 párr. 1 incisos f) e i)</span></dd></div><div><dt>Qué no puedes</dt><dd>Sustituir u obstaculizar a la autoridad, hacer proselitismo, ofender a instituciones, partidos o candidaturas, ni declarar quién ganó. Tu informe final no tiene efectos jurídicos sobre los resultados.<span class="cite">LGIPE, art. 217 párr. 1 incisos e) y j)</span></dd></div></dl>
+    </section>
+    <section class="forma" role="tabpanel" id="panel-iniciativa" aria-labelledby="tab-iniciativa" tabindex="0">
+      <p class="tipo">Derecho, con firmas</p>
+      <h2>Proponer una ley</h2>
+      <p class="forma-lede">La ciudadanía puede presentar una iniciativa de ley o de decreto al Congreso de la Unión, igual que la Presidencia, las diputaciones, las senadurías y los congresos de los estados.<span class="cite">Constitución, art. 35 fr. VII; art. 71</span></p>
+      <dl><div><dt>Cuántas firmas</dt><dd>Al menos el 0.13 % de la lista nominal de electores.<span class="cite">Constitución, art. 71 fr. IV</span></dd></div><div><dt>Quién revisa</dt><dd>El INE tiene en esto las facultades que le dé la ley, y el trámite en el Congreso lo fija la Ley del Congreso.<span class="cite">Constitución, art. 35 fr. VII; art. 71, párrafo segundo</span></dd></div><div><dt>Después</dt><dd>Sigue el mismo camino que cualquier ley: dos cámaras y el Ejecutivo. Solo la Presidencia puede pedir trámite preferente, para dos iniciativas por periodo.<span class="cite">Constitución, art. 71, párrafos tercero y cuarto; art. 72</span></dd></div></dl>
+    </section>
+    <section class="forma" role="tabpanel" id="panel-consulta" aria-labelledby="tab-consulta" tabindex="0">
+      <p class="tipo">Derecho y obligación, cuando hay una</p>
+      <h2>Votar en una consulta popular</h2>
+      <p class="forma-lede">Una votación sobre un tema de trascendencia nacional o regional. Votar en ella es un derecho y también una obligación.<span class="cite">Constitución, art. 35 fr. VIII; art. 36 fr. III</span></p>
+      <dl><div><dt>Quién la pide</dt><dd>La Presidencia, el 33 % de los integrantes de cualquiera de las dos Cámaras, o la ciudadanía con al menos el 2 % de la lista nominal (de la entidad o entidades, si el tema es regional). Si no la pide la ciudadanía, la petición la aprueba la mayoría de cada Cámara. La convoca el Congreso.<span class="cite">Constitución, art. 35 fr. VIII, apartado 1o.</span></dd></div><div><dt>Qué no se puede consultar</dt><dd>Restringir derechos humanos o sus garantías; los principios del art. 40, como el de una república representativa, democrática, laica y federal; la permanencia en el cargo de quien fue electo; la materia electoral; ingresos, gastos y presupuesto; obras en ejecución; seguridad nacional y Fuerza Armada. Antes de convocar, la Suprema Corte decide si el tema es constitucional.<span class="cite">Constitución, art. 35 fr. VIII, apartado 3o.; art. 40</span></dd></div><div><dt>Cuándo obliga</dt><dd>Se vota el primer domingo de agosto. El resultado obliga a los poderes Ejecutivo y Legislativo federales si vota al menos el 40 % de la lista nominal.<span class="cite">Constitución, art. 35 fr. VIII, apartados 2o. y 5o.</span></dd></div><div><dt>Quién la difunde</dt><dd>Solo el INE, de forma imparcial. Nadie puede comprar propaganda en radio y televisión sobre la consulta, y se suspende la propaganda de gobierno hasta la jornada.<span class="cite">Constitución, art. 35 fr. VIII, apartado 4o.</span></dd></div></dl>
+    </section>
+    <section class="forma" role="tabpanel" id="panel-revocacion" aria-labelledby="tab-revocacion" tabindex="0">
+      <p class="tipo">Derecho y obligación, cuando hay una</p>
+      <h2>Revocar el mandato de la Presidencia</h2>
+      <p class="forma-lede">La ciudadanía puede pedir una votación para decidir si la persona que ocupa la Presidencia de la República deja el cargo antes de terminar su periodo.<span class="cite">Constitución, art. 35 fr. IX; art. 36 fr. III</span></p>
+      <dl><div><dt>Cuántas firmas</dt><dd>Al menos el 3 % de la lista nominal del país, de por lo menos 17 entidades federativas, y en cada una de esas 17 al menos el 3 % de su propia lista. El INE las verifica en 30 días y convoca.<span class="cite">Constitución, art. 35 fr. IX, apartado 1o.</span></dd></div><div><dt>Cuándo</dt><dd>Una sola vez, en los tres meses después de que se cumple el tercer año del periodo; las firmas se juntan el mes anterior. Se vota el primer domingo de junio del cuarto año.<span class="cite">Constitución, art. 35 fr. IX, apartados 2o. y 3o.</span></dd></div><div><dt>Cuándo cuenta</dt><dd>Es válida si vota al menos el 40 % de la lista nominal, y la revocación procede por mayoría absoluta. El cómputo final lo hace la Sala Superior del Tribunal Electoral.<span class="cite">Constitución, art. 35 fr. IX, apartados 4o. y 6o.</span></dd></div><div><dt>Si procede</dt><dd>Asume de forma provisional quien ocupe la presidencia del Congreso, y en 30 días el Congreso nombra a quien concluye el periodo.<span class="cite">Constitución, art. 84</span></dd></div><div><dt>El dinero</dt><dd>No se pueden usar recursos públicos para juntar firmas ni para hacer propaganda. Solo el INE y los institutos locales la difunden, y nadie puede comprar propaganda en radio y televisión.<span class="cite">Constitución, art. 35 fr. IX, apartado 7o.</span></dd></div></dl>
+    </section>
+  </div>
+
+  <section class="camino" aria-labelledby="camino-h">
+    <h2 id="camino-h">El camino a la casilla</h2>
+    <p class="sec-lede">Así llega alguien a una casilla, con las fechas que fija la ley para un año de elección como 2027.<span class="cite">LGIPE, art. 254 párr. 1</span></p>
+    <ol class="pasos"><li class="paso" data-paso="0">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">Diciembre de 2026</p>
+        <h3>Se sortea un mes <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>El Consejo General del INE sortea un mes del calendario; ese mes y el siguiente son la base del primer sorteo. Se usa la lista nominal con corte al 15 de diciembre.<span class="cite">LGIPE, art. 254 párr. 1 inciso a)</span></p>
+      </li><li class="paso" data-paso="1">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">1 al 7 de febrero</p>
+        <h3>Primer sorteo <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>Las juntas distritales sortean al 13 % de la lista nominal de cada sección, nunca menos de 50 personas.<span class="cite">LGIPE, art. 254 párr. 1 inciso b)</span></p>
+      </li><li class="paso" data-paso="2">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">Febrero</p>
+        <h3>Se sortea una letra <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>El Consejo General sortea una letra del alfabeto: a partir de ella, por apellido paterno, se elige a quienes integrarán las casillas.<span class="cite">LGIPE, art. 254 párr. 1 inciso e)</span></p>
+      </li><li class="paso" data-paso="3">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">9 de febrero al 31 de marzo</p>
+        <h3>El curso <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>Quienes salieron en el primer sorteo están convocados a un curso de capacitación. Las juntas distritales evalúan con los datos del curso y prefieren a quienes tienen más escolaridad.<span class="cite">LGIPE, art. 254 párr. 1 incisos c) y d)</span></p>
+      </li><li class="paso" data-paso="4">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">Hasta el 6 de abril</p>
+        <h3>Segundo sorteo <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>De quienes tomaron el curso y no tienen impedimento, los consejos distritales sortean a quienes integrarán las casillas.<span class="cite">LGIPE, art. 254 párr. 1 inciso f)</span></p>
+      </li><li class="paso" data-paso="5">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">8 y 10 de abril</p>
+        <h3>Nombramientos <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>Se integran las mesas y se asigna cada función según la escolaridad; a más tardar el 10 de abril se publican las listas de cada sección. Te notifican en persona y rindes protesta.<span class="cite">LGIPE, art. 254 párr. 1 incisos g) y h)</span></p>
+      </li><li class="paso" data-paso="6">
+        <span class="marca" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></span>
+        <p class="cuando">6 de junio de 2027</p>
+        <h3>La jornada <span class="aqui" hidden>Vamos aquí</span></h3>
+        <p>Instalas la casilla, recibes la votación, cuentas los votos, la clausuras, y la presidencia entrega la documentación al consejo distrital.<span class="cite">LGIPE, art. 84 párr. 1; art. 85 párr. 1 inciso h)</span></p>
+      </li></ol>
+    <p class="nota">Son las fechas que fija la ley. El INE detalla el calendario de 2026-2027 en su estrategia de capacitación, que esta página aún no coteja. Las sustituciones pueden hacerse desde el 9 de abril y hasta un día antes de la jornada.<span class="cite">LGIPE, art. 254 párrs. 1 y 3</span></p>
+  </section>
+
+  <section class="firmas" aria-labelledby="firmas-h">
+    <h2 id="firmas-h">¿Cuántas firmas hacen falta?</h2>
+    <p class="sec-lede">Con una lista nominal de ejemplo de 100 millones de personas. Cada figurita son 100,000 firmas, redondeando hacia arriba.</p>
+    <ol class="firmas-list"><li class="firma" data-firma="iniciativa">
+        <p class="firma-h"><b>Proponer una ley</b> <span>0.13 % de la lista: <strong>130,000 firmas</strong></span><span class="cite">Constitución, art. 71 fr. IV</span></p>
+        <p class="gente" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></p>
+      </li><li class="firma" data-firma="consulta">
+        <p class="firma-h"><b>Pedir una consulta popular</b> <span>2 % de la lista: <strong>2,000,000 firmas</strong></span><span class="cite">Constitución, art. 35 fr. VIII, apartado 1o., inciso c)</span></p>
+        <p class="gente" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></p>
+      </li><li class="firma" data-firma="revocacion">
+        <p class="firma-h"><b>Pedir la revocación de mandato</b> <span>3 % de la lista: <strong>3,000,000 firmas</strong></span><span class="cite">Constitución, art. 35 fr. IX, apartado 1o.</span></p>
+        <p class="gente" aria-hidden="true"><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><svg class="figurita role-vote" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg></p>
+      </li></ol>
+    <p class="nota">La lista nominal de 100 millones de personas es un número de ejemplo para hacer las cuentas; la real la publica el INE. Los porcentajes sí son los de la Constitución.<span class="cite">Constitución, art. 35 fr. VIII y IX; art. 71 fr. IV</span></p>
+  </section>
+
+  <section class="pruebas" aria-label="Comprobadores de umbrales">
+    <div class="prueba" data-prueba="revocacion">
+      <h2>¿Alcanza la solicitud de revocación?</h2>
+      <p>La solicitud necesita las dos cosas: el 3 % de la lista nominal del país y que vengan de al menos 17 entidades, con el 3 % de la lista de cada una.<span class="cite">Constitución, art. 35 fr. IX, apartado 1o.</span></p>
+      <label class="slider" for="rev-share"><span>Firmas, en % de la lista del país</span>
+        <input id="rev-share" type="range" min="0" max="6" step="0.1" value="2.5"><output for="rev-share" data-out="share"></output></label>
+      <label class="slider" for="rev-states"><span>Entidades con el 3 % de su lista</span>
+        <input id="rev-states" type="range" min="0" max="32" step="1" value="12"><output for="rev-states" data-out="states"></output></label>
+      <ul class="checks">
+        <li data-check="total"></li>
+        <li data-check="states"></li>
+      </ul>
+      <p class="veredicto" data-veredicto="revocacion" aria-live="polite"></p>
+    </div>
+    <div class="prueba" data-prueba="participacion">
+      <h2>¿Cuenta el resultado?</h2>
+      <p>La consulta popular obliga, y la revocación de mandato es válida, solo si vota al menos el 40 % de la lista nominal.<span class="cite">Constitución, art. 35 fr. VIII, apartado 2o.; fr. IX, apartado 4o.</span></p>
+      <label class="slider" for="part"><span>Participación, en % de la lista</span>
+        <input id="part" type="range" min="0" max="100" step="1" value="30"><output for="part" data-out="part"></output></label>
+      <div class="medidor" aria-hidden="true"><span class="lleno"></span><span class="umbral"></span></div>
+      <p class="veredicto" data-veredicto="participacion" aria-live="polite"></p>
+    </div>
+  </section>
+
+  <section class="periodo" aria-labelledby="periodo-h">
+    <h2 id="periodo-h">¿Y la próxima revocación?</h2>
+    <p>El periodo presidencial empezó el 1 de octubre de 2024, así que el tercer año se cumple el 30 de septiembre de 2027. Con la regla de la Constitución, las firmas se juntarían en septiembre de 2027, la solicitud se presentaría de octubre a diciembre de 2027 y, si procede, se votaría el domingo 4 de junio de 2028. Es una cuenta del sitio; las fechas oficiales las fijaría el INE en su convocatoria.<span class="cite">Constitución, art. 35 fr. IX, apartados 1o. a 3o.; art. 83</span></p>
+  </section>
+
+  <section class="mas" aria-labelledby="mas-h">
+    <h2 id="mas-h">Otras formas que están en la Constitución</h2>
+    <ul><li><b>Pedir algo por escrito a una autoridad.</b> El derecho de petición vale en toda clase de asuntos.<span class="cite">Constitución, art. 35 fr. V</span></li><li><b>Asociarte.</b> Para tomar parte, de forma libre y pacífica, en los asuntos políticos del país.<span class="cite">Constitución, art. 35 fr. III</span></li><li><b>Ser candidata o candidato.</b> Por un partido o de manera independiente, con los requisitos que fija la ley, en condiciones de paridad.<span class="cite">Constitución, art. 35 fr. II · LGIPE, art. 7 párr. 3</span></li></ul>
+  </section>
+
+  <aside class="colophon" aria-label="Fuentes">
+    <div>
+      <h2>Fuentes</h2>
+      <ul><li>Constitución Política de los Estados Unidos Mexicanos, texto vigente con reformas hasta el DOF del 7 de octubre de 2026.</li><li>Ley General de Instituciones y Procedimientos Electorales, texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados).</li></ul>
+      <p>En la versión de la Cámara, los pasajes entre corchetes son el texto que recuperó su vigencia «con el texto que tenía al 2 de marzo de 2023» por la sentencia de la SCJN en la acción de inconstitucionalidad 71/2023 y acumuladas (DOF 24-11-2023); por eso se citan como vigentes.</p>
+      <p>Consultadas el 11 de diciembre de 2026. Sus huellas SHA-256 están en <code>config/participar/participar.json</code>; los umbrales se prueban en <code>test/participar.test.mjs</code>.</p>
+    </div>
+    <div>
+      <h2>Qué no cubre</h2>
+      <p>Las leyes que reglamentan cada mecanismo (la Ley Federal de Consulta Popular, la Ley Federal de Revocación de Mandato y la Ley del Congreso) y los lineamientos del INE: plazos, formatos y cómo se verifican las firmas. Tampoco el calendario de capacitación del INE para 2026-2027, la lista nominal real ni las formas de participar de cada estado.</p>
+    </div>
+  </aside>
+</main>
+<footer class="site-foot">
+  <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
+  <p><a href="../../sobre.html">Quién hace esto</a> · <a href="../../correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
+</footer>
+<script type="module" src="../../assets/js/menu.mjs"></script>
+<script type="module" src="participar.mjs"></script>
+</body>
+</html>

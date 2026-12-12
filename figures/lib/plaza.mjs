@@ -20,6 +20,8 @@ export const PIECES = [
     blurb: "Doce situaciones, de la compra de votos a la propaganda de gobierno: di si se valen y mira si son delito, falta o están permitidas, y dónde se denuncia cada una." },
   { id: "dinero", title: "¿De dónde sale el dinero de los partidos?", short: "Dinero de los partidos", href: "explica/dinero/", ready: true,
     blurb: "La fórmula de la Constitución con cinco partidos de ejemplo: cuánto dinero público hay, por qué el 30 % se reparte igual y el 70 % según los votos, y qué reglas tiene el dinero privado." },
+  { id: "participar", title: "¿Cómo participar más allá del voto?", short: "Participar más allá del voto", href: "explica/participar/", ready: true,
+    blurb: "Ser funcionario de casilla, observar la elección, proponer una ley, pedir una consulta popular o la revocación de mandato: quién puede, cuántas firmas hacen falta y cuándo cuenta el resultado." },
   { id: "poderes", title: "¿Cómo se reparte el poder?", short: "Cómo se reparte el poder", href: "explica/poderes/", ready: true,
     blurb: "Primera pieza de «Cómo funciona México»: los tres poderes en la federación, los estados y los municipios. Toca un edificio y mira qué hace, quién lo integra y a quién vigila." },
   { id: "leyes", title: "¿Cómo se hace una ley?", short: "Cómo se hace una ley", href: "explica/leyes/", ready: true,

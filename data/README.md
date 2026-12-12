@@ -52,3 +52,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Dinero de los partidos (`config/dinero/`)
 `dinero.json`: la fórmula del financiamiento público (CPEUM art. 41, fr. II) con escenarios de partidos ficticios y números de ejemplo (padrón de 100 millones, UMA de 100 pesos), que no son cifras reales; y las reglas del dinero con artículo de la CPEUM y de la Ley General en Materia de Delitos Electorales. La cuenta está en `site/explica/dinero/reparto.mjs` y se prueba en `test/dinero.test.mjs`.
+
+## Participar más allá del voto (`config/participar/`)
+`participar.json`: cinco formas de participar con artículo de la CPEUM y de la LGIPE (consultadas el 11 de diciembre de 2026, con sus huellas SHA-256), los porcentajes de firmas y de participación, y el camino a la casilla con las fechas del art. 254 de la LGIPE. La lista nominal de 100 millones es un número de ejemplo, no una cifra real. Los umbrales están en `site/explica/participar/umbrales.mjs` y se prueban en `test/participar.test.mjs`.

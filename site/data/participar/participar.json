@@ -1,0 +1,530 @@
+{
+  "consulted": "2026-12-11",
+  "sources": {
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    },
+    "LGIPE": {
+      "name": "Ley General de Instituciones y Procedimientos Electorales",
+      "version": "texto vigente, última reforma publicada en el DOF el 2 de junio de 2026 (versión de la Cámara de Diputados)",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/pdf/LGIPE.pdf",
+      "sha256": "8d6253c7ac28c654543484bac172ca12bbda8db41564b07f27ca5bbea0b4cf80",
+      "note": "En la versión de la Cámara, los pasajes entre corchetes son el texto que recuperó su vigencia «con el texto que tenía al 2 de marzo de 2023» por la sentencia de la SCJN en la acción de inconstitucionalidad 71/2023 y acumuladas (DOF 24-11-2023); por eso se citan como vigentes."
+    }
+  },
+  "example": {
+    "lista": 100000000,
+    "perFigure": 100000,
+    "note": {
+      "text": "La lista nominal de 100 millones de personas es un número de ejemplo para hacer las cuentas; la real la publica el INE. Los porcentajes sí son los de la Constitución.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. VIII y IX; art. 71 fr. IV"
+        ]
+      ]
+    }
+  },
+  "formas": [
+    {
+      "id": "casilla",
+      "short": "Funcionario de casilla",
+      "title": "Ser funcionaria o funcionario de casilla",
+      "kind": "Obligación, si te toca por sorteo",
+      "lede": {
+        "text": "Cada casilla la forman ciudadanas y ciudadanos de la propia sección: reciben los votos, los cuentan y cierran la casilla. Si sales sorteado, es una obligación.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 36 fr. V"
+          ],
+          [
+            "LGIPE",
+            "art. 8 párr. 1; art. 81 párr. 1"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "label": "Cómo llegas",
+          "text": "Nadie se inscribe: sales en un sorteo (insaculación) de la lista nominal de tu sección, tomas un curso y, si cumples los requisitos, entras en un segundo sorteo.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 254 párr. 1"
+            ]
+          ]
+        },
+        {
+          "label": "Requisitos",
+          "text": "Ser mexicano por nacimiento sin otra nacionalidad y vivir en la sección; estar en el padrón y tener credencial; estar en ejercicio de tus derechos políticos y tener un modo honesto de vivir; haber tomado el curso; saber leer y escribir y no tener más de 70 años el día de la elección. No puede serlo quien sea servidor público de confianza con mando superior ni quien tenga un cargo de dirección en un partido.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 83 párr. 1"
+            ]
+          ]
+        },
+        {
+          "label": "Qué haces",
+          "text": "Instalas la casilla, recibes la votación, cuentas los votos y la clausuras. La presidencia mantiene el orden y puede suspender la votación si algo impide votar en libertad o en secreto.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 84 párr. 1; art. 85 párr. 1 incisos d) y e)"
+            ]
+          ]
+        },
+        {
+          "label": "Cuántas personas",
+          "text": "Presidencia, secretaría, dos escrutadores y tres suplentes. Si el mismo día hay elección federal y local, la casilla es única y suma una secretaría y un escrutador más para la elección local.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 82 párrs. 1 y 2; art. 253 párr. 1"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "observacion",
+      "short": "Observador electoral",
+      "title": "Observar la elección",
+      "kind": "Derecho, con acreditación",
+      "lede": {
+        "text": "Cualquier ciudadana o ciudadano puede mirar de cerca cómo se instala la casilla, cómo se vota y cómo se cuentan los votos, sin ser parte de ningún partido.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 8 párr. 2"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "label": "Cómo llegas",
+          "text": "Pides tu acreditación, por tu cuenta o con una organización, ante el consejo local o distrital del INE de tu domicilio, desde que empieza el proceso electoral y hasta el 30 de abril del año de la elección. Anexas copia de tu credencial y te comprometes a actuar con imparcialidad y sin vínculo con partido u organización política.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217 párr. 1 incisos a), b) y c)"
+            ]
+          ]
+        },
+        {
+          "label": "Requisitos",
+          "text": "Estar en pleno goce de tus derechos; no haber sido dirigente de un partido u organización política ni candidata o candidato en los tres años anteriores a la elección; tomar el curso de capacitación.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217 párr. 1 inciso d)"
+            ]
+          ]
+        },
+        {
+          "label": "Qué puedes ver",
+          "text": "La instalación, la votación, el conteo, los resultados que se pegan afuera, el cierre, la lectura de resultados en el consejo distrital y la entrega de escritos de protesta. En cualquier parte del país, en una o varias casillas.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217 párr. 1 incisos f) e i)"
+            ]
+          ]
+        },
+        {
+          "label": "Qué no puedes",
+          "text": "Sustituir u obstaculizar a la autoridad, hacer proselitismo, ofender a instituciones, partidos o candidaturas, ni declarar quién ganó. Tu informe final no tiene efectos jurídicos sobre los resultados.",
+          "cite": [
+            [
+              "LGIPE",
+              "art. 217 párr. 1 incisos e) y j)"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "iniciativa",
+      "short": "Proponer una ley",
+      "title": "Proponer una ley",
+      "kind": "Derecho, con firmas",
+      "lede": {
+        "text": "La ciudadanía puede presentar una iniciativa de ley o de decreto al Congreso de la Unión, igual que la Presidencia, las diputaciones, las senadurías y los congresos de los estados.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 35 fr. VII; art. 71"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "label": "Cuántas firmas",
+          "text": "Al menos el 0.13\u00a0% de la lista nominal de electores.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71 fr. IV"
+            ]
+          ]
+        },
+        {
+          "label": "Quién revisa",
+          "text": "El INE tiene en esto las facultades que le dé la ley, y el trámite en el Congreso lo fija la Ley del Congreso.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. VII; art. 71, párrafo segundo"
+            ]
+          ]
+        },
+        {
+          "label": "Después",
+          "text": "Sigue el mismo camino que cualquier ley: dos cámaras y el Ejecutivo. Solo la Presidencia puede pedir trámite preferente, para dos iniciativas por periodo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 71, párrafos tercero y cuarto; art. 72"
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "consulta",
+      "short": "Consulta popular",
+      "title": "Votar en una consulta popular",
+      "kind": "Derecho y obligación, cuando hay una",
+      "lede": {
+        "text": "Una votación sobre un tema de trascendencia nacional o regional. Votar en ella es un derecho y también una obligación.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 35 fr. VIII; art. 36 fr. III"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "label": "Quién la pide",
+          "text": "La Presidencia, el 33\u00a0% de los integrantes de cualquiera de las dos Cámaras, o la ciudadanía con al menos el 2\u00a0% de la lista nominal (de la entidad o entidades, si el tema es regional). Si no la pide la ciudadanía, la petición la aprueba la mayoría de cada Cámara. La convoca el Congreso.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. VIII, apartado 1o."
+            ]
+          ]
+        },
+        {
+          "label": "Qué no se puede consultar",
+          "text": "Restringir derechos humanos o sus garantías; los principios del art. 40, como el de una república representativa, democrática, laica y federal; la permanencia en el cargo de quien fue electo; la materia electoral; ingresos, gastos y presupuesto; obras en ejecución; seguridad nacional y Fuerza Armada. Antes de convocar, la Suprema Corte decide si el tema es constitucional.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. VIII, apartado 3o.; art. 40"
+            ]
+          ]
+        },
+        {
+          "label": "Cuándo obliga",
+          "text": "Se vota el primer domingo de agosto. El resultado obliga a los poderes Ejecutivo y Legislativo federales si vota al menos el 40\u00a0% de la lista nominal.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. VIII, apartados 2o. y 5o."
+            ]
+          ]
+        },
+        {
+          "label": "Quién la difunde",
+          "text": "Solo el INE, de forma imparcial. Nadie puede comprar propaganda en radio y televisión sobre la consulta, y se suspende la propaganda de gobierno hasta la jornada.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. VIII, apartado 4o."
+            ]
+          ]
+        }
+      ]
+    },
+    {
+      "id": "revocacion",
+      "short": "Revocación de mandato",
+      "title": "Revocar el mandato de la Presidencia",
+      "kind": "Derecho y obligación, cuando hay una",
+      "lede": {
+        "text": "La ciudadanía puede pedir una votación para decidir si la persona que ocupa la Presidencia de la República deja el cargo antes de terminar su periodo.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 35 fr. IX; art. 36 fr. III"
+          ]
+        ]
+      },
+      "facts": [
+        {
+          "label": "Cuántas firmas",
+          "text": "Al menos el 3\u00a0% de la lista nominal del país, de por lo menos 17 entidades federativas, y en cada una de esas 17 al menos el 3\u00a0% de su propia lista. El INE las verifica en 30 días y convoca.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. IX, apartado 1o."
+            ]
+          ]
+        },
+        {
+          "label": "Cuándo",
+          "text": "Una sola vez, en los tres meses después de que se cumple el tercer año del periodo; las firmas se juntan el mes anterior. Se vota el primer domingo de junio del cuarto año.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. IX, apartados 2o. y 3o."
+            ]
+          ]
+        },
+        {
+          "label": "Cuándo cuenta",
+          "text": "Es válida si vota al menos el 40\u00a0% de la lista nominal, y la revocación procede por mayoría absoluta. El cómputo final lo hace la Sala Superior del Tribunal Electoral.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. IX, apartados 4o. y 6o."
+            ]
+          ]
+        },
+        {
+          "label": "Si procede",
+          "text": "Asume de forma provisional quien ocupe la presidencia del Congreso, y en 30 días el Congreso nombra a quien concluye el periodo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 84"
+            ]
+          ]
+        },
+        {
+          "label": "El dinero",
+          "text": "No se pueden usar recursos públicos para juntar firmas ni para hacer propaganda. Solo el INE y los institutos locales la difunden, y nadie puede comprar propaganda en radio y televisión.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 35 fr. IX, apartado 7o."
+            ]
+          ]
+        }
+      ]
+    }
+  ],
+  "firmas": [
+    {
+      "id": "iniciativa",
+      "name": "Proponer una ley",
+      "rate": 0.0013,
+      "cite": [
+        [
+          "CPEUM",
+          "art. 71 fr. IV"
+        ]
+      ]
+    },
+    {
+      "id": "consulta",
+      "name": "Pedir una consulta popular",
+      "rate": 0.02,
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. VIII, apartado 1o., inciso c)"
+        ]
+      ]
+    },
+    {
+      "id": "revocacion",
+      "name": "Pedir la revocación de mandato",
+      "rate": 0.03,
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. IX, apartado 1o."
+        ]
+      ]
+    }
+  ],
+  "revocacion": {
+    "rule": {
+      "text": "La solicitud necesita las dos cosas: el 3\u00a0% de la lista nominal del país y que vengan de al menos 17 entidades, con el 3\u00a0% de la lista de cada una.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. IX, apartado 1o."
+        ]
+      ]
+    },
+    "periodo": {
+      "text": "El periodo presidencial empezó el 1 de octubre de 2024, así que el tercer año se cumple el 30 de septiembre de 2027. Con la regla de la Constitución, las firmas se juntarían en septiembre de 2027, la solicitud se presentaría de octubre a diciembre de 2027 y, si procede, se votaría el domingo 4 de junio de 2028. Es una cuenta del sitio; las fechas oficiales las fijaría el INE en su convocatoria.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. IX, apartados 1o. a 3o.; art. 83"
+        ]
+      ]
+    }
+  },
+  "participacion": {
+    "rule": {
+      "text": "La consulta popular obliga, y la revocación de mandato es válida, solo si vota al menos el 40\u00a0% de la lista nominal.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. VIII, apartado 2o.; fr. IX, apartado 4o."
+        ]
+      ]
+    }
+  },
+  "camino": {
+    "lede": {
+      "text": "Así llega alguien a una casilla, con las fechas que fija la ley para un año de elección como 2027.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 254 párr. 1"
+        ]
+      ]
+    },
+    "steps": [
+      {
+        "when": "Diciembre de 2026",
+        "until": "2026-12-31",
+        "title": "Se sortea un mes",
+        "text": "El Consejo General del INE sortea un mes del calendario; ese mes y el siguiente son la base del primer sorteo. Se usa la lista nominal con corte al 15 de diciembre.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 inciso a)"
+          ]
+        ]
+      },
+      {
+        "when": "1 al 7 de febrero",
+        "until": "2027-02-07",
+        "title": "Primer sorteo",
+        "text": "Las juntas distritales sortean al 13\u00a0% de la lista nominal de cada sección, nunca menos de 50 personas.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 inciso b)"
+          ]
+        ]
+      },
+      {
+        "when": "Febrero",
+        "until": "2027-02-28",
+        "title": "Se sortea una letra",
+        "text": "El Consejo General sortea una letra del alfabeto: a partir de ella, por apellido paterno, se elige a quienes integrarán las casillas.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 inciso e)"
+          ]
+        ]
+      },
+      {
+        "when": "9 de febrero al 31 de marzo",
+        "until": "2027-03-31",
+        "title": "El curso",
+        "text": "Quienes salieron en el primer sorteo están convocados a un curso de capacitación. Las juntas distritales evalúan con los datos del curso y prefieren a quienes tienen más escolaridad.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 incisos c) y d)"
+          ]
+        ]
+      },
+      {
+        "when": "Hasta el 6 de abril",
+        "until": "2027-04-06",
+        "title": "Segundo sorteo",
+        "text": "De quienes tomaron el curso y no tienen impedimento, los consejos distritales sortean a quienes integrarán las casillas.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 inciso f)"
+          ]
+        ]
+      },
+      {
+        "when": "8 y 10 de abril",
+        "until": "2027-04-10",
+        "title": "Nombramientos",
+        "text": "Se integran las mesas y se asigna cada función según la escolaridad; a más tardar el 10 de abril se publican las listas de cada sección. Te notifican en persona y rindes protesta.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 254 párr. 1 incisos g) y h)"
+          ]
+        ]
+      },
+      {
+        "when": "6 de junio de 2027",
+        "until": "2027-06-06",
+        "title": "La jornada",
+        "text": "Instalas la casilla, recibes la votación, cuentas los votos, la clausuras, y la presidencia entrega la documentación al consejo distrital.",
+        "cite": [
+          [
+            "LGIPE",
+            "art. 84 párr. 1; art. 85 párr. 1 inciso h)"
+          ]
+        ]
+      }
+    ],
+    "note": {
+      "text": "Son las fechas que fija la ley. El INE detalla el calendario de 2026-2027 en su estrategia de capacitación, que esta página aún no coteja. Las sustituciones pueden hacerse desde el 9 de abril y hasta un día antes de la jornada.",
+      "cite": [
+        [
+          "LGIPE",
+          "art. 254 párrs. 1 y 3"
+        ]
+      ]
+    }
+  },
+  "mas": [
+    {
+      "title": "Pedir algo por escrito a una autoridad",
+      "text": "El derecho de petición vale en toda clase de asuntos.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. V"
+        ]
+      ]
+    },
+    {
+      "title": "Asociarte",
+      "text": "Para tomar parte, de forma libre y pacífica, en los asuntos políticos del país.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. III"
+        ]
+      ]
+    },
+    {
+      "title": "Ser candidata o candidato",
+      "text": "Por un partido o de manera independiente, con los requisitos que fija la ley, en condiciones de paridad.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 35 fr. II"
+        ],
+        [
+          "LGIPE",
+          "art. 7 párr. 3"
+        ]
+      ]
+    }
+  ]
+}

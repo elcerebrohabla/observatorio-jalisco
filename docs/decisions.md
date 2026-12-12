@@ -282,6 +282,21 @@ de la Constitución y la ley de delitos electorales; lo que fija la Ley General 
 Políticos (quién no puede aportar, partidos nuevos, topes exactos) y las cifras reales de 2027
 quedan declarados como huecos.
 
+**D-069 · «¿Cómo participar más allá del voto?»** — 2026-12-11 · Álvaro eligió la pieza de
+la lista de propuestas; Claude, el método
+Cinco formas de participar con su texto vigente: funcionario de casilla (CPEUM art. 36 fr. V;
+LGIPE arts. 8, 81 a 85, 253 y 254), observación electoral (LGIPE arts. 8 y 217), iniciativa
+ciudadana (CPEUM arts. 35 fr. VII y 71 fr. IV), consulta popular (art. 35 fr. VIII) y
+revocación de mandato (arts. 35 fr. IX y 84). Los umbrales (0.13 %, 2 %, 3 % con 17
+entidades y 40 % de participación) van en lógica pura probada (umbrales.mjs) y se muestran
+con una lista nominal de ejemplo de 100 millones, declarada como tal. El camino a la casilla
+usa las fechas del art. 254 de la LGIPE y marca el paso en el que va el calendario; el
+calendario de capacitación del INE para 2026-2027 queda como hueco declarado. Las fechas de
+la próxima revocación (votación el 4 de junio de 2028) son una cuenta del sitio con los arts.
+35 y 83, y la página lo dice. No se nombra a ninguna persona ni partido. Las leyes
+reglamentarias (consulta popular, revocación de mandato, Ley del Congreso) no se consultaron y
+quedan como hueco.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

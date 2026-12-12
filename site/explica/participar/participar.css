@@ -1,0 +1,100 @@
+/* «¿Cómo participar más allá del voto?» · pestañas con figuritas (la elegida en menta), el
+   camino a la casilla con la figurita en el paso de hoy, firmas contadas en figuritas y dos
+   comprobadores: menta cuando se cumple, rosa cuando no. */
+
+.participar { max-width: 1040px; padding-top: var(--s-4); }
+.participar > h1, .participar > .lede { max-width: 760px; }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; font-weight: 400; }
+
+/* Las cinco formas */
+.formas { margin-top: var(--s-5); padding: clamp(16px, 3vw, 28px); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
+.formas-tabs { display: flex; flex-wrap: wrap; gap: 6px; }
+.formas-tabs button {
+  display: inline-flex; align-items: center; gap: 8px;
+  font: 800 0.92rem/1.1 var(--f-display); padding: 8px 14px 8px 10px; border-radius: 999px; border: 2px solid var(--line);
+  background: var(--surface); color: var(--ink); cursor: pointer; transition: border-color 0.2s var(--ease);
+}
+.formas-tabs .figurita { width: 16px; }
+.formas-tabs button:hover { border-color: var(--f-district); }
+.formas-tabs button[aria-selected="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.forma { margin-top: var(--s-4); }
+.forma[hidden] { display: none; }
+.forma:focus-visible { outline: 3px solid var(--f-district); outline-offset: 6px; border-radius: 8px; }
+.tipo { display: inline-block; margin: 0; padding: 3px 10px; border-radius: 999px; background: color-mix(in srgb, var(--f-district) 35%, transparent); font: 800 0.8rem/1.4 var(--f-display); }
+.forma h2 { font-size: clamp(1.35rem, 1.15rem + 1vw, 1.9rem); margin: var(--s-2) 0 var(--s-2); }
+.forma-lede { margin: 0; max-width: 70ch; font-size: 1.05rem; }
+.forma dl { margin: var(--s-4) 0 0; display: grid; grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); gap: var(--s-3); }
+.forma dl > div { padding: var(--s-3) var(--s-4); border-radius: 16px; background: var(--ground); }
+.forma dt { font: 850 0.98rem/1.2 var(--f-display); margin-bottom: 4px; }
+.forma dd { margin: 0; font-size: 0.96rem; }
+
+/* Secciones */
+.camino, .firmas, .pruebas, .periodo, .mas { margin-top: var(--s-7); max-width: 960px; }
+.camino h2, .firmas h2, .periodo h2, .mas h2 { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem); }
+.sec-lede { max-width: 70ch; margin: var(--s-2) 0 0; }
+.nota { margin: var(--s-4) 0 0; padding-top: var(--s-3); border-top: 2px dashed var(--line); font-size: 0.9rem; color: var(--ink-2); max-width: 75ch; }
+
+/* El camino a la casilla */
+.pasos { list-style: none; margin: var(--s-4) 0 0; padding: 0; display: grid; gap: 0; }
+.paso { position: relative; padding: 0 0 var(--s-4) 46px; }
+.paso::before { content: ""; position: absolute; left: 14px; top: 8px; bottom: -8px; width: 3px; border-radius: 2px; background: var(--line); }
+.paso:last-child::before { display: none; }
+.paso .marca { position: absolute; left: 2px; top: 0; width: 28px; height: 28px; display: grid; place-items: center; border-radius: 50%; background: var(--surface); box-shadow: inset 0 0 0 3px var(--line); }
+.paso .marca .figurita { width: 14px; visibility: hidden; }
+.paso.is-done .marca { box-shadow: inset 0 0 0 3px var(--f-district); }
+.paso.is-done::before { background: var(--f-district); }
+.paso.is-on .marca { background: var(--f-district); box-shadow: none; }
+.paso.is-on .marca .figurita { visibility: visible; animation: brinco 0.6s var(--bounce); color: var(--ink); }
+.cuando { margin: 2px 0 0; font: 800 0.85rem/1.2 var(--f-display); color: var(--ink-3); }
+.paso h3 { margin: 2px 0 4px; font: 850 1.08rem/1.25 var(--f-display); }
+.paso p:last-child { margin: 0; max-width: 70ch; }
+.aqui { display: inline-block; margin-left: 6px; padding: 1px 8px; border-radius: 999px; background: var(--f-district); color: var(--ink); font: 800 0.75rem/1.5 var(--f-display); vertical-align: middle; }
+.aqui[hidden] { display: none; }
+
+/* Firmas en figuritas */
+.firmas-list { list-style: none; padding: 0; margin: var(--s-4) 0 0; display: grid; gap: var(--s-4); }
+.firma { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); }
+.firma-h { margin: 0; }
+.firma-h b { font: 850 1.05rem/1.2 var(--f-display); margin-right: 6px; }
+.firma-h span { color: var(--ink-2); }
+.firma-h strong { color: var(--ink); }
+.gente { display: flex; flex-wrap: wrap; gap: 4px; margin: var(--s-3) 0 0; }
+.gente .figurita { width: 18px; }
+
+/* Comprobadores */
+.pruebas { display: grid; grid-template-columns: repeat(auto-fit, minmax(min(340px, 100%), 1fr)); gap: var(--s-4); }
+.prueba { padding: clamp(16px, 3vw, 24px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); display: grid; gap: var(--s-3); align-content: start; }
+.prueba h2 { font-size: clamp(1.2rem, 1.05rem + 0.8vw, 1.5rem); margin: 0; }
+.prueba > p { margin: 0; }
+.slider { display: grid; grid-template-columns: 1fr auto; gap: 4px var(--s-3); align-items: center; font: 800 0.92rem/1.2 var(--f-display); color: var(--ink-2); }
+.slider span { grid-column: 1 / -1; }
+.slider input { width: 100%; accent-color: var(--f-vote); }
+.slider output { font: 850 1.15rem/1 var(--f-display); color: var(--ink); min-width: 5ch; text-align: right; }
+.checks { list-style: none; margin: 0; padding: 0; display: grid; gap: 6px; font-size: 0.95rem; }
+.checks li { display: flex; align-items: center; gap: 8px; }
+.checks li::before { content: ""; flex: none; width: 12px; height: 12px; border-radius: 50%; background: var(--f-pr); }
+.checks li.is-ok::before { background: var(--f-vote); }
+.veredicto { margin: 0; padding: var(--s-3); border-radius: 12px; font: 800 1rem/1.35 var(--f-display); background: color-mix(in srgb, var(--f-pr) 30%, transparent); }
+.veredicto.is-ok { background: color-mix(in srgb, var(--f-vote) 40%, transparent); }
+.medidor { position: relative; height: 22px; border-radius: 8px; background: var(--ground); overflow: visible; }
+.medidor .lleno { display: block; height: 100%; width: 0; border-radius: 8px; background: var(--f-vote); transition: width 0.3s var(--ease); }
+.medidor .umbral { position: absolute; top: -5px; bottom: -5px; width: 3px; margin-left: -1px; border-radius: 2px; background: var(--ink); }
+
+/* Periodo y más formas */
+.periodo p { max-width: 75ch; }
+.mas ul { margin: var(--s-3) 0 0; padding-left: 1.1em; max-width: 75ch; }
+.mas li { margin-bottom: var(--s-3); }
+.mas li::marker { color: var(--f-pr); }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p, .colophon li { font-size: 0.92rem; color: var(--ink-2); }
+.colophon ul { margin: 0 0 var(--s-2); padding-left: 1.1em; }
+
+@media (prefers-reduced-motion: reduce) {
+  .formas-tabs button, .medidor .lleno { transition: none; }
+  .paso.is-on .marca .figurita { animation: none; }
+}
+@media (max-width: 640px) {
+  .formas-tabs button { padding: 7px 12px 7px 9px; font-size: 0.86rem; }
+}
