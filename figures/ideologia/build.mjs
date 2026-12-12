@@ -124,7 +124,7 @@ const html = page({
         <li><b>Documentos básicos:</b> ${esc(D.sources.basicos.what)}</li>
         <li><b>Plataformas 2024:</b> ${esc(D.sources.plataforma2024.what)} SOMOS y PAZ no tienen plataforma 2024 entre las fuentes del sitio.</li>
       </ul>
-      <p>Las posiciones de una fuente no se comparan en número con las de otra: miden cosas distintas con instrumentos distintos. En los documentos, los seis partidos que también midió Chapel Hill quedan más a la izquierda y más hacia lo libertario que en esa encuesta. Parte de la diferencia viene de las propias preguntas: algunas tienen un polo que casi ningún documento rechaza por escrito, como la paridad o el cuidado del medio ambiente.</p>
+      <p>Las posiciones de una fuente no se comparan en número con las de otra: miden cosas distintas con instrumentos distintos. Parte de la diferencia viene de las propias preguntas: algunas tienen un polo que casi ningún documento rechaza por escrito, como la paridad o el cuidado del medio ambiente.</p>
     </div>
     <div>
       <h2>Cómo se calificaron los documentos</h2>
