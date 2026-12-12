@@ -6,18 +6,18 @@
 <meta http-equiv="Content-Security-Policy" content="default-src 'self'; script-src 'self'; style-src 'self'; img-src 'self' data:; font-src 'self'; connect-src 'self'; object-src 'none'; base-uri 'none'; form-action 'none'">
 <meta name="referrer" content="strict-origin-when-cross-origin">
 <meta name="color-scheme" content="light dark">
-<title>¿Cómo se reparten los diputados plurinominales? · Observatorio electoral</title>
-<meta name="description" content="Una figura interactiva que compara votos y curules y explica, con la ley vigente, cómo se asignan las 200 diputaciones de representación proporcional de la Cámara de Diputados.">
+<title>¿Cómo se reparten las diputaciones plurinominales? · Observatorio electoral</title>
+<meta name="description" content="Mueve los votos y mira cómo se reparten las 200 diputaciones plurinominales de la Cámara, con la ley vigente.">
 <meta name="author" content="Álvaro López Sánchez (elcerebrohabla)">
-<meta property="og:title" content="¿Cómo se reparten los diputados plurinominales?">
-<meta property="og:description" content="Mueve los votos y mira cómo cambian las 500 curules, con la ley vigente.">
+<meta property="og:title" content="¿Cómo se reparten las diputaciones plurinominales?">
+<meta property="og:description" content="Mueve los votos y mira cómo cambian los 500 lugares de la Cámara, con la ley vigente.">
 <meta name="twitter:card" content="summary">
 <link rel="stylesheet" href="../../assets/site.css">
 <link rel="stylesheet" href="explica.css">
 </head>
 <body>
 <!--
-THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+THESIS: Las reglas se entienden moviendo gente: los votantes y los lugares de la Cámara son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
 OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
 STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
 FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.
@@ -37,8 +37,8 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><div class="menu-grupos"><section class="menu-grupo" aria-labelledby="menu-eleccion"><p class="menu-h" id="menu-eleccion">Tu voto el 6 de junio</p><ul><li><a href="../../explica/donde-vivo/">Qué voto donde vivo</a></li><li><a href="../../explica/calendario/">Calendario</a></li><li><a href="../../explica/como-votar/">Cómo votar</a></li><li><a href="../../explica/conteo/">Cómo se cuenta tu voto</a></li><li><a href="../../explica/no-se-vale/">Qué no se vale</a></li></ul></section><section class="menu-grupo" aria-labelledby="menu-reglas"><p class="menu-h" id="menu-reglas">Cómo funciona la elección</p><ul><li><a href="../../explica/plurinominales/" aria-current="page">Plurinominales</a></li><li><a href="../../explica/cargos/">Qué hace cada cargo</a></li><li><a href="../../explica/dinero/">Dinero de los partidos</a></li><li><a href="../../explica/participar/">Participar más allá del voto</a></li></ul></section><section class="menu-grupo" aria-labelledby="menu-mexico"><p class="menu-h" id="menu-mexico">Cómo funciona México</p><ul><li><a href="../../explica/poderes/">Cómo se reparte el poder</a></li><li><a href="../../explica/leyes/">Cómo se hace una ley</a></li><li><a href="../../explica/judicial/">Poder Judicial</a></li><li><a href="../../explica/autonomos/">Órganos autónomos</a></li></ul></section><section class="menu-grupo" aria-labelledby="menu-herramientas"><p class="menu-h" id="menu-herramientas">Herramientas</p><ul><li><a href="../../explica/ideologia/">Dónde te ubicas</a></li><li><a href="../../explica/glosario/">Glosario</a></li><li><a href="../../explica/kit/">Kit para maestros y periodistas</a></li></ul></section></div></nav>
 </header>
 <main class="page explainer">
-  <h1>¿Cómo se reparten los diputados plurinominales?</h1>
-  <p class="lede">La <a class="glosa" href="../../explica/glosario/#camara">Cámara de Diputados</a> tiene 500 <a class="glosa" href="../../explica/glosario/#curul">curules</a>: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las <a class="glosa" href="../../explica/glosario/#plurinominal">plurinominales</a>.</p>
+  <h1>¿Cómo se reparten las diputaciones plurinominales?</h1>
+  <p class="lede">La <a class="glosa" href="../../explica/glosario/#camara">Cámara de Diputados</a> tiene 500 lugares (<a class="glosa" href="../../explica/glosario/#curul">curules</a>): 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las <a class="glosa" href="../../explica/glosario/#plurinominal">plurinominales</a>.</p>
 
   <section class="resumen" aria-labelledby="resumen-h">
     <h2 id="resumen-h">En 30 segundos</h2>
@@ -46,30 +46,6 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   </section>
 
   <section class="figure-wrap" aria-label="Figura interactiva">
-    <figure class="vs" aria-labelledby="fig-title">
-      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra curules</span></figcaption>
-      <div class="mode" role="group" aria-label="Qué curules contar">
-        <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 curules</small></button>
-        <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 curules</small></button>
-      </div>
-      <div class="vs-chart" role="img" aria-label="Dos barras apiladas por partido: arriba el porcentaje de votos, abajo el porcentaje de curules. La tabla de abajo tiene las mismas cifras.">
-        <p class="bar-title">Votos <span>% de la votación válida</span></p>
-        <div class="bar" data-bar="votes"></div>
-        <svg class="bands" data-bands viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"></svg>
-        <div class="bar" data-bar="chamber"><span class="majority" aria-hidden="true"></span></div>
-        <p class="bar-title bar-title-below"><span data-chamber-title>Cámara si solo contaran los 300 distritos</span> <span data-majority-label class="majority-label"></span></p>
-        <div class="crowd" data-crowd aria-hidden="true"></div>
-        <p class="crowd-note">En figuritas: cada una son 5 diputaciones.</p>
-      </div>
-      <ul class="vs-legend">
-        <li><span class="key key-vote"></span>Votos</li>
-        <li><span class="key key-district"></span>Curules de distrito</li>
-        <li><span class="key key-pr"></span>Curules plurinominales</li>
-        <li><span class="key key-majority"></span>Mitad más una</li>
-      </ul>
-      <p class="vs-summary" data-summary aria-live="polite"></p>
-      <p class="vs-note" data-note></p>
-    </figure>
     <div class="controls">
       <div class="source-group">
         <p class="group-label" id="g-examples">Ejemplos con partidos ficticios</p>
@@ -88,6 +64,30 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
         <output id="votes-a-out" for="votes-a">30.0%</output>
       </label>
     </div>
+    <figure class="vs" aria-labelledby="fig-title">
+      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra lugares</span></figcaption>
+      <div class="mode" role="group" aria-label="Qué lugares contar">
+        <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 lugares</small></button>
+        <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 lugares</small></button>
+      </div>
+      <div class="vs-chart" role="img" aria-label="Dos barras apiladas por partido: arriba el porcentaje de votos, abajo el porcentaje de lugares en la Cámara. La tabla de abajo tiene las mismas cifras.">
+        <p class="bar-title">Votos <span>% de la votación válida</span></p>
+        <div class="bar" data-bar="votes"></div>
+        <svg class="bands" data-bands viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"></svg>
+        <div class="bar" data-bar="chamber"><span class="majority" aria-hidden="true"></span></div>
+        <p class="bar-title bar-title-below"><span data-chamber-title>Cámara si solo contaran los 300 distritos</span> <span data-majority-label class="majority-label"></span></p>
+        <div class="crowd" data-crowd aria-hidden="true"></div>
+        <p class="crowd-note">En figuritas: cada una son 5 diputaciones.</p>
+      </div>
+      <ul class="vs-legend">
+        <li><span class="key key-vote"></span>Votos</li>
+        <li><span class="key key-district"></span>Lugares de distrito</li>
+        <li><span class="key key-pr"></span>Lugares plurinominales</li>
+        <li><span class="key key-majority"></span>Mitad más una</li>
+      </ul>
+      <p class="vs-summary" data-summary aria-live="polite"></p>
+      <p class="vs-note" data-note></p>
+    </figure>
   </section>
 
   <section class="seats" aria-labelledby="seats-title">
@@ -104,15 +104,15 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
   <section class="steps" aria-labelledby="steps-title">
     <h2 id="steps-title">Cómo funciona, paso a paso</h2>
     <ol>
-      <li><strong>300 curules se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
+      <li><strong>300 lugares se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
       <li><strong>Para entrar al reparto de las otras 200 hay que tener al menos el 3% de la votación válida</strong> (los votos totales menos los nulos y los de candidaturas no registradas), y haber postulado candidaturas en al menos 200 distritos. <span class="cite">CPEUM art. 54 fr. I y II; LGIPE art. 15.1</span></li>
-      <li><strong>Los votos de los partidos que pasan se dividen entre 200.</strong> El resultado es el <em>cociente natural</em>: cuántos votos «cuesta» una curul. Cada partido recibe tantas curules como veces quepa el cociente en sus votos. <span class="cite">LGIPE art. 15.2, 16.2 y 17.1 a)</span></li>
-      <li><strong>Las que sobran van al <em>resto mayor</em>:</strong> a los partidos a los que más votos les quedaron sin usar, una por partido, en orden. <span class="cite">LGIPE art. 16.3 y 17.1 b)</span></li>
-      <li><strong>Dos límites.</strong> Nadie puede tener más de 300 curules en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados. <span class="cite">CPEUM art. 54 fr. IV y V</span></li>
+      <li><strong>Los votos de los partidos que pasan se dividen entre 200.</strong> Así se sabe cuántos votos «cuesta» un lugar (la ley lo llama <em>cociente natural</em>). Cada partido recibe tantos lugares como veces quepa esa cifra en sus votos. <span class="cite">LGIPE art. 15.2, 16.2 y 17.1 a)</span></li>
+      <li><strong>Los lugares que sobran van a los partidos a los que más votos les quedaron sin usar</strong>, uno por partido y en orden (la ley lo llama <em>resto mayor</em>). <span class="cite">LGIPE art. 16.3 y 17.1 b)</span></li>
+      <li><strong>Dos límites.</strong> Nadie puede tener más de 300 lugares en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados. Por ejemplo, con el 40 % de la votación nacional emitida, un partido no puede pasar del 48 % de la Cámara (240 lugares). <span class="cite">CPEUM art. 54 fr. IV y V</span></li>
       <li><strong>Lo que se le descuenta a un partido topado se reparte entre los demás</strong> con un nuevo cociente, calculado sin los votos del partido topado. <span class="cite">CPEUM art. 54 fr. VI; LGIPE art. 17.2 y 18.1</span></li>
-      <li><strong>Al final, las curules de cada partido se reparten entre las cinco circunscripciones</strong> (40 en cada una) y se asignan en el orden de sus listas. La figura no muestra este último paso: no cambia cuántas recibe cada partido. <span class="cite">LGIPE art. 18.2, 19 y 20</span></li>
+      <li><strong>Al final, los lugares de cada partido se reparten entre las cinco circunscripciones</strong> (40 en cada una) y se asignan en el orden de sus listas. La figura no muestra este último paso: no cambia cuántas recibe cada partido. <span class="cite">LGIPE art. 18.2, 19 y 20</span></li>
     </ol>
-    <p class="note">En la realidad, los triunfos de distrito de una <a class="glosa" href="../../explica/glosario/#coalicion">coalición</a> se cuentan para el partido que registró a cada candidatura según su convenio; en 2021 y 2024, para revisar los topes, el INE los contó según la afiliación de cada candidatura. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
+    <p class="note">Cuando varios partidos van en <a class="glosa" href="../../explica/glosario/#coalicion">coalición</a>, cada distrito ganado se le cuenta a un solo partido: el que diga su convenio. En 2021 y 2024, para revisar los topes, el INE los contó según el partido al que pertenecía cada candidatura. Por eso el reparto real puede verse distinto de lo que sugieren los votos.</p>
   </section>
 
   <section class="repaso" aria-labelledby="repaso-h" data-repaso>
@@ -131,7 +131,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 
   <nav class="cierre" aria-labelledby="cierre-h">
     <h2 id="cierre-h">Sigue con</h2>
-    <a class="sigue" href="../../explica/cargos/"><svg class="figurita role-pr" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span><b>¿Qué hace cada cargo?</b><span>Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y, donde hay cifra oficial, cuánto ganan, con la ley en la mano.</span></span></a>
+    <a class="sigue" href="../../explica/cargos/"><svg class="figurita role-pr" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span><b>¿Qué hace cada cargo?</b><span>Qué decide cada cargo, cuántos son, cuánto duran y si se pueden reelegir.</span></span></a>
     <p class="cierre-grupo">Esta explicación es parte de <a href="../../#g-reglas">«Cómo funciona la elección»</a>, 1 de 4.</p>
   </nav>
 

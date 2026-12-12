@@ -45,7 +45,7 @@ test("los resúmenes citan las cifras del escenario", () => {
   const res = run("tope8");
   assert.match(summary(res, MODES.districts), /A tendría el 67% de la Cámara con el 40% de los votos/);
   assert.match(summary(res, MODES.full), /del 67% al 48%.*tope: 40\.0% de la votación nacional emitida más 8 puntos/);
-  assert.match(summary(run("tope300"), MODES.full), /tope de 300 curules/);
+  assert.match(summary(run("tope300"), MODES.full), /tope de 300 lugares/);
   assert.match(summary(run("umbral"), MODES.full), /E no llega al 3%/);
 });
 

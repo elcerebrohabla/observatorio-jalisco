@@ -93,7 +93,7 @@
         {
           "stop": "origen",
           "title": "La primera cámara la estudia y la vota",
-          "text": "Pasa a una comisión, que prepara un dictamen; luego la discute y la vota el pleno. Las votaciones de una ley son nominales: queda registrado cómo votó cada quien.",
+          "text": "Primero la revisa un grupo de legisladores (una comisión), que da su opinión por escrito (el dictamen). Luego la discuten y la votan todos (el pleno). Las votaciones de una ley son nominales: queda registrado cómo votó cada quien.",
           "cite": [
             [
               "CPEUM",
@@ -163,7 +163,7 @@
         {
           "stop": "origen",
           "title": "La primera cámara la aprueba",
-          "text": "La comisión dictamina y el pleno vota.",
+          "text": "La comisión da su dictamen y el pleno la vota.",
           "cite": [
             [
               "CPEUM",
@@ -196,7 +196,7 @@
         {
           "stop": "ejecutivo",
           "title": "Llega al Ejecutivo",
-          "text": "Sin observaciones, la publica.",
+          "text": "Si no tiene observaciones, la publica.",
           "cite": [
             [
               "CPEUM",
@@ -245,7 +245,7 @@
         {
           "stop": "origen",
           "title": "La primera cámara la aprueba",
-          "text": "La comisión dictamina y el pleno vota.",
+          "text": "La comisión da su dictamen y el pleno la vota.",
           "cite": [
             [
               "CPEUM",
@@ -300,7 +300,7 @@
         {
           "stop": "ejecutivo",
           "title": "Vuelve al Ejecutivo para promulgarse",
-          "text": "Ahora debe promulgarla.",
+          "text": "Ahora el Ejecutivo debe promulgarla, es decir, formalizarla para que se publique.",
           "cite": [
             [
               "CPEUM",
@@ -329,7 +329,7 @@
         {
           "stop": "iniciativa",
           "title": "Alguien presenta una reforma constitucional",
-          "text": "Una reforma a la Constitución no puede presentarse como iniciativa preferente del Ejecutivo.",
+          "text": "La presenta alguien con derecho a proponer leyes. No puede ir como iniciativa preferente del Ejecutivo.",
           "cite": [
             [
               "CPEUM",
@@ -351,7 +351,7 @@
         {
           "stop": "revisora",
           "title": "La otra cámara, también con dos terceras partes",
-          "text": "El Congreso de la Unión debe acordarla con esa mayoría.",
+          "text": "La otra cámara también debe aprobarla con dos terceras partes de las personas presentes.",
           "cite": [
             [
               "CPEUM",

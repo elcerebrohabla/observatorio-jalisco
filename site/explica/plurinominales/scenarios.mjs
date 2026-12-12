@@ -27,7 +27,7 @@ export const SCENARIOS = [
   {
     id: "tope300",
     label: "Tope de 300",
-    title: "Con muchos distritos, el límite es 300 curules",
+    title: "Con muchos distritos, el límite es 300 lugares",
     parties: [party("A", 0.45, 275), party("B", 0.25, 15), party("C", 0.15, 7), party("D", 0.10, 3), party("E", 0.05, 0)],
   },
 ];

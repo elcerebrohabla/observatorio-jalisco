@@ -378,3 +378,9 @@ a.glosa:hover { text-decoration-style: solid; }
   .pieces { gap: var(--s-1); }
   .piece.is-soon { padding: var(--s-2) var(--s-4); line-height: 1.5; }
 }
+
+/* Portada en el teléfono (D-077): la tarjeta entera es el enlace; sin el botón repetido. */
+@media (max-width: 520px) {
+  .piece .go { display: none; }
+  .piece p { margin-top: 4px; }
+}

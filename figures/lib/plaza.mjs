@@ -13,34 +13,34 @@ const SRC_SHORT = { CPEUM: "Constitución", LGIPE: "LGIPE", LGMDE: "Ley de Delit
 const citeOf = (list) => `<span class="cite">${list.map(([s, a]) => `${SRC_SHORT[s] ?? s}, ${a}`).map((x) => x.replace(/[&<>"]/g, (c) => ({ "&": "&amp;", "<": "&lt;", ">": "&gt;", '"': "&quot;" })[c])).join(" · ")}</span>`;
 
 export const PIECES = [
-  { id: "plurinominales", title: "¿Cómo se reparten los diputados plurinominales?", short: "Plurinominales", href: "explica/plurinominales/", ready: true,
-    blurb: "Mueve los votos y mira cómo las 200 curules de lista acercan la Cámara a como votó la gente. Con ejemplos y con las elecciones de 2015 a 2024." },
+  { id: "plurinominales", title: "¿Cómo se reparten las diputaciones plurinominales?", short: "Plurinominales", href: "explica/plurinominales/", ready: true,
+    blurb: "Mueve los votos y mira cómo 200 lugares acercan la Cámara a como votó la gente." },
   { id: "donde-vivo", title: "¿Qué voto donde vivo?", short: "Qué voto donde vivo", href: "explica/donde-vivo/", ready: true,
-    blurb: "Elige tu estado y mira qué boletas te tocan el 6 de junio, con los municipios que eligen a sus autoridades por sistemas normativos propios. Pronto, por sección." },
+    blurb: "Elige tu estado y mira qué eliges el 6 de junio de 2027." },
   { id: "cargos", title: "¿Qué hace cada cargo?", short: "Qué hace cada cargo", href: "explica/cargos/", ready: true,
-    blurb: "Toca un edificio y mira qué decide una diputación, una gubernatura o un ayuntamiento, cuántos son, cuánto duran y, donde hay cifra oficial, cuánto ganan, con la ley en la mano." },
+    blurb: "Qué decide cada cargo, cuántos son, cuánto duran y si se pueden reelegir." },
   { id: "calendario", title: "¿Cuándo pasa cada cosa?", short: "Calendario", href: "explica/calendario/", ready: true,
-    blurb: "Una figurita camina por el camino del proceso electoral hasta el día de hoy: precampañas, campañas, jornada, cómputos y toma de posesión, con las fechas oficiales." },
+    blurb: "Las fechas del proceso, de las precampañas a la toma de posesión, y las que te tocan a ti." },
   { id: "como-votar", title: "¿Cómo voto el 6 de junio?", short: "Cómo votar", href: "explica/como-votar/", ready: true,
-    blurb: "Una figurita recorre la casilla de la fila a la tinta, y una boleta de práctica te dice si tu voto vale o es nulo, con el artículo de la ley." },
+    blurb: "Los seis pasos en la casilla y una boleta de práctica que te dice si tu voto vale." },
   { id: "conteo", title: "¿Cómo se cuenta y se cuida tu voto?", short: "Cómo se cuenta tu voto", href: "explica/conteo/", ready: true,
-    blurb: "Del cierre de la casilla al cómputo distrital: quién cuenta los votos, el camino del paquete electoral, qué son el PREP y el conteo rápido y cuándo se vuelven a contar los votos." },
+    blurb: "Quién cuenta tu voto, qué es el PREP y por qué el resultado oficial llega el miércoles." },
   { id: "no-se-vale", title: "¿Qué no se vale en una elección?", short: "Qué no se vale", href: "explica/no-se-vale/", ready: true,
-    blurb: "Doce situaciones, de la compra de votos a la propaganda de gobierno: di si se valen y mira si son delito, falta o están permitidas, y dónde se denuncia cada una." },
+    blurb: "Doce situaciones: ¿se valen, son falta o son delito? Y dónde se denuncia cada una." },
   { id: "dinero", title: "¿De dónde sale el dinero de los partidos?", short: "Dinero de los partidos", href: "explica/dinero/", ready: true,
-    blurb: "La fórmula de la Constitución con cinco partidos de ejemplo: cuánto dinero público hay, por qué el 30 % se reparte igual y el 70 % según los votos, y qué reglas tiene el dinero privado." },
+    blurb: "La fórmula de la Constitución: por qué una parte se reparte igual y otra según los votos." },
   { id: "participar", title: "¿Cómo participar más allá del voto?", short: "Participar más allá del voto", href: "explica/participar/", ready: true,
-    blurb: "Ser funcionario de casilla, observar la elección, proponer una ley, pedir una consulta popular o la revocación de mandato: quién puede, cuántas firmas hacen falta y cuándo cuenta el resultado." },
+    blurb: "Atender una casilla, observar la elección, proponer una ley o pedir una consulta." },
   { id: "poderes", title: "¿Cómo se reparte el poder?", short: "Cómo se reparte el poder", href: "explica/poderes/", ready: true,
-    blurb: "Primera pieza de «Cómo funciona México»: los tres poderes en la federación, los estados y los municipios. Toca un edificio y mira qué hace, quién lo integra y a quién vigila." },
+    blurb: "Los tres poderes en la federación, los estados y los municipios: qué hace cada uno." },
   { id: "leyes", title: "¿Cómo se hace una ley?", short: "Cómo se hace una ley", href: "explica/leyes/", ready: true,
-    blurb: "Segunda pieza de «Cómo funciona México»: sigue a la figurita que lleva un proyecto por las dos cámaras y el Ejecutivo hasta el Diario Oficial, con cambios, veto o reforma constitucional." },
+    blurb: "Sigue un proyecto por las dos cámaras y el Ejecutivo hasta el Diario Oficial." },
   { id: "judicial", title: "¿Cómo funciona el Poder Judicial?", short: "Poder Judicial", href: "explica/judicial/", ready: true,
-    blurb: "Tercera pieza de «Cómo funciona México»: de los juzgados de distrito a la Suprema Corte, qué resuelve cada tribunal, cómo avanza un amparo y por qué la siguiente elección judicial es en 2028." },
+    blurb: "Qué resuelve cada tribunal, cómo avanza un amparo y por qué en 2027 no hay boletas judiciales." },
   { id: "autonomos", title: "¿Qué son los órganos autónomos?", short: "Órganos autónomos", href: "explica/autonomos/", ready: true,
-    blurb: "Cuarta pieza de «Cómo funciona México»: el INE, el Banco de México, el INEGI, la CNDH y la Fiscalía General, qué hace cada uno y quién los nombra, y qué pasó con los que extinguió la reforma de diciembre de 2024." },
+    blurb: "El INE, el Banco de México, el INEGI, la CNDH y la Fiscalía: qué hace cada uno y quién los nombra." },
   { id: "ideologia", title: "¿Dónde te ubicas en política?", short: "Dónde te ubicas", href: "explica/ideologia/", ready: true,
-    blurb: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres ejes (económico, social e institucional), junto a los partidos según tres fuentes: especialistas, sus documentos básicos y sus plataformas. No es una recomendación de voto." },
+    blurb: "Contesta 25 o 50 afirmaciones y mira dónde quedas en tres temas. No es una recomendación de voto." },
 ];
 
 /** Grupos del menú y de la portada (D-071). Dentro de cada grupo, el orden de PIECES. */
@@ -124,7 +124,7 @@ export function hemicycle() {
   </svg>`;
 }
 const CONTRACT = `<!--
-THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
+THESIS: Las reglas se entienden moviendo gente: los votantes y los lugares de la Cámara son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.
 OWN-WORLD: suelo lavanda pálido y superficies blancas redondeadas; figuritas propias (frijolito con ojos) en los tres colores de función (votos menta, distrito lavanda, plurinominal rosa); Gabarito gorda y amable con Atkinson Hyperlegible; botones en píldora de tinta.
 STORY: quien llega desde WhatsApp ve gente que se acomoda en una Cámara, entiende de un vistazo de qué se trata, abre la pieza y mueve la regla él mismo.
 FIRST VIEWPORT: marca con su figurita y piezas arriba; la pregunta en letra gorda; en la portada, el hemiciclo de figuritas que se acomoda; en un explicador, la figura enseguida.

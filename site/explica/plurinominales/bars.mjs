@@ -82,7 +82,7 @@ export function summary(res, mode) {
     let text = `Con las plurinominales, ${rf.id} queda con el ${pt(rf.chamber)}% de la Cámara.`;
     for (const p of res.parties.filter((x) => x.capped)) {
       text += p.cap === 300
-        ? ` ${p.id} recibió menos plurinominales por el tope de 300 curules (CPEUM art. 54 fr. IV).`
+        ? ` ${p.id} recibió menos plurinominales por el tope de 300 lugares (CPEUM art. 54 fr. IV).`
         : ` ${p.id} recibió menos plurinominales por el tope de 8 puntos: ${(p.share * 100).toFixed(1)}% de la votación nacional emitida más 8 puntos (CPEUM art. 54 fr. V).`;
       // Si el INE revisó el tope con otro conteo de distritos, se dice: explica por qué la
       // barra queda por debajo del tope.
@@ -95,7 +95,7 @@ export function summary(res, mode) {
     return `Si solo contaran los distritos, ${rd.id} tendría el ${pt(rd.chamber)}% de la Cámara con el ${pt(rd.votes)}% de los votos. La distancia más grande entre votos y Cámara es de ${pt(d.gap)} puntos.`;
   }
   let text = `Con las plurinominales, ${rf.id} pasa del ${pt(rd.chamber)}% al ${pt(rf.chamber)}% de la Cámara.`;
-  if (rf.capped && rf.cap === 300) text += " Se detiene en el tope de 300 curules (CPEUM art. 54 fr. IV).";
+  if (rf.capped && rf.cap === 300) text += " Se detiene en el tope de 300 lugares (CPEUM art. 54 fr. IV).";
   else if (rf.capped) text += ` Se detiene en el tope: ${(res.parties[i].share * 100).toFixed(1)}% de la votación nacional emitida más 8 puntos (CPEUM art. 54 fr. V).`;
   const out = f.rows.find((r) => !r.qualifies);
   if (out) text += ` ${out.id} no llega al 3% y no recibe plurinominales (CPEUM art. 54 fr. II).`;

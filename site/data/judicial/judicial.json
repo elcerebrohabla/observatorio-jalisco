@@ -1,104 +1,482 @@
 {
   "updated": "2026-12-11",
   "sources": {
-    "CPEUM": { "name": "Constitución Política de los Estados Unidos Mexicanos", "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc", "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa" },
-    "DOF-2026-06": { "name": "Decreto de reforma constitucional en materia del Poder Judicial (transitorios)", "version": "DOF del 2 de junio de 2026; sus transitorios están en el texto de la CPEUM", "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc" }
+    "CPEUM": {
+      "name": "Constitución Política de los Estados Unidos Mexicanos",
+      "version": "texto vigente con reformas hasta el DOF del 7 de octubre de 2026",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc",
+      "sha256": "59575113f930213aa9060a868232e0aabfb024e105529d2998ce377c1bc317aa"
+    },
+    "DOF-2026-06": {
+      "name": "Decreto de reforma constitucional en materia del Poder Judicial (transitorios)",
+      "version": "DOF del 2 de junio de 2026; sus transitorios están en el texto de la CPEUM",
+      "url": "https://www.diputados.gob.mx/LeyesBiblio/doc/CPEUM.doc"
+    }
   },
   "intro": [
-    { "text": "El Poder Judicial de la Federación lo forman la Suprema Corte, el Tribunal Electoral, los Plenos Regionales, los Tribunales Colegiados de Circuito y de Apelación y los Juzgados de Distrito. Un órgano de administración judicial lo administra y un Tribunal de Disciplina Judicial vigila a su personal.", "cite": [["CPEUM", "art. 94"]] },
-    { "text": "Su tarea central es resolver conflictos: entre personas y autoridades cuando se violan derechos, entre poderes y niveles de gobierno, y en las elecciones.", "cite": [["CPEUM", "arts. 99, 103 y 105"]] },
-    { "text": "Sus ministras, ministros, magistraturas, juezas y jueces se eligen por voto popular.", "cite": [["CPEUM", "art. 96"]] }
+    {
+      "text": "Su tarea central es resolver conflictos: entre personas y autoridades cuando se violan derechos, entre poderes y niveles de gobierno, y en las elecciones.",
+      "cite": [
+        [
+          "CPEUM",
+          "arts. 99, 103 y 105"
+        ]
+      ]
+    },
+    {
+      "text": "Sus ministras, ministros, magistraturas, juezas y jueces se eligen por voto popular.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 96"
+        ]
+      ]
+    },
+    {
+      "text": "El Poder Judicial de la Federación lo forman la Suprema Corte, el Tribunal Electoral, los Plenos Regionales, los Tribunales Colegiados de Circuito y de Apelación y los Juzgados de Distrito. Un órgano de administración judicial lo administra y un Tribunal de Disciplina Judicial vigila a su personal.",
+      "cite": [
+        [
+          "CPEUM",
+          "art. 94"
+        ]
+      ]
+    }
   ],
   "organs": [
     {
-      "id": "scjn", "tier": 1, "name": "Suprema Corte de Justicia de la Nación", "short": "Suprema Corte",
+      "id": "scjn",
+      "tier": 1,
+      "name": "Suprema Corte de Justicia de la Nación",
+      "short": "Suprema Corte",
       "who": [
-        { "text": "Nueve ministras y ministros, electos por voto popular en todo el país.", "cite": [["CPEUM", "arts. 94 y 96"]] },
-        { "text": "Duran doce años y no pueden volver a ser electos.", "cite": [["CPEUM", "art. 94"]] }
+        {
+          "text": "Nueve ministras y ministros, electos por voto popular en todo el país.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 94 y 96"
+            ]
+          ]
+        },
+        {
+          "text": "Duran doce años y no pueden volver a ser electos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 94"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Resuelve los conflictos entre la federación, los estados y los municipios, y entre poderes.", "cite": [["CPEUM", "art. 105 fr. I"]] },
-        { "text": "Puede invalidar una ley que contradiga la Constitución, con al menos seis votos.", "cite": [["CPEUM", "art. 105 fr. II"]] },
-        { "text": "Revisa amparos cuando sigue en duda si una ley es constitucional, o cuando decide atraer un caso por su importancia.", "cite": [["CPEUM", "art. 107 fr. VIII"]] },
-        { "text": "Las razones de sus sentencias aprobadas por seis votos obligan a todos los jueces del país.", "cite": [["CPEUM", "art. 94"]] }
+        {
+          "text": "Resuelve los conflictos entre la federación, los estados y los municipios, y entre poderes.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. I"
+            ]
+          ]
+        },
+        {
+          "text": "Puede invalidar una ley que contradiga la Constitución, con al menos seis votos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 105 fr. II"
+            ]
+          ]
+        },
+        {
+          "text": "Revisa amparos cuando sigue en duda si una ley es constitucional, o cuando decide atraer un caso por su importancia.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VIII"
+            ]
+          ]
+        },
+        {
+          "text": "Las razones de sus sentencias aprobadas por seis votos obligan a todos los jueces del país.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 94"
+            ]
+          ]
+        }
       ]
     },
     {
-      "id": "tepjf", "tier": 2, "name": "Tribunal Electoral", "short": "Tribunal Electoral",
+      "id": "tepjf",
+      "tier": 2,
+      "name": "Tribunal Electoral",
+      "short": "Tribunal Electoral",
       "who": [
-        { "text": "Una Sala Superior de siete magistraturas y salas regionales, electas por voto popular.", "cite": [["CPEUM", "arts. 96 y 99"]] }
+        {
+          "text": "Una Sala Superior de siete magistraturas y salas regionales, electas por voto popular.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 96 y 99"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Es la máxima autoridad en materia electoral, salvo las acciones contra leyes electorales, que resuelve la Suprema Corte.", "cite": [["CPEUM", "art. 99"]] },
-        { "text": "Resuelve en definitiva las impugnaciones de las elecciones federales, incluida la presidencial, y protege los derechos de votar y ser votado.", "cite": [["CPEUM", "art. 99 frs. I, II y V"]] }
+        {
+          "text": "Es la máxima autoridad en materia electoral, salvo las acciones contra leyes electorales, que resuelve la Suprema Corte.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 99"
+            ]
+          ]
+        },
+        {
+          "text": "Resuelve en definitiva las impugnaciones de las elecciones federales, incluida la presidencial, y protege los derechos de votar y ser votado.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 99 frs. I, II y V"
+            ]
+          ]
+        }
       ]
     },
     {
-      "id": "tdj", "tier": 2, "name": "Tribunal de Disciplina Judicial", "short": "Tribunal de Disciplina",
+      "id": "tdj",
+      "tier": 2,
+      "name": "Tribunal de Disciplina Judicial",
+      "short": "Tribunal de Disciplina",
       "who": [
-        { "text": "Cinco magistraturas electas por voto popular en todo el país, por seis años y sin reelección.", "cite": [["CPEUM", "art. 100"]] }
+        {
+          "text": "Cinco magistraturas electas por voto popular en todo el país, por seis años y sin reelección.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 100"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Investiga y sanciona a quienes trabajan en el Poder Judicial; cualquier persona puede presentarle una denuncia.", "cite": [["CPEUM", "arts. 97 y 100"]] },
-        { "text": "Evalúa a las magistraturas y jueces electos durante su primer año de trabajo.", "cite": [["CPEUM", "art. 100"]] }
+        {
+          "text": "Investiga y sanciona a quienes trabajan en el Poder Judicial; cualquier persona puede presentarle una denuncia.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 97 y 100"
+            ]
+          ]
+        },
+        {
+          "text": "Evalúa a las magistraturas y jueces electos durante su primer año de trabajo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 100"
+            ]
+          ]
+        }
       ]
     },
     {
-      "id": "oaj", "tier": 2, "name": "Órgano de administración judicial", "short": "Administración judicial",
+      "id": "oaj",
+      "tier": 2,
+      "name": "Órgano de administración judicial",
+      "short": "Administración judicial",
       "who": [
-        { "text": "Un pleno de cinco personas que duran seis años en el cargo.", "cite": [["CPEUM", "art. 100"]] }
+        {
+          "text": "Un pleno de cinco personas que duran seis años en el cargo.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 100"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Administra el Poder Judicial y su carrera judicial.", "cite": [["CPEUM", "arts. 94 y 100"]] },
-        { "text": "Decide cuántos tribunales colegiados y juzgados hay, en qué circuitos y de qué materias.", "cite": [["CPEUM", "arts. 94 y 100"]] }
+        {
+          "text": "Administra el Poder Judicial y su carrera judicial.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 94 y 100"
+            ]
+          ]
+        },
+        {
+          "text": "Decide cuántos tribunales colegiados y juzgados hay, en qué circuitos y de qué materias.",
+          "cite": [
+            [
+              "CPEUM",
+              "arts. 94 y 100"
+            ]
+          ]
+        }
       ]
     },
     {
-      "id": "colegiados", "tier": 3, "name": "Tribunales Colegiados y Plenos Regionales", "short": "Tribunales Colegiados",
+      "id": "colegiados",
+      "tier": 3,
+      "name": "Tribunales Colegiados y Plenos Regionales",
+      "short": "Tribunales Colegiados",
       "who": [
-        { "text": "Magistradas y magistrados de circuito, electos por voto popular en su circuito judicial.", "cite": [["CPEUM", "art. 96"]] },
-        { "text": "Duran nueve años y pueden reelegirse. Quienes se elijan en 2028 durarán ocho años, hasta 2036.", "cite": [["CPEUM", "art. 97"], ["DOF-2026-06", "transitorio séptimo"]] }
+        {
+          "text": "Magistradas y magistrados de circuito, electos por voto popular en su circuito judicial.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 96"
+            ]
+          ]
+        },
+        {
+          "text": "Duran nueve años y pueden reelegirse. Quienes se elijan en 2028 durarán ocho años, hasta 2036.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 97"
+            ],
+            [
+              "DOF-2026-06",
+              "transitorio séptimo"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Resuelven los amparos contra sentencias definitivas de otros tribunales (amparo directo).", "cite": [["CPEUM", "art. 107 fr. V"]] },
-        { "text": "Revisan las sentencias de amparo de los juzgados de distrito que no le tocan a la Suprema Corte; contra lo que deciden no hay recurso.", "cite": [["CPEUM", "art. 107 fr. VIII"]] },
-        { "text": "Los Plenos Regionales se crean por acuerdos generales y tienen jurisdicción sobre varios circuitos.", "cite": [["CPEUM", "art. 94"]] }
+        {
+          "text": "Resuelven los amparos contra sentencias definitivas de otros tribunales (amparo directo).",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. V"
+            ]
+          ]
+        },
+        {
+          "text": "Revisan las sentencias de amparo de los juzgados de distrito que no le tocan a la Suprema Corte; contra lo que deciden no hay recurso.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VIII"
+            ]
+          ]
+        },
+        {
+          "text": "Los Plenos Regionales se crean por acuerdos generales y tienen jurisdicción sobre varios circuitos.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 94"
+            ]
+          ]
+        }
       ]
     },
     {
-      "id": "juzgados", "tier": 4, "name": "Juzgados de Distrito", "short": "Juzgados de Distrito",
+      "id": "juzgados",
+      "tier": 4,
+      "name": "Juzgados de Distrito",
+      "short": "Juzgados de Distrito",
       "who": [
-        { "text": "Juezas y jueces de distrito, electos por voto popular en su distrito judicial.", "cite": [["CPEUM", "art. 96"]] },
-        { "text": "Duran nueve años y pueden reelegirse. Quienes se elijan en 2028 durarán ocho años, hasta 2036.", "cite": [["CPEUM", "art. 97"], ["DOF-2026-06", "transitorio séptimo"]] }
+        {
+          "text": "Juezas y jueces de distrito, electos por voto popular en su distrito judicial.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 96"
+            ]
+          ]
+        },
+        {
+          "text": "Duran nueve años y pueden reelegirse. Quienes se elijan en 2028 durarán ocho años, hasta 2036.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 97"
+            ],
+            [
+              "DOF-2026-06",
+              "transitorio séptimo"
+            ]
+          ]
+        }
       ],
       "does": [
-        { "text": "Son la puerta de entrada del amparo contra leyes o actos de una autoridad: piden un informe a la autoridad, oyen a las partes, reciben pruebas y dictan sentencia en una audiencia.", "cite": [["CPEUM", "art. 107 fr. VII"]] }
+        {
+          "text": "Son la puerta de entrada del amparo contra leyes o actos de una autoridad: piden un informe a la autoridad, oyen a las partes, reciben pruebas y dictan sentencia en una audiencia.",
+          "cite": [
+            [
+              "CPEUM",
+              "art. 107 fr. VII"
+            ]
+          ]
+        }
       ]
     }
   ],
   "amparo": {
-    "intro": { "text": "El amparo es el juicio con el que una persona se defiende cuando una ley o una autoridad viola sus derechos humanos. Lo pide la persona afectada.", "cite": [["CPEUM", "arts. 103 fr. I y 107 fr. I"]] },
+    "intro": {
+      "text": "El amparo es el juicio con el que una persona se defiende cuando una ley o una autoridad viola sus derechos humanos. Lo pide la persona afectada.",
+      "cite": [
+        [
+          "CPEUM",
+          "arts. 103 fr. I y 107 fr. I"
+        ]
+      ]
+    },
     "steps": [
-      { "stop": "persona", "title": "Una autoridad afecta tus derechos", "text": "Quien se siente afectada por una ley, un acto o una omisión de una autoridad pide el amparo. El juicio solo empieza si lo pide la persona agraviada.", "cite": [["CPEUM", "art. 107 fr. I"]] },
-      { "stop": "juzgados", "title": "Lo resuelve un Juzgado de Distrito", "text": "La jueza o el juez del lugar pide un informe a la autoridad, cita a una audiencia, recibe pruebas, oye los alegatos y dicta sentencia en la misma audiencia.", "cite": [["CPEUM", "art. 107 fr. VII"]] },
-      { "stop": "colegiados", "title": "Si alguien no está de acuerdo, un Tribunal Colegiado lo revisa", "text": "Contra la sentencia procede la revisión. En la mayoría de los casos la resuelve un Tribunal Colegiado de Circuito, y su decisión ya no admite recurso.", "cite": [["CPEUM", "art. 107 fr. VIII"]] },
-      { "stop": "scjn", "title": "La Suprema Corte, si está en juego la Constitución", "text": "La revisión sube a la Suprema Corte cuando sigue en duda si una ley es constitucional, o cuando la Corte decide atraer el caso por su interés y trascendencia.", "cite": [["CPEUM", "art. 107 fr. VIII"]] },
-      { "stop": "scjn", "title": "La sentencia protege a quien la pidió", "text": "Un amparo solo protege a quien lo pidió, no a todos. Si se repite el criterio de que una ley es inconstitucional y la autoridad no la corrige en 90 días, la Corte puede declararla inconstitucional para todos con seis votos, salvo en materia de impuestos.", "cite": [["CPEUM", "art. 107 fr. II"]] }
+      {
+        "stop": "persona",
+        "title": "Una autoridad afecta tus derechos",
+        "text": "Quien se siente afectada por una ley, un acto o una omisión de una autoridad pide el amparo. El juicio solo empieza si lo pide la persona agraviada.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 107 fr. I"
+          ]
+        ]
+      },
+      {
+        "stop": "juzgados",
+        "title": "Lo resuelve un Juzgado de Distrito",
+        "text": "La jueza o el juez del lugar pide un informe a la autoridad, cita a una audiencia, recibe pruebas, oye los alegatos y dicta sentencia en la misma audiencia.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 107 fr. VII"
+          ]
+        ]
+      },
+      {
+        "stop": "colegiados",
+        "title": "Si alguien no está de acuerdo, un Tribunal Colegiado lo revisa",
+        "text": "Quien no esté de acuerdo con la sentencia puede pedir que se revise. En la mayoría de los casos la revisa un Tribunal Colegiado de Circuito, y su decisión es final.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 107 fr. VIII"
+          ]
+        ]
+      },
+      {
+        "stop": "scjn",
+        "title": "La Suprema Corte, si está en juego la Constitución",
+        "text": "La revisión sube a la Suprema Corte cuando sigue en duda si una ley es constitucional, o cuando la Corte decide llevar ella el caso por su importancia (atraerlo).",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 107 fr. VIII"
+          ]
+        ]
+      },
+      {
+        "stop": "scjn",
+        "title": "La sentencia protege a quien la pidió",
+        "text": "Un amparo solo protege a quien lo pidió, no a todos. Si se repite el criterio de que una ley es inconstitucional y la autoridad no la corrige en 90 días, la Corte puede declararla inconstitucional para todos con seis votos, salvo en materia de impuestos.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 107 fr. II"
+          ]
+        ]
+      }
     ]
   },
   "eleccion": {
     "steps": [
-      { "title": "El Senado publica la convocatoria", "text": "A más tardar el 30 de abril del año anterior a la elección, con todas las etapas, fechas y cargos.", "cite": [["CPEUM", "art. 96 fr. I"]] },
-      { "title": "Cada Poder evalúa a quienes se inscriben", "text": "El Ejecutivo, el Legislativo y el Judicial forman cada uno un comité de cinco personas juristas, que evalúa a las personas aspirantes y elige a las cuatro mejor evaluadas por cargo.", "cite": [["CPEUM", "art. 96 fr. II, incisos a) a c)"]] },
-      { "title": "Un sorteo deja dos por cargo", "text": "Esa lista se reduce por insaculación pública, cuidando la paridad, y cada Poder postula dos personas por cargo.", "cite": [["CPEUM", "art. 96 fr. II, inciso c)"]] },
-      { "title": "El INE organiza la elección", "text": "El Senado manda las listas al INE, que organiza la votación, cuenta los votos y entrega las constancias a quienes más votos obtengan.", "cite": [["CPEUM", "art. 96 frs. III y IV"]] },
-      { "title": "Campañas sin dinero ni partidos", "text": "Las campañas duran 60 días, no tienen financiamiento público ni privado y no pueden pagar publicidad. Los partidos y las personas servidoras públicas no pueden hacer campaña a favor o en contra de nadie.", "cite": [["CPEUM", "art. 96"]] }
+      {
+        "title": "El Senado publica la convocatoria",
+        "text": "A más tardar el 30 de abril del año anterior a la elección, con todas las etapas, fechas y cargos.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 96 fr. I"
+          ]
+        ]
+      },
+      {
+        "title": "Cada Poder evalúa a quienes se inscriben",
+        "text": "El Ejecutivo, el Legislativo y el Judicial forman cada uno un comité de cinco personas juristas, que evalúa a las personas aspirantes y elige a las cuatro mejor evaluadas por cargo.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 96 fr. II, incisos a) a c)"
+          ]
+        ]
+      },
+      {
+        "title": "Un sorteo deja dos por cargo",
+        "text": "Esa lista se reduce por insaculación pública, cuidando la paridad, y cada Poder postula dos personas por cargo.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 96 fr. II, inciso c)"
+          ]
+        ]
+      },
+      {
+        "title": "El INE organiza la elección",
+        "text": "El Senado manda las listas al INE, que organiza la votación, cuenta los votos y entrega las constancias a quienes más votos obtengan.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 96 frs. III y IV"
+          ]
+        ]
+      },
+      {
+        "title": "Campañas sin dinero ni partidos",
+        "text": "Las campañas duran 60 días, no tienen financiamiento público ni privado y no pueden pagar publicidad. Los partidos y las personas servidoras públicas no pueden hacer campaña a favor o en contra de nadie.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 96"
+          ]
+        ]
+      }
     ],
     "when": [
-      { "text": "Los cargos judiciales pendientes y las vacantes se eligen, sin excepción, en 2028: en 2027 no hay boletas judiciales.", "cite": [["DOF-2026-06", "transitorio segundo"]] },
-      { "text": "Los cargos que no se renovaron en la elección judicial de 2025, y las vacantes, se elegirán en la elección judicial federal y local del primer domingo de junio de 2028.", "cite": [["DOF-2026-06", "transitorios segundo y tercero"]] },
-      { "text": "Quienes terminarían su encargo en 2027 siguen en funciones hasta 2028. Las personas electas tomarán protesta ante el Senado el 1 de septiembre de 2028.", "cite": [["DOF-2026-06", "transitorios segundo y tercero"]] },
-      { "text": "Los poderes judiciales de los estados también se eligen por voto popular.", "cite": [["CPEUM", "art. 116 fr. III"]] }
+      {
+        "text": "Los cargos judiciales pendientes y las vacantes se eligen, sin excepción, en 2028: en 2027 no hay boletas judiciales.",
+        "cite": [
+          [
+            "DOF-2026-06",
+            "transitorio segundo"
+          ]
+        ]
+      },
+      {
+        "text": "Los cargos que no se renovaron en la elección judicial de 2025, y las vacantes, se elegirán en la elección judicial federal y local del primer domingo de junio de 2028.",
+        "cite": [
+          [
+            "DOF-2026-06",
+            "transitorios segundo y tercero"
+          ]
+        ]
+      },
+      {
+        "text": "Quienes terminarían su encargo en 2027 siguen en funciones hasta 2028. Las personas electas tomarán protesta ante el Senado el 1 de septiembre de 2028.",
+        "cite": [
+          [
+            "DOF-2026-06",
+            "transitorios segundo y tercero"
+          ]
+        ]
+      },
+      {
+        "text": "Los poderes judiciales de los estados también se eligen por voto popular.",
+        "cite": [
+          [
+            "CPEUM",
+            "art. 116 fr. III"
+          ]
+        ]
+      }
     ]
   }
 }

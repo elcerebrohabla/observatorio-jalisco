@@ -23,12 +23,12 @@ copyFileSync(join(ROOT, "config", "history", "camara-diputados.json"), join(ROOT
 const history = JSON.parse(readFileSync(join(ROOT, "config", "history", "camara-diputados.json"), "utf8"));
 
 const figure = `<figure class="vs" aria-labelledby="fig-title">
-      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra curules</span></figcaption>
-      <div class="mode" role="group" aria-label="Qué curules contar">
-        <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 curules</small></button>
-        <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 curules</small></button>
+      <figcaption class="vs-head"><span id="fig-title" class="vs-title">Votos contra lugares</span></figcaption>
+      <div class="mode" role="group" aria-label="Qué lugares contar">
+        <button type="button" data-mode="districts" aria-pressed="true">Solo distritos <small>300 lugares</small></button>
+        <button type="button" data-mode="full" aria-pressed="false">Con plurinominales <small>500 lugares</small></button>
       </div>
-      <div class="vs-chart" role="img" aria-label="Dos barras apiladas por partido: arriba el porcentaje de votos, abajo el porcentaje de curules. La tabla de abajo tiene las mismas cifras.">
+      <div class="vs-chart" role="img" aria-label="Dos barras apiladas por partido: arriba el porcentaje de votos, abajo el porcentaje de lugares en la Cámara. La tabla de abajo tiene las mismas cifras.">
         <p class="bar-title">Votos <span>% de la votación válida</span></p>
         <div class="bar" data-bar="votes"></div>
         <svg class="bands" data-bands viewBox="0 0 100 10" preserveAspectRatio="none" aria-hidden="true"></svg>
@@ -39,8 +39,8 @@ const figure = `<figure class="vs" aria-labelledby="fig-title">
       </div>
       <ul class="vs-legend">
         <li><span class="key key-vote"></span>Votos</li>
-        <li><span class="key key-district"></span>Curules de distrito</li>
-        <li><span class="key key-pr"></span>Curules plurinominales</li>
+        <li><span class="key key-district"></span>Lugares de distrito</li>
+        <li><span class="key key-pr"></span>Lugares plurinominales</li>
         <li><span class="key key-majority"></span>Mitad más una</li>
       </ul>
       <p class="vs-summary" data-summary aria-live="polite"></p>
@@ -52,17 +52,16 @@ const src = rules.sources;
 const html = page({
   base: "../../",
   active: "plurinominales",
-  title: "¿Cómo se reparten los diputados plurinominales? · Observatorio electoral",
-  description: "Una figura interactiva que compara votos y curules y explica, con la ley vigente, cómo se asignan las 200 diputaciones de representación proporcional de la Cámara de Diputados.",
-  og: { title: "¿Cómo se reparten los diputados plurinominales?", description: "Mueve los votos y mira cómo cambian las 500 curules, con la ley vigente." },
+  title: "¿Cómo se reparten las diputaciones plurinominales? · Observatorio electoral",
+  description: "Mueve los votos y mira cómo se reparten las 200 diputaciones plurinominales de la Cámara, con la ley vigente.",
+  og: { title: "¿Cómo se reparten las diputaciones plurinominales?", description: "Mueve los votos y mira cómo cambian los 500 lugares de la Cámara, con la ley vigente." },
   css: ["explica.css"],
   scripts: ["figure.mjs"],
   body: `<main class="page explainer">
-  <h1>¿Cómo se reparten los diputados plurinominales?</h1>
-  <p class="lede">La Cámara de Diputados tiene 500 curules: 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
+  <h1>¿Cómo se reparten las diputaciones plurinominales?</h1>
+  <p class="lede">La Cámara de Diputados tiene 500 lugares (curules): 300 se ganan en distritos y 200 se reparten según los votos de cada partido. Compara cómo quedaría la Cámara solo con distritos y cómo queda con las plurinominales.</p>
 
   <section class="figure-wrap" aria-label="Figura interactiva">
-    ${figure}
     <div class="controls">
       <div class="source-group">
         <p class="group-label" id="g-examples">Ejemplos con partidos ficticios</p>
@@ -81,6 +80,7 @@ const html = page({
         <output id="votes-a-out" for="votes-a">30.0%</output>
       </label>
     </div>
+    ${figure}
   </section>
 
   <section class="seats" aria-labelledby="seats-title">
@@ -97,15 +97,15 @@ const html = page({
   <section class="steps" aria-labelledby="steps-title">
     <h2 id="steps-title">Cómo funciona, paso a paso</h2>
     <ol>
-      <li><strong>300 curules se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
+      <li><strong>300 lugares se ganan en distritos.</strong> En cada uno de los 300 distritos gana quien tiene más votos. <span class="cite">CPEUM art. 52 y 53</span></li>
       <li><strong>Para entrar al reparto de las otras 200 hay que tener al menos el 3% de la votación válida</strong> (los votos totales menos los nulos y los de candidaturas no registradas), y haber postulado candidaturas en al menos 200 distritos. <span class="cite">CPEUM art. 54 fr. I y II; LGIPE art. 15.1</span></li>
-      <li><strong>Los votos de los partidos que pasan se dividen entre 200.</strong> El resultado es el <em>cociente natural</em>: cuántos votos «cuesta» una curul. Cada partido recibe tantas curules como veces quepa el cociente en sus votos. <span class="cite">LGIPE art. 15.2, 16.2 y 17.1 a)</span></li>
-      <li><strong>Las que sobran van al <em>resto mayor</em>:</strong> a los partidos a los que más votos les quedaron sin usar, una por partido, en orden. <span class="cite">LGIPE art. 16.3 y 17.1 b)</span></li>
-      <li><strong>Dos límites.</strong> Nadie puede tener más de 300 curules en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados. <span class="cite">CPEUM art. 54 fr. IV y V</span></li>
+      <li><strong>Los votos de los partidos que pasan se dividen entre 200.</strong> Así se sabe cuántos votos «cuesta» un lugar (la ley lo llama <em>cociente natural</em>). Cada partido recibe tantos lugares como veces quepa esa cifra en sus votos. <span class="cite">LGIPE art. 15.2, 16.2 y 17.1 a)</span></li>
+      <li><strong>Los lugares que sobran van a los partidos a los que más votos les quedaron sin usar</strong>, uno por partido y en orden (la ley lo llama <em>resto mayor</em>). <span class="cite">LGIPE art. 16.3 y 17.1 b)</span></li>
+      <li><strong>Dos límites.</strong> Nadie puede tener más de 300 lugares en total, ni un porcentaje de la Cámara mayor en 8 puntos a su porcentaje de votos. Este segundo límite no aplica a quien lo rebasa solo con distritos ganados. Por ejemplo, con el 40\u00a0% de la votación nacional emitida, un partido no puede pasar del 48\u00a0% de la Cámara (240 lugares). <span class="cite">CPEUM art. 54 fr. IV y V</span></li>
       <li><strong>Lo que se le descuenta a un partido topado se reparte entre los demás</strong> con un nuevo cociente, calculado sin los votos del partido topado. <span class="cite">CPEUM art. 54 fr. VI; LGIPE art. 17.2 y 18.1</span></li>
-      <li><strong>Al final, las curules de cada partido se reparten entre las cinco circunscripciones</strong> (40 en cada una) y se asignan en el orden de sus listas. La figura no muestra este último paso: no cambia cuántas recibe cada partido. <span class="cite">LGIPE art. 18.2, 19 y 20</span></li>
+      <li><strong>Al final, los lugares de cada partido se reparten entre las cinco circunscripciones</strong> (40 en cada una) y se asignan en el orden de sus listas. La figura no muestra este último paso: no cambia cuántas recibe cada partido. <span class="cite">LGIPE art. 18.2, 19 y 20</span></li>
     </ol>
-    <p class="note">En la realidad, los triunfos de distrito de una coalición se cuentan para el partido que registró a cada candidatura según su convenio; en 2021 y 2024, para revisar los topes, el INE los contó según la afiliación de cada candidatura. Eso puede hacer que el reparto se vea distinto de lo que sugieren los votos.</p>
+    <p class="note">Cuando varios partidos van en coalición, cada distrito ganado se le cuenta a un solo partido: el que diga su convenio. En 2021 y 2024, para revisar los topes, el INE los contó según el partido al que pertenecía cada candidatura. Por eso el reparto real puede verse distinto de lo que sugieren los votos.</p>
   </section>
 
   <aside class="colophon" aria-label="Fuente y método">

@@ -27,7 +27,7 @@ export function loadInstitutos(root) {
 /** Bloque «¿Y en tu estado?»: una frase y la lista de los 32 estados, plegada. */
 export function institutos(root, { texto, titulo = "¿Y en tu estado?" }) {
   const D = loadInstitutos(root);
-  const items = Object.entries(D.estados).map(([estado, v]) => `<li><b>${esc(estado)}</b><span><a href="${esc(safeLink(v.instituto))}" rel="noopener noreferrer">Instituto electoral</a> · <a href="${esc(safeLink(v.ine, "www.ine.mx"))}" rel="noopener noreferrer">Página del INE</a></span></li>`).join("");
+  const items = Object.entries(D.estados).map(([estado, v]) => `<li><b>${esc(estado)}</b><span><a href="${esc(safeLink(v.instituto))}" rel="noopener noreferrer" aria-label="Instituto electoral de ${esc(estado)}">Instituto electoral</a> · <a href="${esc(safeLink(v.ine, "www.ine.mx"))}" rel="noopener noreferrer" aria-label="Página del INE sobre ${esc(estado)}">Página del INE</a></span></li>`).join("");
   return `<section class="institutos" aria-labelledby="institutos-h">
     <h2 id="institutos-h">${esc(titulo)}</h2>
     <p>${esc(texto)}</p>

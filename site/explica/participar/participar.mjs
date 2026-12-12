@@ -19,6 +19,11 @@ function select(tab, focus = false) {
     $(".figurita", t).classList.toggle("role-district", !on);
     $(`#${t.getAttribute("aria-controls")}`).hidden = !on;
   }
+  // Las secciones de abajo se muestran solo con el mecanismo al que pertenecen.
+  const id = tab.dataset.forma;
+  for (const s of $$("[data-for]")) s.hidden = !s.dataset.for.split(" ").includes(id);
+  const pr = $(".pruebas");
+  if (pr) pr.hidden = ![...pr.querySelectorAll("[data-for]")].some((x) => !x.hidden);
   if (focus) tab.focus();
 }
 tabs.forEach((t, i) => {

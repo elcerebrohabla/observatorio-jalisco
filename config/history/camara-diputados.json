@@ -28,7 +28,7 @@
         { "id": "PES", "name": "Encuentro Social", "votes": 1325032, "vne_pct": 3.71205087, "majority": 0, "pr": 8 }
       ],
       "notes": [
-        "El PRI pasaba en 17 curules el tope de 8 puntos (220 contra 203) y se le descontaron de sus plurinominales.",
+        "El PRI pasaba en 17 lugares el tope de 8 puntos (220 contra 203) y se le descontaron de sus plurinominales.",
         "De los 155 distritos del PRI, 132 los ganó la coalición PRI-PVEM y le corresponden por el convenio de coalición.",
         "El acuerdo desglosa 292 distritos; los otros 8 no aparecen por partido en su tabla. El mismo acuerdo menciona que la elección de un distrito se anuló: el 01 de Aguascalientes, que está entre esos 8. Una de las 48 plurinominales del PRI quedó sujeta al resultado de la elección extraordinaria de ese distrito (punto CUARTO del acuerdo)."
       ]
@@ -117,7 +117,7 @@
         { "id": "Morena", "name": "Morena", "votes": 24277957, "vne_pct": 43.59623302, "majority": 161, "majority_for_caps": 182, "pr": 75, "capped": "8", "cap": 257 }
       ],
       "notes": [
-        "Morena pasaba en 12 curules el tope de 8 puntos (269 contra 257, contando sus distritos según la afiliación de cada candidatura) y se le descontaron de sus plurinominales.",
+        "Morena pasaba en 12 lugares el tope de 8 puntos (269 contra 257, contando sus distritos según la afiliación de cada candidatura) y se le descontaron de sus plurinominales.",
         "Para revisar los topes, el INE contó los distritos de las coaliciones según la afiliación de cada candidatura; la integración de la Cámara usa las constancias. Por eso Morena tiene 161 distritos en la Cámara y 182 en la revisión del tope.",
         "Los topes se aplican a cada partido, no a la coalición (CPEUM art. 54 fr. IV y V).",
         "El PRD (2.53% de la votación válida) no recibió plurinominales; ganó 1 distrito. Una candidatura independiente ganó otro."

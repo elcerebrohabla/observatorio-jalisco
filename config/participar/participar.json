@@ -60,13 +60,21 @@
         },
         {
           "label": "Requisitos",
-          "text": "Ser mexicano por nacimiento sin otra nacionalidad y vivir en la sección; estar en el padrón y tener credencial; estar en ejercicio de tus derechos políticos y tener un modo honesto de vivir; haber tomado el curso; saber leer y escribir y no tener más de 70 años el día de la elección. No puede serlo quien sea servidor público de confianza con mando superior ni quien tenga un cargo de dirección en un partido.",
+          "text": "Para atender una casilla necesitas:",
           "cite": [
             [
               "LGIPE",
               "art. 83 párr. 1"
             ]
-          ]
+          ],
+          "items": [
+            "ser mexicano por nacimiento, sin otra nacionalidad, y vivir en la sección;",
+            "estar en el padrón y tener credencial para votar;",
+            "estar en ejercicio de tus derechos políticos y tener un modo honesto de vivir;",
+            "haber tomado el curso de capacitación;",
+            "saber leer y escribir y no tener más de 70 años el día de la elección."
+          ],
+          "after": "No puede serlo quien sea servidor público de confianza con mando superior ni quien tenga un cargo de dirección en un partido."
         },
         {
           "label": "Qué haces",

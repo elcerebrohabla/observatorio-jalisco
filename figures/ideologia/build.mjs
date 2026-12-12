@@ -34,16 +34,7 @@ const html = page({
   scripts: ["ideologia.mjs"],
   body: `<main class="page ideologia">
   <h1>¿Dónde te ubicas en política?</h1>
-  <p class="lede">Contesta afirmaciones y mira dónde quedas en tres ejes: qué papel le das al Estado en la economía, qué tanto priorizas las libertades personales o el orden y la tradición, y si prefieres el poder repartido con contrapesos o concentrado. Luego compara con los partidos según tres fuentes distintas.</p>
-
-  <aside class="aviso" aria-label="Antes de empezar">
-    <h2>Antes de empezar</h2>
-    <ul>
-      <li><b>Esto no es una recomendación de voto.</b> El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.</li>
-      <li><b>Tres ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
-      <li><b>Tus respuestas se quedan en tu teléfono:</b> la página no las guarda ni las envía a ningún lado. Si compartes, solo sale tu posición redondeada.</li>
-    </ul>
-  </aside>
+  <p class="lede">Contesta afirmaciones y mira dónde quedas en tres temas: la economía, las libertades y la tradición, y cómo se reparte el poder. No es una recomendación de voto.</p>
 
   <section class="inicio" aria-labelledby="inicio-h" data-inicio>
     <h2 id="inicio-h">Elige una versión</h2>
@@ -53,6 +44,15 @@ const html = page({
     </div>
     <p class="saltar-todo"><button type="button" class="link-btn" data-solo-partidos>Ver solo a los partidos, sin contestar</button></p>
   </section>
+
+  <aside class="aviso" aria-label="Antes de empezar">
+    <h2>Antes de empezar</h2>
+    <ul>
+      <li><b>Esto no es una recomendación de voto.</b> El mapa muestra los puntos y las conclusiones las sacas tú; en ningún lugar se dice qué partido se parece más a ti.</li>
+      <li><b>Tres ejes no alcanzan para describir a nadie.</b> Sirven para ordenar ideas, y cada persona tiene posturas que no caben en ellos.</li>
+      <li><b>Tus respuestas se quedan en tu teléfono:</b> la página no las guarda ni las envía a ningún lado. Si compartes, solo sale tu posición redondeada.</li>
+    </ul>
+  </aside>
 
   <section class="quiz-wrap" aria-label="Cuestionario" data-quiz hidden>
     <div class="quiz-top">

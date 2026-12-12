@@ -35,7 +35,7 @@
   },
   "intro": [
     {
-      "text": "A un órgano autónomo la Constitución le encarga una tarea y le da autonomía para cumplirla. A casi todos les da, además, personalidad jurídica y patrimonio propios.",
+      "text": "A un órgano autónomo la Constitución le encarga una tarea y le da autonomía para cumplirla. A casi todos les da, además, personalidad jurídica y patrimonio propios: actúan a nombre propio y tienen sus propios bienes y dinero.",
       "cite": [
         [
           "CPEUM",
@@ -141,7 +141,7 @@
       ],
       "does": [
         {
-          "text": "Su objetivo prioritario es procurar la estabilidad del poder adquisitivo de la moneda nacional.",
+          "text": "Su tarea principal es cuidar que el peso no pierda valor; la Constitución dice «procurar la estabilidad del poder adquisitivo de la moneda nacional».",
           "cite": [
             [
               "CPEUM",
@@ -170,7 +170,7 @@
       ],
       "who": [
         {
-          "text": "Lo conducen personas con periodos de duración escalonada, pensados para que ejerzan sus funciones con autonomía. Solo pueden ser removidas por causa grave y no pueden tener otro empleo.",
+          "text": "Quienes lo dirigen entran y salen en fechas distintas, no todos a la vez (periodos escalonados), para que decidan con autonomía. Solo pueden ser removidas por causa grave y no pueden tener otro empleo.",
           "cite": [
             [
               "CPEUM",
@@ -368,7 +368,7 @@
         "short": "INAI",
         "name": "Instituto Nacional de Transparencia, Acceso a la Información y Protección de Datos Personales",
         "was": {
-          "text": "Organismo autónomo de transparencia y protección de datos personales, creado con la reforma de 2014 al artículo 6o.",
+          "text": "Era el órgano autónomo que garantizaba el acceso a la información pública y la protección de los datos personales. Se creó con la reforma de 2014 al artículo 6o.",
           "cite": [
             [
               "DOF-2014-02-07",
@@ -378,7 +378,7 @@
         },
         "now": [
           {
-            "text": "Las revisiones contra lo que deciden las autoridades sobre acceso a la información las conocen sus órganos de control interno y vigilancia u homólogos.",
+            "text": "Si una autoridad te niega información y te inconformas, ahora lo revisa su propio órgano de control interno y vigilancia, u otro equivalente.",
             "cite": [
               [
                 "CPEUM",

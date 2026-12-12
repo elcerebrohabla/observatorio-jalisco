@@ -30,7 +30,7 @@ const panels = D.formas.map((f) => `<section class="forma" role="tabpanel" id="p
       <p class="tipo">${esc(f.kind)}</p>
       <h2>${esc(f.title)}</h2>
       <p class="forma-lede">${esc(f.lede.text)}${cite(f.lede.cite)}</p>
-      <dl>${f.facts.map((x) => `<div><dt>${esc(x.label)}</dt><dd>${esc(x.text)}${cite(x.cite)}</dd></div>`).join("")}</dl>
+      <dl>${f.facts.map((x) => `<div><dt>${esc(x.label)}</dt><dd>${esc(x.text)}${x.items ? `<ul>${x.items.map((i) => `<li>${esc(i)}</li>`).join("")}</ul>` : ""}${x.after ? `<p>${esc(x.after)}</p>` : ""}${cite(x.cite)}</dd></div>`).join("")}</dl>
     </section>`).join("\n    ");
 
 const filas = D.firmas.map((f) => {
@@ -66,14 +66,14 @@ const html = page({
     ${panels}
   </div>
 
-  <section class="camino" aria-labelledby="camino-h">
+  <section class="camino" aria-labelledby="camino-h" data-for="casilla">
     <h2 id="camino-h">El camino a la casilla</h2>
     <p class="sec-lede">${esc(D.camino.lede.text)}${cite(D.camino.lede.cite)}</p>
     <ol class="pasos">${pasos}</ol>
     <p class="nota">${esc(D.camino.note.text)}${cite(D.camino.note.cite)}</p>
   </section>
 
-  <section class="firmas" aria-labelledby="firmas-h">
+  <section class="firmas" aria-labelledby="firmas-h" data-for="iniciativa consulta revocacion">
     <h2 id="firmas-h">¿Cuántas firmas hacen falta?</h2>
     <p class="sec-lede">Con una lista nominal de ejemplo de ${num(D.example.lista / 1e6)} millones de personas. Cada figurita son ${num(D.example.perFigure)} firmas, redondeando hacia arriba.</p>
     <ol class="firmas-list">${filas}</ol>
@@ -81,7 +81,7 @@ const html = page({
   </section>
 
   <section class="pruebas" aria-label="Comprobadores de umbrales">
-    <div class="prueba" data-prueba="revocacion">
+    <div class="prueba" data-prueba="revocacion" data-for="revocacion">
       <h2>¿Alcanza la solicitud de revocación?</h2>
       <p>${esc(D.revocacion.rule.text)}${cite(D.revocacion.rule.cite)}</p>
       <label class="slider" for="rev-share"><span>Firmas, en % de la lista del país</span>
@@ -94,7 +94,7 @@ const html = page({
       </ul>
       <p class="veredicto" data-veredicto="revocacion" aria-live="polite"></p>
     </div>
-    <div class="prueba" data-prueba="participacion">
+    <div class="prueba" data-prueba="participacion" data-for="consulta revocacion">
       <h2>¿Cuenta el resultado?</h2>
       <p>${esc(D.participacion.rule.text)}${cite(D.participacion.rule.cite)}</p>
       <label class="slider" for="part"><span>Participación, en % de la lista</span>
@@ -104,7 +104,7 @@ const html = page({
     </div>
   </section>
 
-  <section class="periodo" aria-labelledby="periodo-h">
+  <section class="periodo" aria-labelledby="periodo-h" data-for="revocacion">
     <h2 id="periodo-h">¿Y la próxima revocación?</h2>
     <p>${esc(D.revocacion.periodo.text)}${cite(D.revocacion.periodo.cite)}</p>
   </section>

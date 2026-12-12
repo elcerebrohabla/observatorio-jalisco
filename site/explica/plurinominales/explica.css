@@ -85,7 +85,7 @@
 .vs-summary { margin: var(--s-4) 0 0; font-size: 1.1rem; line-height: 1.55; color: var(--ink); min-height: 4.6em; }
 .vs-note { margin: var(--s-3) 0 0; font-size: 0.9rem; color: var(--ink-3); }
 
-.controls { display: grid; gap: var(--s-4); margin-top: var(--s-5); padding-top: var(--s-5); border-top: 1px solid var(--line); }
+.controls { display: grid; gap: var(--s-4); margin-bottom: var(--s-5); padding-bottom: var(--s-5); border-bottom: 1px solid var(--line); }
 .source-group { display: grid; gap: var(--s-2); }
 .group-label { margin: 0; font: 800 0.98rem/1.2 var(--f-display); color: var(--ink-2); }
 .scenarios { display: flex; flex-wrap: wrap; gap: var(--s-2); }
