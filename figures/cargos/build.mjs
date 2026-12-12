@@ -81,7 +81,7 @@ const html = page({
     <div class="iso-stage maqueta" data-maqueta>${svg}</div>
     <ul class="maqueta-legend">
       <li><span class="key key-district"></span>Electas por mayoría</li>
-      <li><span class="key key-pr"></span>Plurinominales</li>
+      <li><span class="key key-pr"></span>Por representación proporcional (plurinominales)</li>
     </ul>
     <p class="maqueta-note">Las figuritas indican quién trabaja en cada edificio; no son a escala. Las cifras exactas están en cada ficha.</p>
   </section>
