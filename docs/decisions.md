@@ -333,6 +333,22 @@ plurinominales se levanten y salgan caminando por el pasillo del centro, y las r
 una figura explicativa sin partidos ni resultados: cada figurita sigue valiendo 10
 diputaciones (CPEUM arts. 52 a 54). Con movimiento reducido no hay parpadeo, vaivén ni
 caminata: el cambio es inmediato.
+*Reemplazada por D-073 el mismo día; el parpadeo, la mirada y la nota al tocar siguen.*
+
+**D-073 · Portada: «Del voto a la Cámara»** — 2026-12-11 · Álvaro eligió esta propuesta
+en lugar de D-072; Claude, el método
+La portada cuenta la elección en cuatro pasos que avanza quien la ve. 1) Una fila de seis
+figuritas menta vota: cada una pasa a la mampara y deja su boleta en la urna («Votar» o
+«Que voten todos»). 2) «Contar los votos»: aparece un acta y la urna se vacía. 3) Llegan
+caminando las 30 figuritas de distrito a sus asientos. 4) Llegan las 20 plurinominales por
+el pasillo del centro. Cada paso tiene su texto con artículo (LGIPE arts. 279, 290 y 309;
+CPEUM arts. 52 a 54) y la figura dice siempre que es una simplificación: cada figurita de
+la fila es mucha gente y un voto no se convierte en un lugar. No hay partidos ni
+resultados; las boletas y el acta no tienen marcas. Se conservan de D-072 el parpadeo, el
+vaivén, la mirada hacia el cursor y la nota al tocar una figurita de la Cámara; se quita el
+interruptor «Solo distritos». El vaivén gira cada figurita sobre sus pies (origen en
+coordenadas del viewBox), lo que corrige las filas chuecas de la versión anterior. Sin
+JavaScript se ve la Cámara completa.
 
 ## Técnica y seguridad
 

@@ -75,22 +75,44 @@ export const SPRITE = `<svg width="0" height="0" class="sprite" aria-hidden="tru
 
 export const figurita = (cls = "", attrs = "") => `<svg class="figurita ${cls}" viewBox="0 0 20 26" aria-hidden="true" focusable="false"${attrs}><use href="#figurita"/></svg>`;
 
-/** Hemiciclo de 50 figuritas (cada una, 10 diputaciones): las 30 de distrito en las
- *  dos filas de afuera y las 20 plurinominales en las dos de adentro. Por filas y no por
- *  lados, para no sugerir izquierda ni derecha. */
+/** «Del voto a la Cámara» (D-073): arriba, el hemiciclo de 50 figuritas (cada una, 10
+ *  diputaciones): las 30 de distrito en las dos filas de afuera y las 20 plurinominales
+ *  en las dos de adentro, por filas y no por lados, para no sugerir izquierda ni derecha.
+ *  Abajo, en el piso, una fila de votantes y una casilla con mampara y urna. Sin
+ *  JavaScript se ve la Cámara completa; el script de la portada cuenta la historia. */
+export const PLAZA = Object.freeze({ floor: 228, mampara: [196, 222], urna: [234, 256], queue: 6 });
 export function hemicycle() {
   const rows = [{ n: 9, r: 58, role: "role-pr" }, { n: 11, r: 80, role: "role-pr" }, { n: 14, r: 106, role: "role-district" }, { n: 16, r: 130, role: "role-district" }];
   const cx = 160, cy = 152, w = 16, h = 21;
-  const uses = [];
+  const uses = [], chairs = [];
   rows.forEach(({ n, r, role }) => {
     for (let i = 0; i < n; i++) {
       const a = Math.PI - (Math.PI * i) / (n - 1);
-      uses.push(`<use href="#figurita" class="seat ${role}" x="${(cx + r * Math.cos(a) - w / 2).toFixed(1)}" y="${(cy - r * Math.sin(a) - h / 2).toFixed(1)}" width="${w}" height="${h}"/>`);
+      const x = cx + r * Math.cos(a) - w / 2, y = cy - r * Math.sin(a) - h / 2;
+      uses.push(`<use href="#figurita" class="seat ${role}" x="${x.toFixed(1)}" y="${y.toFixed(1)}" width="${w}" height="${h}"/>`);
+      chairs.push(`<rect class="asiento" x="${(x + 2).toFixed(1)}" y="${(y + h - 4).toFixed(1)}" width="12" height="5" rx="2.5"/>`);
     }
   });
   // Primero llegan las de distrito y luego las plurinominales (ver plaza.mjs del sitio).
   uses.sort((p, q) => (q.includes("role-district") ? 1 : 0) - (p.includes("role-district") ? 1 : 0));
-  return `<svg class="plaza" viewBox="0 0 320 166" role="img" aria-label="Un hemiciclo de 50 figuritas: 30 de distrito en las filas de afuera y 20 plurinominales en las de adentro. Cada figurita representa 10 diputaciones.">${uses.join("")}</svg>`;
+  const { floor: F, mampara: [m0, m1], urna: [u0, u1], queue } = PLAZA;
+  const voters = Array.from({ length: queue }, (_, i) => `<use href="#figurita" class="votante role-vote" x="${(150 - i * 22).toFixed(1)}" y="${F - h}" width="${w}" height="${h}"/>`).join("");
+  const casilla = `<g class="casilla">
+    <rect class="mampara" x="${m0}" y="${F - 30}" width="${m1 - m0}" height="30" rx="3"/>
+    <rect class="mampara-pata" x="${m0 + 3}" y="${F - 3}" width="${m1 - m0 - 6}" height="3"/>
+    <rect class="urna" x="${u0}" y="${F - 20}" width="${u1 - u0}" height="20" rx="3"/>
+    <rect class="urna-nivel" x="${u0 + 3}" y="${F - 3}" width="${u1 - u0 - 6}" height="0"/>
+    <rect class="ranura" x="${(u0 + u1) / 2 - 5}" y="${F - 21}" width="10" height="2" rx="1"/>
+    <g class="acta"><rect x="${u0 - 4}" y="${F - 52}" width="22" height="28" rx="2"/><path d="M${u0} ${F - 46}h14M${u0} ${F - 41}h14M${u0} ${F - 36}h10M${u0} ${F - 31}h12"/></g>
+  </g>`;
+  return `<svg class="plaza" viewBox="0 0 320 ${F + 8}" role="img" aria-label="Una fila de figuritas vota en una casilla y, arriba, la Cámara de Diputados: 30 figuritas de distrito en las filas de afuera y 20 plurinominales en las de adentro. Cada figurita de la Cámara representa 10 diputaciones.">
+    <g class="asientos">${chairs.join("")}</g>
+    ${uses.join("")}
+    <line class="piso" x1="4" y1="${F}" x2="316" y2="${F}"/>
+    <g class="votantes">${voters}</g>
+    ${casilla}
+    <g class="boletas"></g>
+  </svg>`;
 }
 const CONTRACT = `<!--
 THESIS: Las reglas se entienden moviendo gente: los votantes y las curules son figuritas que se acomodan cuando tocas algo. Rechaza la hoja de papel y tinta y el aspecto institucional de gobierno.

@@ -185,26 +185,47 @@ p { margin: 0 0 var(--s-4); }
 @property --lx { syntax: "<number>"; inherits: true; initial-value: 0; }
 @property --ly { syntax: "<number>"; inherits: true; initial-value: 0; }
 .fig-eye { transform-box: fill-box; transform-origin: center; transform: translate(calc(var(--lx) * 1px), calc(var(--ly) * 1px)) scaleY(var(--blink)); }
-.plaza .seat {
-  cursor: pointer; transition: --lx 0.25s ease-out, --ly 0.25s ease-out, opacity 0.3s ease-out, transform 0.18s var(--bounce);
+.plaza .seat, .plaza .votante {
+  transform-box: fill-box; transform-origin: 50% 100%;
+  transition: --lx 0.25s ease-out, --ly 0.25s ease-out, opacity 0.3s ease-out, transform 0.18s var(--bounce);
   animation: parpadeo 5.2s infinite, vaiven 3.8s ease-in-out infinite;
 }
-.plaza .seat.is-walking { animation: parpadeo 5.2s infinite, paso 0.34s ease-in-out infinite; }
-.plaza .seat.is-hop { transform: translateY(-7px); }
+.plaza .seat { cursor: pointer; }
+.plaza .is-walking { animation: parpadeo 5.2s infinite, paso 0.34s ease-in-out infinite; }
 .plaza .seat.is-picked { transform: translateY(-4px) scale(1.15); }
+
+/* «Del voto a la Cámara» (D-073): asientos vacíos, piso, mampara, urna, boletas y acta. */
+.plaza .asiento { fill: color-mix(in srgb, var(--ink) 10%, transparent); }
+.plaza .piso { stroke: var(--line); stroke-width: 2; stroke-linecap: round; }
+.plaza .mampara { fill: color-mix(in srgb, var(--f-district) 55%, var(--surface)); }
+.plaza .mampara-pata { fill: color-mix(in srgb, var(--ink) 30%, transparent); }
+.plaza .urna { fill: color-mix(in srgb, var(--ink) 12%, var(--surface)); stroke: color-mix(in srgb, var(--ink) 35%, transparent); stroke-width: 1.2; }
+.plaza .urna-nivel { fill: var(--f-vote); transition: height 0.25s var(--ease), y 0.25s var(--ease); }
+.plaza .ranura { fill: var(--ink); }
+.plaza .boleta { fill: var(--surface); stroke: var(--ink); stroke-width: 0.8; transition: translate 0.38s ease-in, opacity 0.38s ease-in; }
+.plaza .acta { opacity: 0; transition: opacity 0.3s var(--ease), translate 0.3s var(--ease); translate: 0 4px; }
+.plaza .acta.is-on { opacity: 1; translate: 0 0; }
+.plaza .acta rect { fill: var(--surface); stroke: var(--ink); stroke-width: 1; }
+.plaza .acta path { stroke: var(--ink-3); stroke-width: 1.2; stroke-linecap: round; }
+.plaza .casilla { transition: opacity 0.6s var(--ease); }
+.plaza .casilla.is-done { opacity: 0.35; }
 .plaza[data-rol="district"] .seat.role-pr, .plaza[data-rol="pr"] .seat.role-district { opacity: 0.25; }
 @keyframes parpadeo { 0%, 93%, 100% { --blink: 1; } 96% { --blink: 0.1; } }
 @keyframes vaiven { 0%, 100% { rotate: -2deg; } 50% { rotate: 2deg; } }
 @keyframes paso { 0%, 100% { rotate: -8deg; } 50% { rotate: 8deg; } }
 
-.plaza-toggle { display: flex; flex-wrap: wrap; gap: 6px; }
-.plaza-toggle button, .plaza-roles button {
-  font: 800 0.9rem/1.1 var(--f-display); padding: 8px 14px; border-radius: 999px; cursor: pointer;
-  border: 2px solid var(--line); background: var(--surface); color: var(--ink); transition: border-color 0.2s var(--ease);
+.plaza-paso { font: 800 0.8rem/1.2 var(--f-display); color: var(--pr-ink); }
+.plaza-paso[hidden], .plaza-acciones[hidden], .plaza-roles[hidden] { display: none; }
+.plaza-estado { color: var(--ink); font-weight: 700; min-height: 2.8em; }
+.plaza-acciones { display: flex; flex-wrap: wrap; gap: 6px; }
+.plaza-acciones button, .plaza-roles button {
+  font: 800 0.9rem/1.1 var(--f-display); padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--line); background: var(--surface); color: var(--ink); transition: border-color 0.2s var(--ease), opacity 0.2s var(--ease);
 }
-.plaza-toggle button:hover, .plaza-roles button:hover { border-color: var(--f-pr); }
-.plaza-toggle button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
-.plaza-estado { color: var(--ink); font-weight: 700; }
+.plaza-acciones .plaza-sigue { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.plaza-acciones button:hover:not(:disabled), .plaza-roles button:hover { border-color: var(--f-pr); }
+.plaza-acciones button:disabled { opacity: 0.45; cursor: default; }
+.plaza-simple { font-size: 0.85rem; color: var(--ink-3); }
 .plaza-roles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
 .k::before { content: ""; display: inline-block; width: 10px; height: 12px; margin-right: 6px; border-radius: 6px 6px 5px 5px; vertical-align: -1px; }
 .k-district::before { background: var(--f-district); }
@@ -253,8 +274,9 @@ p { margin: 0 0 var(--s-4); }
   .brand-fig, .piece > a, .menu-icon i { transition: none; }
   .site-head[data-menu="open"] .pieces-nav { animation: none; }
   .piece > a:hover .figurita { animation: none; }
-  .plaza .seat, .plaza .seat.is-walking { animation: none; transition: opacity 0.2s linear; }
-  .plaza .seat.is-hop, .plaza .seat.is-picked { transform: none; }
+  .plaza .seat, .plaza .votante, .plaza .is-walking { animation: none; transition: opacity 0.2s linear; }
+  .plaza .seat.is-picked { transform: none; }
+  .plaza .boleta, .plaza .acta, .plaza .urna-nivel, .plaza .casilla { transition: none; }
 }
 
 @media (max-width: 820px) {

@@ -41,14 +41,16 @@ write("index.html", page({
     <figure class="hero-plaza" data-plaza>
       ${hemicycle()}
       <figcaption>
-        <div class="plaza-toggle" role="group" aria-label="Cómo sería la Cámara">
-          <button type="button" data-camara="con" aria-pressed="true">Con plurinominales · 500</button>
-          <button type="button" data-camara="sin" aria-pressed="false">Solo distritos · 300</button>
+        <p class="plaza-paso" data-plaza-paso hidden></p>
+        <p class="plaza-estado" data-plaza-estado aria-live="polite">La Cámara de Diputados tiene 500 lugares: 300 de distrito (afuera) y 200 plurinominales (adentro). Cada figurita son 10 diputaciones.</p>
+        <div class="plaza-acciones" data-plaza-acciones hidden>
+          <button type="button" class="plaza-sigue" data-plaza-sigue>Votar</button>
+          <button type="button" class="plaza-todos" data-plaza-todos>Que voten todos</button>
         </div>
-        <p class="plaza-estado" data-plaza-estado aria-live="polite">La Cámara de Diputados tiene 500 lugares. Cada figurita son 10 diputaciones.</p>
-        <p class="plaza-roles"><button type="button" class="k k-district" data-rol="district" aria-pressed="false">De distrito</button> <button type="button" class="k k-pr" data-rol="pr" aria-pressed="false">Plurinominales</button> <span class="plaza-pista">Toca una figurita.</span></p>
+        <p class="plaza-roles" data-plaza-roles><button type="button" class="k k-district" data-rol="district" aria-pressed="false">De distrito</button> <button type="button" class="k k-pr" data-rol="pr" aria-pressed="false">Plurinominales</button> <span class="plaza-pista">Toca una figurita.</span></p>
         <p class="plaza-nota" data-plaza-nota aria-live="polite"></p>
-        <p class="plaza-pie"><a href="explica/plurinominales/">Así se reparten las plurinominales</a> <span class="cite-mini">Constitución, arts. 52 a 54</span></p>
+        <p class="plaza-simple">Es una simplificación: cada figurita de la fila es mucha gente, y un voto no se convierte en un lugar.</p>
+        <p class="plaza-pie"><a href="explica/conteo/">Cómo se cuenta tu voto</a> <a href="explica/plurinominales/">Cómo se reparten las plurinominales</a> <span class="cite-mini">LGIPE, arts. 279, 290 y 309 · Constitución, arts. 52 a 54</span></p>
       </figcaption>
     </figure>
   </section>
