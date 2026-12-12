@@ -189,6 +189,12 @@ p { margin: 0 0 var(--s-4); }
 .piece.is-soon .when { display: inline; margin: 0 0 0 var(--s-2); font-size: 0.82rem; }
 .piece .when { display: inline-block; margin-top: var(--s-3); font-size: 0.9rem; color: var(--ink-3); }
 @keyframes brinco { 0%, 100% { transform: translateY(0); } 40% { transform: translateY(-8px); } }
+/* Portada: glosario y kit, después de las piezas, en dos recuadros discretos. */
+.extras { margin-top: var(--s-6); display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(min(300px, 100%), 1fr)); max-width: 760px; }
+.extras a { display: grid; gap: 4px; padding: var(--s-4) var(--s-5); border-radius: var(--radius); border: 2px dashed var(--line); color: var(--ink); text-decoration: none; }
+.extras a:hover { border-color: var(--f-district); }
+.extras b { font: 850 1.1rem/1.2 var(--f-display); }
+.extras span { color: var(--ink-2); font-size: 0.95rem; }
 
 /* ---------------------------------------------------------------- pie */
 .site-foot { padding: var(--s-6) clamp(16px, 4vw, 40px) var(--s-7); color: var(--ink-3); font-size: 0.9rem; border-top: 1px solid var(--line); }

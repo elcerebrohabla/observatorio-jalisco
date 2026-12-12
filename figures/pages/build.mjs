@@ -39,6 +39,10 @@ write("index.html", page({
   <ul class="pieces">
     ${pieces}
   </ul>
+  <section class="extras" aria-label="Para maestros y periodistas">
+    <a href="explica/glosario/"><b>Glosario electoral</b><span>Las palabras de la elección en lenguaje sencillo, con el artículo de la ley.</span></a>
+    <a href="explica/kit/"><b>Kit para maestros y periodistas</b><span>Una ficha imprimible por pieza, con qué dice la ley y qué probar en la página.</span></a>
+  </section>
 </main>`,
 }));
 

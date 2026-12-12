@@ -297,6 +297,20 @@ la próxima revocación (votación el 4 de junio de 2028) son una cuenta del sit
 reglamentarias (consulta popular, revocación de mandato, Ley del Congreso) no se consultaron y
 quedan como hueco.
 
+**D-070 · Glosario electoral y kit para maestros y periodistas** — 2026-12-11 · Álvaro
+eligió la pieza de la lista de propuestas; Claude, el método
+El glosario (`config/glosario/glosario.json`) define 52 términos en lenguaje sencillo; cada
+definición resume un texto ya verificado de alguna pieza, cita su artículo y enlaza a las
+piezas donde se ve, y cada término tiene un ancla propia. El kit (`config/kit/kit.json`) da
+una ficha imprimible en A4 por pieza publicada: su resumen, tres textos de la ley y qué
+probar en la página. Los puntos de las fichas no se redactan de nuevo: son referencias a
+textos exactos de la configuración de cada pieza o frases que aparecen tal cual en su
+página, y una prueba lo comprueba, para que una ficha nunca diga algo que la pieza no dice.
+La ficha de «¿Dónde te ubicas en política?» solo repite sus dos advertencias de método. No
+se incluyen actividades ni planes de clase. Glosario y kit se enlazan desde el pie de todas
+las páginas y desde la portada; enlazar términos dentro del texto de cada pieza queda para
+después. La cita sugerida es la del archivo LICENSE.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

@@ -110,6 +110,7 @@ ${draft ? `<!-- BORRADOR: ${esc(draft)} -->\n` : ""}${SPRITE}
 ${body}
 <footer class="site-foot">
   <p>Observatorio electoral 2027 · por Álvaro López Sánchez · <a href="https://x.com/elcerebrohabla">elcerebrohabla</a></p>
+  <p><a href="${base}explica/glosario/">Glosario</a> · <a href="${base}explica/kit/">Kit para maestros y periodistas</a></p>
   <p><a href="${base}sobre.html">Quién hace esto</a> · <a href="${base}correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
 </footer>
 ${[`${base}assets/js/menu.mjs`, ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}

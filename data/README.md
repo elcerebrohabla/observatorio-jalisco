@@ -55,3 +55,6 @@ Votos: cómputo total de la elección de representación proporcional. Distritos
 
 ## Participar más allá del voto (`config/participar/`)
 `participar.json`: cinco formas de participar con artículo de la CPEUM y de la LGIPE (consultadas el 11 de diciembre de 2026, con sus huellas SHA-256), los porcentajes de firmas y de participación, y el camino a la casilla con las fechas del art. 254 de la LGIPE. La lista nominal de 100 millones es un número de ejemplo, no una cifra real. Los umbrales están en `site/explica/participar/umbrales.mjs` y se prueban en `test/participar.test.mjs`.
+
+## Glosario y kit (`config/glosario/`, `config/kit/`)
+`glosario.json`: 52 términos con su definición, el artículo de su fuente (CPEUM, LGIPE, Ley General en Materia de Delitos Electorales, calendario del Tribunal Electoral y decreto del DOF del 1 de abril de 2025) y las piezas donde se ven; consultados el 11 de diciembre de 2026. `kit.json`: una ficha por pieza, cuyos puntos son referencias a textos de la configuración de cada pieza o frases exactas de su página; `test/kit.test.mjs` comprueba que existan tal cual.

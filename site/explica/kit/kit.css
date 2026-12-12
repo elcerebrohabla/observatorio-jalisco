@@ -1,0 +1,61 @@
+/* Kit para maestros y periodistas · en pantalla, tarjetas con la figurita rosa; al imprimir,
+   una ficha por hoja, en tinta negra sobre blanco, sin cabecera ni pie del sitio. */
+
+.kit { max-width: 960px; padding-top: var(--s-4); }
+.kit > .lede { max-width: 720px; }
+.cite { display: block; font-size: 0.82rem; color: var(--ink-3); margin-top: 2px; font-style: normal; }
+
+.uso { margin-top: var(--s-5); display: grid; gap: var(--s-3); grid-template-columns: repeat(auto-fit, minmax(min(260px, 100%), 1fr)); }
+.uso-card { padding: var(--s-4); border-radius: 16px; background: var(--surface); box-shadow: var(--shadow); display: grid; gap: var(--s-2); align-content: start; }
+.uso-card h3 { margin: 0; font: 850 1.1rem/1.2 var(--f-display); }
+.uso-card p { margin: 0; }
+.cita { padding: var(--s-2) var(--s-3); border-radius: 10px; background: var(--ground); font-size: 0.92rem; }
+.imprimir-todas, .imprimir-una {
+  justify-self: start; font: 800 0.92rem/1.1 var(--f-display); padding: 9px 16px; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--ink); background: var(--ink); color: var(--ground);
+}
+.imprimir-una { background: var(--surface); color: var(--ink); border-color: var(--line); }
+.imprimir-una:hover { border-color: var(--f-district); }
+
+.indice { margin-top: var(--s-6, var(--s-5)); }
+.indice h2 { font-size: clamp(1.4rem, 1.15rem + 1.2vw, 2rem); }
+.indice ol { list-style: none; margin: var(--s-3) 0 0; padding: 0; display: flex; flex-wrap: wrap; gap: 6px; }
+.indice a {
+  display: inline-block; padding: 7px 14px; border-radius: 999px; border: 2px solid var(--line); background: var(--surface);
+  color: var(--ink); text-decoration: none; font: 800 0.9rem/1.2 var(--f-display);
+}
+.indice a:hover { border-color: var(--f-district); }
+
+.fichas { margin-top: var(--s-5); display: grid; gap: var(--s-5); }
+.ficha { padding: clamp(18px, 3vw, 32px); border-radius: var(--radius); background: var(--surface); box-shadow: var(--shadow); scroll-margin-top: 90px; }
+.ficha-head { display: flex; gap: var(--s-3); align-items: center; }
+.ficha-head .figurita { width: 34px; flex: none; }
+.serie { margin: 0; font: 800 0.8rem/1.2 var(--f-display); color: var(--ink-3); }
+.ficha h2 { margin: 2px 0 0; font-size: clamp(1.3rem, 1.1rem + 1vw, 1.8rem); }
+.resumen { margin: var(--s-3) 0 0; font-size: 1.05rem; max-width: 70ch; }
+.ficha h3 { margin: var(--s-4) 0 var(--s-2); font: 850 1rem/1.2 var(--f-display); }
+.puntos { margin: 0; padding-left: 1.3em; display: grid; gap: var(--s-2); max-width: 72ch; }
+.puntos li::marker { color: var(--f-pr); font-weight: 800; }
+.ficha > p { margin: 0; max-width: 72ch; }
+.liga { font-weight: 800; white-space: nowrap; }
+.fuentes { margin: 0; padding-left: 1.1em; font-size: 0.88rem; color: var(--ink-2); }
+.ficha-foot { margin-top: var(--s-4); padding-top: var(--s-3); border-top: 2px dashed var(--line); display: flex; flex-wrap: wrap; gap: var(--s-2) var(--s-3); align-items: center; justify-content: space-between; font-size: 0.85rem; color: var(--ink-3); }
+
+.colophon { margin-top: var(--s-7); display: grid; gap: var(--s-5); grid-template-columns: repeat(auto-fit, minmax(min(280px, 100%), 1fr)); padding: var(--s-5); border-radius: var(--radius); background: color-mix(in srgb, var(--surface) 60%, transparent); max-width: 900px; }
+.colophon h2 { font-size: 1.05rem; margin-bottom: var(--s-2); }
+.colophon p { font-size: 0.92rem; color: var(--ink-2); }
+
+@page { size: A4; margin: 14mm 16mm; }
+@media print {
+  :root { color-scheme: light; }
+  body { background: #fff; color: #000; }
+  .site-head, .site-foot, .kit > h1, .kit > .lede, .uso, .indice, .colophon, .imprimir-una { display: none !important; }
+  .kit { padding: 0; max-width: none; }
+  .fichas { margin: 0; gap: 0; display: block; }
+  .ficha { box-shadow: none; border-radius: 0; padding: 0; background: #fff; break-after: page; }
+  .ficha:last-child { break-after: auto; }
+  :root[data-imprimir="una"] .ficha:not(.is-print) { display: none; }
+  .ficha, .ficha .cite, .serie, .fuentes, .ficha-foot { color: #000; }
+  .ficha .cite, .fuentes, .ficha-foot { color: #333; }
+  .puntos li { break-inside: avoid; }
+}
