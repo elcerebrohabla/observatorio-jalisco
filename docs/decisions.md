@@ -322,6 +322,18 @@ leyes, Poder Judicial, órganos autónomos) y «Herramientas» (dónde te ubicas
 La portada usa los mismos grupos, con un título y una frase cada uno. Los grupos están en
 `GROUPS` de `figures/lib/plaza.mjs`; cambiarlos de nombre o de orden no toca las piezas.
 
+**D-072 · Portada: figuritas vivas y «Solo distritos»** — 2026-12-11 · Álvaro pidió otra
+animación, más interactiva, porque la llegada de las figuritas parecía una falla; eligió
+combinar dos de las propuestas de Claude
+Se quita la llegada revuelta y el botón «Acomodar otra vez». Las figuritas del hemiciclo
+parpadean, se mecen y miran hacia el dedo o el cursor; al tocar una, brinca y una nota dice
+si es de distrito (300) o plurinominal (200), y dos botones resaltan cada tipo. Un
+interruptor «Con plurinominales · 500 / Solo distritos · 300» hace que las 20 figuritas
+plurinominales se levanten y salgan caminando por el pasillo del centro, y las regresa. Es
+una figura explicativa sin partidos ni resultados: cada figurita sigue valiendo 10
+diputaciones (CPEUM arts. 52 a 54). Con movimiento reducido no hay parpadeo, vaivén ni
+caminata: el cambio es inmediato.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

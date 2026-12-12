@@ -31,6 +31,7 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «¿Cómo participar más allá del voto?»: funcionario de casilla, observación electoral, iniciativa ciudadana, consulta popular y revocación de mandato, con las firmas que pide cada una, el camino a la casilla y dos comprobadores de umbrales (D-069).
 - Glosario electoral con 52 términos, cada uno con su artículo y su enlace propio, y kit para maestros y periodistas con una ficha imprimible por pieza (D-070).
 - El menú se abre con un botón en todas las pantallas y muestra las piezas en cuatro grupos; la portada usa los mismos grupos (D-071).
+- Portada: las figuritas del hemiciclo parpadean, miran hacia el cursor y explican su tipo al tocarlas; un interruptor saca y regresa caminando a las plurinominales (D-072).
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño

@@ -176,13 +176,46 @@ p { margin: 0 0 var(--s-4); }
 .hero-plaza { margin: 0; padding: var(--s-5) var(--s-5) var(--s-4); background: var(--surface); border-radius: var(--radius); box-shadow: var(--shadow); }
 .plaza { display: block; width: 100%; height: auto; overflow: visible; }
 .plaza .seat { transform-box: fill-box; transform-origin: 50% 100%; }
-.hero-plaza figcaption { margin-top: var(--s-3); font-size: 0.95rem; color: var(--ink-2); }
-.k { font-weight: 700; color: var(--ink); white-space: nowrap; }
-.k::before { content: ""; display: inline-block; width: 10px; height: 12px; margin-right: 5px; border-radius: 6px 6px 5px 5px; vertical-align: -1px; }
+.hero-plaza figcaption { margin-top: var(--s-3); font-size: 0.95rem; color: var(--ink-2); display: grid; gap: var(--s-2); }
+.hero-plaza figcaption p { margin: 0; }
+
+/* Figuritas vivas (D-072): los ojos parpadean y miran hacia el dedo o el cursor por medio
+   de variables que heredan los <use>; cada figurita se mece un poco. Al caminar, da pasitos. */
+@property --blink { syntax: "<number>"; inherits: true; initial-value: 1; }
+@property --lx { syntax: "<number>"; inherits: true; initial-value: 0; }
+@property --ly { syntax: "<number>"; inherits: true; initial-value: 0; }
+.fig-eye { transform-box: fill-box; transform-origin: center; transform: translate(calc(var(--lx) * 1px), calc(var(--ly) * 1px)) scaleY(var(--blink)); }
+.plaza .seat {
+  cursor: pointer; transition: --lx 0.25s ease-out, --ly 0.25s ease-out, opacity 0.3s ease-out, transform 0.18s var(--bounce);
+  animation: parpadeo 5.2s infinite, vaiven 3.8s ease-in-out infinite;
+}
+.plaza .seat.is-walking { animation: parpadeo 5.2s infinite, paso 0.34s ease-in-out infinite; }
+.plaza .seat.is-hop { transform: translateY(-7px); }
+.plaza .seat.is-picked { transform: translateY(-4px) scale(1.15); }
+.plaza[data-rol="district"] .seat.role-pr, .plaza[data-rol="pr"] .seat.role-district { opacity: 0.25; }
+@keyframes parpadeo { 0%, 93%, 100% { --blink: 1; } 96% { --blink: 0.1; } }
+@keyframes vaiven { 0%, 100% { rotate: -2deg; } 50% { rotate: 2deg; } }
+@keyframes paso { 0%, 100% { rotate: -8deg; } 50% { rotate: 8deg; } }
+
+.plaza-toggle { display: flex; flex-wrap: wrap; gap: 6px; }
+.plaza-toggle button, .plaza-roles button {
+  font: 800 0.9rem/1.1 var(--f-display); padding: 8px 14px; border-radius: 999px; cursor: pointer;
+  border: 2px solid var(--line); background: var(--surface); color: var(--ink); transition: border-color 0.2s var(--ease);
+}
+.plaza-toggle button:hover, .plaza-roles button:hover { border-color: var(--f-pr); }
+.plaza-toggle button[aria-pressed="true"] { background: var(--ink); border-color: var(--ink); color: var(--ground); }
+.plaza-estado { color: var(--ink); font-weight: 700; }
+.plaza-roles { display: flex; flex-wrap: wrap; align-items: center; gap: 6px; }
+.k::before { content: ""; display: inline-block; width: 10px; height: 12px; margin-right: 6px; border-radius: 6px 6px 5px 5px; vertical-align: -1px; }
 .k-district::before { background: var(--f-district); }
 .k-pr::before { background: var(--f-pr); }
-.replay { margin-left: var(--s-2); font: 700 0.88rem/1 var(--f-display); padding: 7px 12px; border-radius: 999px; border: 2px solid var(--line); background: transparent; color: var(--ink); cursor: pointer; }
-.replay:hover { border-color: var(--f-pr); }
+.plaza-roles button[aria-pressed="true"] { border-color: var(--ink); }
+.plaza-pista { font-size: 0.88rem; color: var(--ink-3); }
+.plaza-nota { min-height: 2.6em; color: var(--ink); }
+.plaza-nota:empty { min-height: 0; }
+.plaza-pie { display: flex; flex-wrap: wrap; align-items: baseline; gap: 4px 12px; font-size: 0.9rem; }
+.plaza-pie a { font-weight: 800; color: var(--pr-ink); }
+.cite-mini { font-size: 0.8rem; color: var(--ink-3); }
 
 /* Portada por grupos (D-071): título del grupo y, en pantalla ancha, piezas en dos columnas. */
 .grupo { margin-top: var(--s-7); }
@@ -220,6 +253,8 @@ p { margin: 0 0 var(--s-4); }
   .brand-fig, .piece > a, .menu-icon i { transition: none; }
   .site-head[data-menu="open"] .pieces-nav { animation: none; }
   .piece > a:hover .figurita { animation: none; }
+  .plaza .seat, .plaza .seat.is-walking { animation: none; transition: opacity 0.2s linear; }
+  .plaza .seat.is-hop, .plaza .seat.is-picked { transform: none; }
 }
 
 @media (max-width: 820px) {
@@ -229,7 +264,6 @@ p { margin: 0 0 var(--s-4); }
 @media (max-width: 520px) {
   .piece > a, .piece.is-soon { grid-template-columns: 30px 1fr; gap: var(--s-3); padding: var(--s-4); }
   .piece .figurita { width: 28px; }
-  .replay { display: block; margin: var(--s-3) 0 0; }
 }
 
 @media (max-width: 520px) {

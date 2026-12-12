@@ -38,9 +38,18 @@ write("index.html", page({
       <h1>La elección de 2027, en ejemplos que puedes mover</h1>
       <p class="lede">El 6 de junio de 2027 se vota. Aquí entiendes qué eliges, cómo cuenta tu voto y qué dice la ley moviendo tú mismo los ejemplos, con fuentes oficiales a la vista. Mismo trato para todos los partidos.</p>
     </div>
-    <figure class="hero-plaza">
+    <figure class="hero-plaza" data-plaza>
       ${hemicycle()}
-      <figcaption>La Cámara de Diputados: cada figurita son 10 diputaciones. <span class="k k-district">30 de distrito</span> (afuera) y <span class="k k-pr">20 plurinominales</span> (adentro). <button type="button" class="replay" data-replay>Acomodar otra vez</button></figcaption>
+      <figcaption>
+        <div class="plaza-toggle" role="group" aria-label="Cómo sería la Cámara">
+          <button type="button" data-camara="con" aria-pressed="true">Con plurinominales · 500</button>
+          <button type="button" data-camara="sin" aria-pressed="false">Solo distritos · 300</button>
+        </div>
+        <p class="plaza-estado" data-plaza-estado aria-live="polite">La Cámara de Diputados tiene 500 lugares. Cada figurita son 10 diputaciones.</p>
+        <p class="plaza-roles"><button type="button" class="k k-district" data-rol="district" aria-pressed="false">De distrito</button> <button type="button" class="k k-pr" data-rol="pr" aria-pressed="false">Plurinominales</button> <span class="plaza-pista">Toca una figurita.</span></p>
+        <p class="plaza-nota" data-plaza-nota aria-live="polite"></p>
+        <p class="plaza-pie"><a href="explica/plurinominales/">Así se reparten las plurinominales</a> <span class="cite-mini">Constitución, arts. 52 a 54</span></p>
+      </figcaption>
     </figure>
   </section>
   ${pieces}
