@@ -70,8 +70,6 @@ const html = page({
   <h1>¿Qué son los órganos autónomos?</h1>
   <p class="lede">Además de los tres Poderes, la Constitución crea órganos que no dependen de ninguno. Toca un edificio para ver qué hace y quién participa en nombrar a quienes lo dirigen.</p>
 
-  <ul class="ideas">${A.intro.map(item).join("")}</ul>
-
   <section class="maqueta-wrap iso" aria-label="Maqueta de los órganos autónomos">
     <div class="modos" role="tablist" aria-label="Qué ver">
       <button type="button" role="tab" data-modo="hoy" aria-selected="true">Los cinco de hoy</button>
@@ -92,14 +90,10 @@ const html = page({
     </div>
   </section>
 
-  <aside class="serie-next" aria-label="La serie">
-    <h2>«Cómo funciona México»</h2>
-    <ul>
-      <li><a href="../poderes/"><b>¿Cómo se reparte el poder?</b></a>, los tres poderes en los tres niveles</li>
-      <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
-      <li><a href="../judicial/"><b>¿Cómo funciona el Poder Judicial?</b></a>, quién lo elige y qué resuelve</li>
-    </ul>
-  </aside>
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${A.intro.map(item).join("")}</ul>
+  </section>
 
   <aside class="colophon" aria-label="Fuentes">
     <div>

@@ -58,8 +58,6 @@ const html = page({
   <h1>¿Cómo se cuenta y se cuida tu voto?</h1>
   <p class="lede">Cuando cierra la casilla empieza otro camino: el conteo, las actas, el paquete electoral y el cómputo. Sigue a la figurita que lleva el paquete, paso por paso.</p>
 
-  <ul class="ideas">${C.intro.map(item).join("")}</ul>
-
   <section class="maqueta-wrap iso" aria-label="Maqueta del recorrido del paquete electoral">
     <div class="iso-stage maqueta" data-maqueta data-paths='${JSON.stringify(paths())}'>${figure}</div>
     <ol class="pasos">${pasos}</ol>
@@ -69,6 +67,11 @@ const html = page({
       <button type="button" class="nav-btn" data-next>Siguiente</button>
     </div>
     ${fichas}
+  </section>
+
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${C.intro.map(item).join("")}</ul>
   </section>
 
   <section class="numeros" aria-labelledby="numeros-h">

@@ -70,8 +70,6 @@ const html = page({
   <h1>¿Cómo se reparte el poder?</h1>
   <p class="lede">En México el poder se divide dos veces: en tres poderes y en tres niveles de gobierno. Toca un edificio para ver qué hace, quién lo integra y a quién vigila.</p>
 
-  <ul class="ideas">${data.intro.map(item).join("")}</ul>
-
   <section class="maqueta-wrap iso" aria-label="Retícula de poderes y niveles">
     <div class="iso-stage maqueta" data-maqueta data-spots='${JSON.stringify(spots())}'>${figure}</div>
     <ul class="leyenda">
@@ -82,18 +80,14 @@ const html = page({
     ${grid}
   </section>
 
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${data.intro.map(item).join("")}</ul>
+  </section>
+
   ${fichas}
 
   <p class="nota">${esc(data.note_cdmx.text)}${cite(data.note_cdmx.cite)}</p>
-
-  <aside class="serie-next" aria-label="Lo que sigue en la serie">
-    <h2>Lo que sigue en «Cómo funciona México»</h2>
-    <ul>
-      <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
-      <li><a href="../judicial/"><b>¿Cómo funciona el Poder Judicial?</b></a>, quién lo elige y qué resuelve</li>
-      <li><a href="../autonomos/"><b>¿Qué son los órganos autónomos?</b></a>, los que no dependen de ningún Poder</li>
-    </ul>
-  </aside>
 
   <aside class="colophon" aria-label="Fuentes">
     <div>

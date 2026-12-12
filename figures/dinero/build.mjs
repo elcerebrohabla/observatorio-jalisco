@@ -47,8 +47,6 @@ const html = page({
   <h1>¿De dónde sale el dinero de los partidos?</h1>
   <p class="lede">La mayor parte sale del presupuesto público, con una fórmula que está en la Constitución. Elige un escenario y mira cómo se reparte entre cinco partidos de ejemplo.</p>
 
-  <ul class="ideas">${D.intro.map(item).join("")}</ul>
-
   <section class="reparto" aria-label="Reparto del dinero ordinario entre partidos de ejemplo">
     <div class="controles">
       <div class="escenarios" role="tablist" aria-label="Escenario">${chips}</div>
@@ -62,6 +60,11 @@ const html = page({
     <p class="leyenda"><span class="chip igual"></span> Parte igual (30 %) <span class="chip votos"></span> Parte según votos (70 %)</p>
     <p class="hallazgo" data-hallazgo aria-live="polite"></p>
     <p class="nota-ejemplo">${esc(D.example.note.text)}${cite(D.example.note.cite)}</p>
+  </section>
+
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${D.intro.map(item).join("")}</ul>
   </section>
 
   <section class="bolsas" aria-labelledby="bolsas-h">

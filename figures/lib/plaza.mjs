@@ -132,8 +132,38 @@ function nav({ base, active }) {
   return `<nav class="pieces-nav" id="menu" aria-label="Piezas del Observatorio"><div class="menu-grupos">${groups}</div></nav>`;
 }
 
+/** Cierre común de cada pieza (D-077): «Sigue con» la siguiente del grupo (o la primera
+ *  del grupo siguiente) y a qué grupo pertenece. Va antes de las fuentes. */
+export function cierre(active, base) {
+  const all = GROUPS.flatMap((g) => inGroup(g.id)).filter((p) => p.ready);
+  const i = all.findIndex((p) => p.id === active);
+  if (i < 0 || !PIECES.some((p) => p.id === active)) return "";
+  const me = all[i], next = all[(i + 1) % all.length];
+  const g = GROUPS.find((x) => x.id === me.group);
+  const mine = inGroup(g.id).filter((p) => p.ready);
+  return `<nav class="cierre" aria-labelledby="cierre-h">
+    <h2 id="cierre-h">Sigue con</h2>
+    <a class="sigue" href="${base}${next.href}">${figurita("role-pr")}<span><b>${esc(next.title)}</b><span>${esc(next.blurb)}</span></span></a>
+    <p class="cierre-grupo">Esta explicación es parte de <a href="${base}#g-${g.id}">«${esc(g.title)}»</a>, ${mine.indexOf(me) + 1} de ${mine.length}.</p>
+  </nav>`;
+}
+
+/** Ajustes comunes al cuerpo de cada página (D-077): el cierre antes de las fuentes, y las
+ *  fuentes plegadas en «Fuentes y cómo se verificó» para que no pesen como el contenido. */
+function finish(body, active, base) {
+  const m = body.match(/\n?(\s*)<aside class="colophon"[^>]*>[\s\S]*?<\/aside>(\s*<\/main>)\s*$/);
+  if (!m) return body;
+  const aside = m[0].slice(0, m[0].length - m[2].length).trim();
+  const folded = `<details class="fuentes">
+    <summary>Fuentes y cómo se verificó</summary>
+    ${aside}
+  </details>`;
+  return `${body.slice(0, m.index)}\n\n  ${cierre(active, base)}\n\n  ${folded}${m[2]}`;
+}
+
 /** Armazón común: cabecera con marca y piezas, contenido y pie con la firma. */
 export function page({ base, title, description, active = null, css = [], scripts = [], body, draft = null, og = null }) {
+  body = finish(body, active, base);
   return `<!DOCTYPE html>
 <html lang="es-MX">
 <head>

@@ -35,7 +35,8 @@ piezas, no las vistas.
 ## Positioning
 
 Explicaciones interactivas con la ley vigente citada por artículo y cifras oficiales con
-su documento. Lo federal para todo el país; el detalle local, Jalisco.
+su documento. El sitio es nacional (D-076): explica lo que vale para todo
+el país y, para el detalle de cada estado, remite a su instituto electoral.
 
 ## Operating Context
 

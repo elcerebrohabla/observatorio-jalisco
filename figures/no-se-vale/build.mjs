@@ -53,8 +53,6 @@ const html = page({
   <h1>¿Qué no se vale en una elección?</h1>
   <p class="lede">Doce situaciones que pueden pasar antes o durante la elección. Di si se valen o no, y mira qué dice la ley: si es delito, si es falta o si está permitido.</p>
 
-  <ul class="ideas">${N.intro.map(item).join("")}</ul>
-
   <section class="mazo" aria-label="Situaciones">
     <div class="mazo-top">
       <ol class="puntos">${dots}</ol>
@@ -65,6 +63,11 @@ const html = page({
       <button type="button" class="nav-btn" data-prev>Anterior</button>
       <button type="button" class="nav-btn is-main" data-next>Siguiente</button>
     </div>
+  </section>
+
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${N.intro.map(item).join("")}</ul>
   </section>
 
   <section class="mujeres" aria-labelledby="mujeres-h">

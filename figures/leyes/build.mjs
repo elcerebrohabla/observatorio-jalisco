@@ -76,15 +76,6 @@ const html = page({
     <ul>${data.notes.map(item).join("")}</ul>
   </section>
 
-  <aside class="serie-next" aria-label="Lo que sigue en la serie">
-    <h2>«Cómo funciona México»</h2>
-    <ul>
-      <li><a href="../poderes/"><b>¿Cómo se reparte el poder?</b></a>, los tres poderes en los tres niveles</li>
-      <li><a href="../judicial/"><b>¿Cómo funciona el Poder Judicial?</b></a>, quién lo elige y qué resuelve</li>
-      <li><a href="../autonomos/"><b>¿Qué son los órganos autónomos?</b></a>, los que no dependen de ningún Poder</li>
-    </ul>
-  </aside>
-
   <aside class="colophon" aria-label="Fuentes">
     <div>
       <h2>Fuente</h2>

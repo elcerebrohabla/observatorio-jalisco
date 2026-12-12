@@ -61,8 +61,6 @@ const html = page({
   <h1>¿Cómo funciona el Poder Judicial?</h1>
   <p class="lede">Los tribunales federales, de los juzgados de distrito a la Suprema Corte. Toca un edificio para ver qué resuelve, o sigue a la figurita que lleva un amparo escalón por escalón.</p>
 
-  <ul class="ideas">${J.intro.map(item).join("")}</ul>
-
   <section class="maqueta-wrap iso" aria-label="Maqueta de los tribunales federales">
     <div class="modos" role="tablist" aria-label="Qué ver">
       <button type="button" role="tab" data-modo="tribunales" aria-selected="true">Los tribunales</button>
@@ -87,21 +85,17 @@ const html = page({
     </div>
   </section>
 
+  <section class="basico" aria-labelledby="basico-h">
+    <h2 id="basico-h">Lo básico</h2>
+    <ul class="ideas">${J.intro.map(item).join("")}</ul>
+  </section>
+
   <section class="eleccion" aria-labelledby="eleccion-h">
     <h2 id="eleccion-h">¿Cómo se elige a quienes juzgan?</h2>
     <ol class="eleccion-pasos">${J.eleccion.steps.map((s) => `<li><h3>${esc(s.title)}</h3><p>${esc(s.text)}</p>${cite(s.cite)}</li>`).join("")}</ol>
     <h3 class="cuando-h">¿Cuándo es la siguiente elección judicial?</h3>
     <ul class="cuando">${J.eleccion.when.map(item).join("")}</ul>
   </section>
-
-  <aside class="serie-next" aria-label="La serie">
-    <h2>«Cómo funciona México»</h2>
-    <ul>
-      <li><a href="../poderes/"><b>¿Cómo se reparte el poder?</b></a>, los tres poderes en los tres niveles</li>
-      <li><a href="../leyes/"><b>¿Cómo se hace una ley?</b></a>, de la iniciativa al Diario Oficial</li>
-      <li><a href="../autonomos/"><b>¿Qué son los órganos autónomos?</b></a>, los que no dependen de ningún Poder</li>
-    </ul>
-  </aside>
 
   <aside class="colophon" aria-label="Fuentes">
     <div>
