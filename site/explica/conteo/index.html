@@ -149,7 +149,18 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
     <p class="repaso-cuenta" data-repaso-cuenta aria-live="polite"></p>
   </section>
 
-  <nav class="cierre" aria-labelledby="cierre-h">
+  <section class="compartir" aria-labelledby="compartir-h" data-compartir data-text="¿Cómo se cuenta y se cuida tu voto?" hidden>
+    <h2 id="compartir-h">Compártelo</h2>
+    <div class="redes">
+      <button type="button" class="red red-nativa" data-nativo hidden>Compartir…</button>
+      <a class="red" data-red="whatsapp" href="#" rel="noopener noreferrer" target="_blank">WhatsApp</a>
+      <a class="red" data-red="telegram" href="#" rel="noopener noreferrer" target="_blank">Telegram</a>
+      <a class="red" data-red="x" href="#" rel="noopener noreferrer" target="_blank">X</a>
+      <a class="red" data-red="facebook" href="#" rel="noopener noreferrer" target="_blank">Facebook</a>
+      <button type="button" class="red" data-copiar>Copiar enlace</button>
+    </div>
+    <p class="compartir-aviso" data-aviso aria-live="polite"></p>
+  </section><nav class="cierre" aria-labelledby="cierre-h">
     <h2 id="cierre-h">Sigue con</h2>
     <a class="sigue" href="../../explica/no-se-vale/"><svg class="figurita role-pr" viewBox="0 0 20 26" aria-hidden="true" focusable="false"><use href="#figurita"/></svg><span><b>¿Qué no se vale en una elección?</b><span>Doce situaciones: ¿se valen, son falta o son delito? Y dónde se denuncia cada una.</span></span></a>
     <p class="cierre-grupo">Esta explicación es parte de <a href="../../#g-eleccion">«Tu voto el 6 de junio»</a>, 4 de 5.</p>
@@ -178,6 +189,7 @@ FINISH: unreviewed and undocumented is unfinished; this build ends with the fini
 </footer>
 <script type="module" src="../../assets/js/menu.mjs"></script>
 <script type="module" src="../../assets/js/repaso.mjs"></script>
+<script type="module" src="../../assets/js/compartir.mjs"></script>
 <script type="module" src="conteo.mjs"></script>
 </body>
 </html>

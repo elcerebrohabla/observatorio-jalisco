@@ -5,6 +5,7 @@
 
 import { readFileSync } from "node:fs";
 
+import { REDES } from "../../site/assets/js/share-urls.mjs";
 import { glosar } from "./glosar.mjs";
 
 const GLOSARIO = JSON.parse(readFileSync(new URL("../../config/glosario/glosario.json", import.meta.url), "utf8"));
@@ -206,6 +207,22 @@ export function repaso(active) {
 
 /** Cierre común de cada pieza (D-077): «Sigue con» la siguiente del grupo (o la primera
  *  del grupo siguiente) y a qué grupo pertenece. Va antes de las fuentes. */
+/**
+ * «Compártelo» (D-078). La dirección la pone el navegador (la de la página abierta), así
+ * que sirve antes de decidir el dominio. Sin JavaScript el bloque no aparece.
+ */
+export function compartir(text) {
+  return `<section class="compartir" aria-labelledby="compartir-h" data-compartir data-text="${esc(text)}" hidden>
+    <h2 id="compartir-h">Compártelo</h2>
+    <div class="redes">
+      <button type="button" class="red red-nativa" data-nativo hidden>Compartir…</button>
+      ${REDES.map((r) => `<a class="red" data-red="${r.id}" href="#" rel="noopener noreferrer" target="_blank">${r.name}</a>`).join("\n      ")}
+      <button type="button" class="red" data-copiar>Copiar enlace</button>
+    </div>
+    <p class="compartir-aviso" data-aviso aria-live="polite"></p>
+  </section>`;
+}
+
 export function cierre(active, base) {
   const all = GROUPS.flatMap((g) => inGroup(g.id)).filter((p) => p.ready);
   const i = all.findIndex((p) => p.id === active);
@@ -213,7 +230,7 @@ export function cierre(active, base) {
   const me = all[i], next = all[(i + 1) % all.length];
   const g = GROUPS.find((x) => x.id === me.group);
   const mine = inGroup(g.id).filter((p) => p.ready);
-  return `${repaso(active)}<nav class="cierre" aria-labelledby="cierre-h">
+  return `${repaso(active)}${compartir(me.title)}<nav class="cierre" aria-labelledby="cierre-h">
     <h2 id="cierre-h">Sigue con</h2>
     <a class="sigue" href="${base}${next.href}">${figurita("role-pr")}<span><b>${esc(next.title)}</b><span>${esc(next.blurb)}</span></span></a>
     <p class="cierre-grupo">Esta explicación es parte de <a href="${base}#g-${g.id}">«${esc(g.title)}»</a>, ${mine.indexOf(me) + 1} de ${mine.length}.</p>
@@ -272,7 +289,7 @@ ${body}
   <p><a href="${base}explica/glosario/">Glosario</a> · <a href="${base}explica/kit/">Kit para maestros y periodistas</a></p>
   <p><a href="${base}sobre.html">Quién hace esto</a> · <a href="${base}correcciones.html">Correcciones</a> · Textos y datos CC BY 4.0, código MIT</p>
 </footer>
-${[`${base}assets/js/menu.mjs`, ...(APRENDE.pieces[active]?.repaso ? [`${base}assets/js/repaso.mjs`] : []), ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
+${[`${base}assets/js/menu.mjs`, ...(APRENDE.pieces[active]?.repaso ? [`${base}assets/js/repaso.mjs`] : []), ...(body.includes("data-compartir") ? [`${base}assets/js/compartir.mjs`] : []), ...scripts].map((s) => `<script type="module" src="${s}"></script>`).join("\n")}
 </body>
 </html>
 `;

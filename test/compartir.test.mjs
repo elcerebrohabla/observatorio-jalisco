@@ -8,6 +8,7 @@ import { test } from "node:test";
 import { fileURLToPath } from "node:url";
 
 import { EXTRAS, PIECES, SITE, shareMeta } from "../figures/lib/plaza.mjs";
+import { REDES, shareUrl } from "../site/assets/js/share-urls.mjs";
 
 const root = join(dirname(fileURLToPath(import.meta.url)), "..");
 const og = { title: "¿Cómo se cuenta?", description: "Una prueba." };
@@ -49,5 +50,26 @@ test("cada pieza tiene título y descripción para compartir, e ícono", () => {
     const d = html.match(/<meta property="og:description" content="([^"]+)">/);
     assert.ok(d && d[1].length <= 200, `${x.id}: descripción para compartir de 200 caracteres o menos`);
     assert.match(html, /<link rel="icon" href="[^"]*assets\/icons\/favicon\.svg"/, x.id);
+  }
+});
+
+test("los enlaces de cada red codifican la dirección y el texto", () => {
+  const url = "https://ejemplo.test/explica/conteo/", text = "¿Cómo se cuenta y se cuida tu voto?";
+  for (const r of REDES) {
+    const u = new URL(shareUrl(r.id, url, text));
+    assert.equal(u.protocol, "https:", r.id);
+    const all = decodeURIComponent(u.search);
+    assert.ok(all.includes(url), `${r.id}: lleva la dirección`);
+  }
+  assert.match(shareUrl("whatsapp", url, text), /^https:\/\/wa\.me\/\?text=/);
+  assert.throws(() => shareUrl("x", "javascript:alert(1)", text));
+  assert.throws(() => shareUrl("otra", url, text));
+});
+
+test("cada pieza trae el bloque «Compártelo» y su script", () => {
+  for (const x of PIECES.filter((y) => y.ready)) {
+    const html = readFileSync(join(root, "site", x.href, "index.html"), "utf8");
+    assert.match(html, /data-compartir data-text="[^"]+"/, x.id);
+    assert.match(html, /assets\/js\/compartir\.mjs/, x.id);
   }
 });
