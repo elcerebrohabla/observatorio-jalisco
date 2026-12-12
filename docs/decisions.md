@@ -405,6 +405,19 @@ amparo, pendiente de la revisión de Álvaro, y actividades de clase en el kit p
 piezas de «Tu voto el 6 de junio». Se quita el antetítulo de serie sobre el título: el grupo
 lo dice el cierre.
 
+**D-078 · Compartir: vista previa, botones, resultados y tarjetas** — 2026-12-12 · Álvaro
+eligió las cuatro formas de compartir y aprobó instalar resvg y la Gabarito estática; Claude,
+el método
+La dirección del sitio vive solo en `config/site.json`; mientras sea `null`, las páginas no
+llevan canonical, og:url ni og:image, porque las redes piden direcciones absolutas y el sitio
+no inventa una. Cada pieza termina con «Compártelo»: enlaces simples a WhatsApp, Telegram, X y
+Facebook, el menú del teléfono y «Copiar enlace», con la dirección de la página abierta; no se
+carga nada de terceros. Al terminar las preguntas, el texto lleva solo el puntaje, nunca las
+respuestas. La boleta de práctica no comparte su resultado. Las imágenes de vista previa
+(1200×630) y las tarjetas cuadrada y vertical se generan con `@resvg/resvg-js` y las fuentes del
+sitio; las tarjetas copian tal cual «En 30 segundos» con su artículo, y las figuritas son
+decoración, no datos (regla 7). Sin partidos en ninguna imagen.
+
 ## Técnica y seguridad
 
 **D-055 · No se publica hasta terminar todo el proyecto** — 2026-12-07 · Álvaro

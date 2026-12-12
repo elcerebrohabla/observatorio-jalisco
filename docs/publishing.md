@@ -50,3 +50,11 @@ Calcula unos 30 minutos. Ningún paso pide pagar.
 ## Veda electoral
 Del 3 al 5 de junio de 2027 no se publican cambios. Si hace falta, desactiva
 el job `deploy` esos días (*Actions → CI → Disable workflow*) o no fusiones a `main`.
+
+## Antes de la primera publicación: la dirección
+
+Cuando se decida la dirección del sitio, se escribe una sola vez en `config/site.json` (`url`,
+con `https://` y la diagonal final) y se corre `npm run build:figures`. Con eso las páginas ganan
+canonical, og:url y la imagen de vista previa de cada pieza (D-078), y las tarjetas para redes
+muestran el dominio. Hasta entonces, los botones de compartir usan la dirección de la página
+abierta.

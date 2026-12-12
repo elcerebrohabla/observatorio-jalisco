@@ -37,6 +37,8 @@ Toda corrección de datos o de textos publicados se registra aquí y en `site/co
 - «¿Dónde te ubicas en política?»: misma vara para todos en dos afirmaciones, diez afirmaciones reescritas con lenguaje neutro, conteo de afirmaciones detrás de cada punto y puntos tenues cuando hay pocas (D-075).
 - El sitio es nacional: se retira el detalle de Jalisco y las piezas con parte local remiten al instituto electoral de cada uno de los 32 estados, con enlaces tomados del INE. El proyecto se llama «Observatorio electoral 2027» (D-076).
 - Mejoras didácticas en las 14 piezas: la figura primero, «En 30 segundos», «Lo básico», «Comprueba lo que aprendiste», «Sigue con» y fuentes plegadas; términos enlazados al glosario (59 términos); «lugares (curules)» y «veda»; «Tus fechas» en el calendario; enlaces para denunciar en «¿Qué no se vale?»; un ejemplo de amparo; actividades de clase en el kit; frases más cortas y jerga explicada; contraste, áreas táctiles de 44 px y etiquetas accesibles en los enlaces de institutos (D-077).
+- Compartir: «Compártelo» en cada pieza (WhatsApp, Telegram, X, Facebook y copiar enlace), puntaje de las preguntas al compartir, imagen de vista previa por página, tarjetas cuadrada y vertical por pieza descargables desde el kit, ícono y manifiesto. La dirección del sitio queda pendiente en `config/site.json` (D-078).
+- Ayuntamiento: la ficha explica que parte de las regidurías se reparte por representación proporcional (CPEUM art. 115 fr. VIII), y la leyenda de la figura dice «Por representación proporcional (plurinominales)».
 - El menú de hamburguesa se usa hasta 1180 px y, por encima, las píldoras pasan a una segunda fila en lugar de cortarse.
 
 ### Diseño
