@@ -23,7 +23,7 @@
     "@fontsource/gabarito": "5.3.1",
     "@resvg/resvg-js": "2.6.2",
     "eslint": "9.39.5",
-    "globals": "17.15.0",
+    "globals": "17.15.1",
     "http-server": "14.1.1"
   },
   "private": true
